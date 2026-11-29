@@ -8,7 +8,8 @@ fayl nomi boshqa mavzuni bildirsa ham, ichida 28-noyabr 2026, Superliga 29-tur,
 
 | Fayl | Tavsif |
 |---|---|
-| `neftchi_chempion_1080p.mp4` | Tayyor video: 1920×1080, 25 fps, H.264 + AAC 320k, −14 LUFS |
+| `neftchi_chempion_1080p.mp4` | Tayyor video, YouTube uchun asosiy: 1920×1080, 25 fps, H.264 (~5 Mbit/s) + AAC 320k, −14 LUFS, 175 MB. GitHub'ning 100 MB cheklovi sababli repoda yo'q — chatda alohida yuborilgan |
+| `neftchi_chempion_1080p_web.mp4` | Repodagi siqilgan nusxa (2.35 Mbit/s, 89 MB) |
 | `neftchi_chempion.srt` / `.txt` | Tuzatilgan o'zbekcha subtitr va matn (YouTube'ga alohida yuklash uchun) |
 | `storyboard.md` | 69 ta kadr: timecode, ovoz matni, material havolasi, ekrandagi manba |
 | `youtube_description.txt` | YouTube description: bo'limlar (chapters) va to'liq manbalar ro'yxati |
