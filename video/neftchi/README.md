@@ -44,7 +44,7 @@ asl UZPFL hisob tablosi bilan ko'rinadi.
 | Salyut, kubok, sahna | Championat.asia | https://t.me/championatasia/236621 |
 | Ismoilov tayinlovi, matbuot anjumani, kartochka | «Neftchi» PFK matbuot xizmati | https://t.me/Neftchi_PFK/10797 , /10821 , /10863 |
 | 2025-yil chempionlik paradi | «Neftchi» PFK matbuot xizmati | https://t.me/Neftchi_PFK/10654 |
-| OChL Elit: Neftchi 2:2 Al-Hilol | Telegram @Neftchi_PFK (efir egasi ko'rsatilmagan) | https://t.me/Neftchi_PFK/11845 , /11847 |
+| OChL Elit: Neftchi 2:2 Al-Hilol | OChL efiri (kadrda Saudiya sport telekanali logosi) / Telegram @Neftchi_PFK | https://t.me/Neftchi_PFK/11845 , /11847 |
 | «Dinamo» iqtibosi | «Dinamo» rasmiy kanali | https://t.me/DinamoSamarqand/19258 |
 | Turnir jadvali (29-turdan oldin) | UZPFL | https://t.me/Neftchi_PFK/11857 |
 | Xarita konturlari | Natural Earth — **public domain** | https://www.naturalearthdata.com |
@@ -84,8 +84,8 @@ OChL Elit: Neftchi 2:2 Al-Hilol.
   sabab raqam tekshirilmadi. Ekranda «500 000+» ko'rsatilgan; yuklashdan oldin tekshiring.
 - «34 yoshli Ismoilov — eng yosh chempion murabbiy (Tribuna.uz)» — Championat.asia ham
   «eng yosh» deydi, lekin yosh raqami tekshirilmadi.
-- 105–110 s dagi Asilbek Jumayev lahzasining videosi yo'q; ekranda boshqa o'yin surati
-  va matnli yorliq bor. 109.8 s va 8.9 s dagi VAR kadri 57-daqiqadagi ko'rikdan
+- 105–110 s dagi Asilbek Jumayev lahzasining videosi yo'q; ekranda shu o'yinning umumiy surati
+  bor (Jumayev deb belgilanmagan). 109.8 s va 8.9 s dagi VAR kadri 57-daqiqadagi ko'rikdan
   (ekranda shunday yozilgan).
 
 ## Qayta yig'ish

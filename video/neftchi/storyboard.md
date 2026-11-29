@@ -35,7 +35,7 @@
 | 29 | 01:36.0–01:39.7 | To'p oldiga Jamshid Iskanderov chiqadi. 57-daqiqa. 1:2. Umid qaytadi. | Video, manba 47.6s dan | https://t.me/championatasia/236588 | VIDEO: UZPFL / Telegram @championatasia |
 | 30 | 01:39.7–01:41.6 | Umid qaytadi. Lekin vaqt o'tib boradi. | Surat (Ken Burns) | https://t.me/championatasia/236589 | FOTO: Tolibjon Qosimov / Championat.asia |
 | 31 | 01:41.6–01:45.4 | Asosiy vaqt tugaydi. Hakam yetti daqiqa qo'shimcha vaqt beradi. | Motion graphics (clock) |  | — |
-| 32 | 01:45.4–01:49.8 | Aynan shu daqiqalarda «Dinamo» jarima maydonida Asilbek Jumayev yiqiladi. | Surat (Ken Burns) | https://t.me/championatasia/236589 | FOTO: Tolibjon Qosimov / Championat.asia |
+| 32 | 01:45.4–01:49.8 | Aynan shu daqiqalarda «Dinamo» jarima maydonida Asilbek Jumayev yiqiladi. | Surat (Ken Burns) | https://t.me/championatasia/236570 | FOTO: Tolibjon Qosimov / Championat.asia |
 | 33 | 01:49.8–01:53.1 | Yana VAR. Yana kutish. Va yana penalti. | Video, manba 4.5s dan | https://t.me/championatasia/236588 | VIDEO: UZPFL / @championatasia · 57-daqiqadagi VAR ko'rigi |
 | 34 | 01:53.1–01:57.2 | Va yana penalti. Endi tasavvur qiling. To'p oldida yana o'sha Iskanderov. | Surat (Ken Burns) | https://t.me/championatasia/236598 | FOTO: Jahongir Fayzullayev / Championat.asia |
 | 35 | 01:57.2–02:00.0 | Bu safar zarbada faqat bir gol emas. | Video, manba 32.0s dan, tezlik 0.5x | https://t.me/championatasia/236588 | VIDEO: UZPFL / Telegram @championatasia |
@@ -66,8 +66,8 @@
 | 60 | 03:44.9–03:49.6 | Albatta, munozara ham bor. Ikki penaltining ikkalasi ham VAR orqali belgilandi. | Video, manba 5.5s dan | https://t.me/championatasia/236588 | VIDEO: UZPFL / @championatasia · 57-daqiqadagi VAR ko'rigi |
 | 61 | 03:49.6–03:53.7 | «Dinamo» tarafdorlari bu qarorlarni muhokama qilmoqda. | Motion graphics (fn) |  | — |
 | 62 | 03:53.7–03:59.9 | Ammo ko'pchilik bir narsani tan oladi: chempionlik bir o'yinda emas, butun mavsum davomida yutiladi. | Surat (Ken Burns) | https://t.me/championatasia/236570 | FOTO: Tolibjon Qosimov / Championat.asia |
-| 63 | 03:59.9–04:03.5 | chempionlik bir o'yinda emas, butun mavsum davomida yutiladi. Mavsum davomida Neftchi Osiyo Chempionlar Ligasida ham maydonga tushib, | Video, manba 1.0s dan | https://t.me/Neftchi_PFK/11845 | VIDEO: Telegram @Neftchi_PFK |
-| 64 | 04:03.5–04:06.7 | Mavsum davomida Neftchi Osiyo Chempionlar Ligasida ham maydonga tushib, kuchli klublarga qarshi o'ynayapti. | Video, manba 3.0s dan | https://t.me/Neftchi_PFK/11847 | VIDEO: Telegram @Neftchi_PFK |
+| 63 | 03:59.9–04:03.5 | chempionlik bir o'yinda emas, butun mavsum davomida yutiladi. Mavsum davomida Neftchi Osiyo Chempionlar Ligasida ham maydonga tushib, | Video, manba 1.0s dan | https://t.me/Neftchi_PFK/11845 | VIDEO: OChL efiri (Saudiya telekanali) / Telegram @Neftchi_PFK |
+| 64 | 04:03.5–04:06.7 | Mavsum davomida Neftchi Osiyo Chempionlar Ligasida ham maydonga tushib, kuchli klublarga qarshi o'ynayapti. | Video, manba 3.0s dan | https://t.me/Neftchi_PFK/11847 | VIDEO: OChL efiri (Saudiya telekanali) / Telegram @Neftchi_PFK |
 | 65 | 04:06.7–04:10.8 | Xulosa qilsak, kecha biz shunchaki chempionlikni emas, xarakterni ko'rdik. | Video, manba 2.0s dan, tezlik 0.6x | https://t.me/Neftchi_PFK/11873 | VIDEO: UZPFL / Telegram @Neftchi_PFK |
 | 66 | 04:10.8–04:14.0 | 0:2 hisobida yutqazayotgan jamoa taslim bo'lmadi, | Video, manba 21.5s dan | https://t.me/DinamoSamarqand/19235 | VIDEO: UZPFL / Telegram @DinamoSamarqand |
 | 67 | 04:14.0–04:18.4 | oxirgi soniyagacha kurashdi va o'z tarixiga yangi sahifa yozdi. Endi sizdan savol. | Video, manba 6.5s dan | https://t.me/Neftchi_PFK/11871 | VIDEO: UZPFL / Telegram @Neftchi_PFK |

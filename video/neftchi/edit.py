@@ -32,6 +32,7 @@ C_JF = "FOTO: Jahongir Fayzullayev / Championat.asia"
 C_CAF = "FOTO: Championat.asia"
 C_NF = "FOTO: «Neftchi» PFK matbuot xizmati"
 C_NFV = "VIDEO: Telegram @Neftchi_PFK"
+C_ACL = "VIDEO: OChL efiri (Saudiya telekanali) / Telegram @Neftchi_PFK"
 C_VAR57 = "VIDEO: UZPFL / @championatasia · 57-daqiqadagi VAR ko'rigi"
 
 S = []
@@ -87,8 +88,8 @@ add(99.7, 101.6, P("championatasia_236589_p1", 1.0, 1.15), C_TQ, xfade=0.2)
 
 # ---------------- QO'SHIMCHA VAQT 101.6 – 131.4 ----------------
 add(101.6, 105.4, GraphicSource(G.clock), xfade=0.3)
-add(105.4, 109.8, P("championatasia_236589_p2", 1.1, 1.3, (0.5, 0.5), (0.45, 0.45)), C_TQ, xfade=0.3,
-    grade={"dark": 0.15})
+add(105.4, 109.8, P("championatasia_236570_p4", 1.05, 1.25, (0.5, 0.5), (0.5, 0.45)), C_TQ, xfade=0.3,
+    grade={"dark": 0.3})
 add(109.8, 113.1, V("championatasia_236588_v1", 4.5, push=0.12, fx=0.7, fy=0.3), C_VAR57,
     grade={"sat": 0.6})
 add(113.1, 117.2, P("championatasia_236598_p5", 1.0, 1.2, (0.5, 0.4), (0.5, 0.3)), C_JF, xfade=0.3)
@@ -104,7 +105,8 @@ add(131.4, 134.3, V("OZBEK_FUTBOLI_99328_v1", 1.5), C_UZPFL_OF, xfade=0.3)
 add(134.3, 137.1, V("OZBEK_FUTBOLI_99324_v1", 21.0), C_UZPFL_OF)
 add(137.1, 141.6, P("championatasia_236598_p3", 1.0, 1.15), C_JF, xfade=0.3)
 add(141.6, 146.6, GraphicSource(G.points), xfade=0.3)
-add(146.6, 150.0, V("neftchi_pfk_11871_v1", 5.5, mode="blur"), C_UZPFL_NF, xfade=0.2)
+add(146.6, 150.0, V("neftchi_pfk_11871_v1", 5.5, mode="blur"), C_UZPFL_NF, xfade=0.2,
+    grade={"dark": 0.45})
 
 # ---------------- TARIX 150.0 – 181.6 ----------------
 add(150.0, 169.0, GraphicSource(G.history), xfade=0.4)
@@ -136,8 +138,8 @@ add(229.6, 233.7, GraphicSource(G.quote_card(
 add(233.7, 239.9, P("championatasia_236570_p8", 1.0, 1.15), C_TQ, xfade=0.3, grade={"dark": 0.4})
 
 # ---------------- OCHL 239.9 – 246.7 ----------------
-add(239.9, 243.5, V("neftchi_pfk_11845_v1", 1.0), C_NFV, xfade=0.3)
-add(243.5, 246.7, V("neftchi_pfk_11847_v1", 3.0), C_NFV)
+add(239.9, 243.5, V("neftchi_pfk_11845_v1", 1.0), C_ACL, xfade=0.3)
+add(243.5, 246.7, V("neftchi_pfk_11847_v1", 3.0), C_ACL)
 
 # ---------------- XULOSA 246.7 – 258.4 ----------------
 add(246.7, 250.8, V("neftchi_pfk_11873_v1", 2.0, speed=0.6, mode="blur"), C_UZPFL_NF, xfade=0.4,
@@ -225,7 +227,7 @@ ov(96.4, 99.6, lambda L, d, t: lower_third(d, t, 96.4, 99.6, "GOL · 57'", "JAMS
 ov(99.8, 101.5, lambda L, d, t: big_text(d, t, 99.8, 101.5, ["UMID QAYTADI"], size=120, y=760))
 
 # --- QO'SHIMCHA VAQT ---
-ov(105.6, 109.7, lambda L, d, t: tag(d, t, 105.6, 109.7, "«DINAMO» JARIMA MAYDONI · ASILBEK JUMAYEV YIQILADI", y=140))
+ov(105.6, 109.7, lambda L, d, t: tag(d, t, 105.6, 109.7, "QO'SHIMCHA VAQT · «DINAMO» JARIMA MAYDONI", y=140))
 ov(109.9, 111.6, lambda L, d, t: big_text(d, t, 109.9, 111.6, ["YANA VAR"], size=150))
 ov(111.7, 113.0, lambda L, d, t: big_text(d, t, 111.7, 113.0, ["YANA PENALTI!"], size=150, color=GOLD))
 ov(114.6, 117.1, lambda L, d, t: big_text(d, t, 114.6, 117.1, ["TO'P OLDIDA —", "YANA ISKANDEROV"], size=96,
@@ -277,7 +279,7 @@ ov(240.1, 246.6, lambda L, d, t: lower_third(d, t, 240.1, 246.6, "OCHL ELIT · 2
 # --- XULOSA ---
 ov(247.4, 250.7, lambda L, d, t: big_text(d, t, 247.4, 250.7, ["CHEMPIONLIK EMAS —", "XARAKTER"], size=120,
                                           color=[WHITE, GOLD]))
-ov(251.0, 253.9, lambda L, d, t: big_text(d, t, 251.0, 253.9, ["0:2 DAN"], size=170, y=700))
+ov(251.0, 253.9, lambda L, d, t: big_text(d, t, 251.0, 253.9, ["0:2 DAN"], size=150, y=880))
 ov(254.2, 258.3, lambda L, d, t: big_text(d, t, 254.2, 258.3, ["TARIXDA", "YANGI SAHIFA"], size=140,
                                           color=[WHITE, GOLD]))
 
@@ -317,10 +319,9 @@ def subscribe(L, d, t):
     tw = text_w(d, txt, f)
     bw, bh = tw + 120, 140
     x, y = (W - bw) / 2, 430 + (1 - p) * 40
-    pressed = t > 276.2
-    col = (90, 90, 90) if pressed else RED
+    col = RED
     d.rounded_rectangle((x, y, x + bw, y + bh), 20, fill=col + (int(255 * a),))
-    d.text((x + 60, y + 26), "OBUNA BO'LDINGIZ" if pressed and False else txt, font=f, fill=WHITE + (int(255 * a),))
+    d.text((x + 60, y + 26), txt, font=f, fill=WHITE + (int(255 * a),))
     fs = font("SemiBold", 40)
     sub = "O'zbek futboli va eng dolzarb voqealarni birga kuzatamiz"
     d.text(((W - text_w(d, sub, fs)) / 2, y + bh + 40), sub, font=fs, fill=(235, 235, 235, int(255 * a * p)))
