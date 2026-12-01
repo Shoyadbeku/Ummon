@@ -1,0 +1,66 @@
+[   0.00-   2.44] Bir oyda ming rubl, bir yilda o‘n ikki ming.
+[   2.86-   5.96] Ba’zilar uchun esa yiliga oltmish yetti ming rubldan ortiq.
+[   6.44-  11.48] Birinchi yanvardan boshlab Moskvada ishlayotgan yurtdoshlarimizning cho‘ntagidan shuncha pul qo‘shimcha chiqib ketadi.
+[  11.90-  13.36] Va bu hali hammasi emas.
+[  13.74-  14.58] Assalomu alaykum.
+[  14.88-  21.96] Bugun Rossiyada, ayniqsa Moskvada ishlayotgan yoki u yerga borishni rejalashtirayotgan har bir o‘zbek uchun muhim mavzu haqida gaplashamiz.
+[  22.34-  23.86] Patent narxi oshyapti.
+[  24.38-  25.36] Kim qancha to‘laydi?
+[  25.56-  26.40] Nega oshyapti?
+[  26.40-  30.40] Va yangi talab bilan bog‘liq qaysi narsa narxdan ham muhimroq bo‘lishi mumkin?
+[  30.86-  33.74] Videoni oxirigacha ko‘ring, oxirida amaliy maslahatlar ham bor.
+[  34.08-  37.58] Agar yaqinlaringiz Rossiyada ishlayotgan bo‘lsa, bu videoni ularga ham yuboring.
+[  38.34-  39.52] Avval, qisqacha tarix.
+[  39.98-  45.04] 21-noyabr kuni Moskva meri Sergey Sobyanin shahar dumasiga yangi qonun loyihasini kiritdi.
+[  45.42-  48.72] 25-noyabr kuni Moskva shahar dumasi bu loyihani qabul qildi.
+[  49.10-  53.04] Yangi narxlar 2027-yilning 1-yanvaridan kuchga kirishi kerak.
+[  53.04-  56.54] Lekin 26-noyabr holatiga qonun hali imzolanmagan edi.
+[  56.88-  60.54] Qoidaga ko‘ra, u rasmiy e’lon qilinganidan kamida bir oy o‘tib kuchga kiradi.
+[  61.14-  63.66] Hozir Moskvada patent oyiga 10 000 rubl turadi.
+[  63.96-  67.12] 1-yanvardan esa ikki xil narx joriy etiladi.
+[  67.44-  71.08] Birinchi guruh — kompaniyada yoki yakka tartibdagi tadbirkor qo‘lida ishlaydiganlar.
+[  71.48-  77.16] Qurilishda, savdoda, transportda, xizmat ko‘rsatishda ishlaydigan yurtdoshlarimizning aksariyati shu guruhga kiradi.
+[  77.54-  80.14] Ular uchun patent oyiga 11 000 rubl bo‘ladi.
+[  80.14-  84.02] Ya’ni oyiga 1 000 rubl, yiliga esa 12 000 rubl ko‘proq to‘lanadi.
+[  84.68-  86.78] Ikkinchi guruh esa ko‘pchilikni hayratga soldi.
+[  87.02-  89.02] Bular jismoniy shaxslarning uyida ishlaydiganlar:
+[  89.50-  92.86] enagalar, keksalarga qarovchilar, uy yumushlarini bajaruvchilar.
+[  93.22-  96.24] Ular uchun patent oyiga 15 600 rublgacha chiqadi.
+[  96.50-  98.12] Bu bir yarim barobardan ham ko‘p.
+[  98.64- 101.70] Yil davomida esa farq 67 200 rublni tashkil qiladi.
+[ 101.92- 104.42] Bu ko‘p oilalar uchun bir oylik daromad degani.
+[ 104.42- 106.20] Nega narx oshyapti?
+[ 106.46- 114.94] Qonun loyihasining tushuntirish xatida asosiy sabab qilib migrantlar an’anaviy ishlaydigan sohalarda o‘rtacha ish haqining o‘sgani ko‘rsatilgan.
+[ 115.32- 122.18] Mantiq oddiy: patent aslida oldindan to‘lanadigan daromad solig‘i. Maosh oshgani sari soliq ham oshadi.
+[ 122.68- 124.56] Texnik tomonini ham qisqacha tushuntirib o‘tay.
+[ 124.72- 126.94] Patent narxi uch qismdan hisoblanadi.
+[ 126.94- 130.50] Birinchisi — Soliq kodeksida belgilangan bazaviy summa.
+[ 130.88- 135.02] Ikkinchisi — har yili federal hukumat belgilaydigan deflyator koeffitsiyenti.
+[ 135.40- 139.22] Uchinchisi — har bir hudud o‘zi belgilaydigan mintaqaviy koeffitsiyent.
+[ 139.74- 145.92] Moskva 2027-yil uchun ikki xil koeffitsiyent belgiladi. Shuning uchun ikki xil narx paydo bo‘ldi.
+[ 146.40- 148.62] Endi va’da qilingan muhimroq masalaga o‘tamiz.
+[ 148.84- 151.14] Bu — daromad haqidagi yangi talab.
+[ 151.54- 159.84] Ma’lumotlarga ko‘ra, 2027-yildan boshlab migrant o‘zini va oilasini boqishga yetadigan daromadga ega ekanini isbotlashi kerak bo‘ladi.
+[ 160.00- 167.24] RIA Novosti va Kun.uz ma’lumotiga ko‘ra, Moskvada bu ikki kishidan iborat oila uchun kamida 60 ming rubl,
+[ 167.62- 171.54] uch va undan ortiq kishilik oila uchun esa kamida 80 ming rubl.
+[ 171.98- 174.68] Bu talab Rossiyaning federal qonunlariga asoslangan.
+[ 175.10- 180.62] Uning amalda qanday tekshirilishi va qaysi hujjatlar talab qilinishi hozircha aniq e’lon qilinmagan.
+[ 180.80- 183.08] Boshqa shaharlarda ham narxlar o‘zgaryapti.
+[ 183.08- 190.76] Spot.uz rus nashri Kommersantga tayanib yozishicha, Sankt-Peterburgda patent 8 000 rubldan 11 000 rublgacha oshadi.
+[ 191.16- 195.00] Sverdlovsk viloyatida esa 9 500 dan 11 000 rublgacha oshadi.
+[ 195.40- 201.38] Patent narxi har bir hudud uchun alohida belgilanadi. Shuning uchun o‘z viloyatingizdagi narxni alohida tekshiring.
+[ 201.38- 204.44] Xo‘sh, bu yurtdoshlarimiz uchun nimani anglatadi?
+[ 204.90- 210.40] Bunday xabardan keyin tabiiy savol tug‘iladi: arziydimi? Har bir inson buni o‘zi hisoblaydi.
+[ 210.80- 215.92] Patent, yo‘l xarajati, uy ijarasi va ovqatni qo‘shib, qo‘lda qancha qolishini ko‘rish kerak.
+[ 216.18- 219.90] Patent narxi oshgani sari bu hisob-kitob yanada muhimroq bo‘lib boradi.
+[ 219.90- 221.80] Endi, amaliy maslahatlar.
+[ 222.14- 228.72] Birinchi: patent to‘lovini hech qachon kechiktirmang. Kechiktirilgan to‘lov patentning bekor bo‘lishiga olib kelishi mumkin.
+[ 229.38- 236.72] Ikkinchi: kimning qo‘lida ishlayotganingizni aniq biling — kompaniyadami yoki xonadondami? Endi narx shunga qarab farq qiladi.
+[ 237.18- 248.52] Agar kompaniyada ishlasangiz, yana bir foydali narsani bilib qo‘ying: ish beruvchi sizning arizangiz asosida to‘lagan patent pulingizni maoshdan ushlanadigan daromad solig‘idan chegirishi mumkin. Buni buxgalteriyadan so‘rang.
+[ 248.98- 256.68] Uchinchi: daromadingizni tasdiqlovchi hujjatlarni hozirdan yig‘ib boring. Mehnat shartnomasi va maosh bo‘yicha ma’lumotnoma kerak bo‘lishi mumkin.
+[ 257.22- 264.48] To‘rtinchi: rasmiy ma’lumotni faqat ishonchli manbalardan oling. Ijtimoiy tarmoqlardagi tezkor xabarlarga ko‘r-ko‘rona ishonmang.
+[ 265.42- 272.70] Xulosa qilsak, 1-yanvardan Moskvada ishlash qimmatlashadi. Ko‘pchilik uchun farq oyiga ming rubl. Uy ishlaydiganlar uchun esa ancha katta.
+[ 272.92- 279.00] Lekin asosiy o‘zgarish narxda emas. Rossiyaning migrantlarga nisbatan talablari tobora qattiqlashib bormoqda.
+[ 279.76- 285.92] Endi sizdan so‘rayman: siz yoki yaqinlaringiz Rossiyada ishlaysizmi? Bu narxlar sizning rejalaringizni o‘zgartiradimi?
+[ 286.38- 291.38] Izohlarda yozing, qaysi shaharda ishlayotganingizni va patentga qancha to‘layotganingizni ham qo‘shing.
+[ 291.38- 296.64] Xorijdagi yurtdoshlarimiz uchun muhim yangiliklarni o‘tkazib yubormaslik uchun kanalga obuna bo‘ling.
