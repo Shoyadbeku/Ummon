@@ -45,6 +45,7 @@ uni o'z ovozida ovozlashtirishni so'raydi. Ish tartibi:
 ```bash
 python3 -m venv /tmp/claude-0/bvenv && /tmp/claude-0/bvenv/bin/pip install -q bpy==5.2.3
 zack_test/tools/get_mixamo.sh                      # Megan (qiz), Kate (ona) + harakatlar, HF to'plami
+# (Qorin g'uldirashi misoli: zack_test/tools/get_gulduros.sh, sahna zack_test/gulduros/gulduros.py + gut.py — kutubxona, rentgen oshqozon/ichak, ichak tunneli, peristaltika GN)
 # (Ko'zga super yelim misoli: zack_test/tools/get_yelim.sh, sahna zack_test/yelim/yelim.py — makro ko'z eye.py, ko'z kesimi (cutaway), timelapse)
 # (Ko'z qovog'i uchishi misoli: zack_test/tools/get_qovoq.sh, sahna zack_test/qovoq/qovoq.py — qovoq shape key twitch.py, rentgen nerv + halqa mushak)
 # (Uyqu falaji misoli: zack_test/tools/get_falaj.sh, sahna zack_test/falaj/falaj.py — rentgen tana + asab tolalari + qora sharpa)
@@ -276,3 +277,18 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Oynadagi aksni olishda DOF fokusini oyna sirtiga emas, aksning virtual nuqtasiga (oyna tekisligiga nisbatan simmetrik nuqta) qo'y.
 - Kino lentasi kadrlari uchun avval POV suratlarini alohida render qil (`STILLS=1`), keyin ularni emissiya teksturasi qilib ishlat.
 - Bu sahnada 30%, 8 sample: xona/rentgen/makro ~5 s/kadr, lenta ~2 s/kadr.
+
+- Qorin g'uldirashi misoli: `zack_test/tools/get_gulduros.sh`, sahna `zack_test/gulduros/gulduros.py` (+ `gut.py` exec bilan): kutubxona (kod bilan
+  kitob javonlari), rentgen qorin (oshqozon/ichaklar `Spine` fazosida), ichak tunneli, bo'sh oshqozon ichi, aks-sado sferalari.
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh..." studio_13 -> qorin g'uldirashi): Whisper bilan tekshir.
+- Peristaltika (qisqarish halqasi): GN guruhi `gut.py: gut_group` — Curve to Mesh `Scale` = radius × (1 − Depth·g + Bulge·g2),
+  g = exp(−((u−Phase)/Width)²); `Phase` kalitlanadi. Yo'lni Catmull-Rom bilan POLY spline qil: zarrachalarni aynan quvur o'qiga qo'yish
+  uchun (`Path.at(u)`, u = uzunlik bo'yicha, GN `Spline Parameter` ham shunday).
+- Mixamo `Spine` fazosi (o'tirgan Megan, Spine ~0.69 m): X = chap, Y = tepa, Z = old; qorin oldi z ≈ 0.13–0.14. Organlar: oshqozon (0.0..0.08, 0.06..0.23),
+  ingichka ichak y 0.03..−0.15, yo'g'on ichak ramkasi x ±0.115 — tana ichida qoladi.
+- `WoodenTable_01` (1.0, 1.1, 1.3) masshtabda 1.8 m uzun (x ±0.9): 1.55 m oraliqdagi stollar qo'shilib ketadi va past burchakli kameralarni to'sadi —
+  x ni 0.7 qil va kamerani yon yo'lakka (stolning y oralig'idan tashqariga) qo'y.
+- O'tirgan qahramon qornini ko'rsatish uchun `Writing` (qo'llar stolda, qorinni to'sadi) dan `Sitting_Idle_5` ga o'tkaz; qo'llarni qoringa:
+  `ForeArm` IK (`use_tail`, chain 2, nishon = bilak, Spine fazosida (±0.135, y, 0.12)) + `Hand` DAMPED_TRACK (Y) qorin o'rtasiga.
+- Kengayuvchi "tovush" sferasi kamerani ichiga olsa ko'rinmay qoladi: maksimal radiusni kamera masofasidan kichik qil.
+- Bu sahnada 35%, 8 sample: kutubxona ~8 s, tunnel (70 ob'ekt, shaffof pufakchalar) ~20 s, oshqozon ichi ~12 s/kadr.
