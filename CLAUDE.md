@@ -266,3 +266,4 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Qora studiyada haqiqiy shisha (Transmission 1) qop-qora chiqadi va ichidagi suyuqlikni yashiradi: soxta shisha (Transparent + Glossy,
   LayerWeight) + yorqin suyuqlik (emissiya ≥ 1.3).
 - Yaltiroq suyuqlik yuzasida AREA chiroqlar oq to'rtburchak bo'lib aks etadi: `l.visible_glossy = False`.
+- 40% (432x768), 8 sample: qovuq sahnasi (xona/rentgen/studiya/kesim/g'or + 150 bakteriya) ~7.5–12 s/kadr (768 kadr ≈ 1.7 soat); uzoq renderda buzilgan kadr chiqmadi.
