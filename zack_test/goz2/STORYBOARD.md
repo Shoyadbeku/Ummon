@@ -40,7 +40,7 @@ sho'ng'ish, silkinish); zarbalarda chaqnash; past burchakdan keng ob'ektiv, DOF,
 | 18 | 726–756 | 30.2–31.5 | "ishga tushirishda davom etmoqda" | Makro: teri yana do'mboqlanadi, tuklar tiklanadi; kamera ko'tariladi, qorong'ilik | teri makro |
 
 Manbalar: Mixamo (HF `Linzhan/Mixamo-Animations-Characters`): Megan (qiz), Brute (ajdod, jun GN bilan); harakatlar
-`Shoulder_Rubbing`, `Terrified`, `Look_Around_2`, `Breathing_Idle`, `Reacting`, `Roar`, `Sitting_Idle_4`, `Sitting_Disbelief`.
+`Shoulder_Rubbing`, `Terrified`, `Look_Around_2`, `Breathing_Idle`, `Reacting`, `Roar`, `Sitting_Idle_4` (+ bosh orqaga tashlanishi: qo'shimcha COMBINE suyak burilishi).
 Poly Haven (CC0): HDRI `winter_evening`, `snowy_forest`; teksturalar `snow_02`, `asphalt_snow`, `rock_face`, `laminate_floor_02`,
 `painted_plaster_wall`; modellar `Sofa_01`, `modern_coffee_table_01`, `potted_plant_01`, `fancy_picture_frame_01`.
 Teri makro, kesim, rentgen, jun, qor, quloqchin: Python kodi bilan (procedural).
