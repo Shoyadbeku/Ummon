@@ -50,12 +50,12 @@
 
 | Timecode | Kadr / grafika | Manba (ekrandagi yozuv) |
 |---|---|---|
-| 00:00.00–00:02.20 | Video [1E1tRBwtb9I @ 1:34.0] | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 00:00.00–00:02.20 | Video [1E1tRBwtb9I @ 1:34.5] | VIDEO: Knesset kanali / India Today Global (YouTube) |
 | 00:02.20–00:04.30 | Video [5RFFo3fDhoY @ 0:35.6] | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 00:04.30–00:08.50 | Kinetik sarlavha: «BIR KECHADA / YOLG‘IZ QOLDI» (Bennet portreti, impact) | Grafika (original) |
 | 00:08.50–00:11.20 | Video [5RFFo3fDhoY @ 1:15.6]; Lower third: NAFTALI BENNET — Isroilning sobiq bosh vaziri | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 00:11.20–00:15.70 | Animatsiya: Bennet fraksiyasi 7 → 1 deputat | Grafika (original); FOTO: Avi Ohayon (GPO) / Wikimedia Commons, CC BY-SA 3.0 |
-| 00:15.70–00:19.75 | Video [5RFFo3fDhoY @ 0:28.2] | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 00:15.70–00:19.75 | Video [5RFFo3fDhoY @ 0:28.7] | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 00:19.75–00:23.10 | Video [5RFFo3fDhoY @ 0:10.6]; Lower third: BINYAMIN NETANYAHU — Isroil Bosh vaziri | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 00:23.10–00:26.00 | Video [1E1tRBwtb9I @ 0:18.5] | VIDEO: Knesset kanali / India Today Global (YouTube) |
 | 00:26.00–00:28.70 | «Ortga» effekti: sanalar 27-OKTABRgacha aylanadi | Grafika (original) |
@@ -69,23 +69,23 @@
 | 01:04.00–01:07.00 | Video [zDIpm-3lo34 @ 1:03.5]; Raqam: 19 O‘RIN — ARAB PARTIYALARI | VIDEO: France 24 English (YouTube) |
 | 01:07.00–01:10.60 | Video [DC_hcg6yQ8A @ 0:12.5]; Lower third: ISAAK GERSOG — Isroil Prezidenti | VIDEO: Al Jazeera English (YouTube) |
 | 01:10.60–01:17.60 | Kalendar: muddat 6-dekabr, yakshanba (+2 hafta) | Grafika (original) |
-| 01:17.60–01:21.50 | Video [1E1tRBwtb9I @ 2:51.0]; Lower third: NAFTALI BENNET — Jarayonning asosiy o‘yinchisi | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 01:17.60–01:21.50 | Video [5RFFo3fDhoY @ 3:06.1]; Lower third: NAFTALI BENNET — Jarayonning asosiy o‘yinchisi | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 01:21.50–01:25.30 | Video [YbMWBuC_AgE @ 0:12.5]; Raqam: 2021–2022 — BOSH VAZIR BO‘LGAN | VIDEO: GPO / AFP — NewsX World (YouTube) |
 | 01:25.30–01:37.50 | «Beyahad» ro‘yxati: 12 o‘rin = Bennet 7 + Lapid 5 | Grafika (original); FOTO: Avi Ohayon (GPO) / Wikimedia Commons, CC BY-SA 3.0 · Alexander Khanin / Wikimedia Commons, CC BY-SA 4.0 |
 | 01:37.50–01:46.10 | Grafik: Ayzenkot bloki 48 / ko‘pchilik 61 — 13 o‘rin yetishmaydi | Grafika (original) |
 | 01:46.10–02:00.70 | Uch yo‘l kartalari: arab partiyalari / ultraortodokslar / Netanyahu | Grafika (original); Kadrlar: France 24, AP · FOTO: Avi Ohayon (GPO) / Wikimedia Commons, CC BY-SA 3.0 |
 | 02:00.70–02:09.90 | Rotatsiya: 1-navbat Ayzenkot, 2-navbat Netanyahu (12-kanal) | Grafika (original); Manba: Isroil 12-telekanali · Foto: Ronen Horesh / Wikimedia Commons, CC BY-SA 4.0 |
-| 02:09.90–02:12.10 | Video [5RFFo3fDhoY @ 0:45.6]; Yorliq: SESHANBA KECHQURUN: UCHRASHUV | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 02:09.90–02:12.10 | Video [5RFFo3fDhoY @ 0:45.2]; Yorliq: SESHANBA KECHQURUN: UCHRASHUV | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 02:12.10–02:16.20 | Iqtibos kartasi | Grafika (original); FOTO: Avi Ohayon (GPO) / Wikimedia Commons, CC BY-SA 3.0 |
-| 02:16.20–02:20.80 | Video [5RFFo3fDhoY @ 2:00.2]; Yorliq: AYZENKOT TAKLIFNI RAD ETDI; Sarlavha: «Birlik haqidagi quruq shiorlar» | VIDEO: Reuters / NEWS9 Live (YouTube) |
-| 02:20.80–02:25.10 | Video [5RFFo3fDhoY @ 2:15.4]; Yorliq: 2-DEKABR KECHQURUN · BENNET VIDEO BAYONOTI | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 02:16.20–02:20.80 | Video [5RFFo3fDhoY @ 1:20.1]; Yorliq: AYZENKOT TAKLIFNI RAD ETDI; Sarlavha: «Birlik haqidagi quruq shiorlar» | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 02:20.80–02:25.10 | Video [5RFFo3fDhoY @ 2:26.1]; Yorliq: 2-DEKABR KECHQURUN · BENNET VIDEO BAYONOTI | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 02:25.10–02:29.10 | Video [zDIpm-3lo34 @ 0:18.5]; Lower third: YUSUF JABARIN — «Birlashgan ro‘yxat» — arab partiyalari ittifoqi | VIDEO: France 24 English (YouTube) |
 | 02:29.10–02:32.60 | Video [zDIpm-3lo34 @ 1:21.5] | VIDEO: France 24 English (YouTube) |
 | 02:32.60–02:39.40 | Iqtibos kartasi | Grafika (original); FOTO: Avi Ohayon (GPO) / Wikimedia Commons, CC BY-SA 3.0 |
-| 02:39.40–02:44.00 | Video [5RFFo3fDhoY @ 2:55.3] | VIDEO: Reuters / NEWS9 Live (YouTube) |
-| 02:44.00–02:46.90 | Video [1E1tRBwtb9I @ 1:40.5] | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 02:39.40–02:44.00 | Video [1E1tRBwtb9I @ 1:40.6] | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 02:44.00–02:46.90 | Video [YbMWBuC_AgE @ 0:26.0] | VIDEO: GPO / AFP — NewsX World (YouTube) |
 | 02:46.90–02:50.80 | «KUTILMAGAN BURILISH» — 3-dekabr, payshanba | Grafika (original) |
-| 02:50.80–02:56.20 | Video [bkTudjmLx08 @ 0:14.3]; Yorliq: 6 DEPUTATNING QO‘SHMA BAYONOTI | VIDEO: Al Jazeera English (YouTube) |
+| 02:50.80–02:56.20 | Video [bkTudjmLx08 @ 0:15.8]; Yorliq: 6 DEPUTATNING QO‘SHMA BAYONOTI | VIDEO: Al Jazeera English (YouTube) |
 | 02:56.20–03:04.10 | 6 deputat ismlari | Grafika (original) |
 | 03:04.10–03:09.40 | Video [zDIpm-3lo34 @ 2:04.0]; Yorliq: AYZENKOT BILAN MUSTAQIL MUZOKARA | VIDEO: France 24 English (YouTube) |
 | 03:09.40–03:13.90 | Iqtibos kartasi | Grafika (original); FOTO: Nizzan Cohen / Wikimedia Commons, CC BY 4.0 |
@@ -97,7 +97,7 @@
 | 03:38.70–03:49.00 | «Bu nimani anglatadi?» — 1 va 2-xulosa | Grafika (original) |
 | 03:49.00–03:57.90 | Ishonch ovozi: 48 – 46, arab partiyalari betaraf (Al Jazeera hisobi) | Grafika (original) |
 | 03:57.90–04:03.00 | Qoida: ovoz berganlar ko‘pchiligi yetarli, 61 shart emas | Grafika (original) |
-| 04:03.00–04:08.70 | Video [1E1tRBwtb9I @ 4:30.0]; Sarlavha: 1–2 deputat fikrini o‘zgartirsa, hukumat qulashi mumkin | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 04:03.00–04:08.70 | Video [1E1tRBwtb9I @ 4:14.0]; Sarlavha: 1–2 deputat fikrini o‘zgartirsa, hukumat qulashi mumkin | VIDEO: Knesset kanali / India Today Global (YouTube) |
 | 04:08.70–04:11.50 | Video [9WtZzNEC-ps @ 0:08.3]; Yorliq: 28-FEVRAL, 2026 · TEHRON | VIDEO: Guardian News (YouTube) |
 | 04:11.50–04:13.80 | Video [9WtZzNEC-ps @ 0:14.6] | VIDEO: Guardian News (YouTube) |
 | 04:13.80–04:15.60 | Video [SQIw2BMV960 @ 0:20.3] | VIDEO: 7NEWS Australia (YouTube) |
@@ -114,12 +114,12 @@
 | 04:54.50–04:56.90 | Video [dksJh9lcFQ0 @ 0:02.4] | VIDEO: Associated Press (YouTube) |
 | 04:56.90–05:00.30 | Video [dksJh9lcFQ0 @ 0:32.3] | VIDEO: Associated Press (YouTube) |
 | 05:00.30–05:06.10 | Iqtibos kartasi | Grafika (original); FOTO: Ronen Horesh / Wikimedia Commons, CC BY-SA 4.0 |
-| 05:06.10–05:12.20 | Video [1E1tRBwtb9I @ 0:45.0]; Raqam: 27 O‘RIN — LIKUD — ENG KATTA PARTIYA | VIDEO: Knesset kanali / India Today Global (YouTube) |
-| 05:12.20–05:15.40 | Video [5RFFo3fDhoY @ 2:49.5]; Sarlavha: Netanyahuga qarshi uchta korrupsiya ishi bo‘yicha sud davom etmoqda | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 05:06.10–05:12.20 | Video [1E1tRBwtb9I @ 0:45.3]; Raqam: 27 O‘RIN — LIKUD — ENG KATTA PARTIYA | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 05:12.20–05:15.40 | Video [5RFFo3fDhoY @ 2:40.5]; Sarlavha: Netanyahuga qarshi uchta korrupsiya ishi bo‘yicha sud davom etmoqda | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 05:15.40–05:20.20 | Video [WT2NM3NXxmY @ 1:15.3]; Yorliq: AGAR AYZENKOT UDDALAY OLMASA... | VIDEO: Reuters / NewsX World (YouTube) |
 | 05:20.20–05:27.80 | Video [UqCIonznTW4 @ 0:52.3]; Sarlavha: Tahlilchilar: yangi saylovlar zanjiri xavfi | VIDEO: Associated Press (YouTube) |
-| 05:27.80–05:30.70 | Video [1E1tRBwtb9I @ 0:00.5]; Yorliq: BIR KUNDA SIYOSAT XARITASI O‘ZGARDI | VIDEO: Knesset kanali / India Today Global (YouTube) |
+| 05:27.80–05:30.70 | Video [1E1tRBwtb9I @ 0:02.0]; Yorliq: BIR KUNDA SIYOSAT XARITASI O‘ZGARDI | VIDEO: Knesset kanali / India Today Global (YouTube) |
 | 05:30.70–05:35.10 | Video [YbMWBuC_AgE @ 0:21.0] | VIDEO: GPO / AFP — NewsX World (YouTube) |
-| 05:35.10–05:39.00 | Video [5RFFo3fDhoY @ 3:20.5] | VIDEO: Reuters / NEWS9 Live (YouTube) |
+| 05:35.10–05:39.00 | Video [5RFFo3fDhoY @ 3:11.1] | VIDEO: Reuters / NEWS9 Live (YouTube) |
 | 05:39.00–05:43.50 | Video [zDIpm-3lo34 @ 2:00.2] | VIDEO: France 24 English (YouTube) |
 | 05:43.50–05:52.04 | Yakuniy savol + «Fikringizni izohlarda yozing» | Grafika (original); FOTO: Gary Todd / Wikimedia Commons, CC0 |
