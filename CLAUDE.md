@@ -290,3 +290,17 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - POV kamerasi: `headE` ga bola, `location=(0, 0.088, 0.14)`, `rotation=(−8°, 180°, 0)` (Head +Z = old). Qahramon mesh'larini POV kadrlarida yashir.
   Bo'sh devorga qarab qolmasin: qahramonni xonada narsalar (divan, rasm) ko'rinadigan joyga qo'y.
 - Qorong'i xonada shaffof stakan qop-qora ko'rinadi: orqasida yorug' narsa (noutbuk ekrani) bo'lsin + orqadan AREA chiroq.
+
+- Tunda oyoq tomir tortishi misoli: `zack_test/tools/get_tomir.sh`, sahna `zack_test/tomir/tomir.py` (yotoqxona + rentgen: orqa miya/quymich nervi
+  impulslari, boldir mushagi qisqarishi `muscE` masshtabi; mikro dunyo: mushak tolalari "dens" chiziqlari, Mg/K ionlari yorliqli; ko'cha time-lapse quyosh;
+  o'tirib oyoq uchini tortish: `Male_Sitting_Pose_15` + IK).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz ... studio_14" -> tunda oyoq tomir tortishi): Whisper bilan tekshir.
+- Statik pozalar (`Female_Sitting_Pose_*`, `Male_Sitting_Pose*`, 2 kadr) `animation_motion/` da yo'q ("Entry not found", 15 bayt): `animation/` papkasidan ol.
+- Megan'ning `Body` meshida oyoq (son/boldir) yo'q, faqat panja: yalang oyoq uchun `Pants` meshining tizzadan pastki poligonlariga teri materiali ber,
+  pochani oyoq o'qi tomon toraytir (`tomir.py: leg_axis`); panja (Body z < 0.14) teksturasi teri emas — paypoq materiali qo'y.
+- `o.matrix_world` "jonli" Matrix: keyinroq root siljisa, saqlab qo'yilgan `pw = o.matrix_world` ham o'zgaradi (poligon tanlash butun boldirni oldi).
+  `.copy()` qil yoki `mroot.matrix_world.inverted() @ o.matrix_world` ishlat.
+- `place(root, f, ...)` ni ikki marta bir kadrga (W1+1 == keyingi kadr boshi) qo'yma: keyingisi bosib, yurish 6 m ga "uchib" ketdi.
+- Rentgen kadrlarida `for o in room_objs: vis(o, ROOM)` ni unutma (karavot/yostiq rentgen fonida qolgan edi).
+- Mushak tolalari to'plamiga ustidan oqim bo'ylab qaralsa "chodir"ga o'xshaydi: yon tomondan (tolalarga ko'ndalang) qara.
+- 40% (432x768), 8 sample: yotoqxona/rentgen/mikro/ko'cha ~6–10 s/kadr.
