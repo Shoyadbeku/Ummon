@@ -522,7 +522,7 @@ sc.frame_set(F_DET); bpy.context.view_layer.update()
 P_DET = (face_fx.matrix_world @ (NOS + Vector((0, -0.0048, 0.0005))))
 fall = P.droplet("fall_drop", tuple(P_DET), 0.0029, None, SNOT, squash=1.0)
 fall.scale = (0, 0, 0); fall.keyframe_insert("scale", frame=F_DET)
-G_SLOW = 9.81 / 16.0                                       # ~3x sekinlashtirish
+G_SLOW = 9.81 / 25.0                                       # ~5x sekinlashtirish (tomchi ~1.3 m tushadi, poldan pastga tushmasin)
 for f in range(F_DET + 1, FA1 + 2):
     tt = (f - F_DET) / 24.0
     fall.location = P_DET + Vector((0, -0.01 * tt, -0.5 * G_SLOW * tt * tt)); fall.keyframe_insert("location", frame=f)

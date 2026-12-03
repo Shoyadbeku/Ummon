@@ -307,4 +307,6 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Ishqalash xonasida stol (0.6, −1.3) 1.8 m uzun: tik turgan qahramonni (−1.0, 0.45) ga qo'y, aks holda past burchakli kamera stol ostida qoladi.
 - Tunnel: egri chiziq `bevel_depth` + `use_fill_caps=False` -> `convert(target="MESH")` + Displace. Vertikal yo'lda TRACK_TO aylanib ketadi:
   kamerani qo'lda bur (`yosh.py: look`, ref = +Y).
+- Sekinlashtirilgan tushishda (kamera tomchiga ergashadi) tushish masofasini tekshir: 0.5·g·t² burun balandligidan (~1.55 m) oshsa,
+  tomchi va kamera pol ostiga tushib kadr qop-qora chiqadi (`yosh.py: G_SLOW = 9.81/25`, 2.5 s da ~1.3 m).
 - 40% (432x768), 8 sample: xona/makro ~6 s, rentgen ~8 s, tunnel/shilliq ~12 s/kadr (811 kadr ≈ 1.7 soat).
