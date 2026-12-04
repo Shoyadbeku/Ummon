@@ -1,6 +1,6 @@
 # «Yangi O‘zbekiston» partiyasi va Saida Mirziyoyeva — montaj hujjati
 
-**Format:** 1920×1080, 16:9, 25 fps, H.264 (High), AAC 320 kbps · **Davomiyligi:** 6:18 · **Til:** o‘zbekcha
+**Format:** 1920×1080, 16:9, 25 fps, H.264, AAC · master: ~4,2 Mbit/s (210 MB, chatda yuborildi) · repodagi `Saida_Mirziyoyeva_partiya_raisi_web.mp4`: 1,75 Mbit/s (89 MB, GitHub limiti uchun) · **Davomiyligi:** 6:18 · **Til:** o‘zbekcha
 **Narrator:** muallif ovozi (`Neytron_yulduzining_…_SadoStudio 18.wav`, 6:15.5). Diqqat: fayl nomi neytron yulduzi haqida, lekin audio mazmuni Saida Mirziyoyevaning partiya raisi etib saylangani haqida. Video audio mazmuniga qarab montaj qilingan.
 
 > **Nega 4K emas?** Topilgan materiallarning eng yuqori sifati 1080p (ko‘pi 480–720p, Telegram fotolari 800 px). Ularni 4K ga cho‘zish tasvirga hech qanday sifat qo‘shmaydi, shuning uchun master 1080p da chiqarildi.
