@@ -1,0 +1,5049 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.6,
+  "text": "Aynan 10 yilaldin, 2016-ci ilning 4-ci dekabrda,",
+  "words": [
+   [
+    0.0,
+    0.32,
+    " Aynan"
+   ],
+   [
+    0.32,
+    0.58,
+    " 10"
+   ],
+   [
+    0.58,
+    1.26,
+    " yilaldin,"
+   ],
+   [
+    1.3,
+    1.86,
+    " 2016"
+   ],
+   [
+    1.86,
+    2.34,
+    "-ci"
+   ],
+   [
+    2.34,
+    2.6,
+    " ilning"
+   ],
+   [
+    2.6,
+    2.78,
+    " 4"
+   ],
+   [
+    2.78,
+    3.02,
+    "-ci"
+   ],
+   [
+    3.02,
+    3.6,
+    " dekabrda,"
+   ]
+  ]
+ },
+ {
+  "start": 3.64,
+  "end": 7.52,
+  "text": "Shafkat Mirziyoyev ilkbar Uzbekistan prezidenti etib saylan ganyada.",
+  "words": [
+   [
+    3.64,
+    4.24,
+    " Shafkat"
+   ],
+   [
+    4.24,
+    4.86,
+    " Mirziyoyev"
+   ],
+   [
+    4.86,
+    5.28,
+    " ilkbar"
+   ],
+   [
+    5.28,
+    5.98,
+    " Uzbekistan"
+   ],
+   [
+    5.98,
+    6.7,
+    " prezidenti"
+   ],
+   [
+    6.7,
+    6.88,
+    " etib"
+   ],
+   [
+    6.88,
+    7.2,
+    " saylan"
+   ],
+   [
+    7.2,
+    7.52,
+    " ganyada."
+   ]
+  ]
+ },
+ {
+  "start": 8.16,
+  "end": 11.5,
+  "text": "Bugun, xuddi shu sanada uning tongiç xiziz Sayyida Mirziyoyeva",
+  "words": [
+   [
+    8.16,
+    8.8,
+    " Bugun,"
+   ],
+   [
+    8.8,
+    9.12,
+    " xuddi"
+   ],
+   [
+    9.12,
+    9.36,
+    " shu"
+   ],
+   [
+    9.36,
+    9.64,
+    " sanada"
+   ],
+   [
+    9.64,
+    9.96,
+    " uning"
+   ],
+   [
+    9.96,
+    10.36,
+    " tongiç"
+   ],
+   [
+    10.36,
+    10.62,
+    " xiziz"
+   ],
+   [
+    10.62,
+    10.92,
+    " Sayyida"
+   ],
+   [
+    10.92,
+    11.5,
+    " Mirziyoyeva"
+   ]
+  ]
+ },
+ {
+  "start": 11.5,
+  "end": 13.9,
+  "text": "mamleketdagi ingirik partyanin rayisi boldi.",
+  "words": [
+   [
+    11.5,
+    12.18,
+    " mamleketdagi"
+   ],
+   [
+    12.18,
+    12.78,
+    " ingirik"
+   ],
+   [
+    12.78,
+    13.26,
+    " partyanin"
+   ],
+   [
+    13.26,
+    13.58,
+    " rayisi"
+   ],
+   [
+    13.58,
+    13.9,
+    " boldi."
+   ]
+  ]
+ },
+ {
+  "start": 14.26,
+  "end": 18.62,
+  "text": "Bu, ramzi tasadif ma, ya ki, yangi siyasi basqishnin bashlanishi ma?",
+  "words": [
+   [
+    14.26,
+    14.9,
+    " Bu,"
+   ],
+   [
+    15.0,
+    15.32,
+    " ramzi"
+   ],
+   [
+    15.32,
+    15.88,
+    " tasadif"
+   ],
+   [
+    15.88,
+    16.02,
+    " ma,"
+   ],
+   [
+    16.14,
+    16.4,
+    " ya"
+   ],
+   [
+    16.4,
+    16.6,
+    " ki,"
+   ],
+   [
+    16.66,
+    17.06,
+    " yangi"
+   ],
+   [
+    17.06,
+    17.36,
+    " siyasi"
+   ],
+   [
+    17.36,
+    17.88,
+    " basqishnin"
+   ],
+   [
+    17.88,
+    18.44,
+    " bashlanishi"
+   ],
+   [
+    18.44,
+    18.62,
+    " ma?"
+   ]
+  ]
+ },
+ {
+  "start": 19.04,
+  "end": 21.08,
+  "text": "Bu, adiif qora uchun nimanay ngilatada.",
+  "words": [
+   [
+    19.04,
+    19.36,
+    " Bu,"
+   ],
+   [
+    19.4,
+    19.9,
+    " adiif"
+   ],
+   [
+    19.9,
+    20.1,
+    " qora"
+   ],
+   [
+    20.1,
+    20.44,
+    " uchun"
+   ],
+   [
+    20.44,
+    20.78,
+    " nimanay"
+   ],
+   [
+    20.78,
+    21.08,
+    " ngilatada."
+   ]
+  ]
+ },
+ {
+  "start": 21.26,
+  "end": 24.74,
+  "text": "Keling, faqat ekchirilgan faktlar asasida birge korib chikamiz.",
+  "words": [
+   [
+    21.26,
+    21.86,
+    " Keling,"
+   ],
+   [
+    21.94,
+    22.26,
+    " faqat"
+   ],
+   [
+    22.26,
+    22.7,
+    " ekchirilgan"
+   ],
+   [
+    22.7,
+    23.1,
+    " faktlar"
+   ],
+   [
+    23.1,
+    23.52,
+    " asasida"
+   ],
+   [
+    23.52,
+    24.14,
+    " birge"
+   ],
+   [
+    24.14,
+    24.42,
+    " korib"
+   ],
+   [
+    24.42,
+    24.74,
+    " chikamiz."
+   ]
+  ]
+ },
+ {
+  "start": 25.56,
+  "end": 30.28,
+  "text": "Bugun, Tashkentta Uzbekistan Liberal Demokratik Partyasinin ikinci kurultayi boliboddi.",
+  "words": [
+   [
+    25.56,
+    26.36,
+    " Bugun,"
+   ],
+   [
+    26.36,
+    26.86,
+    " Tashkentta"
+   ],
+   [
+    26.86,
+    27.4,
+    " Uzbekistan"
+   ],
+   [
+    27.4,
+    27.66,
+    " Liberal"
+   ],
+   [
+    27.66,
+    28.36,
+    " Demokratik"
+   ],
+   [
+    28.36,
+    28.84,
+    " Partyasinin"
+   ],
+   [
+    28.84,
+    29.22,
+    " ikinci"
+   ],
+   [
+    29.22,
+    29.8,
+    " kurultayi"
+   ],
+   [
+    29.8,
+    30.28,
+    " boliboddi."
+   ]
+  ]
+ },
+ {
+  "start": 30.38,
+  "end": 32.68,
+  "text": "Onda qarib bir yarim min delegat qatnashdi.",
+  "words": [
+   [
+    30.38,
+    30.98,
+    " Onda"
+   ],
+   [
+    30.98,
+    31.2,
+    " qarib"
+   ],
+   [
+    31.2,
+    31.44,
+    " bir"
+   ],
+   [
+    31.44,
+    31.78,
+    " yarim"
+   ],
+   [
+    31.78,
+    31.88,
+    " min"
+   ],
+   [
+    31.88,
+    32.28,
+    " delegat"
+   ],
+   [
+    32.28,
+    32.68,
+    " qatnashdi."
+   ]
+  ]
+ },
+ {
+  "start": 33.08,
+  "end": 36.26,
+  "text": "Kun tartibudagi birinci muhum qarar partyanin namu boldi.",
+  "words": [
+   [
+    33.08,
+    33.64,
+    " Kun"
+   ],
+   [
+    33.64,
+    34.12,
+    " tartibudagi"
+   ],
+   [
+    34.12,
+    34.52,
+    " birinci"
+   ],
+   [
+    34.52,
+    34.78,
+    " muhum"
+   ],
+   [
+    34.78,
+    35.08,
+    " qarar"
+   ],
+   [
+    35.08,
+    35.66,
+    " partyanin"
+   ],
+   [
+    35.66,
+    36.0,
+    " namu"
+   ],
+   [
+    36.0,
+    36.26,
+    " boldi."
+   ]
+  ]
+ },
+ {
+  "start": 36.66,
+  "end": 39.82,
+  "text": "2003-ci ildan beri Uz Lidyev namu blantanilgan partya,",
+  "words": [
+   [
+    36.66,
+    37.06,
+    " 2003"
+   ],
+   [
+    37.06,
+    37.42,
+    "-ci"
+   ],
+   [
+    37.42,
+    37.66,
+    " ildan"
+   ],
+   [
+    37.66,
+    37.92,
+    " beri"
+   ],
+   [
+    37.92,
+    38.14,
+    " Uz"
+   ],
+   [
+    38.14,
+    38.58,
+    " Lidyev"
+   ],
+   [
+    38.58,
+    38.88,
+    " namu"
+   ],
+   [
+    38.88,
+    39.38,
+    " blantanilgan"
+   ],
+   [
+    39.38,
+    39.82,
+    " partya,"
+   ]
+  ]
+ },
+ {
+  "start": 39.9,
+  "end": 42.0,
+  "text": "endi yangi Uzbekistan depataladi.",
+  "words": [
+   [
+    39.9,
+    40.54,
+    " endi"
+   ],
+   [
+    40.54,
+    41.04,
+    " yangi"
+   ],
+   [
+    41.04,
+    41.56,
+    " Uzbekistan"
+   ],
+   [
+    41.56,
+    42.0,
+    " depataladi."
+   ]
+  ]
+ },
+ {
+  "start": 42.56,
+  "end": 44.48,
+  "text": "Kin, rayis saylao bashlandi.",
+  "words": [
+   [
+    42.56,
+    42.96,
+    " Kin,"
+   ],
+   [
+    43.08,
+    43.58,
+    " rayis"
+   ],
+   [
+    43.58,
+    43.9,
+    " saylao"
+   ],
+   [
+    43.9,
+    44.48,
+    " bashlandi."
+   ]
+  ]
+ },
+ {
+  "start": 44.8,
+  "end": 47.96,
+  "text": "Bashvazir Abdullah Aripov, prezident administrasyasi rahbari",
+  "words": [
+   [
+    44.8,
+    45.46,
+    " Bashvazir"
+   ],
+   [
+    45.46,
+    45.7,
+    " Abdullah"
+   ],
+   [
+    45.7,
+    46.24,
+    " Aripov,"
+   ],
+   [
+    46.3,
+    46.86,
+    " prezident"
+   ],
+   [
+    46.86,
+    47.56,
+    " administrasyasi"
+   ],
+   [
+    47.56,
+    47.96,
+    " rahbari"
+   ]
+  ]
+ },
+ {
+  "start": 47.96,
+  "end": 50.12,
+  "text": "Sayyida Mirziyoyevanin namzadini ilgari surdi",
+  "words": [
+   [
+    47.96,
+    48.36,
+    " Sayyida"
+   ],
+   [
+    48.36,
+    48.98,
+    " Mirziyoyevanin"
+   ],
+   [
+    48.98,
+    49.56,
+    " namzadini"
+   ],
+   [
+    49.56,
+    49.88,
+    " ilgari"
+   ],
+   [
+    49.88,
+    50.12,
+    " surdi"
+   ]
+  ]
+ },
+ {
+  "start": 50.12,
+  "end": 53.34,
+  "text": "va unu xar tomanlama en munasib namzad depatadi.",
+  "words": [
+   [
+    50.12,
+    50.56,
+    " va"
+   ],
+   [
+    50.56,
+    50.88,
+    " unu"
+   ],
+   [
+    50.88,
+    51.12,
+    " xar"
+   ],
+   [
+    51.12,
+    51.6,
+    " tomanlama"
+   ],
+   [
+    51.6,
+    51.88,
+    " en"
+   ],
+   [
+    51.88,
+    52.52,
+    " munasib"
+   ],
+   [
+    52.52,
+    52.92,
+    " namzad"
+   ],
+   [
+    52.92,
+    53.34,
+    " depatadi."
+   ]
+  ]
+ },
+ {
+  "start": 53.72,
+  "end": 54.52,
+  "text": "Delegatlar,",
+  "words": [
+   [
+    53.72,
+    54.52,
+    " Delegatlar,"
+   ]
+  ]
+ },
+ {
+  "start": 54.74,
+  "end": 56.52,
+  "text": "namzadini bir avazdan qollab qotladi.",
+  "words": [
+   [
+    54.74,
+    55.2,
+    " namzadini"
+   ],
+   [
+    55.2,
+    55.46,
+    " bir"
+   ],
+   [
+    55.46,
+    55.9,
+    " avazdan"
+   ],
+   [
+    55.9,
+    56.22,
+    " qollab"
+   ],
+   [
+    56.22,
+    56.52,
+    " qotladi."
+   ]
+  ]
+ },
+ {
+  "start": 56.88,
+  "end": 60.28,
+  "text": "Bu partyanin agorligini chunish uchun iki faktni eslash kifayi.",
+  "words": [
+   [
+    56.88,
+    57.28,
+    " Bu"
+   ],
+   [
+    57.28,
+    57.78,
+    " partyanin"
+   ],
+   [
+    57.78,
+    58.3,
+    " agorligini"
+   ],
+   [
+    58.3,
+    58.58,
+    " chunish"
+   ],
+   [
+    58.58,
+    58.92,
+    " uchun"
+   ],
+   [
+    58.92,
+    59.18,
+    " iki"
+   ],
+   [
+    59.18,
+    59.64,
+    " faktni"
+   ],
+   [
+    59.64,
+    59.94,
+    " eslash"
+   ],
+   [
+    59.94,
+    60.28,
+    " kifayi."
+   ]
+  ]
+ },
+ {
+  "start": 60.54,
+  "end": 61.34,
+  "text": "Birincisi,",
+  "words": [
+   [
+    60.54,
+    61.34,
+    " Birincisi,"
+   ]
+  ]
+ },
+ {
+  "start": 61.44,
+  "end": 62.82,
+  "text": "aynani shu partya,",
+  "words": [
+   [
+    61.44,
+    62.2,
+    " aynani"
+   ],
+   [
+    62.2,
+    62.46,
+    " shu"
+   ],
+   [
+    62.46,
+    62.82,
+    " partya,"
+   ]
+  ]
+ },
+ {
+  "start": 62.94,
+  "end": 64.14,
+  "text": "Shafkat Mirziyoyevni 2016,",
+  "words": [
+   [
+    62.94,
+    63.28,
+    " Shafkat"
+   ],
+   [
+    63.28,
+    63.86,
+    " Mirziyoyevni"
+   ],
+   [
+    63.86,
+    64.14,
+    " 2016,"
+   ]
+  ]
+ },
+ {
+  "start": 64.9,
+  "end": 65.32,
+  "text": "2021,",
+  "words": [
+   [
+    64.9,
+    65.32,
+    " 2021,"
+   ]
+  ]
+ },
+ {
+  "start": 65.72,
+  "end": 68.42,
+  "text": "va 2023-ci illardagi prezidentlik saylaolarda",
+  "words": [
+   [
+    65.72,
+    65.92,
+    " va"
+   ],
+   [
+    65.92,
+    66.46,
+    " 2023"
+   ],
+   [
+    66.46,
+    66.9,
+    "-ci"
+   ],
+   [
+    66.9,
+    67.3,
+    " illardagi"
+   ],
+   [
+    67.3,
+    67.86,
+    " prezidentlik"
+   ],
+   [
+    67.86,
+    68.42,
+    " saylaolarda"
+   ]
+  ]
+ },
+ {
+  "start": 68.42,
+  "end": 69.78,
+  "text": "namzad qilib korsatgan.",
+  "words": [
+   [
+    68.42,
+    69.16,
+    " namzad"
+   ],
+   [
+    69.16,
+    69.44,
+    " qilib"
+   ],
+   [
+    69.44,
+    69.78,
+    " korsatgan."
+   ]
+  ]
+ },
+ {
+  "start": 69.98,
+  "end": 70.78,
+  "text": "Ikincisi,",
+  "words": [
+   [
+    69.98,
+    70.78,
+    " Ikincisi,"
+   ]
+  ]
+ },
+ {
+  "start": 71.18,
+  "end": 73.84,
+  "text": "2024-ci il aktyabirdagi saylaovdar partya",
+  "words": [
+   [
+    71.18,
+    71.8,
+    " 2024"
+   ],
+   [
+    71.8,
+    72.18,
+    "-ci"
+   ],
+   [
+    72.18,
+    72.36,
+    " il"
+   ],
+   [
+    72.36,
+    72.96,
+    " aktyabirdagi"
+   ],
+   [
+    72.96,
+    73.46,
+    " saylaovdar"
+   ],
+   [
+    73.46,
+    73.84,
+    " partya"
+   ]
+  ]
+ },
+ {
+  "start": 73.84,
+  "end": 78.26,
+  "text": "qanunchilik palatastagi 150 korundan 64 tasini qolgi kiritgan.",
+  "words": [
+   [
+    73.84,
+    74.62,
+    " qanunchilik"
+   ],
+   [
+    74.62,
+    75.22,
+    " palatastagi"
+   ],
+   [
+    75.22,
+    75.66,
+    " 150"
+   ],
+   [
+    75.66,
+    76.48,
+    " korundan"
+   ],
+   [
+    76.48,
+    77.12,
+    " 64"
+   ],
+   [
+    77.12,
+    77.66,
+    " tasini"
+   ],
+   [
+    77.66,
+    77.88,
+    " qolgi"
+   ],
+   [
+    77.88,
+    78.26,
+    " kiritgan."
+   ]
+  ]
+ },
+ {
+  "start": 78.34,
+  "end": 80.78,
+  "text": "Bu, parlamentagi en katta fraksiya.",
+  "words": [
+   [
+    78.34,
+    78.84,
+    " Bu,"
+   ],
+   [
+    78.92,
+    79.62,
+    " parlamentagi"
+   ],
+   [
+    79.62,
+    79.96,
+    " en"
+   ],
+   [
+    79.96,
+    80.36,
+    " katta"
+   ],
+   [
+    80.36,
+    80.78,
+    " fraksiya."
+   ]
+  ]
+ },
+ {
+  "start": 81.08,
+  "end": 82.06,
+  "text": "Saylaovdan son,",
+  "words": [
+   [
+    81.08,
+    81.88,
+    " Saylaovdan"
+   ],
+   [
+    81.88,
+    82.06,
+    " son,"
+   ]
+  ]
+ },
+ {
+  "start": 82.2,
+  "end": 84.52,
+  "text": "Sayyida Mirziyoyeva qurultay minbaradan bu vazifani",
+  "words": [
+   [
+    82.2,
+    82.54,
+    " Sayyida"
+   ],
+   [
+    82.54,
+    83.06,
+    " Mirziyoyeva"
+   ],
+   [
+    83.06,
+    83.44,
+    " qurultay"
+   ],
+   [
+    83.44,
+    83.9,
+    " minbaradan"
+   ],
+   [
+    83.9,
+    84.08,
+    " bu"
+   ],
+   [
+    84.08,
+    84.52,
+    " vazifani"
+   ]
+  ]
+ },
+ {
+  "start": 84.52,
+  "end": 87.8,
+  "text": "sharafli, masulyatli va ota ciddii vazifad depatadi.",
+  "words": [
+   [
+    84.52,
+    85.34,
+    " sharafli,"
+   ],
+   [
+    85.48,
+    86.34,
+    " masulyatli"
+   ],
+   [
+    86.34,
+    86.44,
+    " va"
+   ],
+   [
+    86.44,
+    86.64,
+    " ota"
+   ],
+   [
+    86.64,
+    87.1,
+    " ciddii"
+   ],
+   [
+    87.1,
+    87.48,
+    " vazifad"
+   ],
+   [
+    87.48,
+    87.8,
+    " depatadi."
+   ]
+  ]
+ },
+ {
+  "start": 88.2,
+  "end": 90.74,
+  "text": "U partya, prezident qayalarini amalga ashirishta",
+  "words": [
+   [
+    88.2,
+    88.58,
+    " U"
+   ],
+   [
+    88.58,
+    89.1,
+    " partya,"
+   ],
+   [
+    89.18,
+    89.56,
+    " prezident"
+   ],
+   [
+    89.56,
+    90.04,
+    " qayalarini"
+   ],
+   [
+    90.04,
+    90.36,
+    " amalga"
+   ],
+   [
+    90.36,
+    90.74,
+    " ashirishta"
+   ]
+  ]
+ },
+ {
+  "start": 90.74,
+  "end": 92.34,
+  "text": "yetakshi rol oynashina itdi.",
+  "words": [
+   [
+    90.74,
+    91.46,
+    " yetakshi"
+   ],
+   [
+    91.46,
+    91.64,
+    " rol"
+   ],
+   [
+    91.64,
+    92.08,
+    " oynashina"
+   ],
+   [
+    92.08,
+    92.34,
+    " itdi."
+   ]
+  ]
+ },
+ {
+  "start": 92.94,
+  "end": 95.14,
+  "text": "Kicira qisa Telegram sakifasida shunda yazdi.",
+  "words": [
+   [
+    92.94,
+    93.32,
+    " Kicira"
+   ],
+   [
+    93.32,
+    93.54,
+    " qisa"
+   ],
+   [
+    93.54,
+    93.98,
+    " Telegram"
+   ],
+   [
+    93.98,
+    94.5,
+    " sakifasida"
+   ],
+   [
+    94.5,
+    94.76,
+    " shunda"
+   ],
+   [
+    94.76,
+    95.14,
+    " yazdi."
+   ]
+  ]
+ },
+ {
+  "start": 95.32,
+  "end": 98.12,
+  "text": "Bugun zimbamge ulkan masulyat yuklandi.",
+  "words": [
+   [
+    95.32,
+    96.08,
+    " Bugun"
+   ],
+   [
+    96.08,
+    96.7,
+    " zimbamge"
+   ],
+   [
+    96.7,
+    97.04,
+    " ulkan"
+   ],
+   [
+    97.04,
+    97.66,
+    " masulyat"
+   ],
+   [
+    97.66,
+    98.12,
+    " yuklandi."
+   ]
+  ]
+ },
+ {
+  "start": 98.2,
+  "end": 99.28,
+  "text": "U partya,",
+  "words": [
+   [
+    98.2,
+    98.66,
+    " U"
+   ],
+   [
+    98.66,
+    99.28,
+    " partya,"
+   ]
+  ]
+ },
+ {
+  "start": 99.38,
+  "end": 102.72,
+  "text": "ozi bir, sozi bir, ishi bir tamayiligi amal qilishini,",
+  "words": [
+   [
+    99.38,
+    99.92,
+    " ozi"
+   ],
+   [
+    99.92,
+    100.12,
+    " bir,"
+   ],
+   [
+    100.26,
+    100.58,
+    " sozi"
+   ],
+   [
+    100.58,
+    100.86,
+    " bir,"
+   ],
+   [
+    100.9,
+    101.34,
+    " ishi"
+   ],
+   [
+    101.34,
+    101.5,
+    " bir"
+   ],
+   [
+    101.5,
+    102.04,
+    " tamayiligi"
+   ],
+   [
+    102.04,
+    102.38,
+    " amal"
+   ],
+   [
+    102.38,
+    102.72,
+    " qilishini,"
+   ]
+  ]
+ },
+ {
+  "start": 102.82,
+  "end": 105.26,
+  "text": "asasi minzanisa xalq ishancini oqilash",
+  "words": [
+   [
+    102.82,
+    103.46,
+    " asasi"
+   ],
+   [
+    103.46,
+    104.06,
+    " minzanisa"
+   ],
+   [
+    104.06,
+    104.4,
+    " xalq"
+   ],
+   [
+    104.4,
+    104.82,
+    " ishancini"
+   ],
+   [
+    104.82,
+    105.26,
+    " oqilash"
+   ]
+  ]
+ },
+ {
+  "start": 105.26,
+  "end": 107.92,
+  "text": "va adamlar khayatini yashilash ikanini takitladi.",
+  "words": [
+   [
+    105.26,
+    105.4,
+    " va"
+   ],
+   [
+    105.4,
+    105.94,
+    " adamlar"
+   ],
+   [
+    105.94,
+    106.38,
+    " khayatini"
+   ],
+   [
+    106.38,
+    106.78,
+    " yashilash"
+   ],
+   [
+    106.78,
+    107.16,
+    " ikanini"
+   ],
+   [
+    107.16,
+    107.92,
+    " takitladi."
+   ]
+  ]
+ },
+ {
+  "start": 108.2,
+  "end": 109.66,
+  "text": "Kunuz xabarigi kura,",
+  "words": [
+   [
+    108.2,
+    108.96,
+    " Kunuz"
+   ],
+   [
+    108.96,
+    109.38,
+    " xabarigi"
+   ],
+   [
+    109.38,
+    109.66,
+    " kura,"
+   ]
+  ]
+ },
+ {
+  "start": 109.78,
+  "end": 112.12,
+  "text": "shukuni prezident Shafkat Mirziyoyev xam",
+  "words": [
+   [
+    109.78,
+    110.32,
+    " shukuni"
+   ],
+   [
+    110.32,
+    110.88,
+    " prezident"
+   ],
+   [
+    110.88,
+    111.24,
+    " Shafkat"
+   ],
+   [
+    111.24,
+    111.92,
+    " Mirziyoyev"
+   ],
+   [
+    111.92,
+    112.12,
+    " xam"
+   ]
+  ]
+ },
+ {
+  "start": 112.12,
+  "end": 113.92,
+  "text": "qurultay ishtirakishlargi marajat yolladi.",
+  "words": [
+   [
+    112.12,
+    112.6,
+    " qurultay"
+   ],
+   [
+    112.6,
+    113.22,
+    " ishtirakishlargi"
+   ],
+   [
+    113.22,
+    113.62,
+    " marajat"
+   ],
+   [
+    113.62,
+    113.92,
+    " yolladi."
+   ]
+  ]
+ },
+ {
+  "start": 114.04,
+  "end": 114.5,
+  "text": "Unis,",
+  "words": [
+   [
+    114.04,
+    114.5,
+    " Unis,"
+   ]
+  ]
+ },
+ {
+  "start": 114.52,
+  "end": 115.4,
+  "text": "shunda shunday sozlar bar.",
+  "words": [
+   [
+    114.52,
+    114.62,
+    " shunda"
+   ],
+   [
+    114.62,
+    114.9,
+    " shunday"
+   ],
+   [
+    114.9,
+    115.2,
+    " sozlar"
+   ],
+   [
+    115.2,
+    115.4,
+    " bar."
+   ]
+  ]
+ },
+ {
+  "start": 115.9,
+  "end": 117.08,
+  "text": "Men, davlat raqbari,",
+  "words": [
+   [
+    115.9,
+    116.24,
+    " Men,"
+   ],
+   [
+    116.36,
+    116.68,
+    " davlat"
+   ],
+   [
+    116.68,
+    117.08,
+    " raqbari,"
+   ]
+  ]
+ },
+ {
+  "start": 117.2,
+  "end": 120.76,
+  "text": "prezident sfatida ushbu partya bulan xamqarlikta ishlashkata yorman.",
+  "words": [
+   [
+    117.2,
+    117.84,
+    " prezident"
+   ],
+   [
+    117.84,
+    118.24,
+    " sfatida"
+   ],
+   [
+    118.24,
+    118.62,
+    " ushbu"
+   ],
+   [
+    118.62,
+    119.08,
+    " partya"
+   ],
+   [
+    119.08,
+    119.3,
+    " bulan"
+   ],
+   [
+    119.3,
+    119.92,
+    " xamqarlikta"
+   ],
+   [
+    119.92,
+    120.42,
+    " ishlashkata"
+   ],
+   [
+    120.42,
+    120.76,
+    " yorman."
+   ]
+  ]
+ },
+ {
+  "start": 121.38,
+  "end": 123.14,
+  "text": "Prezident, partya muliktarlar,",
+  "words": [
+   [
+    121.38,
+    122.06,
+    " Prezident,"
+   ],
+   [
+    122.14,
+    122.62,
+    " partya"
+   ],
+   [
+    122.62,
+    123.14,
+    " muliktarlar,"
+   ]
+  ]
+ },
+ {
+  "start": 123.3,
+  "end": 123.96,
+  "text": "orta sınıf,",
+  "words": [
+   [
+    123.3,
+    123.6,
+    " orta"
+   ],
+   [
+    123.6,
+    123.96,
+    " sınıf,"
+   ]
+  ]
+ },
+ {
+  "start": 124.06,
+  "end": 125.3,
+  "text": "kam tamillangan qatlam",
+  "words": [
+   [
+    124.06,
+    124.32,
+    " kam"
+   ],
+   [
+    124.32,
+    124.88,
+    " tamillangan"
+   ],
+   [
+    124.88,
+    125.3,
+    " qatlam"
+   ]
+  ]
+ },
+ {
+  "start": 125.3,
+  "end": 127.66,
+  "text": "va ziyaliyilarni manfaatlarini ifade etshini",
+  "words": [
+   [
+    125.3,
+    125.62,
+    " va"
+   ],
+   [
+    125.62,
+    126.28,
+    " ziyaliyilarni"
+   ],
+   [
+    126.28,
+    127.0,
+    " manfaatlarini"
+   ],
+   [
+    127.0,
+    127.32,
+    " ifade"
+   ],
+   [
+    127.32,
+    127.66,
+    " etshini"
+   ]
+  ]
+ },
+ {
+  "start": 127.66,
+  "end": 131.2,
+  "text": "xalqchil va xalqparvar siyasi kuchka aylanishini istaxini buldurdi.",
+  "words": [
+   [
+    127.66,
+    128.6,
+    " xalqchil"
+   ],
+   [
+    128.6,
+    128.7,
+    " va"
+   ],
+   [
+    128.7,
+    129.36,
+    " xalqparvar"
+   ],
+   [
+    129.36,
+    129.76,
+    " siyasi"
+   ],
+   [
+    129.76,
+    130.04,
+    " kuchka"
+   ],
+   [
+    130.04,
+    130.52,
+    " aylanishini"
+   ],
+   [
+    130.52,
+    130.88,
+    " istaxini"
+   ],
+   [
+    130.88,
+    131.2,
+    " buldurdi."
+   ]
+  ]
+ },
+ {
+  "start": 131.84,
+  "end": 135.36,
+  "text": "Xoş, Saydam Mirziyoyev bu lavazimgi kanday yol bulan keldi.",
+  "words": [
+   [
+    131.84,
+    132.52,
+    " Xoş,"
+   ],
+   [
+    132.64,
+    133.08,
+    " Saydam"
+   ],
+   [
+    133.08,
+    133.54,
+    " Mirziyoyev"
+   ],
+   [
+    133.54,
+    133.7,
+    " bu"
+   ],
+   [
+    133.7,
+    134.3,
+    " lavazimgi"
+   ],
+   [
+    134.3,
+    134.72,
+    " kanday"
+   ],
+   [
+    134.72,
+    134.9,
+    " yol"
+   ],
+   [
+    134.9,
+    135.12,
+    " bulan"
+   ],
+   [
+    135.12,
+    135.36,
+    " keldi."
+   ]
+  ]
+ },
+ {
+  "start": 135.54,
+  "end": 138.3,
+  "text": "Unin davlat khizmatidagi yoli camacilik kozongi da",
+  "words": [
+   [
+    135.54,
+    136.22,
+    " Unin"
+   ],
+   [
+    136.22,
+    136.56,
+    " davlat"
+   ],
+   [
+    136.56,
+    137.04,
+    " khizmatidagi"
+   ],
+   [
+    137.04,
+    137.32,
+    " yoli"
+   ],
+   [
+    137.32,
+    137.82,
+    " camacilik"
+   ],
+   [
+    137.82,
+    138.26,
+    " kozongi"
+   ],
+   [
+    138.26,
+    138.3,
+    " da"
+   ]
+  ]
+ },
+ {
+  "start": 138.3,
+  "end": 139.52,
+  "text": "ancat tez keçdi.",
+  "words": [
+   [
+    138.3,
+    139.04,
+    " ancat"
+   ],
+   [
+    139.04,
+    139.24,
+    " tez"
+   ],
+   [
+    139.24,
+    139.52,
+    " keçdi."
+   ]
+  ]
+ },
+ {
+  "start": 139.72,
+  "end": 141.7,
+  "text": "2019-ci il aprilda u",
+  "words": [
+   [
+    139.72,
+    140.38,
+    " 2019"
+   ],
+   [
+    140.38,
+    140.98,
+    "-ci"
+   ],
+   [
+    140.98,
+    141.1,
+    " il"
+   ],
+   [
+    141.1,
+    141.6,
+    " aprilda"
+   ],
+   [
+    141.6,
+    141.7,
+    " u"
+   ]
+  ]
+ },
+ {
+  "start": 141.7,
+  "end": 145.62,
+  "text": "Akhbarat va Ammavi Komunikatsiyalar Agenitligi Direkterinin orumbasari buldi.",
+  "words": [
+   [
+    141.7,
+    142.56,
+    " Akhbarat"
+   ],
+   [
+    142.56,
+    142.66,
+    " va"
+   ],
+   [
+    142.66,
+    143.02,
+    " Ammavi"
+   ],
+   [
+    143.02,
+    143.74,
+    " Komunikatsiyalar"
+   ],
+   [
+    143.74,
+    144.24,
+    " Agenitligi"
+   ],
+   [
+    144.24,
+    144.74,
+    " Direkterinin"
+   ],
+   [
+    144.74,
+    145.3,
+    " orumbasari"
+   ],
+   [
+    145.3,
+    145.62,
+    " buldi."
+   ]
+  ]
+ },
+ {
+  "start": 146.08,
+  "end": 147.74,
+  "text": "2022-ci il nayabrda",
+  "words": [
+   [
+    146.08,
+    146.5,
+    " 2022"
+   ],
+   [
+    146.5,
+    147.12,
+    "-ci"
+   ],
+   [
+    147.12,
+    147.24,
+    " il"
+   ],
+   [
+    147.24,
+    147.74,
+    " nayabrda"
+   ]
+  ]
+ },
+ {
+  "start": 147.74,
+  "end": 149.32,
+  "text": "Prezident Administrasi da",
+  "words": [
+   [
+    147.74,
+    148.5,
+    " Prezident"
+   ],
+   [
+    148.5,
+    149.18,
+    " Administrasi"
+   ],
+   [
+    149.18,
+    149.32,
+    " da"
+   ]
+  ]
+ },
+ {
+  "start": 149.32,
+  "end": 152.04,
+  "text": "Komunikatsiyalar va Akhbarat Siyasati Bolimini boshkardi.",
+  "words": [
+   [
+    149.32,
+    150.32,
+    " Komunikatsiyalar"
+   ],
+   [
+    150.32,
+    150.48,
+    " va"
+   ],
+   [
+    150.48,
+    150.98,
+    " Akhbarat"
+   ],
+   [
+    150.98,
+    151.34,
+    " Siyasati"
+   ],
+   [
+    151.34,
+    151.68,
+    " Bolimini"
+   ],
+   [
+    151.68,
+    152.04,
+    " boshkardi."
+   ]
+  ]
+ },
+ {
+  "start": 152.48,
+  "end": 154.28,
+  "text": "2023-ci il avgusta",
+  "words": [
+   [
+    152.48,
+    153.32,
+    " 2023"
+   ],
+   [
+    153.32,
+    153.74,
+    "-ci"
+   ],
+   [
+    153.74,
+    153.86,
+    " il"
+   ],
+   [
+    153.86,
+    154.28,
+    " avgusta"
+   ]
+  ]
+ },
+ {
+  "start": 154.28,
+  "end": 156.98,
+  "text": "Prezidentnin brinci yordamcisi etib tayililandi.",
+  "words": [
+   [
+    154.28,
+    155.3,
+    " Prezidentnin"
+   ],
+   [
+    155.3,
+    155.68,
+    " brinci"
+   ],
+   [
+    155.68,
+    156.26,
+    " yordamcisi"
+   ],
+   [
+    156.26,
+    156.52,
+    " etib"
+   ],
+   [
+    156.52,
+    156.98,
+    " tayililandi."
+   ]
+  ]
+ },
+ {
+  "start": 157.66,
+  "end": 159.86,
+  "text": "2025-ci il iyyunda isa",
+  "words": [
+   [
+    157.66,
+    158.5,
+    " 2025"
+   ],
+   [
+    158.5,
+    158.92,
+    "-ci"
+   ],
+   [
+    158.92,
+    159.1,
+    " il"
+   ],
+   [
+    159.1,
+    159.56,
+    " iyyunda"
+   ],
+   [
+    159.56,
+    159.86,
+    " isa"
+   ]
+  ]
+ },
+ {
+  "start": 159.86,
+  "end": 162.64,
+  "text": "Prezident Administrasi raqbari lavazimi qayta tikilandi.",
+  "words": [
+   [
+    159.86,
+    160.52,
+    " Prezident"
+   ],
+   [
+    160.52,
+    161.06,
+    " Administrasi"
+   ],
+   [
+    161.06,
+    161.48,
+    " raqbari"
+   ],
+   [
+    161.48,
+    161.92,
+    " lavazimi"
+   ],
+   [
+    161.92,
+    162.24,
+    " qayta"
+   ],
+   [
+    162.24,
+    162.64,
+    " tikilandi."
+   ]
+  ]
+ },
+ {
+  "start": 162.76,
+  "end": 165.24,
+  "text": "Va unge aynan Saydam Mirziyoyeva tayililandi.",
+  "words": [
+   [
+    162.76,
+    163.06,
+    " Va"
+   ],
+   [
+    163.06,
+    163.28,
+    " unge"
+   ],
+   [
+    163.28,
+    163.8,
+    " aynan"
+   ],
+   [
+    163.8,
+    164.24,
+    " Saydam"
+   ],
+   [
+    164.24,
+    164.78,
+    " Mirziyoyeva"
+   ],
+   [
+    164.78,
+    165.24,
+    " tayililandi."
+   ]
+  ]
+ },
+ {
+  "start": 166.1,
+  "end": 168.0,
+  "text": "Times of Central Asia nashriyat shishe",
+  "words": [
+   [
+    166.1,
+    166.52,
+    " Times"
+   ],
+   [
+    166.52,
+    166.66,
+    " of"
+   ],
+   [
+    166.66,
+    166.94,
+    " Central"
+   ],
+   [
+    166.94,
+    167.28,
+    " Asia"
+   ],
+   [
+    167.28,
+    167.72,
+    " nashriyat"
+   ],
+   [
+    167.72,
+    168.0,
+    " shishe"
+   ]
+  ]
+ },
+ {
+  "start": 168.0,
+  "end": 171.02,
+  "text": "2026-ci il avgusta qabul qilingan qanun",
+  "words": [
+   [
+    168.0,
+    169.12,
+    " 2026"
+   ],
+   [
+    169.12,
+    169.36,
+    "-ci"
+   ],
+   [
+    169.36,
+    169.48,
+    " il"
+   ],
+   [
+    169.48,
+    169.9,
+    " avgusta"
+   ],
+   [
+    169.9,
+    170.2,
+    " qabul"
+   ],
+   [
+    170.2,
+    170.56,
+    " qilingan"
+   ],
+   [
+    170.56,
+    171.02,
+    " qanun"
+   ]
+  ]
+ },
+ {
+  "start": 171.02,
+  "end": 171.68,
+  "text": "bu lavazimi,",
+  "words": [
+   [
+    171.02,
+    171.4,
+    " bu"
+   ],
+   [
+    171.4,
+    171.68,
+    " lavazimi,"
+   ]
+  ]
+ },
+ {
+  "start": 171.68,
+  "end": 173.66,
+  "text": "lavazim vakaalatlarini rasma mustakhkemladi.",
+  "words": [
+   [
+    171.68,
+    171.92,
+    " lavazim"
+   ],
+   [
+    171.92,
+    172.56,
+    " vakaalatlarini"
+   ],
+   [
+    172.56,
+    172.92,
+    " rasma"
+   ],
+   [
+    172.92,
+    173.66,
+    " mustakhkemladi."
+   ]
+  ]
+ },
+ {
+  "start": 174.26,
+  "end": 174.96,
+  "text": "Qanunge kore,",
+  "words": [
+   [
+    174.26,
+    174.68,
+    " Qanunge"
+   ],
+   [
+    174.68,
+    174.96,
+    " kore,"
+   ]
+  ]
+ },
+ {
+  "start": 175.04,
+  "end": 178.62,
+  "text": "Administrasi raqbari davlat orgillariga macburi topshiriglar bira aladi",
+  "words": [
+   [
+    175.04,
+    175.88,
+    " Administrasi"
+   ],
+   [
+    175.88,
+    176.2,
+    " raqbari"
+   ],
+   [
+    176.2,
+    176.62,
+    " davlat"
+   ],
+   [
+    176.62,
+    177.14,
+    " orgillariga"
+   ],
+   [
+    177.14,
+    177.62,
+    " macburi"
+   ],
+   [
+    177.62,
+    178.14,
+    " topshiriglar"
+   ],
+   [
+    178.14,
+    178.4,
+    " bira"
+   ],
+   [
+    178.4,
+    178.62,
+    " aladi"
+   ]
+  ]
+ },
+ {
+  "start": 178.62,
+  "end": 181.46,
+  "text": "va xafsizlik kengeishi rayisinin orumbasari xisablanadi.",
+  "words": [
+   [
+    178.62,
+    179.04,
+    " va"
+   ],
+   [
+    179.04,
+    179.56,
+    " xafsizlik"
+   ],
+   [
+    179.56,
+    179.9,
+    " kengeishi"
+   ],
+   [
+    179.9,
+    180.28,
+    " rayisinin"
+   ],
+   [
+    180.28,
+    180.96,
+    " orumbasari"
+   ],
+   [
+    180.96,
+    181.46,
+    " xisablanadi."
+   ]
+  ]
+ },
+ {
+  "start": 182.52,
+  "end": 183.54,
+  "text": "Reuters agentligi",
+  "words": [
+   [
+    182.52,
+    182.94,
+    " Reuters"
+   ],
+   [
+    182.94,
+    183.54,
+    " agentligi"
+   ]
+  ]
+ },
+ {
+  "start": 183.54,
+  "end": 185.42,
+  "text": "42 yashli Saydam Mirziyoyevani",
+  "words": [
+   [
+    183.54,
+    183.88,
+    " 42"
+   ],
+   [
+    183.88,
+    184.4,
+    " yashli"
+   ],
+   [
+    184.4,
+    184.8,
+    " Saydam"
+   ],
+   [
+    184.8,
+    185.42,
+    " Mirziyoyevani"
+   ]
+  ]
+ },
+ {
+  "start": 185.42,
+  "end": 188.94,
+  "text": "Mamlakyat Siyasi Iyerarhiyastagi ikkinchi raqamli shaxs debataydi.",
+  "words": [
+   [
+    185.42,
+    186.12,
+    " Mamlakyat"
+   ],
+   [
+    186.12,
+    186.46,
+    " Siyasi"
+   ],
+   [
+    186.46,
+    187.24,
+    " Iyerarhiyastagi"
+   ],
+   [
+    187.24,
+    187.82,
+    " ikkinchi"
+   ],
+   [
+    187.82,
+    188.18,
+    " raqamli"
+   ],
+   [
+    188.18,
+    188.52,
+    " shaxs"
+   ],
+   [
+    188.52,
+    188.94,
+    " debataydi."
+   ]
+  ]
+ },
+ {
+  "start": 189.54,
+  "end": 189.96,
+  "text": "Agentlig,",
+  "words": [
+   [
+    189.54,
+    189.96,
+    " Agentlig,"
+   ]
+  ]
+ },
+ {
+  "start": 190.1,
+  "end": 193.08,
+  "text": "songi aylarda u xarijda Uzbekistanini tabaara koproq",
+  "words": [
+   [
+    190.1,
+    190.6,
+    " songi"
+   ],
+   [
+    190.6,
+    190.92,
+    " aylarda"
+   ],
+   [
+    190.92,
+    191.1,
+    " u"
+   ],
+   [
+    191.1,
+    191.66,
+    " xarijda"
+   ],
+   [
+    191.66,
+    192.26,
+    " Uzbekistanini"
+   ],
+   [
+    192.26,
+    192.62,
+    " tabaara"
+   ],
+   [
+    192.62,
+    193.08,
+    " koproq"
+   ]
+  ]
+ },
+ {
+  "start": 193.08,
+  "end": 195.78,
+  "text": "aynan ozi vakilli qilayatganini xam qaydetgan.",
+  "words": [
+   [
+    193.08,
+    193.7,
+    " aynan"
+   ],
+   [
+    193.7,
+    194.06,
+    " ozi"
+   ],
+   [
+    194.06,
+    194.42,
+    " vakilli"
+   ],
+   [
+    194.42,
+    195.06,
+    " qilayatganini"
+   ],
+   [
+    195.06,
+    195.26,
+    " xam"
+   ],
+   [
+    195.26,
+    195.78,
+    " qaydetgan."
+   ]
+  ]
+ },
+ {
+  "start": 196.48,
+  "end": 198.08,
+  "text": "Indi, asasi sivalga otayilik.",
+  "words": [
+   [
+    196.48,
+    196.9,
+    " Indi,"
+   ],
+   [
+    196.9,
+    197.34,
+    " asasi"
+   ],
+   [
+    197.34,
+    197.76,
+    " sivalga"
+   ],
+   [
+    197.76,
+    198.08,
+    " otayilik."
+   ]
+  ]
+ },
+ {
+  "start": 198.26,
+  "end": 199.36,
+  "text": "Bu, nege moxum?",
+  "words": [
+   [
+    198.26,
+    198.66,
+    " Bu,"
+   ],
+   [
+    198.76,
+    199.04,
+    " nege"
+   ],
+   [
+    199.04,
+    199.36,
+    " moxum?"
+   ]
+  ]
+ },
+ {
+  "start": 200.0,
+  "end": 200.42,
+  "text": "Birinchidan,",
+  "words": [
+   [
+    200.0,
+    200.42,
+    " Birinchidan,"
+   ]
+  ]
+ },
+ {
+  "start": 200.42,
+  "end": 202.1,
+  "text": "partiyanin ozu ozgar moxda.",
+  "words": [
+   [
+    200.42,
+    201.32,
+    " partiyanin"
+   ],
+   [
+    201.32,
+    201.64,
+    " ozu"
+   ],
+   [
+    201.64,
+    201.82,
+    " ozgar"
+   ],
+   [
+    201.82,
+    202.1,
+    " moxda."
+   ]
+  ]
+ },
+ {
+  "start": 202.5,
+  "end": 203.38,
+  "text": "Uzlidib,",
+  "words": [
+   [
+    202.5,
+    203.38,
+    " Uzlidib,"
+   ]
+  ]
+ },
+ {
+  "start": 203.42,
+  "end": 206.62,
+  "text": "asasan tadbirkarlar va mulkitarlar partiyasi sifatda tuzulganidi.",
+  "words": [
+   [
+    203.42,
+    203.88,
+    " asasan"
+   ],
+   [
+    203.88,
+    204.54,
+    " tadbirkarlar"
+   ],
+   [
+    204.54,
+    204.74,
+    " va"
+   ],
+   [
+    204.74,
+    205.3,
+    " mulkitarlar"
+   ],
+   [
+    205.3,
+    205.74,
+    " partiyasi"
+   ],
+   [
+    205.74,
+    206.18,
+    " sifatda"
+   ],
+   [
+    206.18,
+    206.62,
+    " tuzulganidi."
+   ]
+  ]
+ },
+ {
+  "start": 206.82,
+  "end": 208.68,
+  "text": "Indi, o anche kin qatlamga,",
+  "words": [
+   [
+    206.82,
+    207.54,
+    " Indi,"
+   ],
+   [
+    207.54,
+    207.6,
+    " o"
+   ],
+   [
+    207.6,
+    207.96,
+    " anche"
+   ],
+   [
+    207.96,
+    208.2,
+    " kin"
+   ],
+   [
+    208.2,
+    208.68,
+    " qatlamga,"
+   ]
+  ]
+ },
+ {
+  "start": 208.78,
+  "end": 210.08,
+  "text": "jumladan orta sınıf,",
+  "words": [
+   [
+    208.78,
+    209.38,
+    " jumladan"
+   ],
+   [
+    209.38,
+    209.72,
+    " orta"
+   ],
+   [
+    209.72,
+    210.08,
+    " sınıf,"
+   ]
+  ]
+ },
+ {
+  "start": 210.1,
+  "end": 211.34,
+  "text": "kem taamillan gyalar",
+  "words": [
+   [
+    210.1,
+    210.5,
+    " kem"
+   ],
+   [
+    210.5,
+    210.96,
+    " taamillan"
+   ],
+   [
+    210.96,
+    211.34,
+    " gyalar"
+   ]
+  ]
+ },
+ {
+  "start": 211.34,
+  "end": 212.92,
+  "text": "va ziyaliylarga murajad xilmoxdi.",
+  "words": [
+   [
+    211.34,
+    211.54,
+    " va"
+   ],
+   [
+    211.54,
+    212.22,
+    " ziyaliylarga"
+   ],
+   [
+    212.22,
+    212.56,
+    " murajad"
+   ],
+   [
+    212.56,
+    212.92,
+    " xilmoxdi."
+   ]
+  ]
+ },
+ {
+  "start": 213.16,
+  "end": 214.9,
+  "text": "Gazeta Tochkoz yazishche",
+  "words": [
+   [
+    213.16,
+    214.04,
+    " Gazeta"
+   ],
+   [
+    214.04,
+    214.46,
+    " Tochkoz"
+   ],
+   [
+    214.46,
+    214.9,
+    " yazishche"
+   ]
+  ]
+ },
+ {
+  "start": 214.9,
+  "end": 217.18,
+  "text": "partiyaya markaschi poziziyagi otmoxda.",
+  "words": [
+   [
+    214.9,
+    215.72,
+    " partiyaya"
+   ],
+   [
+    215.72,
+    216.28,
+    " markaschi"
+   ],
+   [
+    216.28,
+    216.8,
+    " poziziyagi"
+   ],
+   [
+    216.8,
+    217.18,
+    " otmoxda."
+   ]
+  ]
+ },
+ {
+  "start": 217.44,
+  "end": 219.12,
+  "text": "Kunuzning haberbirishche",
+  "words": [
+   [
+    217.44,
+    218.32,
+    " Kunuzning"
+   ],
+   [
+    218.32,
+    219.12,
+    " haberbirishche"
+   ]
+  ]
+ },
+ {
+  "start": 219.12,
+  "end": 223.68,
+  "text": "yangi dasturda bilim va kunikmani tarakkiyatning asasi kapitaliga aylantirish,",
+  "words": [
+   [
+    219.12,
+    219.74,
+    " yangi"
+   ],
+   [
+    219.74,
+    220.14,
+    " dasturda"
+   ],
+   [
+    220.14,
+    220.6,
+    " bilim"
+   ],
+   [
+    220.6,
+    220.72,
+    " va"
+   ],
+   [
+    220.72,
+    221.2,
+    " kunikmani"
+   ],
+   [
+    221.2,
+    221.96,
+    " tarakkiyatning"
+   ],
+   [
+    221.96,
+    222.48,
+    " asasi"
+   ],
+   [
+    222.48,
+    223.08,
+    " kapitaliga"
+   ],
+   [
+    223.08,
+    223.68,
+    " aylantirish,"
+   ]
+  ]
+ },
+ {
+  "start": 224.04,
+  "end": 224.48,
+  "text": "maxalla,",
+  "words": [
+   [
+    224.04,
+    224.48,
+    " maxalla,"
+   ]
+  ]
+ },
+ {
+  "start": 224.68,
+  "end": 227.18,
+  "text": "talim va saqliqni saqlasini rivajlantirish,",
+  "words": [
+   [
+    224.68,
+    225.32,
+    " talim"
+   ],
+   [
+    225.32,
+    225.42,
+    " va"
+   ],
+   [
+    225.42,
+    225.9,
+    " saqliqni"
+   ],
+   [
+    225.9,
+    226.36,
+    " saqlasini"
+   ],
+   [
+    226.36,
+    227.18,
+    " rivajlantirish,"
+   ]
+  ]
+ },
+ {
+  "start": 227.18,
+  "end": 230.3,
+  "text": "xamda mulkitarlar xukqlarini ximayaqilish kozda tutulgan.",
+  "words": [
+   [
+    227.18,
+    227.62,
+    " xamda"
+   ],
+   [
+    227.62,
+    228.34,
+    " mulkitarlar"
+   ],
+   [
+    228.34,
+    228.92,
+    " xukqlarini"
+   ],
+   [
+    228.92,
+    229.62,
+    " ximayaqilish"
+   ],
+   [
+    229.62,
+    229.88,
+    " kozda"
+   ],
+   [
+    229.88,
+    230.3,
+    " tutulgan."
+   ]
+  ]
+ },
+ {
+  "start": 230.68,
+  "end": 233.88,
+  "text": "Parlamentdagi eyn katta fraktsiyanin ustawar yonarishlari,",
+  "words": [
+   [
+    230.68,
+    231.56,
+    " Parlamentdagi"
+   ],
+   [
+    231.56,
+    231.9,
+    " eyn"
+   ],
+   [
+    231.9,
+    232.24,
+    " katta"
+   ],
+   [
+    232.24,
+    232.76,
+    " fraktsiyanin"
+   ],
+   [
+    232.76,
+    233.22,
+    " ustawar"
+   ],
+   [
+    233.22,
+    233.88,
+    " yonarishlari,"
+   ]
+  ]
+ },
+ {
+  "start": 233.88,
+  "end": 236.82,
+  "text": "kin chaliki qabul qilinadigan qanunlargi xam tasir qiladi.",
+  "words": [
+   [
+    233.88,
+    234.22,
+    " kin"
+   ],
+   [
+    234.22,
+    234.62,
+    " chaliki"
+   ],
+   [
+    234.62,
+    234.9,
+    " qabul"
+   ],
+   [
+    234.9,
+    235.42,
+    " qilinadigan"
+   ],
+   [
+    235.42,
+    236.06,
+    " qanunlargi"
+   ],
+   [
+    236.06,
+    236.28,
+    " xam"
+   ],
+   [
+    236.28,
+    236.54,
+    " tasir"
+   ],
+   [
+    236.54,
+    236.82,
+    " qiladi."
+   ]
+  ]
+ },
+ {
+  "start": 236.9,
+  "end": 238.12,
+  "text": "Lekin dastur,",
+  "words": [
+   [
+    236.9,
+    237.66,
+    " Lekin"
+   ],
+   [
+    237.66,
+    238.12,
+    " dastur,"
+   ]
+  ]
+ },
+ {
+  "start": 238.14,
+  "end": 239.88,
+  "text": "xazirche vaadalar topla moxolos.",
+  "words": [
+   [
+    238.14,
+    238.6,
+    " xazirche"
+   ],
+   [
+    238.6,
+    239.04,
+    " vaadalar"
+   ],
+   [
+    239.04,
+    239.42,
+    " topla"
+   ],
+   [
+    239.42,
+    239.88,
+    " moxolos."
+   ]
+  ]
+ },
+ {
+  "start": 239.96,
+  "end": 240.68,
+  "text": "Natijani,",
+  "words": [
+   [
+    239.96,
+    240.68,
+    " Natijani,"
+   ]
+  ]
+ },
+ {
+  "start": 240.78,
+  "end": 242.3,
+  "text": "fakat amaliyat korsatada.",
+  "words": [
+   [
+    240.78,
+    241.32,
+    " fakat"
+   ],
+   [
+    241.32,
+    241.86,
+    " amaliyat"
+   ],
+   [
+    241.86,
+    242.3,
+    " korsatada."
+   ]
+  ]
+ },
+ {
+  "start": 242.56,
+  "end": 243.44,
+  "text": "Ikinchidan,",
+  "words": [
+   [
+    242.56,
+    243.44,
+    " Ikinchidan,"
+   ]
+  ]
+ },
+ {
+  "start": 243.56,
+  "end": 245.64,
+  "text": "tasir dairasi kingay moxta.",
+  "words": [
+   [
+    243.56,
+    244.32,
+    " tasir"
+   ],
+   [
+    244.32,
+    244.76,
+    " dairasi"
+   ],
+   [
+    244.76,
+    245.32,
+    " kingay"
+   ],
+   [
+    245.32,
+    245.64,
+    " moxta."
+   ]
+  ]
+ },
+ {
+  "start": 245.78,
+  "end": 246.66,
+  "text": "Bugungeche,",
+  "words": [
+   [
+    245.78,
+    246.66,
+    " Bugungeche,"
+   ]
+  ]
+ },
+ {
+  "start": 246.68,
+  "end": 248.94,
+  "text": "Sayyid Amirziyoyeva icra hakimiyati markezida,",
+  "words": [
+   [
+    246.68,
+    247.02,
+    " Sayyid"
+   ],
+   [
+    247.02,
+    247.54,
+    " Amirziyoyeva"
+   ],
+   [
+    247.54,
+    247.82,
+    " icra"
+   ],
+   [
+    247.82,
+    248.38,
+    " hakimiyati"
+   ],
+   [
+    248.38,
+    248.94,
+    " markezida,"
+   ]
+  ]
+ },
+ {
+  "start": 249.04,
+  "end": 250.78,
+  "text": "prezident administrasiasta isilagan.",
+  "words": [
+   [
+    249.04,
+    249.62,
+    " prezident"
+   ],
+   [
+    249.62,
+    250.44,
+    " administrasiasta"
+   ],
+   [
+    250.44,
+    250.78,
+    " isilagan."
+   ]
+  ]
+ },
+ {
+  "start": 250.92,
+  "end": 251.68,
+  "text": "Indi,",
+  "words": [
+   [
+    250.92,
+    251.68,
+    " Indi,"
+   ]
+  ]
+ },
+ {
+  "start": 251.68,
+  "end": 255.04,
+  "text": "u parlamentdagi eyn katta siyasi kuchkaxam raqbarlik qiladi.",
+  "words": [
+   [
+    251.68,
+    251.78,
+    " u"
+   ],
+   [
+    251.78,
+    252.58,
+    " parlamentdagi"
+   ],
+   [
+    252.58,
+    252.96,
+    " eyn"
+   ],
+   [
+    252.96,
+    253.34,
+    " katta"
+   ],
+   [
+    253.34,
+    253.72,
+    " siyasi"
+   ],
+   [
+    253.72,
+    254.3,
+    " kuchkaxam"
+   ],
+   [
+    254.3,
+    254.78,
+    " raqbarlik"
+   ],
+   [
+    254.78,
+    255.04,
+    " qiladi."
+   ]
+  ]
+ },
+ {
+  "start": 255.22,
+  "end": 256.1,
+  "text": "Xazirche,",
+  "words": [
+   [
+    255.22,
+    256.1,
+    " Xazirche,"
+   ]
+  ]
+ },
+ {
+  "start": 257.18,
+  "end": 260.32,
+  "text": "unin administrasi raqbari lawazimini tarqetish xaqda xabar bermagan.",
+  "words": [
+   [
+    257.18,
+    257.24,
+    " unin"
+   ],
+   [
+    257.24,
+    257.76,
+    " administrasi"
+   ],
+   [
+    257.76,
+    258.12,
+    " raqbari"
+   ],
+   [
+    258.12,
+    258.64,
+    " lawazimini"
+   ],
+   [
+    258.64,
+    259.2,
+    " tarqetish"
+   ],
+   [
+    259.2,
+    259.5,
+    " xaqda"
+   ],
+   [
+    259.5,
+    259.96,
+    " xabar"
+   ],
+   [
+    259.96,
+    260.32,
+    " bermagan."
+   ]
+  ]
+ },
+ {
+  "start": 260.58,
+  "end": 261.5,
+  "text": "Uchinchidan,",
+  "words": [
+   [
+    260.58,
+    261.5,
+    " Uchinchidan,"
+   ]
+  ]
+ },
+ {
+  "start": 261.66,
+  "end": 262.64,
+  "text": "xalqara qiziqir.",
+  "words": [
+   [
+    261.66,
+    262.14,
+    " xalqara"
+   ],
+   [
+    262.14,
+    262.64,
+    " qiziqir."
+   ]
+  ]
+ },
+ {
+  "start": 262.74,
+  "end": 266.1,
+  "text": "Bu waqiyani xalqara agentliklar xukunuyak yaritdi.",
+  "words": [
+   [
+    262.74,
+    263.3,
+    " Bu"
+   ],
+   [
+    263.3,
+    263.8,
+    " waqiyani"
+   ],
+   [
+    263.8,
+    264.26,
+    " xalqara"
+   ],
+   [
+    264.26,
+    264.94,
+    " agentliklar"
+   ],
+   [
+    264.94,
+    265.66,
+    " xukunuyak"
+   ],
+   [
+    265.66,
+    266.1,
+    " yaritdi."
+   ]
+  ]
+ },
+ {
+  "start": 266.18,
+  "end": 266.64,
+  "text": "Bu,",
+  "words": [
+   [
+    266.18,
+    266.64,
+    " Bu,"
+   ]
+  ]
+ },
+ {
+  "start": 266.76,
+  "end": 269.6,
+  "text": "Ozbikistanin xarici xamkarlari va investorlar,",
+  "words": [
+   [
+    266.76,
+    267.46,
+    " Ozbikistanin"
+   ],
+   [
+    267.46,
+    267.88,
+    " xarici"
+   ],
+   [
+    267.88,
+    268.74,
+    " xamkarlari"
+   ],
+   [
+    268.74,
+    268.86,
+    " va"
+   ],
+   [
+    268.86,
+    269.6,
+    " investorlar,"
+   ]
+  ]
+ },
+ {
+  "start": 269.68,
+  "end": 273.42,
+  "text": "mamlakattagi siyasi carayanlarini diqqatbilan kuzatayotkanini korsatada.",
+  "words": [
+   [
+    269.68,
+    270.46,
+    " mamlakattagi"
+   ],
+   [
+    270.46,
+    270.88,
+    " siyasi"
+   ],
+   [
+    270.88,
+    271.6,
+    " carayanlarini"
+   ],
+   [
+    271.6,
+    272.24,
+    " diqqatbilan"
+   ],
+   [
+    272.24,
+    273.0,
+    " kuzatayotkanini"
+   ],
+   [
+    273.0,
+    273.42,
+    " korsatada."
+   ]
+  ]
+ },
+ {
+  "start": 273.62,
+  "end": 274.66,
+  "text": "Va endi,",
+  "words": [
+   [
+    273.62,
+    274.2,
+    " Va"
+   ],
+   [
+    274.2,
+    274.66,
+    " endi,"
+   ]
+  ]
+ },
+ {
+  "start": 274.66,
+  "end": 276.18,
+  "text": "xamma oylayotkan sabal.",
+  "words": [
+   [
+    274.66,
+    275.16,
+    " xamma"
+   ],
+   [
+    275.16,
+    275.72,
+    " oylayotkan"
+   ],
+   [
+    275.72,
+    276.18,
+    " sabal."
+   ]
+  ]
+ },
+ {
+  "start": 276.32,
+  "end": 276.74,
+  "text": "Bu,",
+  "words": [
+   [
+    276.32,
+    276.74,
+    " Bu,"
+   ]
+  ]
+ },
+ {
+  "start": 276.9,
+  "end": 279.3,
+  "text": "prezidem hakimiyatini otkazishka tayyargarlik mi?",
+  "words": [
+   [
+    276.9,
+    277.48,
+    " prezidem"
+   ],
+   [
+    277.48,
+    278.1,
+    " hakimiyatini"
+   ],
+   [
+    278.1,
+    278.6,
+    " otkazishka"
+   ],
+   [
+    278.6,
+    279.18,
+    " tayyargarlik"
+   ],
+   [
+    279.18,
+    279.3,
+    " mi?"
+   ]
+  ]
+ },
+ {
+  "start": 279.48,
+  "end": 280.68,
+  "text": "Aval faktlar.",
+  "words": [
+   [
+    279.48,
+    280.2,
+    " Aval"
+   ],
+   [
+    280.2,
+    280.68,
+    " faktlar."
+   ]
+  ]
+ },
+ {
+  "start": 280.82,
+  "end": 283.22,
+  "text": "Shafqat Mirziyoyev 69 yashta.",
+  "words": [
+   [
+    280.82,
+    281.72,
+    " Shafqat"
+   ],
+   [
+    281.72,
+    282.24,
+    " Mirziyoyev"
+   ],
+   [
+    282.24,
+    282.58,
+    " 69"
+   ],
+   [
+    282.58,
+    283.22,
+    " yashta."
+   ]
+  ]
+ },
+ {
+  "start": 283.36,
+  "end": 285.14,
+  "text": "Unin amaldagi vakalat muddati,",
+  "words": [
+   [
+    283.36,
+    283.88,
+    " Unin"
+   ],
+   [
+    283.88,
+    284.34,
+    " amaldagi"
+   ],
+   [
+    284.34,
+    284.8,
+    " vakalat"
+   ],
+   [
+    284.8,
+    285.14,
+    " muddati,"
+   ]
+  ]
+ },
+ {
+  "start": 285.24,
+  "end": 286.92,
+  "text": "2030 inchi il geche.",
+  "words": [
+   [
+    285.24,
+    285.88,
+    " 2030"
+   ],
+   [
+    285.88,
+    286.56,
+    " inchi"
+   ],
+   [
+    286.56,
+    286.66,
+    " il"
+   ],
+   [
+    286.66,
+    286.92,
+    " geche."
+   ]
+  ]
+ },
+ {
+  "start": 287.18,
+  "end": 289.42,
+  "text": "Times of Central Asia qaydetishcha,",
+  "words": [
+   [
+    287.18,
+    287.72,
+    " Times"
+   ],
+   [
+    287.72,
+    287.94,
+    " of"
+   ],
+   [
+    287.94,
+    288.32,
+    " Central"
+   ],
+   [
+    288.32,
+    288.66,
+    " Asia"
+   ],
+   [
+    288.66,
+    289.42,
+    " qaydetishcha,"
+   ]
+  ]
+ },
+ {
+  "start": 289.48,
+  "end": 291.02,
+  "text": "amaldagi Konstitutsa ge kora,",
+  "words": [
+   [
+    289.48,
+    290.02,
+    " amaldagi"
+   ],
+   [
+    290.02,
+    290.7,
+    " Konstitutsa"
+   ],
+   [
+    290.7,
+    290.74,
+    " ge"
+   ],
+   [
+    290.74,
+    291.02,
+    " kora,"
+   ]
+  ]
+ },
+ {
+  "start": 291.1,
+  "end": 293.96,
+  "text": "u yana bir yeti illik muddatka namzat bolishi mumkin.",
+  "words": [
+   [
+    291.1,
+    291.28,
+    " u"
+   ],
+   [
+    291.28,
+    291.66,
+    " yana"
+   ],
+   [
+    291.66,
+    291.84,
+    " bir"
+   ],
+   [
+    291.84,
+    292.16,
+    " yeti"
+   ],
+   [
+    292.16,
+    292.52,
+    " illik"
+   ],
+   [
+    292.52,
+    292.94,
+    " muddatka"
+   ],
+   [
+    292.94,
+    293.32,
+    " namzat"
+   ],
+   [
+    293.32,
+    293.66,
+    " bolishi"
+   ],
+   [
+    293.66,
+    293.96,
+    " mumkin."
+   ]
+  ]
+ },
+ {
+  "start": 294.46,
+  "end": 296.18,
+  "text": "Hakimiyatini kimgedir topshirish xaqda,",
+  "words": [
+   [
+    294.46,
+    295.1,
+    " Hakimiyatini"
+   ],
+   [
+    295.1,
+    295.58,
+    " kimgedir"
+   ],
+   [
+    295.58,
+    295.94,
+    " topshirish"
+   ],
+   [
+    295.94,
+    296.18,
+    " xaqda,"
+   ]
+  ]
+ },
+ {
+  "start": 296.28,
+  "end": 297.94,
+  "text": "hech qanday rasmi bayanat yok.",
+  "words": [
+   [
+    296.28,
+    296.5,
+    " hech"
+   ],
+   [
+    296.5,
+    296.88,
+    " qanday"
+   ],
+   [
+    296.88,
+    297.22,
+    " rasmi"
+   ],
+   [
+    297.22,
+    297.74,
+    " bayanat"
+   ],
+   [
+    297.74,
+    297.94,
+    " yok."
+   ]
+  ]
+ },
+ {
+  "start": 298.52,
+  "end": 300.66,
+  "text": "Konstitutsa ning 112-chi maddasi ge kora,",
+  "words": [
+   [
+    298.52,
+    299.16,
+    " Konstitutsa"
+   ],
+   [
+    299.16,
+    299.34,
+    " ning"
+   ],
+   [
+    299.34,
+    299.58,
+    " 112"
+   ],
+   [
+    299.58,
+    300.0,
+    "-chi"
+   ],
+   [
+    300.0,
+    300.28,
+    " maddasi"
+   ],
+   [
+    300.28,
+    300.42,
+    " ge"
+   ],
+   [
+    300.42,
+    300.66,
+    " kora,"
+   ]
+  ]
+ },
+ {
+  "start": 300.78,
+  "end": 303.08,
+  "text": "prezident Oz vazifasini bacara almaya qalsa,",
+  "words": [
+   [
+    300.78,
+    301.34,
+    " prezident"
+   ],
+   [
+    301.34,
+    301.52,
+    " Oz"
+   ],
+   [
+    301.52,
+    302.1,
+    " vazifasini"
+   ],
+   [
+    302.1,
+    302.42,
+    " bacara"
+   ],
+   [
+    302.42,
+    302.84,
+    " almaya"
+   ],
+   [
+    302.84,
+    303.08,
+    " qalsa,"
+   ]
+  ]
+ },
+ {
+  "start": 303.24,
+  "end": 305.46,
+  "text": "vakalatlar vaqtinchay Senat rayisi ge otadi,",
+  "words": [
+   [
+    303.24,
+    304.06,
+    " vakalatlar"
+   ],
+   [
+    304.06,
+    304.52,
+    " vaqtinchay"
+   ],
+   [
+    304.52,
+    304.86,
+    " Senat"
+   ],
+   [
+    304.86,
+    305.1,
+    " rayisi"
+   ],
+   [
+    305.1,
+    305.22,
+    " ge"
+   ],
+   [
+    305.22,
+    305.46,
+    " otadi,"
+   ]
+  ]
+ },
+ {
+  "start": 305.58,
+  "end": 307.5,
+  "text": "va uch ay ichida saylaot kaziladi.",
+  "words": [
+   [
+    305.58,
+    305.92,
+    " va"
+   ],
+   [
+    305.92,
+    306.16,
+    " uch"
+   ],
+   [
+    306.16,
+    306.34,
+    " ay"
+   ],
+   [
+    306.34,
+    306.64,
+    " ichida"
+   ],
+   [
+    306.64,
+    307.12,
+    " saylaot"
+   ],
+   [
+    307.12,
+    307.5,
+    " kaziladi."
+   ]
+  ]
+ },
+ {
+  "start": 307.7,
+  "end": 309.92,
+  "text": "Yani, administrasi raqbari lawazimi xam,",
+  "words": [
+   [
+    307.7,
+    308.26,
+    " Yani,"
+   ],
+   [
+    308.32,
+    308.92,
+    " administrasi"
+   ],
+   [
+    308.92,
+    309.24,
+    " raqbari"
+   ],
+   [
+    309.24,
+    309.7,
+    " lawazimi"
+   ],
+   [
+    309.7,
+    309.92,
+    " xam,"
+   ]
+  ]
+ },
+ {
+  "start": 310.0,
+  "end": 311.1,
+  "text": "partiya rayisligi xam,",
+  "words": [
+   [
+    310.0,
+    310.4,
+    " partiya"
+   ],
+   [
+    310.4,
+    310.84,
+    " rayisligi"
+   ],
+   [
+    310.84,
+    311.1,
+    " xam,"
+   ]
+  ]
+ },
+ {
+  "start": 311.12,
+  "end": 313.54,
+  "text": "Konstitutsavi varislik zanjiriga kirmayda.",
+  "words": [
+   [
+    311.12,
+    311.92,
+    " Konstitutsavi"
+   ],
+   [
+    311.92,
+    312.6,
+    " varislik"
+   ],
+   [
+    312.6,
+    313.04,
+    " zanjiriga"
+   ],
+   [
+    313.04,
+    313.54,
+    " kirmayda."
+   ]
+  ]
+ },
+ {
+  "start": 313.78,
+  "end": 314.8,
+  "text": "Shunga karamay,",
+  "words": [
+   [
+    313.78,
+    314.42,
+    " Shunga"
+   ],
+   [
+    314.42,
+    314.8,
+    " karamay,"
+   ]
+  ]
+ },
+ {
+  "start": 314.88,
+  "end": 316.2,
+  "text": "bazi xalqara atashkilatlar,",
+  "words": [
+   [
+    314.88,
+    315.22,
+    " bazi"
+   ],
+   [
+    315.22,
+    315.5,
+    " xalqara"
+   ],
+   [
+    315.5,
+    316.2,
+    " atashkilatlar,"
+   ]
+  ]
+ },
+ {
+  "start": 316.2,
+  "end": 317.36,
+  "text": "basqa cha baxa ber moqta.",
+  "words": [
+   [
+    316.2,
+    316.64,
+    " basqa"
+   ],
+   [
+    316.64,
+    316.74,
+    " cha"
+   ],
+   [
+    316.74,
+    316.96,
+    " baxa"
+   ],
+   [
+    316.96,
+    317.1,
+    " ber"
+   ],
+   [
+    317.1,
+    317.36,
+    " moqta."
+   ]
+  ]
+ },
+ {
+  "start": 317.48,
+  "end": 319.8,
+  "text": "Xsusan International Idea tashkilati,",
+  "words": [
+   [
+    317.48,
+    318.14,
+    " Xsusan"
+   ],
+   [
+    318.14,
+    318.48,
+    " International"
+   ],
+   [
+    318.48,
+    319.12,
+    " Idea"
+   ],
+   [
+    319.12,
+    319.8,
+    " tashkilati,"
+   ]
+  ]
+ },
+ {
+  "start": 319.96,
+  "end": 321.68,
+  "text": "Avgustagi qanunni kelechaktagi",
+  "words": [
+   [
+    319.96,
+    320.54,
+    " Avgustagi"
+   ],
+   [
+    320.54,
+    321.02,
+    " qanunni"
+   ],
+   [
+    321.02,
+    321.68,
+    " kelechaktagi"
+   ]
+  ]
+ },
+ {
+  "start": 321.68,
+  "end": 324.32,
+  "text": "varislikka tayyargarlik bolishi ixtimali bardib,",
+  "words": [
+   [
+    321.68,
+    322.38,
+    " varislikka"
+   ],
+   [
+    322.38,
+    323.1,
+    " tayyargarlik"
+   ],
+   [
+    323.1,
+    323.38,
+    " bolishi"
+   ],
+   [
+    323.38,
+    323.92,
+    " ixtimali"
+   ],
+   [
+    323.92,
+    324.32,
+    " bardib,"
+   ]
+  ]
+ },
+ {
+  "start": 324.36,
+  "end": 324.9,
+  "text": "baxalagan.",
+  "words": [
+   [
+    324.36,
+    324.9,
+    " baxalagan."
+   ]
+  ]
+ },
+ {
+  "start": 325.34,
+  "end": 326.14,
+  "text": "Takitlaymiz,",
+  "words": [
+   [
+    325.34,
+    326.14,
+    " Takitlaymiz,"
+   ]
+  ]
+ },
+ {
+  "start": 326.2,
+  "end": 327.48,
+  "text": "bu, takhlili baxa,",
+  "words": [
+   [
+    326.2,
+    326.5,
+    " bu,"
+   ],
+   [
+    326.62,
+    327.06,
+    " takhlili"
+   ],
+   [
+    327.06,
+    327.48,
+    " baxa,"
+   ]
+  ]
+ },
+ {
+  "start": 327.5,
+  "end": 328.8,
+  "text": "rasmi poziziyaya imas.",
+  "words": [
+   [
+    327.5,
+    327.94,
+    " rasmi"
+   ],
+   [
+    327.94,
+    328.54,
+    " poziziyaya"
+   ],
+   [
+    328.54,
+    328.8,
+    " imas."
+   ]
+  ]
+ },
+ {
+  "start": 329.12,
+  "end": 331.14,
+  "text": "Navbattagi parlament saylaolari,",
+  "words": [
+   [
+    329.12,
+    329.92,
+    " Navbattagi"
+   ],
+   [
+    329.92,
+    330.22,
+    " parlament"
+   ],
+   [
+    330.22,
+    331.14,
+    " saylaolari,"
+   ]
+  ]
+ },
+ {
+  "start": 331.14,
+  "end": 333.14,
+  "text": "amaldagi 5 yillik muddatka kora,",
+  "words": [
+   [
+    331.14,
+    331.72,
+    " amaldagi"
+   ],
+   [
+    331.72,
+    331.98,
+    " 5"
+   ],
+   [
+    331.98,
+    332.5,
+    " yillik"
+   ],
+   [
+    332.5,
+    332.92,
+    " muddatka"
+   ],
+   [
+    332.92,
+    333.14,
+    " kora,"
+   ]
+  ]
+ },
+ {
+  "start": 333.26,
+  "end": 335.52,
+  "text": "2029-chi ilde bolishi gerek.",
+  "words": [
+   [
+    333.26,
+    334.3,
+    " 2029"
+   ],
+   [
+    334.3,
+    334.78,
+    "-chi"
+   ],
+   [
+    334.78,
+    335.02,
+    " ilde"
+   ],
+   [
+    335.02,
+    335.24,
+    " bolishi"
+   ],
+   [
+    335.24,
+    335.52,
+    " gerek."
+   ]
+  ]
+ },
+ {
+  "start": 335.68,
+  "end": 336.44,
+  "text": "Ixtimal,",
+  "words": [
+   [
+    335.68,
+    336.44,
+    " Ixtimal,"
+   ]
+  ]
+ },
+ {
+  "start": 336.54,
+  "end": 338.04,
+  "text": "yangi Ozbekistan partiyasi,",
+  "words": [
+   [
+    336.54,
+    337.02,
+    " yangi"
+   ],
+   [
+    337.02,
+    337.48,
+    " Ozbekistan"
+   ],
+   [
+    337.48,
+    338.04,
+    " partiyasi,"
+   ]
+  ]
+ },
+ {
+  "start": 338.14,
+  "end": 339.46,
+  "text": "va unin yangi rayisi uchun,",
+  "words": [
+   [
+    338.14,
+    338.28,
+    " va"
+   ],
+   [
+    338.28,
+    338.5,
+    " unin"
+   ],
+   [
+    338.5,
+    338.88,
+    " yangi"
+   ],
+   [
+    338.88,
+    339.1,
+    " rayisi"
+   ],
+   [
+    339.1,
+    339.46,
+    " uchun,"
+   ]
+  ]
+ },
+ {
+  "start": 339.46,
+  "end": 340.92,
+  "text": "birinchi katta sinawxam,",
+  "words": [
+   [
+    339.46,
+    340.08,
+    " birinchi"
+   ],
+   [
+    340.08,
+    340.48,
+    " katta"
+   ],
+   [
+    340.48,
+    340.92,
+    " sinawxam,"
+   ]
+  ]
+ },
+ {
+  "start": 340.98,
+  "end": 342.52,
+  "text": "aynan osha saylao buladi.",
+  "words": [
+   [
+    340.98,
+    341.54,
+    " aynan"
+   ],
+   [
+    341.54,
+    341.96,
+    " osha"
+   ],
+   [
+    341.96,
+    342.28,
+    " saylao"
+   ],
+   [
+    342.28,
+    342.52,
+    " buladi."
+   ]
+  ]
+ },
+ {
+  "start": 342.76,
+  "end": 343.98,
+  "text": "Xilas aghilsak,",
+  "words": [
+   [
+    342.76,
+    343.56,
+    " Xilas"
+   ],
+   [
+    343.56,
+    343.98,
+    " aghilsak,"
+   ]
+  ]
+ },
+ {
+  "start": 344.12,
+  "end": 346.18,
+  "text": "bugun Ozbekistaniin hukumraan partiya,",
+  "words": [
+   [
+    344.12,
+    344.68,
+    " bugun"
+   ],
+   [
+    344.68,
+    345.42,
+    " Ozbekistaniin"
+   ],
+   [
+    345.42,
+    345.86,
+    " hukumraan"
+   ],
+   [
+    345.86,
+    346.18,
+    " partiya,"
+   ]
+  ]
+ },
+ {
+  "start": 346.2,
+  "end": 347.1,
+  "text": "yangi nam,",
+  "words": [
+   [
+    346.2,
+    346.9,
+    " yangi"
+   ],
+   [
+    346.9,
+    347.1,
+    " nam,"
+   ]
+  ]
+ },
+ {
+  "start": 347.26,
+  "end": 348.26,
+  "text": "yangi dastur,",
+  "words": [
+   [
+    347.26,
+    347.88,
+    " yangi"
+   ],
+   [
+    347.88,
+    348.26,
+    " dastur,"
+   ]
+  ]
+ },
+ {
+  "start": 348.34,
+  "end": 349.98,
+  "text": "va yangi rakhbargaya geboldi.",
+  "words": [
+   [
+    348.34,
+    348.66,
+    " va"
+   ],
+   [
+    348.66,
+    349.12,
+    " yangi"
+   ],
+   [
+    349.12,
+    349.56,
+    " rakhbargaya"
+   ],
+   [
+    349.56,
+    349.98,
+    " geboldi."
+   ]
+  ]
+ },
+ {
+  "start": 350.02,
+  "end": 351.14,
+  "text": "Bu rakhbari isa,",
+  "words": [
+   [
+    350.02,
+    350.56,
+    " Bu"
+   ],
+   [
+    350.56,
+    350.98,
+    " rakhbari"
+   ],
+   [
+    350.98,
+    351.14,
+    " isa,"
+   ]
+  ]
+ },
+ {
+  "start": 351.18,
+  "end": 353.92,
+  "text": "mamlakattagi engin nufuzli siyasatchilardan biri,",
+  "words": [
+   [
+    351.18,
+    352.06,
+    " mamlakattagi"
+   ],
+   [
+    352.06,
+    352.5,
+    " engin"
+   ],
+   [
+    352.5,
+    352.84,
+    " nufuzli"
+   ],
+   [
+    352.84,
+    353.6,
+    " siyasatchilardan"
+   ],
+   [
+    353.6,
+    353.92,
+    " biri,"
+   ]
+  ]
+ },
+ {
+  "start": 354.1,
+  "end": 355.46,
+  "text": "prezidentnin qizi.",
+  "words": [
+   [
+    354.1,
+    355.06,
+    " prezidentnin"
+   ],
+   [
+    355.06,
+    355.46,
+    " qizi."
+   ]
+  ]
+ },
+ {
+  "start": 356.08,
+  "end": 358.36,
+  "text": "Bugadam qanday aqibatlarga olib gelishini,",
+  "words": [
+   [
+    356.08,
+    356.76,
+    " Bugadam"
+   ],
+   [
+    356.76,
+    357.16,
+    " qanday"
+   ],
+   [
+    357.16,
+    357.78,
+    " aqibatlarga"
+   ],
+   [
+    357.78,
+    358.0,
+    " olib"
+   ],
+   [
+    358.0,
+    358.36,
+    " gelishini,"
+   ]
+  ]
+ },
+ {
+  "start": 358.46,
+  "end": 359.02,
+  "text": "vaqt,",
+  "words": [
+   [
+    358.46,
+    359.02,
+    " vaqt,"
+   ]
+  ]
+ },
+ {
+  "start": 359.02,
+  "end": 360.06,
+  "text": "va eng avvala,",
+  "words": [
+   [
+    359.02,
+    359.32,
+    " va"
+   ],
+   [
+    359.32,
+    359.62,
+    " eng"
+   ],
+   [
+    359.62,
+    360.06,
+    " avvala,"
+   ]
+  ]
+ },
+ {
+  "start": 360.06,
+  "end": 361.54,
+  "text": "amali naticalar korsetadi.",
+  "words": [
+   [
+    360.06,
+    360.6,
+    " amali"
+   ],
+   [
+    360.6,
+    361.08,
+    " naticalar"
+   ],
+   [
+    361.08,
+    361.54,
+    " korsetadi."
+   ]
+  ]
+ },
+ {
+  "start": 361.92,
+  "end": 362.6,
+  "text": "Sizninchi,",
+  "words": [
+   [
+    361.92,
+    362.6,
+    " Sizninchi,"
+   ]
+  ]
+ },
+ {
+  "start": 362.72,
+  "end": 363.66,
+  "text": "yangi nam,",
+  "words": [
+   [
+    362.72,
+    363.42,
+    " yangi"
+   ],
+   [
+    363.42,
+    363.66,
+    " nam,"
+   ]
+  ]
+ },
+ {
+  "start": 363.7,
+  "end": 364.66,
+  "text": "va yangi rakhbar bulan,",
+  "words": [
+   [
+    363.7,
+    363.84,
+    " va"
+   ],
+   [
+    363.84,
+    364.14,
+    " yangi"
+   ],
+   [
+    364.14,
+    364.44,
+    " rakhbar"
+   ],
+   [
+    364.44,
+    364.66,
+    " bulan,"
+   ]
+  ]
+ },
+ {
+  "start": 364.74,
+  "end": 365.44,
+  "text": "bu partiya,",
+  "words": [
+   [
+    364.74,
+    365.0,
+    " bu"
+   ],
+   [
+    365.0,
+    365.44,
+    " partiya,"
+   ]
+  ]
+ },
+ {
+  "start": 365.52,
+  "end": 366.7,
+  "text": "addi adamlar xayatida,",
+  "words": [
+   [
+    365.52,
+    365.92,
+    " addi"
+   ],
+   [
+    365.92,
+    366.32,
+    " adamlar"
+   ],
+   [
+    366.32,
+    366.7,
+    " xayatida,"
+   ]
+  ]
+ },
+ {
+  "start": 366.8,
+  "end": 368.62,
+  "text": "haqiqi Ozgarish yasaya oladi mi?",
+  "words": [
+   [
+    366.8,
+    367.46,
+    " haqiqi"
+   ],
+   [
+    367.46,
+    368.02,
+    " Ozgarish"
+   ],
+   [
+    368.02,
+    368.26,
+    " yasaya"
+   ],
+   [
+    368.26,
+    368.52,
+    " oladi"
+   ],
+   [
+    368.52,
+    368.62,
+    " mi?"
+   ]
+  ]
+ },
+ {
+  "start": 369.24,
+  "end": 371.1,
+  "text": "Fikringizini izaxlarida yazib qaldirin.",
+  "words": [
+   [
+    369.24,
+    369.92,
+    " Fikringizini"
+   ],
+   [
+    369.92,
+    370.56,
+    " izaxlarida"
+   ],
+   [
+    370.56,
+    370.82,
+    " yazib"
+   ],
+   [
+    370.82,
+    371.1,
+    " qaldirin."
+   ]
+  ]
+ },
+ {
+  "start": 371.24,
+  "end": 372.62,
+  "text": "Eng asasli fikirlarini,",
+  "words": [
+   [
+    371.24,
+    371.56,
+    " Eng"
+   ],
+   [
+    371.56,
+    372.04,
+    " asasli"
+   ],
+   [
+    372.04,
+    372.62,
+    " fikirlarini,"
+   ]
+  ]
+ },
+ {
+  "start": 372.64,
+  "end": 373.86,
+  "text": "kengi videolarimizda,",
+  "words": [
+   [
+    372.64,
+    373.2,
+    " kengi"
+   ],
+   [
+    373.2,
+    373.86,
+    " videolarimizda,"
+   ]
+  ]
+ },
+ {
+  "start": 373.92,
+  "end": 375.16,
+  "text": "albattta muxakima qalamiz.",
+  "words": [
+   [
+    373.92,
+    374.5,
+    " albattta"
+   ],
+   [
+    374.5,
+    374.86,
+    " muxakima"
+   ],
+   [
+    374.86,
+    375.16,
+    " qalamiz."
+   ]
+  ]
+ }
+]
