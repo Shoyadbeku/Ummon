@@ -144,7 +144,7 @@ Har bir sahna ovozdagi jumla boshlanish vaqtiga bog‘langan. Manba yozuvi kadr 
 
 | ID | Sarlavha | Kanal | Videoda ishlatilgan joyi | Risk |
 |---|---|---|---|---|
-| [t529oksKWY0](https://www.youtube.com/watch?v=t529oksKWY0) | В Узбекистане выбрали президента (05.12.16) | Телеканал Алматы | 00:00–00:03.6 (hook, 2016 saylov) | o‘rta |
+| [t529oksKWY0](https://www.youtube.com/watch?v=t529oksKWY0) | В Узбекистане выбрали президента (05.12.16) | Телеканал Алматы (kadrda: Ozodlik radiosi / RFE/RL) | 00:00–00:03.6 (hook, 2016 saylov) | o‘rta |
 | [MCxUvXvEJZE](https://www.youtube.com/watch?v=MCxUvXvEJZE) | 14 dekabr — Shavkat Mirziyoyev Prezidentlik qasamyodini qabul qilgan kun | UZREPORT TV | 00:03.6–00:07.5; 01:02.8; split-ekran kadri | o‘rta |
 | [SCCDNqGaXzM](https://www.youtube.com/watch?v=SCCDNqGaXzM) | Rasman: Saida Mirziyoyeva «Yangi O‘zbekiston» partiyasi raisi etib tayinlandi | BUXORO BUGUN | 00:08.6; 00:50.6 | past–o‘rta |
 | [IV1nX8JL3fY](https://www.youtube.com/watch?v=IV1nX8JL3fY) | Saida Mirziyoyeva Yangi O‘zbekiston partiyasi raisligiga nomzod etib ko‘rsatildi | BUXORO BUGUN | 00:42.5–00:50.6 | past–o‘rta |

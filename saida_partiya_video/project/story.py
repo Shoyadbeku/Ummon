@@ -2,7 +2,7 @@
 from gfx import *
 
 C = {  # on-screen credits
- "t529": "VIDEO: Almaty TV / YouTube (2016)", "MCx": "VIDEO: UZREPORT TV / YouTube (2016)",
+ "t529": "VIDEO: Ozodlik radiosi (RFE/RL) · Almaty TV / YouTube (2016)", "MCx": "VIDEO: UZREPORT TV / YouTube (2016)",
  "SCC": "VIDEO: BUXORO BUGUN / YouTube", "IV1": "VIDEO: BUXORO BUGUN / YouTube", "VAQT": "VIDEO: Vaqt Uz / YouTube",
  "TGP": "FOTO: «Yangi O‘zbekiston» partiyasi / Telegram", "TGS": "FOTO: Prezident matbuot kotibi / Telegram",
  "AFP": "VIDEO: AFP / YouTube", "mw5": "VIDEO: Khalid Taimur Akram / YouTube (2024)", "GAZ": "VIDEO: Gazeta.uz / YouTube",
@@ -26,7 +26,7 @@ def sc(t1, base, ovs=(), credit="", tick=True, trans="x", sfx=None):
 
 # ---------------- HOOK ----------------
 sc(1.9, V("t529oksKWY0", 157.8), [O(flash), O(darken, bottom=True), O(kinetic, lines=["4-DEKABR, 2016"], y=760, size=110, t_in=0.05, t_out=3.0)], C["t529"], tick=False, trans="cut", sfx="impact")
-sc(3.6, V("t529oksKWY0", 79.5), [O(darken, bottom=True), O(kinetic, lines=["PREZIDENTLIK SAYLOVI"], y=780, size=84, t_in=0.0)], C["t529"], tick=False, trans="cut")
+sc(3.6, V("t529oksKWY0", 85.3), [O(darken, bottom=True), O(kinetic, lines=["PREZIDENTLIK SAYLOVI"], y=780, size=84, t_in=0.0)], C["t529"], tick=False, trans="cut")
 sc(7.5, V("MCxUvXvEJZE", 31.0, push=0.08), [O(darken, bottom=True), O(lower_third, title="Shavkat Mirziyoyev", sub="2016-yil: O‘zbekiston Prezidenti etib saylandi", t_in=0.4)], C["MCx"], tick=False, trans="cut", sfx="whoosh")
 sc(8.6, BG, [O(year_counter)], C["GFX"], tick=False, trans="flash", sfx="impact")
 sc(11.6, V("SCCDNqGaXzM", 0.0, "vertical"), [O(lower_third, title="Saida Mirziyoyeva", sub="Partiya raisi etib saylandi · 4-dekabr, 2026", t_in=0.5, t_out=2.85)], C["SCC"], tick=False, trans="flash", sfx="whoosh")
@@ -71,7 +71,7 @@ sc(131.6, V("yoyFpFC7YZ8", 52.0), [O(darken, bottom=True), O(kinetic, lines=["«
 # ---------------- career ----------------
 sc(135.4, V("46RKqsGaOxs", 62.0), [O(lower_third, title="Saida Mirziyoyeva", sub="BMT Bosh Assambleyasi minbarida", t_in=0.4)], C["GAZ"])
 sc(139.6, V("VM_IGHJq5Q4", 33.6), [O(darken, bottom=True), O(kinetic, lines=["Jamoatchilik ko‘z o‘ngida", "tez kechgan yo‘l"], y=720, size=70)], C["DAR"])
-sc(146.0, BGP("VM_IGHJq5Q4", 11.0), [O(career, active=0)], C["DAR"], sfx="whoosh")
+sc(146.0, BGP("VM_IGHJq5Q4", 12.0), [O(career, active=0)], C["DAR"], sfx="whoosh")
 sc(152.4, BGP("7NVbXusm-wc", 2.0), [O(career, active=1)], C["QAL"], trans="cut", sfx="tick")
 sc(157.6, BGP("46RKqsGaOxs", 250.0), [O(career, active=2)], C["GAZ"], trans="cut", sfx="tick")
 sc(165.6, BGP("M4DUqzj5Zpc", 20.0), [O(career, active=3)], C["24KZ"], trans="cut", sfx="tick")
