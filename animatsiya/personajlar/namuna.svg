@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+  <defs>
+    <linearGradient id="osmon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ec8f0"/><stop offset="1" stop-color="#f6e3b4"/>
+    </linearGradient>
+    <g id="kozlar-oddiy">
+      <ellipse cx="-14" cy="0" rx="9" ry="11" fill="#fff" stroke="#222" stroke-width="2.5"/>
+      <ellipse cx="14" cy="0" rx="9" ry="11" fill="#fff" stroke="#222" stroke-width="2.5"/>
+      <circle cx="-12" cy="2" r="4.5" fill="#222"/><circle cx="16" cy="2" r="4.5" fill="#222"/>
+    </g>
+  </defs>
+
+  <!-- Fon: cho'l va Samarqand gumbazi -->
+  <rect width="900" height="500" fill="url(#osmon)"/>
+  <path d="M0 380 Q200 340 450 370 T900 360 V500 H0Z" fill="#e3c27e"/>
+  <g transform="translate(700,250)" opacity="0.85">
+    <rect x="-70" y="40" width="140" height="90" fill="#d9b98a" stroke="#8a6a3a" stroke-width="3"/>
+    <path d="M-50 40 Q-50 -40 0 -55 Q50 -40 50 40Z" fill="#2f8fbf" stroke="#1d5f80" stroke-width="3"/>
+    <path d="M-30 40 Q-28 -20 0 -50 M30 40 Q28 -20 0 -50 M0 40 V-50" stroke="#58b3dd" stroke-width="3" fill="none"/>
+    <rect x="-95" y="-10" width="22" height="140" fill="#d9b98a" stroke="#8a6a3a" stroke-width="3"/>
+    <rect x="73" y="-10" width="22" height="140" fill="#d9b98a" stroke="#8a6a3a" stroke-width="3"/>
+    <rect x="-20" y="80" width="40" height="50" rx="20" fill="#5a3d1e"/>
+  </g>
+
+  <!-- 1. XON (g'ururli) -->
+  <g transform="translate(170,300)" stroke="#222" stroke-width="3" stroke-linejoin="round">
+    <path d="M-45 20 Q-55 120 -40 130 H40 Q55 120 45 20 Q0 0 -45 20Z" fill="#7a2fa0"/>
+    <path d="M-10 20 L0 130 L10 20" fill="#f2c14e"/>
+    <path d="M-45 35 Q-75 60 -60 85" fill="none" stroke-width="12" stroke="#7a2fa0"/>
+    <path d="M45 35 Q80 30 85 0" fill="none" stroke-width="12" stroke="#7a2fa0"/>
+    <circle cx="86" cy="-6" r="9" fill="#f0c9a0"/>
+    <ellipse cx="0" cy="-30" rx="42" ry="46" fill="#f0c9a0"/>
+    <!-- salla -->
+    <path d="M-46 -48 Q-50 -100 0 -105 Q50 -100 46 -48 Q0 -62 -46 -48Z" fill="#fff" />
+    <path d="M-40 -70 Q0 -85 42 -65 M-44 -56 Q0 -72 45 -54" fill="none" stroke-width="2"/>
+    <circle cx="0" cy="-78" r="8" fill="#e63946"/>
+    <path d="M0 -86 Q8 -110 18 -118" fill="none" stroke="#f2c14e" stroke-width="4"/>
+    <use href="#kozlar-oddiy" x="0" y="-32" stroke-width="2.5"/>
+    <path d="M-24 -46 L-6 -42 M24 -46 L6 -42" stroke-width="4"/>
+    <!-- soqol -->
+    <path d="M-34 -10 Q-30 40 0 48 Q30 40 34 -10 Q20 5 0 2 Q-20 5 -34 -10Z" fill="#3b2a1a"/>
+    <path d="M-12 -2 Q0 8 12 -2" fill="#c0392b"/>
+  </g>
+  <text x="170" y="470" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="22" fill="#222">Xon</text>
+
+  <!-- 2. ASKAR (qo'rqqan) -->
+  <g transform="translate(380,320)" stroke="#222" stroke-width="3" stroke-linejoin="round">
+    <rect x="-32" y="15" width="64" height="85" rx="14" fill="#8c6d46"/>
+    <path d="M-32 40 H32 M-32 60 H32 M-32 80 H32" stroke-width="2"/>
+    <rect x="-24" y="98" width="16" height="30" fill="#4a3b2a"/><rect x="8" y="98" width="16" height="30" fill="#4a3b2a"/>
+    <path d="M32 30 Q60 20 62 -10" fill="none" stroke-width="10" stroke="#8c6d46"/>
+    <line x1="64" y1="-90" x2="62" y2="120" stroke="#6b4a2a" stroke-width="6"/>
+    <path d="M64 -90 L54 -70 H74Z" fill="#bbb"/>
+    <ellipse cx="0" cy="-25" rx="36" ry="40" fill="#f0c9a0"/>
+    <!-- dubulg'a -->
+    <path d="M-38 -35 Q-36 -85 0 -90 Q36 -85 38 -35 Z" fill="#a9b4bd"/>
+    <line x1="0" y1="-90" x2="0" y2="-108" stroke-width="4"/>
+    <circle cx="0" cy="-110" r="5" fill="#e63946"/>
+    <g transform="translate(0,-20)">
+      <ellipse cx="-13" cy="0" rx="10" ry="13" fill="#fff"/><ellipse cx="13" cy="0" rx="10" ry="13" fill="#fff"/>
+      <circle cx="-13" cy="3" r="3" fill="#222"/><circle cx="13" cy="3" r="3" fill="#222"/>
+    </g>
+    <path d="M-22 -40 L-6 -36 M22 -40 L6 -36" stroke-width="3" transform="rotate(0)"/>
+    <ellipse cx="0" cy="5" rx="8" ry="10" fill="#7a1f1f"/>
+    <path d="M40 -40 Q46 -30 40 -24 Q34 -30 40 -40Z" fill="#7ec8f0" stroke-width="2"/>
+  </g>
+  <text x="380" y="470" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="22" fill="#222">Askar</text>
+
+  <!-- 3. DEHQON (hayron) -->
+  <g transform="translate(560,330)" stroke="#222" stroke-width="3" stroke-linejoin="round">
+    <path d="M-34 10 Q-40 100 -30 110 H30 Q40 100 34 10 Q0 -2 -34 10Z" fill="#2a9d8f"/>
+    <path d="M-34 10 Q-20 60 -30 110 M34 10 Q20 60 30 110" fill="none" stroke="#e9c46a" stroke-width="4"/>
+    <path d="M-34 25 Q-70 20 -72 -15" fill="none" stroke-width="10" stroke="#2a9d8f"/>
+    <circle cx="-72" cy="-20" r="8" fill="#d9a77a"/>
+    <ellipse cx="0" cy="-30" rx="35" ry="38" fill="#d9a77a"/>
+    <!-- do'ppi -->
+    <path d="M-30 -50 L-26 -78 H26 L30 -50 Q0 -58 -30 -50Z" fill="#222"/>
+    <path d="M-18 -70 l6 8 l6 -8 M6 -70 l6 8 l6 -8" stroke="#fff" stroke-width="2" fill="none"/>
+    <g transform="translate(0,-30)">
+      <circle cx="-12" cy="0" r="9" fill="#fff"/><circle cx="12" cy="0" r="9" fill="#fff"/>
+      <circle cx="-12" cy="0" r="3.5" fill="#222"/><circle cx="12" cy="0" r="3.5" fill="#222"/>
+    </g>
+    <path d="M-20 -46 Q-12 -52 -4 -46 M4 -46 Q12 -52 20 -46" fill="none" stroke-width="2.5"/>
+    <path d="M-18 -8 Q0 -14 18 -8" fill="none" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="6" ry="6" fill="#7a1f1f"/>
+    <text x="-70" y="-75" font-family="Arial" font-weight="bold" font-size="36" fill="#e63946" stroke="none">?!</text>
+  </g>
+  <text x="560" y="470" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="22" fill="#222">Dehqon</text>
+
+  <!-- gap pufagi -->
+  <g transform="translate(240,95)">
+    <path d="M0 0 H220 Q235 0 235 15 V55 Q235 70 220 70 H60 L30 95 L40 70 H0 Q-15 70 -15 55 V15 Q-15 0 0 0Z" fill="#fff" stroke="#222" stroke-width="3"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="22" fill="#222">Hujumga o'ting!</text>
+  </g>
+</svg>
