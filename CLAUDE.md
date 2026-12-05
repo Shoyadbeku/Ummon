@@ -264,3 +264,20 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   choy yuzasi alohida noshaffof to'q disk bo'lsin (limon/barglar ko'rinadi).
 - Boshqa "dunyo"lar (x = ±30) dan xonaning katta tashqi tekisliklari (maysa 60 m) ko'rinib qoladi: xona ob'ektlariga `vis(o, ROOM + XR)` ber.
 - 38% (410x730), 8 sample: xona/rentgen/kanal/choy ~15–20 s/kadr (shaffof qatlamlar ko'p).
+
+- So'lak oqishi (ho'l yostiq) misoli (`zack_test/solak/solak.py`, assetlar `zack_test/tools/get_solak.sh`): yotoqxona tong/tun,
+  stolda Typing, rentgen bosh (tishlar, til, jag' suyagi + bo'g'im atrofida aylanuvchi jag' guruhi, chaynov mushaklari "tense",
+  so'lak bezlari + yo'llari, tomoq, yutish halqasi, ko'k so'lak tomchilari Head fazosidagi yo'llar bo'ylab), ho'l dog' — yostiq
+  shader'ida "wet" radiusi, og'iz ochilishi — Body'ga "jaw" shape key.
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz... studio_21" -> uyquda so'lak oqishi): Whisper bilan tekshir.
+- Overlay (COMBINE) uchun o'lchashni **aktiv harakatga kalit qo'yib** qilma (`action_blend_type="COMBINE"` + keyin `keyframe_points.clear()`):
+  overlay buzilib, Megan karavotda chalqancha yotib qoldi. Yo'nalishni alohida .blend da sinab, qiymatni qattiq yoz.
+- `Laying_Sleeping` (MEG_BED): Megan **chap** yonboshda, yuzi +X va ~33° tepaga; gravitatsiya Head fazosida (0.83, 0.12, -0.55),
+  pastki og'iz burchagi chap (+X). Boshni yostiqdan ko'tarish: overlay'da `Neck` mahalliy X +25° (~3.5 sm), `Head` X +12°.
+- Megan og'zi (Head fazosi, mesh'dan): yoriq y ≈ 0.026, lab oldi z ≈ 0.157, burchaklar x ≈ ±0.023, burun uchi (0, 0.06, 0.173).
+  Og'iz ochish: y < yoriq bo'lgan vertekslarni (0, 0.05, 0.035) atrofida X o'qi bo'yicha +6° burish (9° da lab teksturasi cho'zilib ketadi);
+  ichiga qorong'i sfera qo'y.
+- Yon yotgan boshda og'iz burchagi yostiqdan ~10 sm baland: yostiqni yuz oldida 4–5 sm bo'rttir (realistik, tomchi qisqaradi).
+- Rentgen bosh (karavotda): oq choyshab/yostiq fonni yuvib yuboradi — rentgen kadrlarda xonani butunlay yashir, fon to'q ko'k.
+  Bosh ichi kadrlarida kamera ≥ 0.5 m, lens ~30 (0.3 m da faqat mushak/jag' bo'lagi ko'rinadi).
+- 40% (432x768), 8 sample: yotoqxona/rentgen bosh ~7 s/kadr (667 kadr ≈ 80 daqiqa).
