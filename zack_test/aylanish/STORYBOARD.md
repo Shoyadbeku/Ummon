@@ -41,4 +41,4 @@ Manbalar: Mixamo (HF `Linzhan/Mixamo-Animations-Characters`): Megan; harakatlar 
 teksturalar `laminate_floor_02`, `painted_plaster_wall`, modellar `Sofa_01`, `modern_coffee_table_01`, `potted_plant_01`,
 `fancy_picture_frame_01`, `WoodenTable_01`, `modern_arm_chair_01`, `Shelf_01`, `book_encyclopedia_set_01`.
 BlenderKit (bepul): ayol bosh suyagi `49c13194`. Labirint, kanal, istakan va choy: Python kodi bilan (`aylanish.py`).
-Render 432x768 (40%), ffmpeg bilan 1080x1920 ga kattalashtiriladi; tovush effektlari sintez qilinadi (`sfx.py`).
+Render 410x730 (38%, 8 sample), ffmpeg bilan 1080x1920 ga kattalashtiriladi; tovush effektlari sintez qilinadi (`sfx.py`).

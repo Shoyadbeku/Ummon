@@ -2,7 +2,7 @@
 # Asos: zack_test/scene3.py + mixchar.py; yordamchilar zack_test/ishqalash/ishqalash.py dan (xona, rentgen, kamera);
 # egri chiziqlar/miya: zack_test/burish/parts.py. Kadr rejasi: STORYBOARD.md
 # Assetlar: zack_test/tools/get_aylanish.sh (+ bosh suyagi: bk_get.sh "female skull" 49c13194, gltf-transform copy)
-# Render: OUT=/tmp/claude-0/frames/ SAMPLES=8 PCT=40 /tmp/claude-0/bvenv/bin/python -I zack_test/aylanish/aylanish.py --render
+# Render: OUT=/tmp/claude-0/frames/ SAMPLES=8 PCT=38 /tmp/claude-0/bvenv/bin/python -I zack_test/aylanish/aylanish.py --render
 # Sinov:  FRAMES=30,200,300,480,700 PCT=35 OUT=/tmp/claude-0/test/ ... --render
 import bpy, math, sys, os, random, bmesh
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -656,7 +656,7 @@ P.tube("can_nerve", [(RM, 0, -0.3), (RM + 0.05, 0, -0.55), (RM + 0.3, 0.05, -0.9
 HA0, HA1 = S["hairs"]
 train(cn_m, [HA0], [END], 3.0, 0.1, amp=30.0)
 val_key(hair_m, "glow", 1, 0.4); val_key(hair_m, "glow", HA0 - 1, 0.4)
-for f in range(HA0, HA1 + 1, 4): val_key(hair_m, "glow", f, 7.0); val_key(hair_m, "glow", f + 2, 1.5)
+for f in range(HA0, HA1 + 1, 4): val_key(hair_m, "glow", f, 3.5); val_key(hair_m, "glow", f + 2, 1.0)
 for fc in mc._fcurves(hair_m.node_tree.animation_data.action):
     for kp in fc.keyframe_points: kp.interpolation = "CONSTANT"
 # fondagi to'qima (DOF da xira dog'lar)
@@ -899,9 +899,9 @@ IN0, IN1 = S["inertia"]
 c = abs_cam("inertia", [(IN0, AS + rS * 0.95 + tS * 0.25 + V(0, 0, 0.3)), (IN1, AS + rS * 0.62 + tS * 0.08 + V(0, 0, 0.12))],
             [(IN0, AS + V(0, 0, 0.02)), (IN1, AS + V(0, 0, 0.04))], 32, 6.3)
 # 13 tukchalar: crash zoom, yonib-o'chadi
-c = abs_cam("hairs", [(HA0, AS + rS * 0.7 + V(0, 0, 0.1)), (HA0 + 4, AS + rS * 0.42 - tS * 0.05 + V(0, 0, 0.0)), (HA1, AS + rS * 0.38 - tS * 0.08 + V(0, 0, -0.02))],
-            [(HA0, AS + V(0, 0, -0.02)), (HA1, AS + V(0, -0.0, -0.05))], 36, 8.0)
-lens_keys(c, [(HA0, 32), (HA0 + 4, 46), (HA1, 50)]); shake(c, HA0 + 3, HA0 + 14, 0.01, seed=13)
+c = abs_cam("hairs", [(HA0, AS + rS * 1.0 + tS * 0.12 + V(0, 0, 0.2)), (HA0 + 4, AS + rS * 0.72 + tS * 0.06 + V(0, 0, 0.1)), (HA1, AS + rS * 0.66 + tS * 0.04 + V(0, 0, 0.08))],
+            [(HA0, AS + V(0, 0, 0.0)), (HA1, AS + V(0, 0, 0.0))], 30, 8.0)
+lens_keys(c, [(HA0, 28), (HA0 + 4, 36), (HA1, 38)]); shake(c, HA0 + 3, HA0 + 14, 0.01, seed=13)
 # 14 miya: rentgen bosh, 3/4 orqadan aylanma, "yolg'on" da silkinish
 FB = FACE["brain"]
 c = abs_cam("brain", [(BR0, FB + V(0.55, 0.42, 0.18)), (F_YOLG, FB + V(0.5, -0.1, 0.16)), (BR1, FB + V(0.38, -0.32, 0.14))],
