@@ -61,4 +61,6 @@ zack_test/piyoz/montaj.sh frames ovoz.wav out.mp4
 - **Mahalliy fayl nomi stdlib bilan to'qnashadi**: ish papkasida `inspect.py` bo'lsa `import bpy`
   "InitGoogleLogging twice" bilan yiqiladi.
 - **Kamera muzlatkich/shkaf ichiga kirib qoladi** (qora kadr): oshxona modeli o'ng tomonida qora
-  muzlatkich bloki bor (x 0.86–1.66) — kamera yo'llarini shu hajmdan tashqarida tuting.
+  muzlatkich bloki bor (x 0.86–1.66) — kamera yo'llarini shu hajmdan tashqarida tuting. Kosa, nerv
+  tolasi kabi mayda ob'ektlar ham yo'lda bo'lishi mumkin: to'liq renderdan oldin
+  `piyoz/check_cam.py SHOT` bilan har kadrni tekshiring (kamera ichida bo'lsa ichki normalga urilish).

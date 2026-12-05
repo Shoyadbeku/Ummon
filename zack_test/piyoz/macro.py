@@ -524,6 +524,12 @@ def shot08(a, b):
     C.cam_path(cam, [(a, (0.35, -7.5, 0.2)), (b, (-0.1, -1.0, -0.15))],
                [(a, (0.2, 0, 0.0)), (b, (-0.2, 5, 0.1))], handheld=0.006, seed=8)
     cam.data.dof.focus_distance = 2.5
+    # kamera yo'li N14 tolasi ichidan o'tadi (kadrlar ~444–457 bir xil rang): uni va impulslarini yashiramiz
+    for o in bpy.data.objects:
+        hit = o.name == "N14" or o.name.startswith("B14_") or any(
+            getattr(c, "target", None) and c.target.name == "N14" for c in o.constraints)
+        if hit:
+            o.hide_render = o.hide_viewport = True
     return cam
 
 

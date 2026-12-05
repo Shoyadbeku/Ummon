@@ -266,6 +266,8 @@ def shot07(a, b):
     kn = K.chef_knife()
     kn.location = K.ONION + Vector((0.12, -0.02, 0.0))
     kn.rotation_euler = (0, 0, math.radians(-70))
+    # kamera yo'li yog'och kosa ichidan o'tadi (qora kadrlar 338–347)
+    bpy.data.objects["wooden_bowl_01"].hide_render = True
     gas, dens = gas_volume("Gas", K.ONION + Vector((0, 0, 0.03)), (0.25, 0.2, 0.6), a - 40, b, density=18.0)
     hd = M.bone_head_world(arm, "mixamorig:Head", a + 40)
     cam = C.camera(lens=20, fstop=2.8)
@@ -489,8 +491,9 @@ def shot12(a, b):
     o = K.ONION
     hd = M.bone_head_world(arm, "mixamorig:Head", a + 20)
     cam = C.camera(lens=24, fstop=2.8)
-    C.cam_path(cam, [(a, o + Vector((0.3, 0.2, 0.12))), (CUT12 + 6, o + Vector((0.4, 0.22, 0.2))),
-                     (b, o + Vector((0.62, -1.0, 0.42)))],
+    # x < 0.75 da qolsin: o'ngda shkaf (Cube.211) va qora muzlatkich bloki (x 0.86+) bor
+    C.cam_path(cam, [(a, o + Vector((0.3, 0.2, 0.12))), (CUT12 + 6, o + Vector((0.3, 0.18, 0.2))),
+                     (b, o + Vector((0.3, -1.0, 0.42)))],
                [(a, o + Vector((0, -0.05, 0.05))), (CUT12 + 6, o + Vector((0, -0.1, 0.15))),
                 (b, hd + Vector((-0.1, 0.1, -0.35)))], handheld=0.006, seed=12)
     C.lens_anim(cam, [(a, 24), (b, 18)])
