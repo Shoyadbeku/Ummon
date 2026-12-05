@@ -249,3 +249,4 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Mixamo arteriya/mushaklar: Spine/Head suyak fazosi X chap, Y tepa, Z old; qo'l suyaklari Y = qo'l bo'ylab. Uzunlik: `bone.length * arm.matrix_world.to_scale()[0]`.
 - Qo'llarni qoringa: ForeArm IK (Spine fazosida bilak (±0.125, 0.0, 0.10), pole (±0.5, 0.05, -0.45), `pole_angle=-90°`) + Hand DAMPED_TRACK/LOCKED_TRACK.
 - 40% (432x768), 8 sample: sahna/rentgen/oshqozon ~10 s/kadr (746 kadr ≈ 2 soat).
+- Kapalak natijasi: `zack_test/kapalak/oshqozon_kapalaklar.mp4` (31.1 s, 746 kadr, 40%/8 sample ≈ 1.5 soat render).
