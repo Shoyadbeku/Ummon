@@ -17,6 +17,8 @@ GFX = {'recon': 'Grafik rekonstruksiya (yuqoridan sxema): traktor, ajralgan g‘
        'nut_macro': 'Gayka-bolt animatsiyasi + «Har bir gayka — butun mahalla xavfsizligi»', 'end_card': 'Yakuniy titr: manbalar'}
 def describe(layer):
     L = layer.base if isinstance(layer, engine.Stack) else layer
+    if isinstance(L, engine.Video) and 'daryo_1103' in L.src:
+        return 'REAL VOQEA VIDEOSI: kuzatuv kamerasi (Daryo, ekrandan yozib olingan; kamera soati yashirilgan)', 'https://t.me/Daryo_videos/1103'
     if isinstance(L, engine.Video):
         i = os.path.basename(L.src).split('.')[0]
         return f"Video B-roll (illyustrativ): Mixkit #{i} «{slugs.get(i, '').replace('-', ' ')}»", f"https://mixkit.co/free-stock-video/{slugs.get(i, '')}-{i}/"
@@ -56,7 +58,7 @@ open(os.path.join(ROOT, 'subtitrlar_uz.srt'), 'w', encoding='utf8').write('\n'.j
 
 # used assets list (for manbalar.md and fetch script)
 used_mix = sorted({os.path.basename((s.layer.base if isinstance(s.layer, engine.Stack) else s.layer).src).split('.')[0] for s in S
-                   if isinstance((s.layer.base if isinstance(s.layer, engine.Stack) else s.layer), engine.Video)}, key=int)
+                   if isinstance((s.layer.base if isinstance(s.layer, engine.Stack) else s.layer), engine.Video) and 'mixkit' in (s.layer.base if isinstance(s.layer, engine.Stack) else s.layer).src}, key=int)
 used_com = sorted({os.path.basename(s.layer.path) for s in S if isinstance(s.layer, engine.Still) and 'commons' in s.layer.path})
 json.dump(dict(mixkit=used_mix, commons=used_com), open(os.path.join(HERE, 'used_assets.json'), 'w'), indent=1)
 print(len(rows), 'shots;', len(used_mix), 'mixkit;', used_com)

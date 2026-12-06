@@ -465,7 +465,7 @@ def arrow(canvas, lt, dur, x0, y0, x1, y1, col=RED):
     ang = math.atan2(ye - y0, xe - x0); L = 34
     d.polygon([(xe, ye), (xe - L*math.cos(ang - 0.45), ye - L*math.sin(ang - 0.45)), (xe - L*math.cos(ang + 0.45), ye - L*math.sin(ang + 0.45))], fill=col + (255,))
 
-def cctv_hud(canvas, lt, dur, label='KUZATUV KAMERASI'):
+def cctv_hud(canvas, lt, dur, label='KUZATUV KAMERASI · VOQEA KADRI'):
     d = ImageDraw.Draw(canvas)
     if int(lt*2) % 2 == 0: d.ellipse((W - 200, 52, W - 178, 74), fill=(230, 30, 30))
     paste(canvas, text_img('REC', 28, 'Bold', WHITE, display=False), W - 168, 63, anchor='lm')

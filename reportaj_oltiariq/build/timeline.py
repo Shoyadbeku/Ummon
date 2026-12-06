@@ -54,6 +54,16 @@ def photo(key, z=(1.0, 1.12), pan=((0, 0), (0, 0))):
         path, cred = COMMONS['mtz80_g1']
     return Still(path, z=z, pan=pan, over=1.15), cred
 
+# ---------------- REAL incident video ----------------
+REAL_SRC = 'real/daryo_1103.mp4'
+C_REAL = 'VIDEO: kuzatuv kamerasi (ekrandan yozib olingan) · Daryo, t.me/Daryo_videos/1103'
+REALTAG = 'VOQEA KADRI · KUZATUV KAMERASI'
+WIDE = (0.4, -0.75)    # kamera vaqt yozuvi (yuqori chap) kadrdan chiqadi, ko‘cha va traktor ko‘rinadi
+WOM = (0.7, -0.9)      # ayol / urilish nuqtasi (kadrning o'ng-yuqori qismi)
+def real(ss, z=(1.3, 1.3), pan=(WIDE, WIDE), speed=1.0, **kw):
+    # kamera soati (07:24) yashiriladi: rasmiy xabarda 08:20, farq manbalar.md da yozilgan
+    return Video(REAL_SRC, ss=ss, z=z, pan=pan, speed=speed, pre='delogo=x=1:y=1:w=520:h=118', **kw)
+
 # ---------------- map camera ----------------
 def map_layer(keys, show, T0):
     """keys: list of (t_abs, lon, lat, zoom)."""
@@ -78,15 +88,14 @@ def build():
     shot(0.00, 2.00, official(1.2, 1.35, (300, 165), WHEEL), credit=C_YHXB, name='hook-cctv')
     over(0.00, 2.00, lambda c, lt, d: cctv_hud(c, lt, d))
     over(0.15, 2.00, lambda c, lt, d: big_text(c, lt, d, ['ERTALAB', '08:20'], size=150, hl=[None, YEL], shade=False))
-    shot(2.00, 4.38, mk(48661, ss=1.0, z=(1.05, 1.14)), trans='flash', tdur=0.16, credit=C_MIX, tag=ILL, name='woman-sweeping')
-    shot(4.38, 6.15, mk(14794, ss=3.0, z=(1.0, 1.12), pan=((0.4, 0), (-0.2, 0))), credit=C_MIX, tag=ILL, name='tractor-morning')
-    shot(6.15, 10.12, Gfx(gfx.recon, t_detach=1.4, t_hit=3.5), trans='whip', tdur=0.25, name='recon-fast')
-    zz = 1.55; pn = of_pan(*WHEEL, zz)
-    shot(10.12, 12.20, Still(OF, z=(1.25, zz), pan=(of_pan(*WHEEL, 1.25), pn), cctv=True, over=OVER), trans='flash', tdur=0.14, credit=C_YHXB, name='cctv-wheel')
-    wx, wy = of_screen(*WHEEL_PT, zz, pn)
-    over(10.55, 12.20, lambda c, lt, d: red_circle(c, lt, d, wx, wy, 110, 'G‘ILDIRAK', wx + 130, wy - 140))
-    over(10.12, 12.20, lambda c, lt, d: cctv_hud(c, lt, d))
-    shot(12.20, 13.95, official(1.6, 1.7, WHEEL, dark=0.55, blur=8), trans='cut', credit=C_YHXB)
+    # --- REAL VIDEO: kuzatuv kamerasi yozuvi (Daryo orqali). v(t) = 0.7*(t-2.0): g'ildirak ~7.0 s da ajraladi, ~10.9 s da ayolga yetadi
+    shot(2.00, 4.38, real(0.0, z=(1.3, 1.6), pan=(WIDE, WOM), speed=0.7), trans='flash', tdur=0.16, credit=C_REAL, name='real-woman')
+    over(2.6, 4.38, lambda c, lt, d: paste(c, label_box('AYOL — YO‘L CHETIDA', 34, bg=(0, 0, 0, 190), accent=YEL), 96, 880, alpha=clamp(lt/0.25)))
+    shot(4.38, 8.90, real(0.0 + 0.7*2.38, z=(1.3, 1.4), pan=(WIDE, (0.5, -0.8)), speed=0.7), trans='cut', credit=C_REAL, name='real-detach')
+    over(6.9, 8.90, lambda c, lt, d: paste(c, label_box('ORQA G‘ILDIRAK AJRALIB CHIQDI', 34, bg=(225, 16, 32, 235)), 96, 880, alpha=clamp(lt/0.25)))
+    shot(8.90, 12.20, real(0.7*6.90, z=(1.3, 1.8), pan=((0.3, -0.4), WOM), speed=0.7), trans='cut', credit=C_REAL, name='real-impact')
+    over(2.00, 12.20, lambda c, lt, d: cctv_hud(c, lt, d))
+    shot(12.20, 13.95, real(8.6, z=(1.25, 1.3), pan=(WIDE, WIDE), speed=1.0, dark=0.55, blur=8), trans='cut', credit=C_REAL)
     over(12.26, 13.95, lambda c, lt, d: big_text(c, lt, d, ['BU KINODAGI', 'SAHNA EMAS'], size=130, hl=[None, RED], stagger=0.25))
 
     # ======================= 2. MAP 13.95 – 17.80 =======================
@@ -133,10 +142,7 @@ def build():
     over(49.78, 58.62, lambda c, lt, d: quote_card(c, lt, d, 'FARG‘ONA VILOYATI IIB YHXB · RASMIY MA’LUMOT', body,
                                                    'Manba: Telegram, @fvyhxb, 04.12.2026 (kirill yozuvidan lotinga o‘girildi, qisqartirildi)',
                                                    hl_times=((53.0, 2), (56.0, 3)), T0=49.78))
-    zA = 1.35; pA0 = of_pan(*TRACTOR, 1.3); pA1 = of_pan(*WHEEL, zA)
-    shot(58.62, 63.70, Still(OF, z=(1.3, zA), pan=(pA0, pA1), cctv=True, over=OVER), trans='flash', tdur=0.14, credit=C_YHXB, name='cctv-path')
-    sx, sy = of_screen(*WHEEL_PT, zA, pA1); px_, py_ = of_screen(*WOMAN_PT, zA, pA1)
-    over(59.6, 63.70, lambda c, lt, d: arrow(c, lt, d, sx + 60, sy + 40, min(px_, W - 120), min(py_ + 60, H - 200)))
+    shot(58.62, 63.70, real(3.0, z=(1.3, 1.6), pan=(WIDE, WOM), speed=0.75), trans='flash', tdur=0.14, credit=C_REAL, name='real-path')
     over(58.62, 63.70, lambda c, lt, d: cctv_hud(c, lt, d))
     shot(63.70, 70.70, mk(4779, ss=0.2, z=(1.0, 1.1), speed=0.8), trans='fade', tdur=0.3, credit=C_MIX, tag=ILL, name='hospital')
     over(63.9, 70.70, lambda c, lt, d: lower_third(c, lt, d, 'Ayol tan jarohati olib, shifoxonaga murojaat qilgan', 'Ahvoli haqida batafsil rasmiy ma’lumot hozircha yo‘q' if lt > 2.9 else None, kicker='JABRLANUVCHI'))
@@ -146,7 +152,7 @@ def build():
     # ======================= 6. ANALYSIS 76.40 – 112.80 =======================
     def zpulse(lt):  # "speed ramp" punch-ins
         return 1.1 + 0.25*ease(clamp((lt - 0.4)/0.5)) + 0.25*ease(clamp((lt - 2.6)/0.4))
-    shot(76.40, 81.40, Still(OF, zfn=zpulse, pan=(of_pan(*WHEEL, 1.4), of_pan(*WHEEL, 1.6)), cctv=True, over=OVER), trans='whip', tdur=0.25, credit=C_YHXB, name='cctv-fast')
+    shot(76.40, 81.40, real(2.0, z=(1.3, 1.45), pan=(WIDE, (0.5, -0.85)), speed=1.0), trans='whip', tdur=0.25, credit=C_REAL, name='real-fast')
     over(76.40, 81.40, lambda c, lt, d: cctv_hud(c, lt, d))
     over(79.5, 81.40, lambda c, lt, d: big_text(c, lt, d, ['HAMMASI BIR NECHA', 'SONIYADA'], size=96, hl=[None, YEL]))
     shot(81.40, 89.80, Gfx(gfx.recon, t_detach=3.0, t_hit=7.2, notes=((2.4, 'Na tormoz ovozi'), (3.9, 'Na ogohlantirish'), (5.4, 'G‘ildirak o‘z yo‘lini o‘zi «tanlaydi»'))),
@@ -166,10 +172,8 @@ def build():
     shot(100.40, 102.30, ly, trans='cut', credit=cr, tag='ARXIV FOTO', name='big-tire')
     shot(102.30, 108.95, Gfx(gfx.wheel_compare, T0=102.30, t_big=103.85), trans='whip', tdur=0.22, name='wheel-compare')
     over(106.9, 108.95, lambda c, lt, d: paste(c, label_box('DUMALAB KETSA — TO‘XTATIB BO‘LMAYDI', 40, bg=(225, 16, 32, 235)), W//2, 150, anchor='mm', alpha=clamp(lt/0.25)))
-    zB = 1.5; pB = of_pan(*WOMAN, zB)
-    shot(108.95, 112.80, Still(OF, z=(1.2, zB), pan=(of_pan(*WOMAN, 1.2), pB), cctv=True, over=OVER), trans='flash', tdur=0.14, credit=C_YHXB, name='cctv-person')
-    qx, qy = of_screen(*WOMAN_PT, zB, pB)
-    over(109.5, 112.80, lambda c, lt, d: red_circle(c, lt, d, qx, qy + 20, 95, 'XAVF OSTIDA', qx - 360, qy - 160))
+    shot(108.95, 112.80, real(4.4, z=(1.3, 1.75), pan=(WOM, WOM), speed=0.5), trans='flash', tdur=0.14, credit=C_REAL, name='real-person')
+    over(109.6, 112.80, lambda c, lt, d: paste(c, label_box('XAVF OSTIDA', 40, bg=(225, 16, 32, 235)), 96, 880, alpha=clamp(lt/0.25)))
     over(108.95, 112.80, lambda c, lt, d: cctv_hud(c, lt, d))
 
     # ======================= 7. OFFICIALS & TECH 112.80 – 158.30 =======================
@@ -255,9 +259,10 @@ def build():
     over(289.10, 296.10, lambda c, lt, d: poll(c, lt, d, 289.10, [(289.20, 'A', 'Texnikani ko‘chaga olib chiqqan haydovchi'), (291.42, 'B', 'Uni vaqtida tekshirmagan egasi'), (293.60, 'C', 'Nazoratni kuchaytirmagan tizim')]))
     over(296.10, 298.60, lambda c, lt, d: big_text(c, lt, d, ['FIKRINGIZNI IZOHLARDA', 'YOZIB QOLDIRING'], size=96, hl=[None, YEL]))
     END = ['Rasmiy ma’lumot va video kadri: Farg‘ona viloyati IIB YHXB, Telegram t.me/fvyhxb/7509 (04.12.2026)',
+           'Voqea videosi (kuzatuv kamerasi, ekrandan yozib olingan): Daryo, t.me/Daryo_videos/1103 · daryo.uz/p/727674',
            'Yangiliklar: Kun.uz (04.12.2026), Zamon.uz (05.12.2026), Podrobno.uz (04.12.2026)',
            'Illyustrativ videolar: Mixkit.co (Mixkit Free License) — voqea joyida olinmagan',
-           'Arxiv fotolar (Wikimedia Commons): Leuband, G. Chernilevsky, R. Dergunov, R. Hoare, LutzBruno',
+           'Arxiv fotolar (Wikimedia Commons): G. Chernilevsky, R. Dergunov, R. Hoare, LutzBruno',
            'Sun’iy yo‘ldosh tasviri: Sentinel-2 cloudless 2016 © EOX IT Services GmbH, CC BY 4.0',
            '(Contains modified Copernicus Sentinel data 2016)',
            'Ma’muriy chegaralar: geoBoundaries / OCHA ROCCA, CC BY 3.0 IGO',

@@ -89,14 +89,15 @@ GRADE = "eq=contrast=1.07:saturation=0.86:gamma=0.97,colorbalance=rs=-0.03:gs=-0
 class Video:
     """Ffmpeg orqali ketma-ket o'qiladigan video. Ken Burns: zoom (z0->z1), siljish (pan)."""
     OS = 1.12
-    def __init__(self, src, ss=0.0, speed=1.0, z=(1.0, 1.06), pan=((0, 0), (0, 0)), grade=True, blur=0, dark=0.0, hflip=False):
+    def __init__(self, src, ss=0.0, speed=1.0, z=(1.0, 1.06), pan=((0, 0), (0, 0)), grade=True, blur=0, dark=0.0, hflip=False, pre=None):
+        self.pre = pre
         self.src = os.path.join(ASSETS, src); self.ss = ss; self.speed = speed; self.z = z; self.pan = pan
         self.grade = grade; self.blur = blur; self.dark = dark; self.hflip = hflip
         self.proc = None; self.next_i = None; self.last = None
         self.SW, self.SH = int(W*self.OS)//2*2, int(H*self.OS)//2*2
     def _open(self, lt):
         if self.proc: self.proc.kill()
-        vf = [f"setpts=PTS/{self.speed}" if self.speed != 1 else None, f"fps={FPS}",
+        vf = [self.pre, f"setpts=PTS/{self.speed}" if self.speed != 1 else None, f"fps={FPS}",
               f"scale={self.SW}:{self.SH}:force_original_aspect_ratio=increase:flags=lanczos",
               f"crop={self.SW}:{self.SH}", "hflip" if self.hflip else None, GRADE if self.grade else None,
               f"gblur=sigma={self.blur}" if self.blur else None]

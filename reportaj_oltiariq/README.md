@@ -37,7 +37,8 @@ High-pass 75 Hz → shovqin kamaytirish (afftdn) → EQ (250 Hz −2.5 dB, 3.2 k
 
 ## Halol cheklovlar
 
-- **Real voqea videosining o‘zi yo‘q.** Rasmiy YHXB Telegram postidagi video veb-ko‘rinishda yuklanmaydi, chunki fayl juda katta. Kun.uz Instagram videosiga esa ruxsat va kirish yo‘q. Shuning uchun voqeaning **haqiqiy kadri sifatida rasmiy postning muqova kadri** (kuzatuv kamerasi) ishlatildi. U zoom, belgilash va sharh bilan 7 ta sahnada qo‘llandi. Harakatni ko‘rsatish uchun aniq «GRAFIK REKONSTRUKSIYA · TAXMINIY SXEMA» deb belgilangan animatsiya qo‘shildi. To‘liq videoni Telegram ilovasidan olib, ruxsat bilan qo‘shsangiz, reportaj ancha kuchayadi (`manbalar.md` da qaysi oraliqlarga qo‘yish yozilgan).
+- **Real voqea videosi** Daryo Telegram kanalidan (t.me/Daryo_videos/1103) olindi: bu kuzatuv kamerasi yozuvining monitordan telefonda yozib olingan nusxasi, sifati past (1276×720). U boshida g‘ildirak ajralib, ayolga urilgan payt sifatida (00:02–00:14) va yana 3 joyda qisqa ishlatildi. Kamera soati yashirildi, chunki 07:24 rasmiy 08:20 ga mos emas. Litsenziya yo‘q: Fair Use *ehtimoli*, kafolat emas.
+- **Rasmiy YHXB kadri** (post muqovasi) va «GRAFIK REKONSTRUKSIYA · TAXMINIY SXEMA» deb belgilangan animatsiya ham qoldirildi: ular real videoni to‘ldiradi.
 - **Illyustrativ kadrlar** (Mixkit) voqea joyida olinmagan. Ular ekranda «ILLYUSTRATIV KADR», arxiv fotolar esa «ARXIV FOTO» deb belgilangan.
 - **4K emas, 1080p.** Promptdagi shart bo‘yicha 4K faqat material sifati imkon bersa olinishi kerak edi. Bepul B-rolllarning ko‘pi 720p, rasmiy kadr esa 621×351 px. Shuning uchun halol 1080p tanlandi: grafika 1080p da tiniq.
 - **Mualliflik huquqi:** materiallar ochiq litsenziyali yoki manbasi ko‘rsatilgan holda jurnalistik maqsadda, qisqa va qayta ishlangan shaklda ishlatildi. Bu **copyright claim yoki strike bo‘lmasligiga kafolat emas**: Fair Use avtomatik ruxsat emas.

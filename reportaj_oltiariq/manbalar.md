@@ -7,9 +7,12 @@ Videodagi har bir tashqi material ekranda ko‘ringan paytda pastki o‘ng burch
 | Manba | Sana | Havola | Nima uchun ishlatildi |
 |---|---|---|---|
 | Farg‘ona viloyati IIB YHXB axborot xizmati (rasmiy Telegram kanali) | 04.12.2026 | https://t.me/fvyhxb/7509 | Rasmiy matn (vaqt 08:20, Navoiy MFY, D-094 B yo‘lining 3-km, Belarus-80X, texnik nosozlik, tergovga qadar tekshiruv, haydovchilarga murojaat) va post muqovasidagi kuzatuv kamerasi kadri |
+| Daryo (Telegram: Daryo_videos; daryo.uz maqolasiga joylangan) | 06.12.2026 | https://t.me/Daryo_videos/1103 · https://daryo.uz/p/727674 | **Voqeaning haqiqiy videosi**: kuzatuv kamerasi yozuvi (monitordan telefonda yozib olingan). Videoning boshida (00:02–00:14) va 00:58, 01:16, 01:49 da qisqa parchalar sifatida ishlatildi |
 | Kun.uz | 04.12.2026 | https://kun.uz/news/2026/12/04/oltiariqda-harakatdagi-traktor-gildiragi-chiqib-ketib-yol-chetidagi-ayolni-bosib-qoldi-63550 | Faktlarni solishtirish |
 | Zamon.uz | 05.12.2026 | https://zamon.uz/uz/2026/12/05/fargonada-traktor-gildiragi-ayolni-urib-yubordi-holat-yuzasidan-tekshiruv-boshlandi | Faktlarni solishtirish |
 | Podrobno.uz | 04.12.2026 | https://podrobno.uz/cat/proisshestviya/v-ferganskoy-oblasti-otletevshee-koleso-traktora-sbilo-zhenshchinu/ | Faktlarni solishtirish (rus tilida) |
+
+**Daryo videosi:** ochiq litsenziya bilan berilmagan. Jami ~20 soniya, qisqa parchalarda, sekinlashtirilgan, kesilgan va belgilangan holda, ovozli sharh bilan jurnalistik maqsadda ishlatildi; har bir kadrda manba yozilgan. Kamera soati (07:24) kesilgan/xiralashtirilgan, chunki rasmiy xabarda vaqt 08:20 deb ko‘rsatilgan (farq quyidagi «tekshirilmagan» bo‘limida). Fair Use’ga mos bo‘lishi *mumkin*, ammo copyright claim bo‘lmasligiga **kafolat yo‘q**. Eng xavfsiz yo‘l — Daryo’dan yozma ruxsat so‘rash yoki claim kelsa, ushbu sahnalarni YHXB kadri bilan almashtirish (`build/timeline.py`, `real(...)` qatorlari).
 
 **Litsenziya holati:** YHXB kadri davlat organining ochiq kanalidan olingan, lekin ochiq litsenziya bilan berilmagan. U videoda qisqa, qayta ishlangan (zoom, belgilash, sharh) holda jurnalistik maqsadda ishlatilgan. Bu Fair Use’ga mos bo‘lishi *mumkin*, ammo kafolat emas. Xavfsizroq yo‘l — YHXB axborot xizmatidan yozma ruxsat so‘rash.
 
