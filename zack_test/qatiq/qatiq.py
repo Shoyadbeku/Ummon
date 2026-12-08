@@ -714,7 +714,7 @@ lens_keys(c, [(CR0, 30), (CR0 + 7, 48), (CR1, 55)]); shake(c, CR0 + 6, CR0 + 14,
 DE0, DE1 = S["night"]
 dT = at("deepT", HEADB + V(0.25, -0.35, -0.05))
 c = shot_cam("night", (0, 0, 0), dT, 15, 4.0, focus=at("deepF", HEADB))
-orbit(c, DE0, DE1, HEADB + V(0.25, -0.35, 0), 0.5, 0.35, -40, 50, 2.3, 1.35)
+orbit(c, DE0, DE1, HEADB + V(0.25, -0.35, 0), 0.5, 0.35, -40, 50, 1.8, 1.3)  # shift ~2.6 m: z0 <= 1.85 (aks holda kamera shiftdan tepada)
 lens_keys(c, [(DE0, 15), (DE1, 19)])
 # 4 kunduz: stolda, past burchakdan yoy
 AK0, AK1 = S["desk"]

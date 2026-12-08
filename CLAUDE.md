@@ -315,3 +315,5 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Makro ko'z yorug'ligi (M_key 5, fill 2, top 2.5) AgX Punchy'da terini och-pushti qilib yuboradi: ~0.6x (3.2 / 1.1 / 1.4) yetarli.
   Tungi makro: ko'k (0.3, 0.48, 1.0) kalit 2.6 + orqadan ko'k rim.
 - 40% (432x768), 8 sample: yotoqxona/makro ko'z ~11 s/kadr (669 kadr ≈ 2 soat).
+- Yotoqxona (solak/qatiq) shifti ~2.6 m: `orbit(..., z0)` balandligi markaz z (~0.64) ga qo'shiladi — z0 ≤ 1.85, aks holda kran kadri
+  shift ustidan boshlanib qop-qora chiqadi (sinov kadrlarida ko'rinmagan). To'liq renderdan keyin har kadr yorqinligini tekshir (PIL, o'rtacha < 8).
