@@ -264,3 +264,22 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   choy yuzasi alohida noshaffof to'q disk bo'lsin (limon/barglar ko'rinadi).
 - Boshqa "dunyo"lar (x = ±30) dan xonaning katta tashqi tekisliklari (maysa 60 m) ko'rinib qoladi: xona ob'ektlariga `vis(o, ROOM + XR)` ber.
 - 38% (410x730), 8 sample: xona/rentgen/kanal/choy ~15–20 s/kadr (shaffof qatlamlar ko'p).
+
+- Okean misoli (`zack_test/dengiz/dengiz.py`, assetlar `zack_test/tools/get_dengiz.sh`): Ocean modifier (GENERATE, `spatial_size=14`,
+  `repeat=12`, `wave_scale=0.4`, `wind_velocity=5`, `time` chiziqli kalit), ufq uchun 6 km tekislik, yog'och sol (`raftE` chayqaladi,
+  Brian unga bog'langan); laboratoriya stakanlari, tuz uyumi, mikro dunyo (eritrotsit = Evans-Fung disk), gubka, rentgen organlari.
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz... studio_26" -> okeanda sho'r suv ichish): Whisper bilan tekshir.
+- `box()` (aylanish.py dagi) `primitive_cube_add(location=loc)` + `transform_apply(scale=True)` joylashuvni mesh'ga ham yozadi: keyin
+  `location` kalitlansa ob'ekt ikki marta siljiydi (tuz kristallari ko'rinmay qoldi). Kubni (0,0,0) da yasab, apply'dan keyin `location` ber.
+- Okean: `wave_scale` 0.55 / `wind_velocity` 7 da to'lqin 0.3–0.5 m — past sol suvga botib ketadi. 0.4 / 5 va xodalar z=0.06 yetarli.
+  Suv rangi: Layer Weight bilan facing (0.004, 0.04, 0.065) / chet (0.002, 0.012, 0.03); ochroq qilsang AgX'da firuza "hovuz" bo'lib qoladi.
+- O'tirgan qahramon suvdan narsa olishi: `LeftForeArm` ga IK (chain 2) + umurtqani (Spine/Spine1/Spine2) yon tomonga egish —
+  alohida harakat, NLA `COMBINE` (`dengiz.py: lean_action`, Brian uchun belgi −1 = chapga, +X).
+- Brian `Drinking`: 30fps 61–168 bo'lagi (`speed=1.25`): banka og'izda ~15-kadrdan, bosh orqaga ~25–45-kadr. Banka `LeftHand`
+  fazosida (0, 0.075, 0.035), `rotation=(0, 90°, 0)`. Hips/oyoq kanallarini o'chirib (`upper`) `Sitting_Idle` ustiga qo'yiladi.
+- Rentgen tana "suvsizlanishi": emissiya rangi ko'k -> to'q sariq, `dry*1.8 − noise` bilan dog'-dog' o'tadi (`xr_dry_mat`).
+- Rentgen tomirlarni suyak fazosida (Y = suyak bo'ylab, uzunligi `tail_local − head_local`) quvur qilib qo'y; `train_mat` ning `glow`
+  ini 0.03 qil, aks holda oq emissiya tomirlarni oq tayoqchaga aylantiradi.
+- Laboratoriya kadrida 9:16 ga ikki stakan (r 0.09, oralig'i 0.34) sig'ishi uchun: 21–27 mm, masofa ~1 m.
+- Gubkani shaffof press bilan siqish yomon ko'rindi (press kadrni to'sdi): gubkani faqat `scale` bilan siq.
+- 36% (389x691), 8 sample: okean/rentgen/mikro/laboratoriya ~15–20 s/kadr.
