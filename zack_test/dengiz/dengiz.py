@@ -964,7 +964,7 @@ c.data.dof.focus_distance = 4.4; c.data.dof.focus_object = None
 # 12 buyraklar: orqadan, push-in
 c = rel_cam("kidney", kidT, 32, 4.0, [(KD0, V(0.55, 0.75, 0.2)), (KD1, V(0.22, 0.45, 0.1))])
 # 13 ICHILDI / SARFLANDI
-c = abs_cam("compare", [(CP0, CMP + V(-0.05, -1.05, 0.17)), (CP1, CMP + V(0.03, -0.92, 0.18))], [(CP0, CMP + V(0, 0, 0.17)), (CP1, CMP + V(0.01, 0, 0.17))], 27, 5.6)
+c = abs_cam("compare", [(CP0, CMP + V(-0.05, -1.0, 0.2)), (CP1, CMP + V(0.03, -0.88, 0.2))], [(CP0, CMP + V(0, 0, 0.13)), (CP1, CMP + V(0.01, 0, 0.13))], 21, 5.6)
 shake(c, F_KOPROQ, F_KOPROQ + 6, 0.006, seed=13)
 # 14 siydik pufagi: oldidan-pastdan
 BL0, BL1 = S["bladder"]
