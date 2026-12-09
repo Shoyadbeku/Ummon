@@ -237,7 +237,7 @@ def shot13(a, b):
     PR.overlay_bends(arm, [(a, 0, 0, 0), (a + 12, 0, 1, 2), (a + 15, 0, 3, 4), (a + 20, 0, 1, 2), (a + 25, 0, 3, 4), (b, 0, 1, 1)])
     hd = K.head_point(arm, a + 10, (0, 0.03, 0.1))
     cam = C.camera(lens=35, fstop=2.4)
-    C.cam_path(cam, [(a, hd + Vector((0.6, 0.5, -0.2))), (b, hd + Vector((0.38, 0.48, -0.06)))],
+    C.cam_path(cam, [(a, hd + Vector((0.42, 0.3, -0.2))), (b, hd + Vector((0.3, 0.34, -0.06)))],
                [(a, hd + Vector((0, 0, -0.12))), (b, hd + Vector((0, 0.03, -0.05)))], handheld=0.005, seed=13)
     cam.data.dof.focus_object = bpy.data.objects[cam.name + "_tgt"]
     face_key(arm, a + 10)
