@@ -22,9 +22,9 @@ npx remotion render src/index.ts Documentary out/master.mp4 --concurrency=4
 # Delivery: H.264 High, 2-pass, sized for < 100 MB, AAC 48 kHz
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/master.mp4)
 VB=$(python3 -c "print(int((94*8*1024*1024/$DUR - 192000)/1000))")   # kbit/s
-ffmpeg -y -i out/master.mp4 -c:v libx264 -preset slow -tune film -b:v ${VB}k -pass 1 -passlogfile out/x264 \
+ffmpeg -y -i out/master.mp4 -c:v libx264 -preset slow -tune film -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k -g 120 -pass 1 -passlogfile out/x264 \
   -profile:v high -pix_fmt yuv420p -an -f mp4 /dev/null
 ffmpeg -y -i out/master.mp4 -c:v libx264 -preset slow -tune film -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k \
-  -pass 2 -passlogfile out/x264 -profile:v high -pix_fmt yuv420p -g 60 \
+  -pass 2 -passlogfile out/x264 -profile:v high -pix_fmt yuv420p -g 120 \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart out/surgun-va-mehr-1080p.mp4
 ls -la out/surgun-va-mehr-1080p.mp4
