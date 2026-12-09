@@ -1,0 +1,7555 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "duration": 462.12,
+ "narrationStart": 13.8,
+ "audio": "audio/mix.wav",
+ "audioPlan": {
+  "hookClip": [
+   290.46,
+   296.98
+  ],
+  "hookAt": 0.9
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "img": "image_029",
+   "motion": "pushIn",
+   "trans": "fade",
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "fx": [],
+   "end": 2.45,
+   "transDur": 1.0,
+   "strength": 0.6
+  },
+  {
+   "start": 2.45,
+   "img": "image_022",
+   "motion": "pushIn",
+   "trans": "flash",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [],
+   "end": 4.55,
+   "transDur": 0.35,
+   "strength": 0.6
+  },
+  {
+   "start": 4.55,
+   "img": "image_040",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [],
+   "end": 6.3,
+   "transDur": 1.2,
+   "strength": 0.6
+  },
+  {
+   "start": 6.3,
+   "img": "image_009",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [],
+   "end": 7.9,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 7.9,
+   "img": "image_010",
+   "motion": "pullOut",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "fog",
+    "lightSweep"
+   ],
+   "end": 13.8,
+   "transDur": 1.2,
+   "strength": 1.18
+  },
+  {
+   "start": 13.8,
+   "img": "image_001",
+   "motion": "pushIn",
+   "trans": "fade",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 16.0,
+   "transDur": 1.0,
+   "strength": 0.6
+  },
+  {
+   "start": 16.0,
+   "img": "image_002",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.33,
+    0.5
+   ],
+   "fx": [],
+   "end": 20.78,
+   "transDur": 0.8,
+   "strength": 0.96
+  },
+  {
+   "start": 20.78,
+   "img": "image_003",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 25.1,
+   "transDur": 0.8,
+   "strength": 0.86
+  },
+  {
+   "start": 25.1,
+   "img": "image_004",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [],
+   "end": 31.1,
+   "transDur": 0.8,
+   "strength": 1.2
+  },
+  {
+   "start": 31.1,
+   "img": "image_056",
+   "motion": "drift",
+   "trans": "fade",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 35.14,
+   "transDur": 1.0,
+   "strength": 0.81
+  },
+  {
+   "start": 35.14,
+   "img": "image_005",
+   "motion": "pullOut",
+   "trans": "blurZoom",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "end": 37.16,
+   "transDur": 0.6,
+   "strength": 0.6
+  },
+  {
+   "start": 37.16,
+   "img": "image_010",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 39.4,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 39.4,
+   "img": "image_006",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 41.9,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 41.9,
+   "img": "image_007",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [],
+   "end": 45.92,
+   "transDur": 0.8,
+   "strength": 0.8
+  },
+  {
+   "start": 45.92,
+   "img": "image_022",
+   "motion": "focusPull",
+   "trans": "flash",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [],
+   "end": 49.58,
+   "transDur": 0.35,
+   "strength": 0.73
+  },
+  {
+   "start": 49.58,
+   "img": "image_008",
+   "motion": "parallax",
+   "trans": "whip",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "fx": [],
+   "end": 53.2,
+   "transDur": 0.45,
+   "strength": 0.72
+  },
+  {
+   "start": 53.2,
+   "img": "image_017",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "godRays",
+    "dust"
+   ],
+   "end": 56.36,
+   "transDur": 0.8,
+   "strength": 0.63
+  },
+  {
+   "start": 56.36,
+   "img": "image_019",
+   "motion": "drift",
+   "trans": "dip",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 58.12,
+   "transDur": 1.2,
+   "strength": 0.6
+  },
+  {
+   "start": 58.12,
+   "img": "image_009",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [],
+   "end": 62.72,
+   "transDur": 1.2,
+   "strength": 0.92
+  },
+  {
+   "start": 62.72,
+   "img": "image_026",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 67.04,
+   "transDur": 0.8,
+   "strength": 0.86
+  },
+  {
+   "start": 67.04,
+   "img": "image_045",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "godRays"
+   ],
+   "end": 70.4,
+   "transDur": 0.8,
+   "strength": 0.67
+  },
+  {
+   "start": 70.4,
+   "img": "image_057",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [],
+   "end": 75.12,
+   "transDur": 0.8,
+   "strength": 0.94
+  },
+  {
+   "start": 75.12,
+   "img": "image_052",
+   "motion": "focusPull",
+   "trans": "fade",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 81.02,
+   "transDur": 1.0,
+   "strength": 1.18
+  },
+  {
+   "start": 81.02,
+   "img": "image_011",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 88.68,
+   "transDur": 1.2,
+   "strength": 1.4
+  },
+  {
+   "start": 88.68,
+   "img": "image_012",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "end": 95.0,
+   "transDur": 0.8,
+   "strength": 1.26
+  },
+  {
+   "start": 95.0,
+   "img": "image_013",
+   "motion": "drift",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 98.94,
+   "transDur": 0.8,
+   "strength": 0.79
+  },
+  {
+   "start": 98.94,
+   "img": "image_014",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 103.94,
+   "transDur": 0.8,
+   "strength": 1.0
+  },
+  {
+   "start": 103.94,
+   "img": "image_042",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "godRays"
+   ],
+   "end": 109.72,
+   "transDur": 0.8,
+   "strength": 1.16
+  },
+  {
+   "start": 109.72,
+   "img": "image_015",
+   "motion": "pushIn",
+   "trans": "flash",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "end": 114.96,
+   "transDur": 0.35,
+   "strength": 1.05
+  },
+  {
+   "start": 114.96,
+   "img": "image_026",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "end": 119.92,
+   "transDur": 0.8,
+   "strength": 0.99
+  },
+  {
+   "start": 119.92,
+   "img": "image_016",
+   "motion": "panRight",
+   "trans": "whip",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "fx": [],
+   "end": 125.28,
+   "transDur": 0.45,
+   "strength": 1.07
+  },
+  {
+   "start": 125.28,
+   "img": "image_019",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.85,
+    0.45
+   ],
+   "fx": [],
+   "end": 126.7,
+   "transDur": 1.2,
+   "strength": 0.6
+  },
+  {
+   "start": 126.7,
+   "img": "image_017",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "godRays",
+    "dust"
+   ],
+   "end": 133.82,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 133.82,
+   "img": "image_018",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 138.44,
+   "transDur": 0.8,
+   "strength": 0.92
+  },
+  {
+   "start": 138.44,
+   "img": "image_020",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [],
+   "end": 144.94,
+   "transDur": 0.8,
+   "strength": 1.3
+  },
+  {
+   "start": 144.94,
+   "img": "image_032",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 153.52,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 153.52,
+   "img": "image_021",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 159.66,
+   "transDur": 1.2,
+   "strength": 1.23
+  },
+  {
+   "start": 159.66,
+   "img": "image_007",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.3,
+    0.35
+   ],
+   "fx": [],
+   "end": 163.78,
+   "transDur": 0.8,
+   "strength": 0.82
+  },
+  {
+   "start": 163.78,
+   "img": "image_042",
+   "motion": "tiltUp",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 169.02,
+   "transDur": 0.8,
+   "strength": 1.05
+  },
+  {
+   "start": 169.02,
+   "img": "image_022",
+   "motion": "pushIn",
+   "trans": "blurZoom",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [],
+   "end": 171.34,
+   "transDur": 0.6,
+   "strength": 0.6
+  },
+  {
+   "start": 171.34,
+   "img": "image_023",
+   "motion": "panRight",
+   "trans": "whip",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "end": 177.16,
+   "transDur": 0.45,
+   "strength": 1.16
+  },
+  {
+   "start": 177.16,
+   "img": "image_024",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "fx": [],
+   "end": 185.04,
+   "transDur": 1.2,
+   "strength": 1.4
+  },
+  {
+   "start": 185.04,
+   "img": "image_025",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [],
+   "end": 189.84,
+   "transDur": 0.8,
+   "strength": 0.96
+  },
+  {
+   "start": 189.84,
+   "img": "image_015",
+   "motion": "panLeft",
+   "trans": "flash",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 193.12,
+   "transDur": 0.35,
+   "strength": 0.66
+  },
+  {
+   "start": 193.12,
+   "img": "image_034",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [],
+   "end": 199.74,
+   "transDur": 0.8,
+   "strength": 1.32
+  },
+  {
+   "start": 199.74,
+   "img": "image_036",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "fx": [],
+   "end": 202.96,
+   "transDur": 0.8,
+   "strength": 0.64
+  },
+  {
+   "start": 202.96,
+   "img": "image_027",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 208.72,
+   "transDur": 0.8,
+   "strength": 1.15
+  },
+  {
+   "start": 208.72,
+   "img": "image_028",
+   "motion": "drift",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 211.56,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 211.56,
+   "img": "image_029",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.25,
+    0.55
+   ],
+   "fx": [],
+   "end": 217.84,
+   "transDur": 0.8,
+   "strength": 1.26
+  },
+  {
+   "start": 217.84,
+   "img": "image_013",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 222.08,
+   "transDur": 0.8,
+   "strength": 0.85
+  },
+  {
+   "start": 222.08,
+   "img": "image_030",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.25
+   ],
+   "fx": [],
+   "end": 226.88,
+   "transDur": 0.8,
+   "strength": 0.96
+  },
+  {
+   "start": 226.88,
+   "img": "image_031",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "godRays"
+   ],
+   "end": 232.74,
+   "transDur": 0.8,
+   "strength": 1.17
+  },
+  {
+   "start": 232.74,
+   "img": "image_031",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.38,
+    0.6
+   ],
+   "fx": [],
+   "end": 237.24,
+   "transDur": 0.8,
+   "strength": 0.9
+  },
+  {
+   "start": 237.24,
+   "img": "image_032",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 240.7,
+   "transDur": 1.2,
+   "strength": 0.69
+  },
+  {
+   "start": 240.7,
+   "img": "image_033",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    "fog"
+   ],
+   "end": 252.02,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 252.02,
+   "img": "image_021",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "end": 255.16,
+   "transDur": 0.8,
+   "strength": 0.63
+  },
+  {
+   "start": 255.16,
+   "img": "image_035",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "end": 260.86,
+   "transDur": 0.8,
+   "strength": 1.14
+  },
+  {
+   "start": 260.86,
+   "img": "image_036",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "fx": [],
+   "end": 268.1,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 268.1,
+   "img": "image_005",
+   "motion": "drift",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 270.12,
+   "transDur": 1.2,
+   "strength": 0.6
+  },
+  {
+   "start": 270.12,
+   "img": "image_040",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [],
+   "end": 273.54,
+   "transDur": 1.2,
+   "strength": 0.68
+  },
+  {
+   "start": 273.54,
+   "img": "image_023",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 276.88,
+   "transDur": 0.8,
+   "strength": 0.67
+  },
+  {
+   "start": 276.88,
+   "img": "image_037",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "fx": [],
+   "end": 279.78,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 279.78,
+   "img": "image_038",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "end": 283.76,
+   "transDur": 0.8,
+   "strength": 0.8
+  },
+  {
+   "start": 283.76,
+   "img": "image_039",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "fx": [
+    "godRays"
+   ],
+   "end": 286.06,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 286.06,
+   "img": "image_046",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 291.22,
+   "transDur": 0.8,
+   "strength": 1.03
+  },
+  {
+   "start": 291.22,
+   "img": "image_040",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "fx": [],
+   "end": 294.48,
+   "transDur": 0.8,
+   "strength": 0.65
+  },
+  {
+   "start": 294.48,
+   "img": "image_043",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 299.0,
+   "transDur": 0.8,
+   "strength": 0.9
+  },
+  {
+   "start": 299.0,
+   "img": "image_048",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 301.7,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 301.7,
+   "img": "image_041",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [],
+   "end": 304.3,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 304.3,
+   "img": "image_029",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.22,
+    0.5
+   ],
+   "fx": [],
+   "end": 308.04,
+   "transDur": 0.8,
+   "strength": 0.75
+  },
+  {
+   "start": 308.04,
+   "img": "image_054",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 311.32,
+   "transDur": 1.2,
+   "strength": 0.66
+  },
+  {
+   "start": 311.32,
+   "img": "image_044",
+   "motion": "drift",
+   "trans": "dip",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "godRays",
+    "dust"
+   ],
+   "end": 316.46,
+   "transDur": 1.2,
+   "strength": 1.03
+  },
+  {
+   "start": 316.46,
+   "img": "image_045",
+   "motion": "tiltUp",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 319.74,
+   "transDur": 0.8,
+   "strength": 0.66
+  },
+  {
+   "start": 319.74,
+   "img": "image_014",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 325.78,
+   "transDur": 0.8,
+   "strength": 1.21
+  },
+  {
+   "start": 325.78,
+   "img": "image_022",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "end": 328.06,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 328.06,
+   "img": "image_046",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [],
+   "end": 331.52,
+   "transDur": 0.8,
+   "strength": 0.69
+  },
+  {
+   "start": 331.52,
+   "img": "image_020",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [],
+   "end": 333.58,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 333.58,
+   "img": "image_058",
+   "motion": "focusPull",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "end": 341.06,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 341.06,
+   "img": "image_034",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 347.6,
+   "transDur": 0.8,
+   "strength": 1.31
+  },
+  {
+   "start": 347.6,
+   "img": "image_007",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 349.6,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 349.6,
+   "img": "image_049",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 356.26,
+   "transDur": 0.8,
+   "strength": 1.33
+  },
+  {
+   "start": 356.26,
+   "img": "image_050",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 360.02,
+   "transDur": 0.8,
+   "strength": 0.75
+  },
+  {
+   "start": 360.02,
+   "img": "image_047",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 366.28,
+   "transDur": 0.8,
+   "strength": 1.25
+  },
+  {
+   "start": 366.28,
+   "img": "image_056",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 370.1,
+   "transDur": 0.8,
+   "strength": 0.76
+  },
+  {
+   "start": 370.1,
+   "img": "image_060",
+   "motion": "pushIn",
+   "trans": "dip",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [],
+   "end": 374.52,
+   "transDur": 1.2,
+   "strength": 0.88
+  },
+  {
+   "start": 374.52,
+   "img": "image_051",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 377.36,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 377.36,
+   "img": "image_052",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 383.52,
+   "transDur": 1.2,
+   "strength": 1.23
+  },
+  {
+   "start": 383.52,
+   "img": "image_053",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [],
+   "end": 392.36,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 392.36,
+   "img": "image_052",
+   "motion": "tiltUp",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 401.3,
+   "transDur": 0.8,
+   "strength": 1.4
+  },
+  {
+   "start": 401.3,
+   "img": "image_054",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "end": 404.76,
+   "transDur": 0.8,
+   "strength": 0.69
+  },
+  {
+   "start": 404.76,
+   "img": "image_055",
+   "motion": "panLeft",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 408.5,
+   "transDur": 0.8,
+   "strength": 0.75
+  },
+  {
+   "start": 408.5,
+   "img": "image_003",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 414.22,
+   "transDur": 0.8,
+   "strength": 1.14
+  },
+  {
+   "start": 414.22,
+   "img": "image_048",
+   "motion": "pushIn",
+   "trans": "lightLeak",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 420.66,
+   "transDur": 1.2,
+   "strength": 1.29
+  },
+  {
+   "start": 420.66,
+   "img": "image_057",
+   "motion": "drift",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 425.56,
+   "transDur": 0.8,
+   "strength": 0.98
+  },
+  {
+   "start": 425.56,
+   "img": "image_004",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "end": 428.38,
+   "transDur": 0.8,
+   "strength": 0.6
+  },
+  {
+   "start": 428.38,
+   "img": "image_046",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [],
+   "end": 432.6,
+   "transDur": 0.8,
+   "strength": 0.84
+  },
+  {
+   "start": 432.6,
+   "img": "image_009",
+   "motion": "parallax",
+   "trans": "dissolve",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "end": 436.62,
+   "transDur": 0.8,
+   "strength": 0.8
+  },
+  {
+   "start": 436.62,
+   "img": "image_059",
+   "motion": "pushIn",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "end": 440.1,
+   "transDur": 0.8,
+   "strength": 0.7
+  },
+  {
+   "start": 440.1,
+   "img": "image_045",
+   "motion": "drift",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 445.28,
+   "transDur": 0.8,
+   "strength": 1.04
+  },
+  {
+   "start": 445.28,
+   "img": "image_050",
+   "motion": "panRight",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "end": 449.5,
+   "transDur": 0.8,
+   "strength": 0.84
+  },
+  {
+   "start": 449.5,
+   "img": "image_056",
+   "motion": "drift",
+   "trans": "dissolve",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "end": 453.7,
+   "transDur": 0.8,
+   "strength": 0.84
+  },
+  {
+   "start": 453.7,
+   "img": "image_060",
+   "motion": "pullOut",
+   "trans": "dissolve",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "lightSweep"
+   ],
+   "end": 462.12,
+   "transDur": 0.8,
+   "strength": 1.4
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.94,
+   "end": 3.344,
+   "words": [
+    {
+     "w": "Hukumat",
+     "s": 0.94,
+     "e": 2.229
+    },
+    {
+     "w": "esa",
+     "s": 2.229,
+     "e": 2.444
+    },
+    {
+     "w": "ularni",
+     "s": 2.444,
+     "e": 2.733
+    },
+    {
+     "w": "«xalq",
+     "s": 2.733,
+     "e": 3.344
+    }
+   ]
+  },
+  {
+   "start": 3.344,
+   "end": 4.56,
+   "words": [
+    {
+     "w": "dushmani»",
+     "s": 3.344,
+     "e": 3.915
+    },
+    {
+     "w": "deb",
+     "s": 3.915,
+     "e": 4.058
+    },
+    {
+     "w": "atagan",
+     "s": 4.058,
+     "e": 4.345
+    },
+    {
+     "w": "edi.",
+     "s": 4.345,
+     "e": 4.56
+    }
+   ]
+  },
+  {
+   "start": 4.68,
+   "end": 7.38,
+   "words": [
+    {
+     "w": "Xalq",
+     "s": 4.68,
+     "e": 5.395
+    },
+    {
+     "w": "esa",
+     "s": 5.395,
+     "e": 5.77
+    },
+    {
+     "w": "ularga",
+     "s": 5.77,
+     "e": 6.338
+    },
+    {
+     "w": "mehmon",
+     "s": 6.338,
+     "e": 6.756
+    },
+    {
+     "w": "deya",
+     "s": 6.756,
+     "e": 6.988
+    },
+    {
+     "w": "qaradi.",
+     "s": 6.988,
+     "e": 7.38
+    }
+   ]
+  },
+  {
+   "start": 13.8,
+   "end": 15.68,
+   "words": [
+    {
+     "w": "Mahallangizni",
+     "s": 13.8,
+     "e": 14.535
+    },
+    {
+     "w": "ko‘z",
+     "s": 14.535,
+     "e": 14.749
+    },
+    {
+     "w": "oldingizga",
+     "s": 14.749,
+     "e": 15.272
+    },
+    {
+     "w": "keltiring.",
+     "s": 15.272,
+     "e": 15.68
+    }
+   ]
+  },
+  {
+   "start": 16.0,
+   "end": 18.723,
+   "words": [
+    {
+     "w": "Ehtimol,",
+     "s": 16.0,
+     "e": 16.792
+    },
+    {
+     "w": "bozorda",
+     "s": 16.792,
+     "e": 17.366
+    },
+    {
+     "w": "eng",
+     "s": 17.366,
+     "e": 17.843
+    },
+    {
+     "w": "mazali",
+     "s": 17.843,
+     "e": 18.306
+    },
+    {
+     "w": "sabzili",
+     "s": 18.306,
+     "e": 18.743
+    }
+   ]
+  },
+  {
+   "start": 18.743,
+   "end": 20.6,
+   "words": [
+    {
+     "w": "salatni",
+     "s": 18.743,
+     "e": 19.119
+    },
+    {
+     "w": "sotadigan",
+     "s": 19.119,
+     "e": 19.538
+    },
+    {
+     "w": "koreys",
+     "s": 19.538,
+     "e": 19.95
+    },
+    {
+     "w": "opa",
+     "s": 19.95,
+     "e": 20.145
+    },
+    {
+     "w": "bordir.",
+     "s": 20.145,
+     "e": 20.6
+    }
+   ]
+  },
+  {
+   "start": 20.78,
+   "end": 23.099,
+   "words": [
+    {
+     "w": "Ehtimol,",
+     "s": 20.78,
+     "e": 21.446
+    },
+    {
+     "w": "ko‘changizda",
+     "s": 21.446,
+     "e": 22.221
+    },
+    {
+     "w": "yashaydigan",
+     "s": 22.221,
+     "e": 22.713
+    },
+    {
+     "w": "tatar",
+     "s": 22.713,
+     "e": 23.119
+    }
+   ]
+  },
+  {
+   "start": 23.119,
+   "end": 24.88,
+   "words": [
+    {
+     "w": "ayol",
+     "s": 23.119,
+     "e": 23.474
+    },
+    {
+     "w": "to‘ylarda",
+     "s": 23.474,
+     "e": 24.008
+    },
+    {
+     "w": "chak-chak",
+     "s": 24.008,
+     "e": 24.574
+    },
+    {
+     "w": "pishiradi.",
+     "s": 24.574,
+     "e": 24.88
+    }
+   ]
+  },
+  {
+   "start": 25.1,
+   "end": 27.78,
+   "words": [
+    {
+     "w": "Ehtimol,",
+     "s": 25.1,
+     "e": 25.84
+    },
+    {
+     "w": "sinfdoshlaringiz",
+     "s": 25.84,
+     "e": 26.84
+    },
+    {
+     "w": "orasida",
+     "s": 26.84,
+     "e": 27.18
+    },
+    {
+     "w": "Kim,",
+     "s": 27.18,
+     "e": 27.78
+    }
+   ]
+  },
+  {
+   "start": 28.02,
+   "end": 30.3,
+   "words": [
+    {
+     "w": "Pak",
+     "s": 28.02,
+     "e": 28.32
+    },
+    {
+     "w": "yoki",
+     "s": 28.4,
+     "e": 28.66
+    },
+    {
+     "w": "Li",
+     "s": 28.76,
+     "e": 28.92
+    },
+    {
+     "w": "familiyali",
+     "s": 28.92,
+     "e": 29.5
+    },
+    {
+     "w": "bolalar",
+     "s": 29.5,
+     "e": 29.76
+    },
+    {
+     "w": "bo‘lgandir.",
+     "s": 29.76,
+     "e": 30.3
+    }
+   ]
+  },
+  {
+   "start": 30.81,
+   "end": 32.656,
+   "words": [
+    {
+     "w": "Biz",
+     "s": 30.81,
+     "e": 31.155
+    },
+    {
+     "w": "bunga",
+     "s": 31.155,
+     "e": 31.483
+    },
+    {
+     "w": "shunchalik",
+     "s": 31.483,
+     "e": 32.222
+    },
+    {
+     "w": "o‘rganib",
+     "s": 32.222,
+     "e": 32.676
+    }
+   ]
+  },
+  {
+   "start": 32.676,
+   "end": 34.94,
+   "words": [
+    {
+     "w": "qolganmizki,",
+     "s": 32.676,
+     "e": 33.216
+    },
+    {
+     "w": "hech",
+     "s": 33.216,
+     "e": 33.655
+    },
+    {
+     "w": "o‘ylab",
+     "s": 33.655,
+     "e": 34.297
+    },
+    {
+     "w": "ko‘rmaymiz.",
+     "s": 34.297,
+     "e": 34.94
+    }
+   ]
+  },
+  {
+   "start": 35.14,
+   "end": 36.6,
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 35.14,
+     "e": 35.88
+    },
+    {
+     "w": "bir",
+     "s": 35.88,
+     "e": 36.0
+    },
+    {
+     "w": "savol",
+     "s": 36.0,
+     "e": 36.34
+    },
+    {
+     "w": "beray.",
+     "s": 36.34,
+     "e": 36.6
+    }
+   ]
+  },
+  {
+   "start": 37.16,
+   "end": 39.2,
+   "words": [
+    {
+     "w": "Koreyslar",
+     "s": 37.16,
+     "e": 37.9
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 37.9,
+     "e": 38.38
+    },
+    {
+     "w": "qayerdan",
+     "s": 38.38,
+     "e": 38.96
+    },
+    {
+     "w": "kelgan?",
+     "s": 38.96,
+     "e": 39.2
+    }
+   ]
+  },
+  {
+   "start": 39.4,
+   "end": 41.879999999999995,
+   "words": [
+    {
+     "w": "Koreya",
+     "s": 39.4,
+     "e": 40.14
+    },
+    {
+     "w": "bu",
+     "s": 40.14,
+     "e": 40.26
+    },
+    {
+     "w": "yerdan",
+     "s": 40.26,
+     "e": 40.62
+    },
+    {
+     "w": "necha",
+     "s": 40.62,
+     "e": 40.94
+    },
+    {
+     "w": "ming",
+     "s": 40.94,
+     "e": 41.08
+    },
+    {
+     "w": "kilometr",
+     "s": 41.08,
+     "e": 41.58
+    },
+    {
+     "w": "uzoqda.",
+     "s": 41.58,
+     "e": 41.9
+    }
+   ]
+  },
+  {
+   "start": 41.9,
+   "end": 44.239999999999995,
+   "words": [
+    {
+     "w": "Qrim",
+     "s": 41.9,
+     "e": 42.84
+    },
+    {
+     "w": "tatarlarichi?",
+     "s": 42.84,
+     "e": 43.42
+    },
+    {
+     "w": "Qrim",
+     "s": 43.54,
+     "e": 44.26
+    }
+   ]
+  },
+  {
+   "start": 44.26,
+   "end": 45.36,
+   "words": [
+    {
+     "w": "esa",
+     "s": 44.26,
+     "e": 44.46
+    },
+    {
+     "w": "Qora",
+     "s": 44.46,
+     "e": 44.76
+    },
+    {
+     "w": "dengiz",
+     "s": 44.76,
+     "e": 45.08
+    },
+    {
+     "w": "bo‘yida.",
+     "s": 45.08,
+     "e": 45.36
+    }
+   ]
+  },
+  {
+   "start": 45.92,
+   "end": 47.989999999999995,
+   "words": [
+    {
+     "w": "Javob",
+     "s": 45.92,
+     "e": 46.612
+    },
+    {
+     "w": "shundaki,",
+     "s": 46.612,
+     "e": 46.941
+    },
+    {
+     "w": "ular",
+     "s": 46.941,
+     "e": 47.522
+    },
+    {
+     "w": "bu",
+     "s": 47.522,
+     "e": 47.738
+    },
+    {
+     "w": "yerga",
+     "s": 47.738,
+     "e": 48.01
+    }
+   ]
+  },
+  {
+   "start": 48.01,
+   "end": 49.4,
+   "words": [
+    {
+     "w": "o‘z",
+     "s": 48.01,
+     "e": 48.204
+    },
+    {
+     "w": "xohishi",
+     "s": 48.204,
+     "e": 48.694
+    },
+    {
+     "w": "bilan",
+     "s": 48.694,
+     "e": 48.938
+    },
+    {
+     "w": "kelishmagan.",
+     "s": 48.938,
+     "e": 49.4
+    }
+   ]
+  },
+  {
+   "start": 49.58,
+   "end": 51.233,
+   "words": [
+    {
+     "w": "Ularni",
+     "s": 49.58,
+     "e": 50.211
+    },
+    {
+     "w": "bir",
+     "s": 50.211,
+     "e": 50.505
+    },
+    {
+     "w": "kechada",
+     "s": 50.505,
+     "e": 50.897
+    },
+    {
+     "w": "mol",
+     "s": 50.897,
+     "e": 51.253
+    }
+   ]
+  },
+  {
+   "start": 51.253,
+   "end": 53.16,
+   "words": [
+    {
+     "w": "tashiydigan",
+     "s": 51.253,
+     "e": 52.218
+    },
+    {
+     "w": "vagonlarga",
+     "s": 52.218,
+     "e": 52.832
+    },
+    {
+     "w": "solib,",
+     "s": 52.832,
+     "e": 53.16
+    }
+   ]
+  },
+  {
+   "start": 53.2,
+   "end": 54.739999999999995,
+   "words": [
+    {
+     "w": "ko‘p",
+     "s": 53.2,
+     "e": 53.58
+    },
+    {
+     "w": "hollarda",
+     "s": 53.58,
+     "e": 54.14
+    },
+    {
+     "w": "hech",
+     "s": 54.14,
+     "e": 54.48
+    },
+    {
+     "w": "narsa",
+     "s": 54.48,
+     "e": 54.76
+    }
+   ]
+  },
+  {
+   "start": 54.76,
+   "end": 56.04,
+   "words": [
+    {
+     "w": "tushuntirmasdan",
+     "s": 54.76,
+     "e": 55.56
+    },
+    {
+     "w": "jo‘natishgan.",
+     "s": 55.56,
+     "e": 56.04
+    }
+   ]
+  },
+  {
+   "start": 56.36,
+   "end": 57.96,
+   "words": [
+    {
+     "w": "Ba’zilar",
+     "s": 56.36,
+     "e": 57.08
+    },
+    {
+     "w": "yo‘lda",
+     "s": 57.08,
+     "e": 57.5
+    },
+    {
+     "w": "vafot",
+     "s": 57.5,
+     "e": 57.72
+    },
+    {
+     "w": "etgan.",
+     "s": 57.72,
+     "e": 57.96
+    }
+   ]
+  },
+  {
+   "start": 58.12,
+   "end": 60.3,
+   "words": [
+    {
+     "w": "Tirik",
+     "s": 58.12,
+     "e": 58.64
+    },
+    {
+     "w": "yetib",
+     "s": 58.64,
+     "e": 58.92
+    },
+    {
+     "w": "kelganlarni",
+     "s": 58.92,
+     "e": 59.36
+    },
+    {
+     "w": "esa",
+     "s": 59.36,
+     "e": 59.72
+    },
+    {
+     "w": "bizning",
+     "s": 59.72,
+     "e": 60.32
+    }
+   ]
+  },
+  {
+   "start": 60.32,
+   "end": 61.64,
+   "words": [
+    {
+     "w": "bobo-buvalarimiz",
+     "s": 60.32,
+     "e": 60.64
+    },
+    {
+     "w": "kutib",
+     "s": 60.64,
+     "e": 61.2
+    },
+    {
+     "w": "olgan.",
+     "s": 61.2,
+     "e": 61.64
+    }
+   ]
+  },
+  {
+   "start": 62.48,
+   "end": 65.10600000000001,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 62.48,
+     "e": 62.834
+    },
+    {
+     "w": "videoda",
+     "s": 62.834,
+     "e": 63.291
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 63.291,
+     "e": 64.294
+    },
+    {
+     "w": "butun-butun",
+     "s": 64.294,
+     "e": 65.126
+    }
+   ]
+  },
+  {
+   "start": 65.126,
+   "end": 66.94,
+   "words": [
+    {
+     "w": "xalqlar",
+     "s": 65.126,
+     "e": 65.514
+    },
+    {
+     "w": "qanday",
+     "s": 65.514,
+     "e": 66.041
+    },
+    {
+     "w": "surgun",
+     "s": 66.041,
+     "e": 66.467
+    },
+    {
+     "w": "qilinganini,",
+     "s": 66.467,
+     "e": 66.94
+    }
+   ]
+  },
+  {
+   "start": 67.04,
+   "end": 69.14,
+   "words": [
+    {
+     "w": "nega",
+     "s": 67.04,
+     "e": 67.66
+    },
+    {
+     "w": "bu",
+     "s": 67.66,
+     "e": 67.76
+    },
+    {
+     "w": "haqda",
+     "s": 67.76,
+     "e": 68.02
+    },
+    {
+     "w": "o‘n",
+     "s": 68.02,
+     "e": 68.24
+    },
+    {
+     "w": "yillar",
+     "s": 68.24,
+     "e": 68.6
+    },
+    {
+     "w": "davomida",
+     "s": 68.6,
+     "e": 69.16
+    }
+   ]
+  },
+  {
+   "start": 69.16,
+   "end": 70.38000000000001,
+   "words": [
+    {
+     "w": "gapirish",
+     "s": 69.16,
+     "e": 69.52
+    },
+    {
+     "w": "taqiqlanganini,",
+     "s": 69.52,
+     "e": 70.4
+    }
+   ]
+  },
+  {
+   "start": 70.4,
+   "end": 72.8,
+   "words": [
+    {
+     "w": "va",
+     "s": 70.4,
+     "e": 70.74
+    },
+    {
+     "w": "ota-bobolarimiz",
+     "s": 70.74,
+     "e": 71.64
+    },
+    {
+     "w": "bu",
+     "s": 71.64,
+     "e": 71.8
+    },
+    {
+     "w": "odamlarga",
+     "s": 71.8,
+     "e": 72.26
+    },
+    {
+     "w": "qanday",
+     "s": 72.26,
+     "e": 72.82
+    }
+   ]
+  },
+  {
+   "start": 72.82,
+   "end": 74.44,
+   "words": [
+    {
+     "w": "munosabatda",
+     "s": 72.82,
+     "e": 73.44
+    },
+    {
+     "w": "bo‘lganini",
+     "s": 73.44,
+     "e": 73.92
+    },
+    {
+     "w": "gaplashamiz.",
+     "s": 73.92,
+     "e": 74.44
+    }
+   ]
+  },
+  {
+   "start": 75.0,
+   "end": 76.906,
+   "words": [
+    {
+     "w": "Oxirida",
+     "s": 75.0,
+     "e": 75.509
+    },
+    {
+     "w": "Toshkentda",
+     "s": 75.509,
+     "e": 76.236
+    },
+    {
+     "w": "turgan,",
+     "s": 76.236,
+     "e": 76.547
+    },
+    {
+     "w": "lekin",
+     "s": 76.547,
+     "e": 76.926
+    }
+   ]
+  },
+  {
+   "start": 76.926,
+   "end": 78.893,
+   "words": [
+    {
+     "w": "ko‘pchilik",
+     "s": 76.926,
+     "e": 77.63
+    },
+    {
+     "w": "ma’nosini",
+     "s": 77.63,
+     "e": 78.279
+    },
+    {
+     "w": "bilmaydigan",
+     "s": 78.279,
+     "e": 78.913
+    }
+   ]
+  },
+  {
+   "start": 78.913,
+   "end": 80.72,
+   "words": [
+    {
+     "w": "bir",
+     "s": 78.913,
+     "e": 79.157
+    },
+    {
+     "w": "yodgorlik",
+     "s": 79.157,
+     "e": 79.949
+    },
+    {
+     "w": "haqida",
+     "s": 79.949,
+     "e": 80.375
+    },
+    {
+     "w": "aytaman.",
+     "s": 80.375,
+     "e": 80.72
+    }
+   ]
+  },
+  {
+   "start": 81.02,
+   "end": 82.4,
+   "words": [
+    {
+     "w": "Boshidan",
+     "s": 81.02,
+     "e": 81.86
+    },
+    {
+     "w": "boshlaymiz.",
+     "s": 81.86,
+     "e": 82.4
+    }
+   ]
+  },
+  {
+   "start": 83.28,
+   "end": 84.7,
+   "words": [
+    {
+     "w": "1937-yil.",
+     "s": 83.28,
+     "e": 84.7
+    }
+   ]
+  },
+  {
+   "start": 84.8,
+   "end": 86.78,
+   "words": [
+    {
+     "w": "Sovet",
+     "s": 84.8,
+     "e": 85.54
+    },
+    {
+     "w": "Ittifoqining",
+     "s": 85.54,
+     "e": 86.12
+    },
+    {
+     "w": "eng",
+     "s": 86.12,
+     "e": 86.38
+    },
+    {
+     "w": "chekka",
+     "s": 86.38,
+     "e": 86.8
+    }
+   ]
+  },
+  {
+   "start": 86.8,
+   "end": 88.54,
+   "words": [
+    {
+     "w": "sharqi,",
+     "s": 86.8,
+     "e": 87.22
+    },
+    {
+     "w": "Vladivostok",
+     "s": 87.3,
+     "e": 88.12
+    },
+    {
+     "w": "atrofi.",
+     "s": 88.12,
+     "e": 88.54
+    }
+   ]
+  },
+  {
+   "start": 88.68,
+   "end": 90.12,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 88.68,
+     "e": 89.22
+    },
+    {
+     "w": "yerda",
+     "s": 89.22,
+     "e": 89.54
+    },
+    {
+     "w": "o‘n",
+     "s": 89.54,
+     "e": 89.72
+    },
+    {
+     "w": "yillardan",
+     "s": 89.72,
+     "e": 90.14
+    }
+   ]
+  },
+  {
+   "start": 90.14,
+   "end": 91.56,
+   "words": [
+    {
+     "w": "beri",
+     "s": 90.14,
+     "e": 90.44
+    },
+    {
+     "w": "koreyslar",
+     "s": 90.44,
+     "e": 91.18
+    },
+    {
+     "w": "yashardi.",
+     "s": 91.18,
+     "e": 91.56
+    }
+   ]
+  },
+  {
+   "start": 91.74,
+   "end": 93.10000000000001,
+   "words": [
+    {
+     "w": "Ular",
+     "s": 91.74,
+     "e": 92.22
+    },
+    {
+     "w": "dehqonchilik",
+     "s": 92.22,
+     "e": 92.84
+    },
+    {
+     "w": "qilib,",
+     "s": 92.84,
+     "e": 93.12
+    }
+   ]
+  },
+  {
+   "start": 93.12,
+   "end": 94.36,
+   "words": [
+    {
+     "w": "sholi",
+     "s": 93.12,
+     "e": 93.74
+    },
+    {
+     "w": "yetishtirishardi.",
+     "s": 93.74,
+     "e": 94.36
+    }
+   ]
+  },
+  {
+   "start": 95.0,
+   "end": 97.25800000000001,
+   "words": [
+    {
+     "w": "O‘sha",
+     "s": 95.0,
+     "e": 95.34
+    },
+    {
+     "w": "paytda",
+     "s": 95.34,
+     "e": 95.748
+    },
+    {
+     "w": "Sovet",
+     "s": 95.748,
+     "e": 96.29
+    },
+    {
+     "w": "Ittifoqi",
+     "s": 96.29,
+     "e": 96.879
+    },
+    {
+     "w": "qo‘shni",
+     "s": 96.879,
+     "e": 97.278
+    }
+   ]
+  },
+  {
+   "start": 97.278,
+   "end": 98.92,
+   "words": [
+    {
+     "w": "Yaponiyadan",
+     "s": 97.278,
+     "e": 97.845
+    },
+    {
+     "w": "qattiq",
+     "s": 97.845,
+     "e": 98.361
+    },
+    {
+     "w": "xavotirda",
+     "s": 98.361,
+     "e": 98.762
+    },
+    {
+     "w": "edi.",
+     "s": 98.762,
+     "e": 98.94
+    }
+   ]
+  },
+  {
+   "start": 98.94,
+   "end": 102.116,
+   "words": [
+    {
+     "w": "Va",
+     "s": 98.94,
+     "e": 99.147
+    },
+    {
+     "w": "oqibatda",
+     "s": 99.147,
+     "e": 99.976
+    },
+    {
+     "w": "koreyslar",
+     "s": 99.976,
+     "e": 100.787
+    },
+    {
+     "w": "Yaponiyaga",
+     "s": 100.787,
+     "e": 101.428
+    },
+    {
+     "w": "josuslik",
+     "s": 101.428,
+     "e": 102.136
+    }
+   ]
+  },
+  {
+   "start": 102.136,
+   "end": 103.78,
+   "words": [
+    {
+     "w": "qilishi",
+     "s": 102.136,
+     "e": 102.369
+    },
+    {
+     "w": "mumkin",
+     "s": 102.369,
+     "e": 102.637
+    },
+    {
+     "w": "degan",
+     "s": 102.637,
+     "e": 102.886
+    },
+    {
+     "w": "shubha",
+     "s": 102.886,
+     "e": 103.151
+    },
+    {
+     "w": "paydo",
+     "s": 103.151,
+     "e": 103.455
+    },
+    {
+     "w": "bo‘ldi.",
+     "s": 103.455,
+     "e": 103.78
+    }
+   ]
+  },
+  {
+   "start": 103.94,
+   "end": 106.26,
+   "words": [
+    {
+     "w": "Hech",
+     "s": 103.94,
+     "e": 104.241
+    },
+    {
+     "w": "qanday",
+     "s": 104.241,
+     "e": 104.692
+    },
+    {
+     "w": "dalil",
+     "s": 104.692,
+     "e": 105.035
+    },
+    {
+     "w": "yo‘q",
+     "s": 105.035,
+     "e": 105.252
+    },
+    {
+     "w": "edi,",
+     "s": 105.252,
+     "e": 105.53
+    },
+    {
+     "w": "lekin",
+     "s": 105.53,
+     "e": 105.939
+    },
+    {
+     "w": "Stalin",
+     "s": 105.939,
+     "e": 106.28
+    }
+   ]
+  },
+  {
+   "start": 106.28,
+   "end": 108.48,
+   "words": [
+    {
+     "w": "davrida",
+     "s": 106.28,
+     "e": 106.763
+    },
+    {
+     "w": "shubhaning",
+     "s": 106.763,
+     "e": 107.632
+    },
+    {
+     "w": "o‘zi",
+     "s": 107.632,
+     "e": 107.978
+    },
+    {
+     "w": "yetarli",
+     "s": 107.978,
+     "e": 108.348
+    },
+    {
+     "w": "edi.",
+     "s": 108.348,
+     "e": 108.48
+    }
+   ]
+  },
+  {
+   "start": 109.72,
+   "end": 112.58800000000001,
+   "words": [
+    {
+     "w": "1937-yilning",
+     "s": 109.72,
+     "e": 111.047
+    },
+    {
+     "w": "sentyabridan",
+     "s": 111.047,
+     "e": 111.759
+    },
+    {
+     "w": "noyabrigacha",
+     "s": 111.759,
+     "e": 112.608
+    }
+   ]
+  },
+  {
+   "start": 112.608,
+   "end": 114.94,
+   "words": [
+    {
+     "w": "qariyb",
+     "s": 112.608,
+     "e": 113.68
+    },
+    {
+     "w": "172",
+     "s": 113.68,
+     "e": 114.363
+    },
+    {
+     "w": "000",
+     "s": 114.363,
+     "e": 114.567
+    },
+    {
+     "w": "koreys,",
+     "s": 114.567,
+     "e": 114.94
+    }
+   ]
+  },
+  {
+   "start": 114.96,
+   "end": 117.3,
+   "words": [
+    {
+     "w": "ya’ni",
+     "s": 114.96,
+     "e": 115.36
+    },
+    {
+     "w": "Uzoq",
+     "s": 115.36,
+     "e": 115.96
+    },
+    {
+     "w": "Sharqdagi",
+     "s": 115.96,
+     "e": 116.38
+    },
+    {
+     "w": "deyarli",
+     "s": 116.38,
+     "e": 116.78
+    },
+    {
+     "w": "barcha",
+     "s": 116.78,
+     "e": 117.32
+    }
+   ]
+  },
+  {
+   "start": 117.32,
+   "end": 119.82,
+   "words": [
+    {
+     "w": "koreys",
+     "s": 117.32,
+     "e": 117.86
+    },
+    {
+     "w": "aholisi",
+     "s": 117.86,
+     "e": 118.36
+    },
+    {
+     "w": "poyezdlarga",
+     "s": 118.36,
+     "e": 119.28
+    },
+    {
+     "w": "yuklandi.",
+     "s": 119.28,
+     "e": 119.82
+    }
+   ]
+  },
+  {
+   "start": 119.92,
+   "end": 122.777,
+   "words": [
+    {
+     "w": "Ularni",
+     "s": 119.92,
+     "e": 120.619
+    },
+    {
+     "w": "6",
+     "s": 120.619,
+     "e": 121.051
+    },
+    {
+     "w": "000",
+     "s": 121.051,
+     "e": 121.376
+    },
+    {
+     "w": "km",
+     "s": 121.376,
+     "e": 121.557
+    },
+    {
+     "w": "dan",
+     "s": 121.557,
+     "e": 121.914
+    },
+    {
+     "w": "ortiq",
+     "s": 121.914,
+     "e": 122.335
+    },
+    {
+     "w": "masofaga",
+     "s": 122.335,
+     "e": 122.744
+    },
+    {
+     "w": "—",
+     "s": 122.744,
+     "e": 122.797
+    }
+   ]
+  },
+  {
+   "start": 122.797,
+   "end": 125.16,
+   "words": [
+    {
+     "w": "Qozog‘iston",
+     "s": 122.797,
+     "e": 123.693
+    },
+    {
+     "w": "va",
+     "s": 123.693,
+     "e": 123.875
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 123.875,
+     "e": 124.587
+    },
+    {
+     "w": "jo‘natishdi.",
+     "s": 124.587,
+     "e": 125.16
+    }
+   ]
+  },
+  {
+   "start": 125.28,
+   "end": 126.54,
+   "words": [
+    {
+     "w": "Endi",
+     "s": 125.28,
+     "e": 125.76
+    },
+    {
+     "w": "tasavvur",
+     "s": 125.76,
+     "e": 126.24
+    },
+    {
+     "w": "qiling.",
+     "s": 126.24,
+     "e": 126.54
+    }
+   ]
+  },
+  {
+   "start": 126.7,
+   "end": 128.92399999999998,
+   "words": [
+    {
+     "w": "Bir",
+     "s": 126.7,
+     "e": 127.28
+    },
+    {
+     "w": "oy",
+     "s": 127.28,
+     "e": 127.48
+    },
+    {
+     "w": "davomida",
+     "s": 127.48,
+     "e": 128.282
+    },
+    {
+     "w": "mol",
+     "s": 128.282,
+     "e": 128.571
+    },
+    {
+     "w": "tashiydigan",
+     "s": 128.571,
+     "e": 128.944
+    }
+   ]
+  },
+  {
+   "start": 128.944,
+   "end": 129.92,
+   "words": [
+    {
+     "w": "vagonda",
+     "s": 128.944,
+     "e": 129.205
+    },
+    {
+     "w": "ketyapsiz.",
+     "s": 129.205,
+     "e": 129.92
+    }
+   ]
+  },
+  {
+   "start": 130.08,
+   "end": 133.44,
+   "words": [
+    {
+     "w": "Ichida",
+     "s": 130.08,
+     "e": 130.8
+    },
+    {
+     "w": "ayollar,",
+     "s": 130.8,
+     "e": 131.62
+    },
+    {
+     "w": "bolalar",
+     "s": 131.74,
+     "e": 132.44
+    },
+    {
+     "w": "va",
+     "s": 132.44,
+     "e": 132.74
+    },
+    {
+     "w": "keksalar",
+     "s": 132.74,
+     "e": 133.18
+    },
+    {
+     "w": "bor.",
+     "s": 133.18,
+     "e": 133.44
+    }
+   ]
+  },
+  {
+   "start": 133.82,
+   "end": 136.373,
+   "words": [
+    {
+     "w": "Yo‘lda",
+     "s": 133.82,
+     "e": 134.595
+    },
+    {
+     "w": "ovqat",
+     "s": 134.595,
+     "e": 135.019
+    },
+    {
+     "w": "ham,",
+     "s": 135.019,
+     "e": 135.28
+    },
+    {
+     "w": "suv",
+     "s": 135.28,
+     "e": 135.924
+    },
+    {
+     "w": "ham,",
+     "s": 135.924,
+     "e": 136.393
+    }
+   ]
+  },
+  {
+   "start": 136.393,
+   "end": 137.8,
+   "words": [
+    {
+     "w": "issiqlik",
+     "s": 136.393,
+     "e": 137.18
+    },
+    {
+     "w": "ham",
+     "s": 137.18,
+     "e": 137.371
+    },
+    {
+     "w": "yetishmaydi.",
+     "s": 137.371,
+     "e": 137.8
+    }
+   ]
+  },
+  {
+   "start": 138.44,
+   "end": 141.61999999999998,
+   "words": [
+    {
+     "w": "Guvohlarning",
+     "s": 138.44,
+     "e": 139.16
+    },
+    {
+     "w": "eslashicha,",
+     "s": 139.16,
+     "e": 139.76
+    },
+    {
+     "w": "yo‘lda",
+     "s": 139.9,
+     "e": 140.72
+    },
+    {
+     "w": "vafot",
+     "s": 140.72,
+     "e": 141.02
+    },
+    {
+     "w": "etganlarning",
+     "s": 141.02,
+     "e": 141.64
+    }
+   ]
+  },
+  {
+   "start": 141.64,
+   "end": 143.98,
+   "words": [
+    {
+     "w": "jasadi",
+     "s": 141.64,
+     "e": 142.06
+    },
+    {
+     "w": "qor",
+     "s": 142.06,
+     "e": 142.78
+    },
+    {
+     "w": "ustida",
+     "s": 142.78,
+     "e": 143.14
+    },
+    {
+     "w": "qoldirib",
+     "s": 143.14,
+     "e": 143.64
+    },
+    {
+     "w": "ketilgan.",
+     "s": 143.64,
+     "e": 143.98
+    }
+   ]
+  },
+  {
+   "start": 144.6,
+   "end": 146.48,
+   "words": [
+    {
+     "w": "Ilk",
+     "s": 144.6,
+     "e": 144.96
+    },
+    {
+     "w": "yillarda",
+     "s": 144.96,
+     "e": 145.36
+    },
+    {
+     "w": "halok",
+     "s": 145.36,
+     "e": 145.7
+    },
+    {
+     "w": "bo‘lgan",
+     "s": 145.7,
+     "e": 146.04
+    },
+    {
+     "w": "koreyslar",
+     "s": 146.04,
+     "e": 146.5
+    }
+   ]
+  },
+  {
+   "start": 146.5,
+   "end": 148.52,
+   "words": [
+    {
+     "w": "soni",
+     "s": 146.5,
+     "e": 146.84
+    },
+    {
+     "w": "haqida",
+     "s": 146.84,
+     "e": 147.08
+    },
+    {
+     "w": "turli",
+     "s": 147.08,
+     "e": 147.72
+    },
+    {
+     "w": "baholar",
+     "s": 147.72,
+     "e": 148.24
+    },
+    {
+     "w": "bor.",
+     "s": 148.24,
+     "e": 148.52
+    }
+   ]
+  },
+  {
+   "start": 149.1,
+   "end": 151.34,
+   "words": [
+    {
+     "w": "Tarixchilar",
+     "s": 149.1,
+     "e": 149.82
+    },
+    {
+     "w": "ularni",
+     "s": 149.82,
+     "e": 150.18
+    },
+    {
+     "w": "16",
+     "s": 150.18,
+     "e": 150.6
+    },
+    {
+     "w": "000",
+     "s": 150.6,
+     "e": 151.02
+    },
+    {
+     "w": "dan",
+     "s": 151.02,
+     "e": 151.36
+    }
+   ]
+  },
+  {
+   "start": 151.36,
+   "end": 153.24,
+   "words": [
+    {
+     "w": "50",
+     "s": 151.36,
+     "e": 151.86
+    },
+    {
+     "w": "000",
+     "s": 151.86,
+     "e": 152.28
+    },
+    {
+     "w": "gacha",
+     "s": 152.28,
+     "e": 152.48
+    },
+    {
+     "w": "deb",
+     "s": 152.48,
+     "e": 152.68
+    },
+    {
+     "w": "hisoblashadi.",
+     "s": 152.68,
+     "e": 153.24
+    }
+   ]
+  },
+  {
+   "start": 153.52,
+   "end": 155.58,
+   "words": [
+    {
+     "w": "Endi",
+     "s": 153.52,
+     "e": 154.24
+    },
+    {
+     "w": "ikkinchi",
+     "s": 154.24,
+     "e": 154.76
+    },
+    {
+     "w": "to‘lqinga",
+     "s": 154.76,
+     "e": 155.04
+    },
+    {
+     "w": "o‘tamiz.",
+     "s": 155.04,
+     "e": 155.58
+    }
+   ]
+  },
+  {
+   "start": 155.88,
+   "end": 157.82,
+   "words": [
+    {
+     "w": "1944-yil.",
+     "s": 155.88,
+     "e": 157.84
+    }
+   ]
+  },
+  {
+   "start": 157.84,
+   "end": 159.42,
+   "words": [
+    {
+     "w": "Urush",
+     "s": 157.84,
+     "e": 158.7
+    },
+    {
+     "w": "hali",
+     "s": 158.7,
+     "e": 159.02
+    },
+    {
+     "w": "tugamagan.",
+     "s": 159.02,
+     "e": 159.42
+    }
+   ]
+  },
+  {
+   "start": 159.66,
+   "end": 161.7,
+   "words": [
+    {
+     "w": "Qrim",
+     "s": 159.66,
+     "e": 160.188
+    },
+    {
+     "w": "yarimoroli",
+     "s": 160.188,
+     "e": 161.036
+    },
+    {
+     "w": "fashistlardan",
+     "s": 161.036,
+     "e": 161.72
+    }
+   ]
+  },
+  {
+   "start": 161.72,
+   "end": 163.44,
+   "words": [
+    {
+     "w": "endigina",
+     "s": 161.72,
+     "e": 162.48
+    },
+    {
+     "w": "ozod",
+     "s": 162.48,
+     "e": 162.9
+    },
+    {
+     "w": "qilingan",
+     "s": 162.9,
+     "e": 163.28
+    },
+    {
+     "w": "edi.",
+     "s": 163.28,
+     "e": 163.44
+    }
+   ]
+  },
+  {
+   "start": 163.78,
+   "end": 166.87699999999998,
+   "words": [
+    {
+     "w": "Stalin",
+     "s": 163.78,
+     "e": 164.483
+    },
+    {
+     "w": "hukumati",
+     "s": 164.483,
+     "e": 165.172
+    },
+    {
+     "w": "butun",
+     "s": 165.172,
+     "e": 165.856
+    },
+    {
+     "w": "qrim-tatar",
+     "s": 165.856,
+     "e": 166.48
+    },
+    {
+     "w": "xalqini",
+     "s": 166.48,
+     "e": 166.897
+    }
+   ]
+  },
+  {
+   "start": 166.897,
+   "end": 168.7,
+   "words": [
+    {
+     "w": "dushman",
+     "s": 166.897,
+     "e": 167.292
+    },
+    {
+     "w": "bilan",
+     "s": 167.292,
+     "e": 167.56
+    },
+    {
+     "w": "hamkorlik",
+     "s": 167.56,
+     "e": 168.075
+    },
+    {
+     "w": "qilishda",
+     "s": 168.075,
+     "e": 168.362
+    },
+    {
+     "w": "aybladi.",
+     "s": 168.362,
+     "e": 168.7
+    }
+   ]
+  },
+  {
+   "start": 169.02,
+   "end": 170.52,
+   "words": [
+    {
+     "w": "Butun",
+     "s": 169.02,
+     "e": 169.84
+    },
+    {
+     "w": "bir",
+     "s": 169.84,
+     "e": 169.98
+    },
+    {
+     "w": "xalqni.",
+     "s": 169.98,
+     "e": 170.52
+    }
+   ]
+  },
+  {
+   "start": 171.34,
+   "end": 173.98,
+   "words": [
+    {
+     "w": "Holbuki",
+     "s": 171.34,
+     "e": 171.76
+    },
+    {
+     "w": "o‘sha",
+     "s": 171.76,
+     "e": 172.4
+    },
+    {
+     "w": "paytda",
+     "s": 172.4,
+     "e": 173.14
+    },
+    {
+     "w": "minglab",
+     "s": 173.14,
+     "e": 173.46
+    },
+    {
+     "w": "qrim-tatarlar",
+     "s": 173.46,
+     "e": 174.0
+    }
+   ]
+  },
+  {
+   "start": 174.0,
+   "end": 175.64,
+   "words": [
+    {
+     "w": "Qizil",
+     "s": 174.0,
+     "e": 174.28
+    },
+    {
+     "w": "Armiyada",
+     "s": 174.28,
+     "e": 174.74
+    },
+    {
+     "w": "fashistlarga",
+     "s": 174.74,
+     "e": 175.66
+    }
+   ]
+  },
+  {
+   "start": 175.66,
+   "end": 176.88,
+   "words": [
+    {
+     "w": "qarshi",
+     "s": 175.66,
+     "e": 175.94
+    },
+    {
+     "w": "jang",
+     "s": 175.94,
+     "e": 176.28
+    },
+    {
+     "w": "qilayotgan",
+     "s": 176.28,
+     "e": 176.72
+    },
+    {
+     "w": "edi.",
+     "s": 176.72,
+     "e": 176.88
+    }
+   ]
+  },
+  {
+   "start": 177.16,
+   "end": 180.18,
+   "words": [
+    {
+     "w": "1944-yilning",
+     "s": 177.16,
+     "e": 179.124
+    },
+    {
+     "w": "18-mayi.",
+     "s": 179.124,
+     "e": 180.18
+    }
+   ]
+  },
+  {
+   "start": 180.28,
+   "end": 183.32,
+   "words": [
+    {
+     "w": "Tong",
+     "s": 180.28,
+     "e": 180.96
+    },
+    {
+     "w": "saharda",
+     "s": 180.96,
+     "e": 181.46
+    },
+    {
+     "w": "askarlar",
+     "s": 181.46,
+     "e": 182.42
+    },
+    {
+     "w": "har",
+     "s": 182.42,
+     "e": 182.74
+    },
+    {
+     "w": "bir",
+     "s": 182.74,
+     "e": 183.0
+    },
+    {
+     "w": "tatar",
+     "s": 183.0,
+     "e": 183.34
+    }
+   ]
+  },
+  {
+   "start": 183.34,
+   "end": 184.88,
+   "words": [
+    {
+     "w": "xonadonining",
+     "s": 183.34,
+     "e": 183.94
+    },
+    {
+     "w": "eshigini",
+     "s": 183.94,
+     "e": 184.38
+    },
+    {
+     "w": "taqillatdi.",
+     "s": 184.38,
+     "e": 184.88
+    }
+   ]
+  },
+  {
+   "start": 185.04,
+   "end": 187.82,
+   "words": [
+    {
+     "w": "Ularga",
+     "s": 185.04,
+     "e": 185.777
+    },
+    {
+     "w": "yig‘inish",
+     "s": 185.777,
+     "e": 186.231
+    },
+    {
+     "w": "uchun",
+     "s": 186.231,
+     "e": 186.505
+    },
+    {
+     "w": "bor-yo‘g‘i",
+     "s": 186.505,
+     "e": 187.468
+    },
+    {
+     "w": "bir",
+     "s": 187.468,
+     "e": 187.697
+    },
+    {
+     "w": "necha",
+     "s": 187.697,
+     "e": 187.82
+    }
+   ]
+  },
+  {
+   "start": 187.84,
+   "end": 189.24,
+   "words": [
+    {
+     "w": "daqiqa",
+     "s": 187.84,
+     "e": 187.987
+    },
+    {
+     "w": "vaqt",
+     "s": 187.987,
+     "e": 188.426
+    },
+    {
+     "w": "berildi.",
+     "s": 188.426,
+     "e": 189.24
+    }
+   ]
+  },
+  {
+   "start": 189.57,
+   "end": 191.38,
+   "words": [
+    {
+     "w": "Uch",
+     "s": 189.57,
+     "e": 190.0
+    },
+    {
+     "w": "kun",
+     "s": 190.0,
+     "e": 190.16
+    },
+    {
+     "w": "ichida",
+     "s": 190.16,
+     "e": 190.3
+    },
+    {
+     "w": "qariyb",
+     "s": 190.3,
+     "e": 190.9
+    },
+    {
+     "w": "200",
+     "s": 190.9,
+     "e": 191.4
+    }
+   ]
+  },
+  {
+   "start": 191.4,
+   "end": 193.06,
+   "words": [
+    {
+     "w": "000",
+     "s": 191.4,
+     "e": 191.78
+    },
+    {
+     "w": "kishi",
+     "s": 191.78,
+     "e": 192.02
+    },
+    {
+     "w": "poyezdlarga",
+     "s": 192.02,
+     "e": 192.58
+    },
+    {
+     "w": "yuklandi.",
+     "s": 192.58,
+     "e": 193.06
+    }
+   ]
+  },
+  {
+   "start": 193.12,
+   "end": 195.04,
+   "words": [
+    {
+     "w": "Ularning",
+     "s": 193.12,
+     "e": 193.82
+    },
+    {
+     "w": "aksariyati",
+     "s": 193.82,
+     "e": 194.42
+    },
+    {
+     "w": "ayollar,",
+     "s": 194.42,
+     "e": 195.04
+    }
+   ]
+  },
+  {
+   "start": 195.2,
+   "end": 196.74,
+   "words": [
+    {
+     "w": "bolalar",
+     "s": 195.2,
+     "e": 195.78
+    },
+    {
+     "w": "va",
+     "s": 195.78,
+     "e": 196.06
+    },
+    {
+     "w": "keksalar",
+     "s": 196.06,
+     "e": 196.52
+    },
+    {
+     "w": "edi.",
+     "s": 196.52,
+     "e": 196.74
+    }
+   ]
+  },
+  {
+   "start": 196.86,
+   "end": 199.48,
+   "words": [
+    {
+     "w": "Chunki",
+     "s": 196.86,
+     "e": 197.34
+    },
+    {
+     "w": "erkaklarning",
+     "s": 197.34,
+     "e": 198.24
+    },
+    {
+     "w": "ko‘pchiligi",
+     "s": 198.24,
+     "e": 198.86
+    },
+    {
+     "w": "frontda",
+     "s": 198.86,
+     "e": 199.34
+    },
+    {
+     "w": "edi.",
+     "s": 199.34,
+     "e": 199.48
+    }
+   ]
+  },
+  {
+   "start": 199.74,
+   "end": 201.26,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 199.74,
+     "e": 200.28
+    },
+    {
+     "w": "poyezdlarning",
+     "s": 200.28,
+     "e": 200.84
+    },
+    {
+     "w": "asosiy",
+     "s": 200.84,
+     "e": 201.28
+    }
+   ]
+  },
+  {
+   "start": 201.28,
+   "end": 202.52,
+   "words": [
+    {
+     "w": "manzili",
+     "s": 201.28,
+     "e": 201.74
+    },
+    {
+     "w": "O‘zbekiston",
+     "s": 201.74,
+     "e": 202.36
+    },
+    {
+     "w": "edi.",
+     "s": 202.36,
+     "e": 202.52
+    }
+   ]
+  },
+  {
+   "start": 202.96,
+   "end": 206.57999999999998,
+   "words": [
+    {
+     "w": "1944-yilning",
+     "s": 202.96,
+     "e": 204.553
+    },
+    {
+     "w": "yozida",
+     "s": 204.553,
+     "e": 205.002
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 205.002,
+     "e": 206.166
+    },
+    {
+     "w": "150",
+     "s": 206.166,
+     "e": 206.6
+    }
+   ]
+  },
+  {
+   "start": 206.6,
+   "end": 208.56,
+   "words": [
+    {
+     "w": "000",
+     "s": 206.6,
+     "e": 206.988
+    },
+    {
+     "w": "dan",
+     "s": 206.988,
+     "e": 207.14
+    },
+    {
+     "w": "ortiq",
+     "s": 207.14,
+     "e": 207.478
+    },
+    {
+     "w": "qrim-tatar",
+     "s": 207.478,
+     "e": 208.012
+    },
+    {
+     "w": "yetib",
+     "s": 208.012,
+     "e": 208.315
+    },
+    {
+     "w": "keldi.",
+     "s": 208.315,
+     "e": 208.56
+    }
+   ]
+  },
+  {
+   "start": 208.72,
+   "end": 211.34,
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 208.72,
+     "e": 209.58
+    },
+    {
+     "w": "yetib",
+     "s": 209.58,
+     "e": 209.98
+    },
+    {
+     "w": "kelish",
+     "s": 209.98,
+     "e": 210.26
+    },
+    {
+     "w": "bilan",
+     "s": 210.26,
+     "e": 210.54
+    },
+    {
+     "w": "azob",
+     "s": 210.54,
+     "e": 210.92
+    },
+    {
+     "w": "tugamadi.",
+     "s": 210.92,
+     "e": 211.34
+    }
+   ]
+  },
+  {
+   "start": 211.56,
+   "end": 214.68,
+   "words": [
+    {
+     "w": "Ularni",
+     "s": 211.56,
+     "e": 212.24
+    },
+    {
+     "w": "«maxsus",
+     "s": 212.24,
+     "e": 213.253
+    },
+    {
+     "w": "ko‘chmanchilar»",
+     "s": 213.253,
+     "e": 214.072
+    },
+    {
+     "w": "deb",
+     "s": 214.072,
+     "e": 214.237
+    },
+    {
+     "w": "atashdi.",
+     "s": 214.237,
+     "e": 214.68
+    }
+   ]
+  },
+  {
+   "start": 215.04,
+   "end": 216.534,
+   "words": [
+    {
+     "w": "Komendaturaga",
+     "s": 215.04,
+     "e": 215.837
+    },
+    {
+     "w": "muntazam",
+     "s": 215.837,
+     "e": 216.288
+    },
+    {
+     "w": "kelib",
+     "s": 216.288,
+     "e": 216.554
+    }
+   ]
+  },
+  {
+   "start": 216.554,
+   "end": 217.78,
+   "words": [
+    {
+     "w": "ro‘yxatdan",
+     "s": 216.554,
+     "e": 216.972
+    },
+    {
+     "w": "o‘tishlari",
+     "s": 216.972,
+     "e": 217.431
+    },
+    {
+     "w": "shart",
+     "s": 217.431,
+     "e": 217.632
+    },
+    {
+     "w": "edi.",
+     "s": 217.632,
+     "e": 217.78
+    }
+   ]
+  },
+  {
+   "start": 217.84,
+   "end": 219.94,
+   "words": [
+    {
+     "w": "O‘z",
+     "s": 217.84,
+     "e": 218.5
+    },
+    {
+     "w": "qishlog‘idan",
+     "s": 218.5,
+     "e": 219.16
+    },
+    {
+     "w": "ruxsatsiz",
+     "s": 219.16,
+     "e": 219.72
+    },
+    {
+     "w": "chiqib",
+     "s": 219.72,
+     "e": 219.96
+    }
+   ]
+  },
+  {
+   "start": 219.96,
+   "end": 221.9,
+   "words": [
+    {
+     "w": "ketish",
+     "s": 219.96,
+     "e": 220.22
+    },
+    {
+     "w": "qat’iyan",
+     "s": 220.22,
+     "e": 221.14
+    },
+    {
+     "w": "taqiqlangan",
+     "s": 221.14,
+     "e": 221.64
+    },
+    {
+     "w": "edi.",
+     "s": 221.64,
+     "e": 221.9
+    }
+   ]
+  },
+  {
+   "start": 222.08,
+   "end": 224.72,
+   "words": [
+    {
+     "w": "Buning",
+     "s": 222.08,
+     "e": 222.918
+    },
+    {
+     "w": "ustiga,",
+     "s": 222.918,
+     "e": 223.208
+    },
+    {
+     "w": "O‘zbekistonning",
+     "s": 223.208,
+     "e": 224.366
+    },
+    {
+     "w": "issiq",
+     "s": 224.366,
+     "e": 224.74
+    }
+   ]
+  },
+  {
+   "start": 224.74,
+   "end": 226.66,
+   "words": [
+    {
+     "w": "iqlimi",
+     "s": 224.74,
+     "e": 225.096
+    },
+    {
+     "w": "Qrimdan",
+     "s": 225.096,
+     "e": 225.43
+    },
+    {
+     "w": "butunlay",
+     "s": 225.43,
+     "e": 225.919
+    },
+    {
+     "w": "farq",
+     "s": 225.919,
+     "e": 226.165
+    },
+    {
+     "w": "qilardi.",
+     "s": 226.165,
+     "e": 226.66
+    }
+   ]
+  },
+  {
+   "start": 226.88,
+   "end": 228.26,
+   "words": [
+    {
+     "w": "O‘sha",
+     "s": 226.88,
+     "e": 227.3
+    },
+    {
+     "w": "paytda",
+     "s": 227.3,
+     "e": 227.74
+    },
+    {
+     "w": "bu",
+     "s": 227.74,
+     "e": 227.88
+    },
+    {
+     "w": "yerda",
+     "s": 227.88,
+     "e": 228.28
+    }
+   ]
+  },
+  {
+   "start": 228.28,
+   "end": 229.82,
+   "words": [
+    {
+     "w": "bezgak",
+     "s": 228.28,
+     "e": 228.98
+    },
+    {
+     "w": "keng",
+     "s": 228.98,
+     "e": 229.2
+    },
+    {
+     "w": "tarqalgan",
+     "s": 229.2,
+     "e": 229.56
+    },
+    {
+     "w": "edi.",
+     "s": 229.56,
+     "e": 229.82
+    }
+   ]
+  },
+  {
+   "start": 230.22,
+   "end": 232.68,
+   "words": [
+    {
+     "w": "Tarixchilarning",
+     "s": 230.22,
+     "e": 231.02
+    },
+    {
+     "w": "yozishicha,",
+     "s": 231.02,
+     "e": 231.34
+    },
+    {
+     "w": "aynan",
+     "s": 231.6,
+     "e": 232.1
+    },
+    {
+     "w": "bezgak",
+     "s": 232.1,
+     "e": 232.68
+    }
+   ]
+  },
+  {
+   "start": 232.74,
+   "end": 235.42,
+   "words": [
+    {
+     "w": "kelganlar",
+     "s": 232.74,
+     "e": 233.44
+    },
+    {
+     "w": "orasida",
+     "s": 233.44,
+     "e": 233.8
+    },
+    {
+     "w": "kasallanish",
+     "s": 233.8,
+     "e": 234.38
+    },
+    {
+     "w": "va",
+     "s": 234.38,
+     "e": 234.56
+    },
+    {
+     "w": "o‘lim",
+     "s": 234.56,
+     "e": 234.94
+    },
+    {
+     "w": "ko‘payishining",
+     "s": 234.94,
+     "e": 235.44
+    }
+   ]
+  },
+  {
+   "start": 235.44,
+   "end": 237.08,
+   "words": [
+    {
+     "w": "asosiy",
+     "s": 235.44,
+     "e": 235.92
+    },
+    {
+     "w": "sabablaridan",
+     "s": 235.92,
+     "e": 236.58
+    },
+    {
+     "w": "biri",
+     "s": 236.58,
+     "e": 236.78
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 236.78,
+     "e": 237.08
+    }
+   ]
+  },
+  {
+   "start": 237.24,
+   "end": 238.999,
+   "words": [
+    {
+     "w": "Dastlabki",
+     "s": 237.24,
+     "e": 238.079
+    },
+    {
+     "w": "yillarda",
+     "s": 238.079,
+     "e": 238.415
+    },
+    {
+     "w": "o‘n",
+     "s": 238.415,
+     "e": 239.019
+    }
+   ]
+  },
+  {
+   "start": 239.019,
+   "end": 240.62,
+   "words": [
+    {
+     "w": "minglab",
+     "s": 239.019,
+     "e": 239.516
+    },
+    {
+     "w": "odamlar",
+     "s": 239.516,
+     "e": 239.946
+    },
+    {
+     "w": "halok",
+     "s": 239.946,
+     "e": 240.245
+    },
+    {
+     "w": "bo‘ldi.",
+     "s": 240.245,
+     "e": 240.62
+    }
+   ]
+  },
+  {
+   "start": 240.7,
+   "end": 244.48,
+   "words": [
+    {
+     "w": "Xuddi",
+     "s": 240.7,
+     "e": 241.153
+    },
+    {
+     "w": "shu",
+     "s": 241.153,
+     "e": 241.366
+    },
+    {
+     "w": "yili,",
+     "s": 241.366,
+     "e": 241.711
+    },
+    {
+     "w": "1944-yilning",
+     "s": 241.711,
+     "e": 243.762
+    },
+    {
+     "w": "noyabrida",
+     "s": 243.762,
+     "e": 244.5
+    }
+   ]
+  },
+  {
+   "start": 244.5,
+   "end": 247.82,
+   "words": [
+    {
+     "w": "Gruziyadan",
+     "s": 244.5,
+     "e": 245.54
+    },
+    {
+     "w": "90",
+     "s": 245.54,
+     "e": 246.04
+    },
+    {
+     "w": "000",
+     "s": 246.04,
+     "e": 246.38
+    },
+    {
+     "w": "dan",
+     "s": 246.38,
+     "e": 246.56
+    },
+    {
+     "w": "ortiq",
+     "s": 246.56,
+     "e": 246.84
+    },
+    {
+     "w": "mesxeti",
+     "s": 246.84,
+     "e": 247.32
+    },
+    {
+     "w": "turklari",
+     "s": 247.32,
+     "e": 247.82
+    }
+   ]
+  },
+  {
+   "start": 247.84,
+   "end": 249.66,
+   "words": [
+    {
+     "w": "ham",
+     "s": 247.84,
+     "e": 247.98
+    },
+    {
+     "w": "O‘zbekiston,",
+     "s": 247.98,
+     "e": 248.64
+    },
+    {
+     "w": "Qozog‘iston",
+     "s": 248.8,
+     "e": 249.68
+    }
+   ]
+  },
+  {
+   "start": 249.68,
+   "end": 251.64,
+   "words": [
+    {
+     "w": "va",
+     "s": 249.68,
+     "e": 250.14
+    },
+    {
+     "w": "Qirg‘izistonga",
+     "s": 250.14,
+     "e": 250.9
+    },
+    {
+     "w": "surgun",
+     "s": 250.9,
+     "e": 251.3
+    },
+    {
+     "w": "qilindi.",
+     "s": 251.3,
+     "e": 251.64
+    }
+   ]
+  },
+  {
+   "start": 252.02,
+   "end": 254.78,
+   "words": [
+    {
+     "w": "Qrim",
+     "s": 252.02,
+     "e": 252.82
+    },
+    {
+     "w": "yunonlari",
+     "s": 252.82,
+     "e": 253.36
+    },
+    {
+     "w": "ham",
+     "s": 253.36,
+     "e": 253.6
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 253.6,
+     "e": 254.2
+    },
+    {
+     "w": "jo‘natildi.",
+     "s": 254.2,
+     "e": 254.78
+    }
+   ]
+  },
+  {
+   "start": 255.16,
+   "end": 257.36,
+   "words": [
+    {
+     "w": "Ikkinchi",
+     "s": 255.16,
+     "e": 255.96
+    },
+    {
+     "w": "jahon",
+     "s": 255.96,
+     "e": 256.28
+    },
+    {
+     "w": "urushi",
+     "s": 256.28,
+     "e": 256.58
+    },
+    {
+     "w": "yillarida",
+     "s": 256.58,
+     "e": 257.06
+    },
+    {
+     "w": "esa",
+     "s": 257.06,
+     "e": 257.38
+    }
+   ]
+  },
+  {
+   "start": 257.38,
+   "end": 258.846,
+   "words": [
+    {
+     "w": "Volgabo‘yidan",
+     "s": 257.38,
+     "e": 258.328
+    },
+    {
+     "w": "nemislar",
+     "s": 258.328,
+     "e": 258.866
+    }
+   ]
+  },
+  {
+   "start": 258.866,
+   "end": 260.46,
+   "words": [
+    {
+     "w": "Markaziy",
+     "s": 258.866,
+     "e": 259.339
+    },
+    {
+     "w": "Osiyoga",
+     "s": 259.339,
+     "e": 259.874
+    },
+    {
+     "w": "ko‘chirildi.",
+     "s": 259.874,
+     "e": 260.46
+    }
+   ]
+  },
+  {
+   "start": 260.86,
+   "end": 263.58000000000004,
+   "words": [
+    {
+     "w": "Ya’ni,",
+     "s": 260.86,
+     "e": 261.66
+    },
+    {
+     "w": "bir",
+     "s": 261.68,
+     "e": 262.0
+    },
+    {
+     "w": "necha",
+     "s": 262.0,
+     "e": 262.28
+    },
+    {
+     "w": "yil",
+     "s": 262.28,
+     "e": 262.58
+    },
+    {
+     "w": "ichida",
+     "s": 262.58,
+     "e": 262.8
+    },
+    {
+     "w": "O‘zbekiston",
+     "s": 262.8,
+     "e": 263.6
+    }
+   ]
+  },
+  {
+   "start": 263.6,
+   "end": 265.672,
+   "words": [
+    {
+     "w": "butun-butun",
+     "s": 263.6,
+     "e": 264.644
+    },
+    {
+     "w": "xalqlar",
+     "s": 264.644,
+     "e": 265.109
+    },
+    {
+     "w": "haydab",
+     "s": 265.109,
+     "e": 265.692
+    }
+   ]
+  },
+  {
+   "start": 265.692,
+   "end": 267.38,
+   "words": [
+    {
+     "w": "keltiriladigan",
+     "s": 265.692,
+     "e": 266.566
+    },
+    {
+     "w": "joyga",
+     "s": 266.566,
+     "e": 266.928
+    },
+    {
+     "w": "aylandi.",
+     "s": 266.928,
+     "e": 267.38
+    }
+   ]
+  },
+  {
+   "start": 268.1,
+   "end": 269.88,
+   "words": [
+    {
+     "w": "Endi",
+     "s": 268.1,
+     "e": 268.9
+    },
+    {
+     "w": "eng",
+     "s": 268.9,
+     "e": 269.08
+    },
+    {
+     "w": "muhim",
+     "s": 269.08,
+     "e": 269.5
+    },
+    {
+     "w": "savol.",
+     "s": 269.5,
+     "e": 269.88
+    }
+   ]
+  },
+  {
+   "start": 270.12,
+   "end": 273.28,
+   "words": [
+    {
+     "w": "Ular",
+     "s": 270.12,
+     "e": 270.9
+    },
+    {
+     "w": "bu",
+     "s": 270.9,
+     "e": 271.1
+    },
+    {
+     "w": "yerga",
+     "s": 271.1,
+     "e": 271.42
+    },
+    {
+     "w": "kelganida",
+     "s": 271.42,
+     "e": 271.9
+    },
+    {
+     "w": "kim",
+     "s": 271.9,
+     "e": 272.58
+    },
+    {
+     "w": "kutib",
+     "s": 272.58,
+     "e": 272.98
+    },
+    {
+     "w": "oldi?",
+     "s": 272.98,
+     "e": 273.28
+    }
+   ]
+  },
+  {
+   "start": 273.54,
+   "end": 276.86,
+   "words": [
+    {
+     "w": "O‘sha",
+     "s": 273.54,
+     "e": 274.34
+    },
+    {
+     "w": "yillarni",
+     "s": 274.34,
+     "e": 274.78
+    },
+    {
+     "w": "eslang,",
+     "s": 274.78,
+     "e": 275.12
+    },
+    {
+     "w": "bu",
+     "s": 275.12,
+     "e": 275.7
+    },
+    {
+     "w": "urush",
+     "s": 275.7,
+     "e": 276.36
+    },
+    {
+     "w": "yillari",
+     "s": 276.36,
+     "e": 276.68
+    },
+    {
+     "w": "edi.",
+     "s": 276.68,
+     "e": 276.88
+    }
+   ]
+  },
+  {
+   "start": 276.88,
+   "end": 279.64,
+   "words": [
+    {
+     "w": "O‘zbek",
+     "s": 276.88,
+     "e": 277.84
+    },
+    {
+     "w": "oilalarining",
+     "s": 277.84,
+     "e": 278.48
+    },
+    {
+     "w": "o‘zi",
+     "s": 278.48,
+     "e": 278.84
+    },
+    {
+     "w": "ham",
+     "s": 278.84,
+     "e": 279.1
+    },
+    {
+     "w": "och",
+     "s": 279.1,
+     "e": 279.32
+    },
+    {
+     "w": "edi.",
+     "s": 279.32,
+     "e": 279.64
+    }
+   ]
+  },
+  {
+   "start": 279.78,
+   "end": 282.04,
+   "words": [
+    {
+     "w": "Erkaklar",
+     "s": 279.78,
+     "e": 280.64
+    },
+    {
+     "w": "frontda,",
+     "s": 280.64,
+     "e": 281.14
+    },
+    {
+     "w": "ayollar",
+     "s": 281.26,
+     "e": 282.06
+    }
+   ]
+  },
+  {
+   "start": 282.06,
+   "end": 283.72,
+   "words": [
+    {
+     "w": "va",
+     "s": 282.06,
+     "e": 282.22
+    },
+    {
+     "w": "bolalar",
+     "s": 282.22,
+     "e": 282.62
+    },
+    {
+     "w": "dalada",
+     "s": 282.62,
+     "e": 283.44
+    },
+    {
+     "w": "edi.",
+     "s": 283.44,
+     "e": 283.72
+    }
+   ]
+  },
+  {
+   "start": 283.76,
+   "end": 285.86,
+   "words": [
+    {
+     "w": "Non",
+     "s": 283.76,
+     "e": 284.54
+    },
+    {
+     "w": "kartochka",
+     "s": 284.54,
+     "e": 285.22
+    },
+    {
+     "w": "bilan",
+     "s": 285.22,
+     "e": 285.44
+    },
+    {
+     "w": "berilardi.",
+     "s": 285.44,
+     "e": 285.86
+    }
+   ]
+  },
+  {
+   "start": 286.06,
+   "end": 289.24600000000004,
+   "words": [
+    {
+     "w": "Shunga",
+     "s": 286.06,
+     "e": 286.89
+    },
+    {
+     "w": "qaramay,",
+     "s": 286.89,
+     "e": 287.33
+    },
+    {
+     "w": "surgun",
+     "s": 287.33,
+     "e": 287.973
+    },
+    {
+     "w": "qilinganlarning",
+     "s": 287.973,
+     "e": 288.641
+    },
+    {
+     "w": "ko‘pchiligi",
+     "s": 288.641,
+     "e": 289.266
+    }
+   ]
+  },
+  {
+   "start": 289.266,
+   "end": 291.0,
+   "words": [
+    {
+     "w": "keyinchalik",
+     "s": 289.266,
+     "e": 289.915
+    },
+    {
+     "w": "bir",
+     "s": 289.915,
+     "e": 290.073
+    },
+    {
+     "w": "xil",
+     "s": 290.073,
+     "e": 290.227
+    },
+    {
+     "w": "narsani",
+     "s": 290.227,
+     "e": 290.585
+    },
+    {
+     "w": "eslashgan.",
+     "s": 290.585,
+     "e": 291.0
+    }
+   ]
+  },
+  {
+   "start": 291.22,
+   "end": 293.01300000000003,
+   "words": [
+    {
+     "w": "O‘zbek",
+     "s": 291.22,
+     "e": 292.128
+    },
+    {
+     "w": "qo‘shnilar",
+     "s": 292.128,
+     "e": 292.606
+    },
+    {
+     "w": "ularga",
+     "s": 292.606,
+     "e": 293.033
+    }
+   ]
+  },
+  {
+   "start": 293.033,
+   "end": 294.4,
+   "words": [
+    {
+     "w": "o‘zlarida",
+     "s": 293.033,
+     "e": 293.676
+    },
+    {
+     "w": "bor",
+     "s": 293.676,
+     "e": 293.873
+    },
+    {
+     "w": "narsani,",
+     "s": 293.873,
+     "e": 294.4
+    }
+   ]
+  },
+  {
+   "start": 294.48,
+   "end": 296.74,
+   "words": [
+    {
+     "w": "ya’ni",
+     "s": 294.48,
+     "e": 294.92
+    },
+    {
+     "w": "bir",
+     "s": 294.96,
+     "e": 295.44
+    },
+    {
+     "w": "burda",
+     "s": 295.44,
+     "e": 295.72
+    },
+    {
+     "w": "non,",
+     "s": 295.72,
+     "e": 295.94
+    },
+    {
+     "w": "bir",
+     "s": 296.16,
+     "e": 296.42
+    },
+    {
+     "w": "piyola",
+     "s": 296.42,
+     "e": 296.76
+    }
+   ]
+  },
+  {
+   "start": 296.76,
+   "end": 298.86,
+   "words": [
+    {
+     "w": "qatiq,",
+     "s": 296.76,
+     "e": 297.2
+    },
+    {
+     "w": "bir",
+     "s": 297.36,
+     "e": 297.74
+    },
+    {
+     "w": "hovuch",
+     "s": 297.74,
+     "e": 298.2
+    },
+    {
+     "w": "un",
+     "s": 298.2,
+     "e": 298.36
+    },
+    {
+     "w": "berishgan.",
+     "s": 298.36,
+     "e": 298.86
+    }
+   ]
+  },
+  {
+   "start": 299.0,
+   "end": 301.54,
+   "words": [
+    {
+     "w": "Ularga",
+     "s": 299.0,
+     "e": 299.88
+    },
+    {
+     "w": "kulbalaridan",
+     "s": 299.88,
+     "e": 300.66
+    },
+    {
+     "w": "joy",
+     "s": 300.66,
+     "e": 301.04
+    },
+    {
+     "w": "berishgan.",
+     "s": 301.04,
+     "e": 301.54
+    }
+   ]
+  },
+  {
+   "start": 301.7,
+   "end": 304.28000000000003,
+   "words": [
+    {
+     "w": "Bolalarini",
+     "s": 301.7,
+     "e": 302.58
+    },
+    {
+     "w": "o‘z",
+     "s": 302.58,
+     "e": 303.02
+    },
+    {
+     "w": "bolalaridek",
+     "s": 303.02,
+     "e": 303.78
+    },
+    {
+     "w": "ko‘rishgan.",
+     "s": 303.78,
+     "e": 304.3
+    }
+   ]
+  },
+  {
+   "start": 304.3,
+   "end": 306.684,
+   "words": [
+    {
+     "w": "Hukumat",
+     "s": 304.3,
+     "e": 305.589
+    },
+    {
+     "w": "esa",
+     "s": 305.589,
+     "e": 305.804
+    },
+    {
+     "w": "ularni",
+     "s": 305.804,
+     "e": 306.093
+    },
+    {
+     "w": "«xalq",
+     "s": 306.093,
+     "e": 306.704
+    }
+   ]
+  },
+  {
+   "start": 306.704,
+   "end": 307.92,
+   "words": [
+    {
+     "w": "dushmani»",
+     "s": 306.704,
+     "e": 307.275
+    },
+    {
+     "w": "deb",
+     "s": 307.275,
+     "e": 307.418
+    },
+    {
+     "w": "atagan",
+     "s": 307.418,
+     "e": 307.705
+    },
+    {
+     "w": "edi.",
+     "s": 307.705,
+     "e": 307.92
+    }
+   ]
+  },
+  {
+   "start": 308.04,
+   "end": 310.74,
+   "words": [
+    {
+     "w": "Xalq",
+     "s": 308.04,
+     "e": 308.755
+    },
+    {
+     "w": "esa",
+     "s": 308.755,
+     "e": 309.13
+    },
+    {
+     "w": "ularga",
+     "s": 309.13,
+     "e": 309.698
+    },
+    {
+     "w": "mehmon",
+     "s": 309.698,
+     "e": 310.116
+    },
+    {
+     "w": "deya",
+     "s": 310.116,
+     "e": 310.348
+    },
+    {
+     "w": "qaradi.",
+     "s": 310.348,
+     "e": 310.74
+    }
+   ]
+  },
+  {
+   "start": 311.32,
+   "end": 312.82,
+   "words": [
+    {
+     "w": "Endi",
+     "s": 311.32,
+     "e": 312.08
+    },
+    {
+     "w": "bir",
+     "s": 312.08,
+     "e": 312.46
+    },
+    {
+     "w": "savol.",
+     "s": 312.46,
+     "e": 312.82
+    }
+   ]
+  },
+  {
+   "start": 313.1,
+   "end": 315.78,
+   "words": [
+    {
+     "w": "Nega",
+     "s": 313.1,
+     "e": 313.86
+    },
+    {
+     "w": "bu",
+     "s": 313.86,
+     "e": 314.12
+    },
+    {
+     "w": "haqda",
+     "s": 314.12,
+     "e": 314.48
+    },
+    {
+     "w": "maktabda",
+     "s": 314.48,
+     "e": 315.18
+    },
+    {
+     "w": "o‘qimaganmiz?",
+     "s": 315.18,
+     "e": 315.78
+    }
+   ]
+  },
+  {
+   "start": 316.46,
+   "end": 319.18,
+   "words": [
+    {
+     "w": "Chunki",
+     "s": 316.46,
+     "e": 317.22
+    },
+    {
+     "w": "bu",
+     "s": 317.22,
+     "e": 317.8
+    },
+    {
+     "w": "mavzu",
+     "s": 317.8,
+     "e": 318.16
+    },
+    {
+     "w": "taqiqlangan",
+     "s": 318.16,
+     "e": 318.84
+    },
+    {
+     "w": "edi.",
+     "s": 318.84,
+     "e": 319.18
+    }
+   ]
+  },
+  {
+   "start": 319.74,
+   "end": 321.28000000000003,
+   "words": [
+    {
+     "w": "Koreyslarning",
+     "s": 319.74,
+     "e": 320.552
+    },
+    {
+     "w": "surguni",
+     "s": 320.552,
+     "e": 321.025
+    },
+    {
+     "w": "haqida",
+     "s": 321.025,
+     "e": 321.3
+    }
+   ]
+  },
+  {
+   "start": 321.3,
+   "end": 322.46,
+   "words": [
+    {
+     "w": "qayta",
+     "s": 321.3,
+     "e": 321.718
+    },
+    {
+     "w": "qurish",
+     "s": 321.718,
+     "e": 322.012
+    },
+    {
+     "w": "davrigacha,",
+     "s": 322.012,
+     "e": 322.46
+    }
+   ]
+  },
+  {
+   "start": 322.54,
+   "end": 325.68,
+   "words": [
+    {
+     "w": "ya’ni",
+     "s": 322.54,
+     "e": 323.086
+    },
+    {
+     "w": "1980-yillarning",
+     "s": 323.086,
+     "e": 324.562
+    },
+    {
+     "w": "oxirigacha,",
+     "s": 324.562,
+     "e": 325.68
+    }
+   ]
+  },
+  {
+   "start": 325.78,
+   "end": 327.38,
+   "words": [
+    {
+     "w": "ochiq",
+     "s": 325.78,
+     "e": 326.32
+    },
+    {
+     "w": "gapirish",
+     "s": 326.32,
+     "e": 326.74
+    },
+    {
+     "w": "mumkin",
+     "s": 326.74,
+     "e": 327.035
+    },
+    {
+     "w": "emasdi.",
+     "s": 327.035,
+     "e": 327.38
+    }
+   ]
+  },
+  {
+   "start": 328.06,
+   "end": 329.78000000000003,
+   "words": [
+    {
+     "w": "Surgun",
+     "s": 328.06,
+     "e": 328.82
+    },
+    {
+     "w": "qilinganlarning",
+     "s": 328.82,
+     "e": 329.42
+    },
+    {
+     "w": "o‘zi",
+     "s": 329.42,
+     "e": 329.8
+    }
+   ]
+  },
+  {
+   "start": 329.8,
+   "end": 331.34,
+   "words": [
+    {
+     "w": "ham",
+     "s": 329.8,
+     "e": 330.02
+    },
+    {
+     "w": "farzandlariga",
+     "s": 330.02,
+     "e": 330.64
+    },
+    {
+     "w": "ko‘p",
+     "s": 330.64,
+     "e": 330.86
+    },
+    {
+     "w": "gapirmagan.",
+     "s": 330.86,
+     "e": 331.34
+    }
+   ]
+  },
+  {
+   "start": 331.52,
+   "end": 332.74,
+   "words": [
+    {
+     "w": "Chunki",
+     "s": 331.52,
+     "e": 331.94
+    },
+    {
+     "w": "qo‘rqishgan.",
+     "s": 331.94,
+     "e": 332.74
+    }
+   ]
+  },
+  {
+   "start": 333.58,
+   "end": 335.40000000000003,
+   "words": [
+    {
+     "w": "Ko‘pchiligingiz",
+     "s": 333.58,
+     "e": 334.38
+    },
+    {
+     "w": "o‘sha",
+     "s": 334.38,
+     "e": 334.68
+    },
+    {
+     "w": "koreys",
+     "s": 334.68,
+     "e": 335.14
+    },
+    {
+     "w": "yoki",
+     "s": 335.14,
+     "e": 335.42
+    }
+   ]
+  },
+  {
+   "start": 335.42,
+   "end": 337.92,
+   "words": [
+    {
+     "w": "tatar",
+     "s": 335.42,
+     "e": 336.08
+    },
+    {
+     "w": "sinfdoshingizning",
+     "s": 336.08,
+     "e": 336.84
+    },
+    {
+     "w": "oilasi",
+     "s": 336.84,
+     "e": 337.42
+    },
+    {
+     "w": "nimalarni",
+     "s": 337.42,
+     "e": 337.94
+    }
+   ]
+  },
+  {
+   "start": 337.94,
+   "end": 340.44,
+   "words": [
+    {
+     "w": "boshdan",
+     "s": 337.94,
+     "e": 338.36
+    },
+    {
+     "w": "kechirganini",
+     "s": 338.36,
+     "e": 338.96
+    },
+    {
+     "w": "hech",
+     "s": 338.96,
+     "e": 339.54
+    },
+    {
+     "w": "qachon",
+     "s": 339.54,
+     "e": 339.84
+    },
+    {
+     "w": "bilmagansiz.",
+     "s": 339.84,
+     "e": 340.44
+    }
+   ]
+  },
+  {
+   "start": 341.06,
+   "end": 343.20000000000005,
+   "words": [
+    {
+     "w": "Qrim",
+     "s": 341.06,
+     "e": 341.86
+    },
+    {
+     "w": "tatarlari",
+     "s": 341.86,
+     "e": 342.48
+    },
+    {
+     "w": "o‘z",
+     "s": 342.48,
+     "e": 342.6
+    },
+    {
+     "w": "vatanlariga",
+     "s": 342.6,
+     "e": 343.22
+    }
+   ]
+  },
+  {
+   "start": 343.22,
+   "end": 344.5,
+   "words": [
+    {
+     "w": "qaytish",
+     "s": 343.22,
+     "e": 343.6
+    },
+    {
+     "w": "huquqini",
+     "s": 343.6,
+     "e": 344.1
+    },
+    {
+     "w": "faqat",
+     "s": 344.1,
+     "e": 344.52
+    }
+   ]
+  },
+  {
+   "start": 344.52,
+   "end": 347.32,
+   "words": [
+    {
+     "w": "1980-yillarning",
+     "s": 344.52,
+     "e": 346.104
+    },
+    {
+     "w": "oxirida",
+     "s": 346.104,
+     "e": 346.685
+    },
+    {
+     "w": "oldi.",
+     "s": 346.685,
+     "e": 347.32
+    }
+   ]
+  },
+  {
+   "start": 347.6,
+   "end": 349.46,
+   "words": [
+    {
+     "w": "Ko‘pchiligi",
+     "s": 347.6,
+     "e": 348.4
+    },
+    {
+     "w": "Qrimga",
+     "s": 348.4,
+     "e": 348.82
+    },
+    {
+     "w": "qaytib",
+     "s": 348.82,
+     "e": 349.12
+    },
+    {
+     "w": "ketdi.",
+     "s": 349.12,
+     "e": 349.46
+    }
+   ]
+  },
+  {
+   "start": 349.6,
+   "end": 352.2,
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 349.6,
+     "e": 350.4
+    },
+    {
+     "w": "bir",
+     "s": 350.4,
+     "e": 350.6
+    },
+    {
+     "w": "qismi",
+     "s": 350.6,
+     "e": 350.92
+    },
+    {
+     "w": "O‘zbekistonda",
+     "s": 350.92,
+     "e": 351.76
+    },
+    {
+     "w": "qoldi.",
+     "s": 351.76,
+     "e": 352.2
+    }
+   ]
+  },
+  {
+   "start": 352.22,
+   "end": 354.64000000000004,
+   "words": [
+    {
+     "w": "Chunki",
+     "s": 352.22,
+     "e": 352.7
+    },
+    {
+     "w": "ularning",
+     "s": 352.7,
+     "e": 353.14
+    },
+    {
+     "w": "bolalari",
+     "s": 353.14,
+     "e": 353.84
+    },
+    {
+     "w": "va",
+     "s": 353.84,
+     "e": 353.94
+    },
+    {
+     "w": "nevaralari",
+     "s": 353.94,
+     "e": 354.66
+    }
+   ]
+  },
+  {
+   "start": 354.66,
+   "end": 356.0,
+   "words": [
+    {
+     "w": "shu",
+     "s": 354.66,
+     "e": 355.08
+    },
+    {
+     "w": "yerda",
+     "s": 355.08,
+     "e": 355.48
+    },
+    {
+     "w": "tug‘ilgan",
+     "s": 355.48,
+     "e": 355.88
+    },
+    {
+     "w": "edi.",
+     "s": 355.88,
+     "e": 356.0
+    }
+   ]
+  },
+  {
+   "start": 356.26,
+   "end": 359.06,
+   "words": [
+    {
+     "w": "Ular",
+     "s": 356.26,
+     "e": 356.76
+    },
+    {
+     "w": "uchun",
+     "s": 356.76,
+     "e": 357.08
+    },
+    {
+     "w": "bu",
+     "s": 357.08,
+     "e": 357.28
+    },
+    {
+     "w": "yer",
+     "s": 357.28,
+     "e": 357.5
+    },
+    {
+     "w": "ham",
+     "s": 357.5,
+     "e": 357.82
+    },
+    {
+     "w": "vatanga",
+     "s": 357.82,
+     "e": 358.48
+    },
+    {
+     "w": "aylangan",
+     "s": 358.48,
+     "e": 358.88
+    },
+    {
+     "w": "edi.",
+     "s": 358.88,
+     "e": 359.06
+    }
+   ]
+  },
+  {
+   "start": 360.02,
+   "end": 362.34000000000003,
+   "words": [
+    {
+     "w": "Koreyslarning",
+     "s": 360.02,
+     "e": 360.82
+    },
+    {
+     "w": "ko‘pchiligi",
+     "s": 360.82,
+     "e": 361.3
+    },
+    {
+     "w": "esa",
+     "s": 361.3,
+     "e": 361.54
+    },
+    {
+     "w": "shu",
+     "s": 361.54,
+     "e": 361.74
+    },
+    {
+     "w": "yerda",
+     "s": 361.74,
+     "e": 362.04
+    },
+    {
+     "w": "qoldi.",
+     "s": 362.04,
+     "e": 362.36
+    }
+   ]
+  },
+  {
+   "start": 362.36,
+   "end": 364.36,
+   "words": [
+    {
+     "w": "Bugun",
+     "s": 362.36,
+     "e": 363.24
+    },
+    {
+     "w": "O‘zbekistonda",
+     "s": 363.24,
+     "e": 363.9
+    },
+    {
+     "w": "170",
+     "s": 363.9,
+     "e": 364.38
+    }
+   ]
+  },
+  {
+   "start": 364.38,
+   "end": 366.2,
+   "words": [
+    {
+     "w": "000",
+     "s": 364.38,
+     "e": 364.84
+    },
+    {
+     "w": "dan",
+     "s": 364.84,
+     "e": 365.18
+    },
+    {
+     "w": "ortiq",
+     "s": 365.18,
+     "e": 365.44
+    },
+    {
+     "w": "koreys",
+     "s": 365.44,
+     "e": 365.76
+    },
+    {
+     "w": "yashaydi.",
+     "s": 365.76,
+     "e": 366.2
+    }
+   ]
+  },
+  {
+   "start": 366.28,
+   "end": 368.23,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 366.28,
+     "e": 366.594
+    },
+    {
+     "w": "—",
+     "s": 366.594,
+     "e": 366.75
+    },
+    {
+     "w": "Markaziy",
+     "s": 366.75,
+     "e": 367.535
+    },
+    {
+     "w": "Osiyodagi",
+     "s": 367.535,
+     "e": 368.25
+    }
+   ]
+  },
+  {
+   "start": 368.25,
+   "end": 369.9,
+   "words": [
+    {
+     "w": "eng",
+     "s": 368.25,
+     "e": 368.529
+    },
+    {
+     "w": "katta",
+     "s": 368.529,
+     "e": 368.989
+    },
+    {
+     "w": "koreys",
+     "s": 368.989,
+     "e": 369.459
+    },
+    {
+     "w": "jamoasi.",
+     "s": 369.459,
+     "e": 369.9
+    }
+   ]
+  },
+  {
+   "start": 370.1,
+   "end": 372.46000000000004,
+   "words": [
+    {
+     "w": "Endi",
+     "s": 370.1,
+     "e": 370.58
+    },
+    {
+     "w": "video",
+     "s": 370.58,
+     "e": 371.6
+    },
+    {
+     "w": "boshida",
+     "s": 371.6,
+     "e": 372.08
+    },
+    {
+     "w": "va’da",
+     "s": 372.08,
+     "e": 372.48
+    }
+   ]
+  },
+  {
+   "start": 372.48,
+   "end": 374.0,
+   "words": [
+    {
+     "w": "qilgan",
+     "s": 372.48,
+     "e": 372.86
+    },
+    {
+     "w": "yodgorlikka",
+     "s": 372.86,
+     "e": 373.66
+    },
+    {
+     "w": "keldik.",
+     "s": 373.66,
+     "e": 374.0
+    }
+   ]
+  },
+  {
+   "start": 374.52,
+   "end": 376.72,
+   "words": [
+    {
+     "w": "Toshkentda",
+     "s": 374.52,
+     "e": 375.48
+    },
+    {
+     "w": "Koreys",
+     "s": 375.48,
+     "e": 376.18
+    },
+    {
+     "w": "bog‘i",
+     "s": 376.18,
+     "e": 376.52
+    },
+    {
+     "w": "bor.",
+     "s": 376.52,
+     "e": 376.72
+    }
+   ]
+  },
+  {
+   "start": 377.08,
+   "end": 379.96000000000004,
+   "words": [
+    {
+     "w": "Unda",
+     "s": 377.08,
+     "e": 377.56
+    },
+    {
+     "w": "koreyslar",
+     "s": 377.56,
+     "e": 378.52
+    },
+    {
+     "w": "O‘zbekistonga",
+     "s": 378.52,
+     "e": 379.24
+    },
+    {
+     "w": "ko‘chirilganining",
+     "s": 379.24,
+     "e": 379.98
+    }
+   ]
+  },
+  {
+   "start": 379.98,
+   "end": 381.62,
+   "words": [
+    {
+     "w": "80",
+     "s": 379.98,
+     "e": 380.62
+    },
+    {
+     "w": "yilligi",
+     "s": 380.62,
+     "e": 381.04
+    },
+    {
+     "w": "munosabati",
+     "s": 381.04,
+     "e": 381.64
+    }
+   ]
+  },
+  {
+   "start": 381.64,
+   "end": 383.34,
+   "words": [
+    {
+     "w": "bilan",
+     "s": 381.64,
+     "e": 381.88
+    },
+    {
+     "w": "yodgorlik",
+     "s": 381.88,
+     "e": 382.78
+    },
+    {
+     "w": "o‘rnatilgan.",
+     "s": 382.78,
+     "e": 383.34
+    }
+   ]
+  },
+  {
+   "start": 383.52,
+   "end": 387.5,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 383.52,
+     "e": 384.22
+    },
+    {
+     "w": "yodgorlik",
+     "s": 384.22,
+     "e": 384.8
+    },
+    {
+     "w": "koreys",
+     "s": 384.8,
+     "e": 385.58
+    },
+    {
+     "w": "xalqi",
+     "s": 385.58,
+     "e": 385.92
+    },
+    {
+     "w": "o‘sha",
+     "s": 385.92,
+     "e": 386.5
+    },
+    {
+     "w": "og‘ir",
+     "s": 386.5,
+     "e": 387.04
+    },
+    {
+     "w": "yillarda",
+     "s": 387.04,
+     "e": 387.52
+    }
+   ]
+  },
+  {
+   "start": 387.52,
+   "end": 389.88,
+   "words": [
+    {
+     "w": "o‘zlarini",
+     "s": 387.52,
+     "e": 388.12
+    },
+    {
+     "w": "qabul",
+     "s": 388.12,
+     "e": 388.52
+    },
+    {
+     "w": "qilgan",
+     "s": 388.52,
+     "e": 388.9
+    },
+    {
+     "w": "o‘zbek",
+     "s": 388.9,
+     "e": 389.42
+    },
+    {
+     "w": "xalqiga",
+     "s": 389.42,
+     "e": 389.9
+    }
+   ]
+  },
+  {
+   "start": 389.9,
+   "end": 392.34,
+   "words": [
+    {
+     "w": "minnatdorchilik",
+     "s": 389.9,
+     "e": 391.1
+    },
+    {
+     "w": "belgisi",
+     "s": 391.1,
+     "e": 391.46
+    },
+    {
+     "w": "sifatida",
+     "s": 391.46,
+     "e": 391.86
+    },
+    {
+     "w": "qo‘yilgan.",
+     "s": 391.86,
+     "e": 392.34
+    }
+   ]
+  },
+  {
+   "start": 392.36,
+   "end": 393.84,
+   "words": [
+    {
+     "w": "O‘ylab",
+     "s": 392.36,
+     "e": 393.62
+    },
+    {
+     "w": "ko‘ring.",
+     "s": 393.62,
+     "e": 393.84
+    }
+   ]
+  },
+  {
+   "start": 393.98,
+   "end": 396.153,
+   "words": [
+    {
+     "w": "Bir",
+     "s": 393.98,
+     "e": 394.581
+    },
+    {
+     "w": "xalq",
+     "s": 394.581,
+     "e": 395.003
+    },
+    {
+     "w": "boshqa",
+     "s": 395.003,
+     "e": 395.722
+    },
+    {
+     "w": "xalqqa",
+     "s": 395.722,
+     "e": 396.173
+    }
+   ]
+  },
+  {
+   "start": 396.173,
+   "end": 398.0,
+   "words": [
+    {
+     "w": "80",
+     "s": 396.173,
+     "e": 396.374
+    },
+    {
+     "w": "yildan",
+     "s": 396.374,
+     "e": 396.866
+    },
+    {
+     "w": "keyin",
+     "s": 396.866,
+     "e": 397.22
+    },
+    {
+     "w": "«Rahmat,",
+     "s": 397.22,
+     "e": 398.0
+    }
+   ]
+  },
+  {
+   "start": 398.14,
+   "end": 399.83500000000004,
+   "words": [
+    {
+     "w": "bizni",
+     "s": 398.14,
+     "e": 398.68
+    },
+    {
+     "w": "och",
+     "s": 398.68,
+     "e": 398.968
+    },
+    {
+     "w": "qoldirmadingiz»",
+     "s": 398.968,
+     "e": 399.855
+    }
+   ]
+  },
+  {
+   "start": 399.855,
+   "end": 401.18,
+   "words": [
+    {
+     "w": "deb",
+     "s": 399.855,
+     "e": 400.037
+    },
+    {
+     "w": "yodgorlik",
+     "s": 400.037,
+     "e": 400.8
+    },
+    {
+     "w": "qo‘ygan.",
+     "s": 400.8,
+     "e": 401.18
+    }
+   ]
+  },
+  {
+   "start": 401.3,
+   "end": 404.3,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 401.3,
+     "e": 402.16
+    },
+    {
+     "w": "—",
+     "s": 402.3,
+     "e": 402.86
+    },
+    {
+     "w": "bobo-buvalaringizning",
+     "s": 402.86,
+     "e": 403.72
+    },
+    {
+     "w": "qilgan",
+     "s": 403.72,
+     "e": 404.04
+    },
+    {
+     "w": "ishi.",
+     "s": 404.04,
+     "e": 404.3
+    }
+   ]
+  },
+  {
+   "start": 404.76,
+   "end": 407.32,
+   "words": [
+    {
+     "w": "Bugun",
+     "s": 404.76,
+     "e": 405.68
+    },
+    {
+     "w": "bozorda",
+     "s": 405.68,
+     "e": 406.46
+    },
+    {
+     "w": "koreys",
+     "s": 406.46,
+     "e": 406.94
+    },
+    {
+     "w": "salati",
+     "s": 406.94,
+     "e": 407.34
+    }
+   ]
+  },
+  {
+   "start": 407.34,
+   "end": 408.36,
+   "words": [
+    {
+     "w": "sotib",
+     "s": 407.34,
+     "e": 407.74
+    },
+    {
+     "w": "olayotganingizda,",
+     "s": 407.74,
+     "e": 408.36
+    }
+   ]
+  },
+  {
+   "start": 408.5,
+   "end": 411.29200000000003,
+   "words": [
+    {
+     "w": "yoki",
+     "s": 408.5,
+     "e": 409.018
+    },
+    {
+     "w": "to‘yda",
+     "s": 409.018,
+     "e": 409.75
+    },
+    {
+     "w": "tatar",
+     "s": 409.75,
+     "e": 410.477
+    },
+    {
+     "w": "oshpaz",
+     "s": 410.477,
+     "e": 410.908
+    },
+    {
+     "w": "pishirgan",
+     "s": 410.908,
+     "e": 411.312
+    }
+   ]
+  },
+  {
+   "start": 411.312,
+   "end": 412.48,
+   "words": [
+    {
+     "w": "chak-chakni",
+     "s": 411.312,
+     "e": 411.969
+    },
+    {
+     "w": "yeyayotganingizda,",
+     "s": 411.969,
+     "e": 412.48
+    }
+   ]
+  },
+  {
+   "start": 413.04,
+   "end": 413.98,
+   "words": [
+    {
+     "w": "buni",
+     "s": 413.04,
+     "e": 413.54
+    },
+    {
+     "w": "eslang.",
+     "s": 413.54,
+     "e": 413.98
+    }
+   ]
+  },
+  {
+   "start": 414.22,
+   "end": 417.70000000000005,
+   "words": [
+    {
+     "w": "Bularning",
+     "s": 414.22,
+     "e": 414.961
+    },
+    {
+     "w": "har",
+     "s": 414.961,
+     "e": 415.199
+    },
+    {
+     "w": "birining",
+     "s": 415.199,
+     "e": 415.751
+    },
+    {
+     "w": "ortida",
+     "s": 415.751,
+     "e": 416.094
+    },
+    {
+     "w": "og‘ir",
+     "s": 416.094,
+     "e": 416.934
+    },
+    {
+     "w": "tarix",
+     "s": 416.934,
+     "e": 417.398
+    },
+    {
+     "w": "va",
+     "s": 417.398,
+     "e": 417.72
+    }
+   ]
+  },
+  {
+   "start": 417.72,
+   "end": 420.34,
+   "words": [
+    {
+     "w": "o‘zbek",
+     "s": 417.72,
+     "e": 418.48
+    },
+    {
+     "w": "xalqining",
+     "s": 418.48,
+     "e": 418.94
+    },
+    {
+     "w": "katta",
+     "s": 418.94,
+     "e": 419.62
+    },
+    {
+     "w": "yuragi",
+     "s": 419.62,
+     "e": 419.98
+    },
+    {
+     "w": "turibdi.",
+     "s": 419.98,
+     "e": 420.34
+    }
+   ]
+  },
+  {
+   "start": 420.66,
+   "end": 421.92,
+   "words": [
+    {
+     "w": "Izohlarda",
+     "s": 420.66,
+     "e": 421.58
+    },
+    {
+     "w": "yozing.",
+     "s": 421.58,
+     "e": 421.94
+    }
+   ]
+  },
+  {
+   "start": 421.94,
+   "end": 424.94,
+   "words": [
+    {
+     "w": "Mahallangizda,",
+     "s": 421.94,
+     "e": 423.235
+    },
+    {
+     "w": "sinfingizda",
+     "s": 423.235,
+     "e": 424.193
+    },
+    {
+     "w": "yoki",
+     "s": 424.193,
+     "e": 424.457
+    },
+    {
+     "w": "ishxonangizda",
+     "s": 424.457,
+     "e": 424.94
+    }
+   ]
+  },
+  {
+   "start": 425.56,
+   "end": 428.28,
+   "words": [
+    {
+     "w": "koreys,",
+     "s": 425.56,
+     "e": 426.1
+    },
+    {
+     "w": "tatar,",
+     "s": 426.24,
+     "e": 426.76
+    },
+    {
+     "w": "turk",
+     "s": 426.84,
+     "e": 427.28
+    },
+    {
+     "w": "do‘stlaringiz",
+     "s": 427.28,
+     "e": 427.82
+    },
+    {
+     "w": "bo‘lganmi?",
+     "s": 427.82,
+     "e": 428.28
+    }
+   ]
+  },
+  {
+   "start": 428.38,
+   "end": 430.82,
+   "words": [
+    {
+     "w": "Ular",
+     "s": 428.38,
+     "e": 429.1
+    },
+    {
+     "w": "o‘z",
+     "s": 429.1,
+     "e": 429.64
+    },
+    {
+     "w": "oilalarining",
+     "s": 429.64,
+     "e": 430.26
+    },
+    {
+     "w": "tarixi",
+     "s": 430.26,
+     "e": 430.84
+    }
+   ]
+  },
+  {
+   "start": 430.84,
+   "end": 432.1,
+   "words": [
+    {
+     "w": "haqida",
+     "s": 430.84,
+     "e": 431.12
+    },
+    {
+     "w": "nimalarni",
+     "s": 431.12,
+     "e": 431.6
+    },
+    {
+     "w": "aytib",
+     "s": 431.6,
+     "e": 431.86
+    },
+    {
+     "w": "bergan?",
+     "s": 431.86,
+     "e": 432.1
+    }
+   ]
+  },
+  {
+   "start": 432.6,
+   "end": 435.062,
+   "words": [
+    {
+     "w": "Ehtimol,",
+     "s": 432.6,
+     "e": 433.387
+    },
+    {
+     "w": "bobo-buvalaringiz",
+     "s": 433.387,
+     "e": 434.699
+    },
+    {
+     "w": "surgun",
+     "s": 434.699,
+     "e": 435.082
+    }
+   ]
+  },
+  {
+   "start": 435.082,
+   "end": 436.52,
+   "words": [
+    {
+     "w": "qilinganlarga",
+     "s": 435.082,
+     "e": 435.658
+    },
+    {
+     "w": "yordam",
+     "s": 435.658,
+     "e": 436.048
+    },
+    {
+     "w": "bergandir.",
+     "s": 436.048,
+     "e": 436.52
+    }
+   ]
+  },
+  {
+   "start": 436.62,
+   "end": 438.6,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 436.62,
+     "e": 437.24
+    },
+    {
+     "w": "xotiralarni",
+     "s": 437.24,
+     "e": 437.94
+    },
+    {
+     "w": "yozib",
+     "s": 437.94,
+     "e": 438.26
+    },
+    {
+     "w": "qoldiring.",
+     "s": 438.26,
+     "e": 438.6
+    }
+   ]
+  },
+  {
+   "start": 438.68,
+   "end": 439.58,
+   "words": [
+    {
+     "w": "Har",
+     "s": 438.68,
+     "e": 439.0
+    },
+    {
+     "w": "birini",
+     "s": 439.0,
+     "e": 439.24
+    },
+    {
+     "w": "o‘qiymiz.",
+     "s": 439.24,
+     "e": 439.58
+    }
+   ]
+  },
+  {
+   "start": 440.1,
+   "end": 442.69800000000004,
+   "words": [
+    {
+     "w": "Agar",
+     "s": 440.1,
+     "e": 440.864
+    },
+    {
+     "w": "ota-bobolarimiz",
+     "s": 440.864,
+     "e": 442.031
+    },
+    {
+     "w": "tarixidagi",
+     "s": 442.031,
+     "e": 442.718
+    }
+   ]
+  },
+  {
+   "start": 442.718,
+   "end": 443.38,
+   "words": [
+    {
+     "w": "yashirib",
+     "s": 442.718,
+     "e": 443.113
+    },
+    {
+     "w": "kelingan",
+     "s": 443.113,
+     "e": 443.4
+    }
+   ]
+  },
+  {
+   "start": 443.4,
+   "end": 445.2,
+   "words": [
+    {
+     "w": "haqiqatlarni",
+     "s": 443.4,
+     "e": 444.18
+    },
+    {
+     "w": "bilishni",
+     "s": 444.18,
+     "e": 444.54
+    },
+    {
+     "w": "istasangiz,",
+     "s": 444.54,
+     "e": 445.2
+    }
+   ]
+  },
+  {
+   "start": 445.28,
+   "end": 447.96000000000004,
+   "words": [
+    {
+     "w": "hoziroq",
+     "s": 445.28,
+     "e": 446.241
+    },
+    {
+     "w": "kanalga",
+     "s": 446.241,
+     "e": 446.973
+    },
+    {
+     "w": "obuna",
+     "s": 446.973,
+     "e": 447.394
+    },
+    {
+     "w": "bo‘ling",
+     "s": 447.394,
+     "e": 447.98
+    }
+   ]
+  },
+  {
+   "start": 447.98,
+   "end": 449.48,
+   "words": [
+    {
+     "w": "va",
+     "s": 447.98,
+     "e": 448.263
+    },
+    {
+     "w": "qo‘ng‘iroqchani",
+     "s": 448.263,
+     "e": 449.247
+    },
+    {
+     "w": "bosing.",
+     "s": 449.247,
+     "e": 449.5
+    }
+   ]
+  },
+  {
+   "start": 449.5,
+   "end": 452.20000000000005,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 449.5,
+     "e": 450.16
+    },
+    {
+     "w": "videoni",
+     "s": 450.16,
+     "e": 450.58
+    },
+    {
+     "w": "koreys,",
+     "s": 450.58,
+     "e": 451.32
+    },
+    {
+     "w": "tatar",
+     "s": 451.42,
+     "e": 451.96
+    },
+    {
+     "w": "yoki",
+     "s": 451.96,
+     "e": 452.22
+    }
+   ]
+  },
+  {
+   "start": 452.22,
+   "end": 453.58,
+   "words": [
+    {
+     "w": "turk",
+     "s": 452.22,
+     "e": 452.76
+    },
+    {
+     "w": "do‘stingizga",
+     "s": 452.76,
+     "e": 453.28
+    },
+    {
+     "w": "yuboring.",
+     "s": 453.28,
+     "e": 453.58
+    }
+   ]
+  },
+  {
+   "start": 453.7,
+   "end": 454.62,
+   "words": [
+    {
+     "w": "Ular",
+     "s": 453.7,
+     "e": 454.1
+    },
+    {
+     "w": "ham",
+     "s": 454.1,
+     "e": 454.28
+    },
+    {
+     "w": "ko‘rsin.",
+     "s": 454.28,
+     "e": 454.62
+    }
+   ]
+  },
+  {
+   "start": 455.26,
+   "end": 456.0,
+   "words": [
+    {
+     "w": "Ko‘rishguncha.",
+     "s": 455.26,
+     "e": 456.0
+    }
+   ]
+  }
+ ],
+ "kinetic": [
+  {
+   "start": 2.5,
+   "end": 4.5,
+   "text": "XALQ DUSHMANI",
+   "style": "stamp"
+  },
+  {
+   "start": 4.75,
+   "end": 7.75,
+   "text": "Mehmon",
+   "style": "big",
+   "sub": "xalq esa shunday qaradi"
+  },
+  {
+   "start": 31.4,
+   "end": 34.8,
+   "text": "Biz bunga o‘rganib qolganmiz",
+   "style": "side"
+  },
+  {
+   "start": 37.2,
+   "end": 39.3,
+   "text": "Qayerdan kelgan?",
+   "style": "big"
+  },
+  {
+   "start": 46.1,
+   "end": 49.4,
+   "text": "O‘z xohishi bilan emas",
+   "style": "side"
+  },
+  {
+   "start": 58.2,
+   "end": 62.4,
+   "text": "Bobolarimiz kutib olgan",
+   "style": "big"
+  },
+  {
+   "start": 83.1,
+   "end": 86.4,
+   "text": "1937",
+   "style": "number",
+   "sub": "Uzoq Sharq"
+  },
+  {
+   "start": 104.2,
+   "end": 108.5,
+   "text": "Shubhaning o‘zi yetarli edi",
+   "style": "quote"
+  },
+  {
+   "start": 110.8,
+   "end": 114.8,
+   "text": "172 000",
+   "style": "number",
+   "sub": "koreys · poyezdlarga"
+  },
+  {
+   "start": 120.2,
+   "end": 125.0,
+   "text": "6 000 km",
+   "style": "big",
+   "sub": "Qozog‘iston va O‘zbekistonga"
+  },
+  {
+   "start": 149.2,
+   "end": 153.4,
+   "text": "16 000 — 50 000",
+   "style": "big",
+   "sub": "halok bo‘lganlar · tarixchilar baholari"
+  },
+  {
+   "start": 155.9,
+   "end": 159.4,
+   "text": "1944",
+   "style": "number",
+   "sub": "Qrim"
+  },
+  {
+   "start": 169.05,
+   "end": 171.2,
+   "text": "BUTUN BIR XALQ",
+   "style": "stamp"
+  },
+  {
+   "start": 177.2,
+   "end": 180.1,
+   "text": "18-may, 1944",
+   "style": "big",
+   "sub": "tong sahar"
+  },
+  {
+   "start": 185.3,
+   "end": 189.2,
+   "text": "Bir necha daqiqa",
+   "style": "side",
+   "sub": "yig‘inish uchun"
+  },
+  {
+   "start": 190.1,
+   "end": 193.0,
+   "text": "200 000",
+   "style": "number",
+   "sub": "kishi · uch kun ichida"
+  },
+  {
+   "start": 203.2,
+   "end": 208.4,
+   "text": "150 000+",
+   "style": "number",
+   "sub": "qrim-tatar · 1944-yil yozi"
+  },
+  {
+   "start": 211.8,
+   "end": 214.9,
+   "text": "«Maxsus ko‘chmanchilar»",
+   "style": "side"
+  },
+  {
+   "start": 230.3,
+   "end": 236.6,
+   "text": "Bezgak",
+   "style": "side",
+   "sub": "kasallanish va o‘limning asosiy sabablaridan biri"
+  },
+  {
+   "start": 240.8,
+   "end": 247.6,
+   "text": "90 000+",
+   "style": "number",
+   "sub": "mesxeti turklari · Gruziyadan"
+  },
+  {
+   "start": 270.2,
+   "end": 273.4,
+   "text": "Kim kutib oldi?",
+   "style": "big"
+  },
+  {
+   "start": 283.76,
+   "end": 286.0,
+   "text": "Non — kartochka bilan",
+   "style": "side"
+  },
+  {
+   "start": 294.6,
+   "end": 298.8,
+   "text": "Bir burda non. Bir piyola qatiq.",
+   "style": "quote"
+  },
+  {
+   "start": 305.2,
+   "end": 307.9,
+   "text": "XALQ DUSHMANI",
+   "style": "stamp"
+  },
+  {
+   "start": 308.4,
+   "end": 311.2,
+   "text": "Mehmon",
+   "style": "big",
+   "sub": "xalq esa shunday qaradi"
+  },
+  {
+   "start": 313.2,
+   "end": 316.3,
+   "text": "Nega maktabda o‘qimaganmiz?",
+   "style": "big"
+  },
+  {
+   "start": 331.6,
+   "end": 333.4,
+   "text": "Chunki qo‘rqishgan",
+   "style": "side"
+  },
+  {
+   "start": 362.5,
+   "end": 366.1,
+   "text": "170 000+",
+   "style": "number",
+   "sub": "koreys · bugun O‘zbekistonda"
+  },
+  {
+   "start": 377.8,
+   "end": 383.2,
+   "text": "80 yil",
+   "style": "big",
+   "sub": "ko‘chirilganiga"
+  },
+  {
+   "start": 394.2,
+   "end": 401.2,
+   "text": "Rahmat, bizni och qoldirmadingiz",
+   "style": "quote"
+  },
+  {
+   "start": 417.7,
+   "end": 420.5,
+   "text": "O‘zbek xalqining katta yuragi",
+   "style": "big"
+  }
+ ],
+ "chapters": [
+  {
+   "start": 81.02,
+   "end": 83.05,
+   "num": "I",
+   "title": "Uzoq Sharq"
+  },
+  {
+   "start": 153.52,
+   "end": 155.85,
+   "num": "II",
+   "title": "Qrim"
+  },
+  {
+   "start": 268.1,
+   "end": 270.05,
+   "num": "III",
+   "title": "Mehr"
+  },
+  {
+   "start": 311.32,
+   "end": 313.1,
+   "num": "IV",
+   "title": "Sukut"
+  },
+  {
+   "start": 370.1,
+   "end": 374.1,
+   "num": "V",
+   "title": "Yodgorlik"
+  }
+ ],
+ "lowerThirds": [
+  {
+   "start": 84.9,
+   "end": 88.8,
+   "title": "Vladivostok atrofi",
+   "sub": "Sovet Ittifoqining Uzoq Sharqi"
+  },
+  {
+   "start": 159.8,
+   "end": 163.6,
+   "title": "Qrim yarimoroli",
+   "sub": "Qora dengiz bo‘yi · 1944"
+  },
+  {
+   "start": 215.2,
+   "end": 221.7,
+   "title": "Komendatura",
+   "sub": "muntazam ro‘yxatdan o‘tish shart"
+  },
+  {
+   "start": 248.0,
+   "end": 251.6,
+   "title": "Mesxeti turklari",
+   "sub": "1944-yil noyabr"
+  },
+  {
+   "start": 255.4,
+   "end": 260.4,
+   "title": "Volgabo‘yi nemislari",
+   "sub": "Markaziy Osiyoga ko‘chirildi"
+  },
+  {
+   "start": 374.7,
+   "end": 377.2,
+   "title": "Koreys bog‘i",
+   "sub": "Toshkent"
+  },
+  {
+   "start": 383.7,
+   "end": 391.6,
+   "title": "Minnatdorchilik yodgorligi",
+   "sub": "koreys xalqidan o‘zbek xalqiga"
+  }
+ ],
+ "hook": {
+  "start": 0,
+  "end": 7.9
+ },
+ "title": {
+  "start": 8.200000000000001,
+  "end": 13.6,
+  "kicker": "Hujjatli film",
+  "text": "Surgun va Mehr",
+  "sub": "O‘zbekiston bag‘riga olgan xalqlar haqida"
+ },
+ "ending": {
+  "start": 455.62,
+  "end": 462.12,
+  "text": "Surgun va Mehr",
+  "sub": "Bobolarimizning mehri — bizning merosimiz"
+ },
+ "letterbox": [
+  {
+   "start": 0,
+   "end": 14.0
+  },
+  {
+   "start": 454.62,
+   "end": 463.12
+  }
+ ],
+ "flashes": [
+  7.8500000000000005
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 7.9,
+   "mood": "tension",
+   "intensity": 0.85
+  },
+  {
+   "start": 7.9,
+   "end": 13.8,
+   "mood": "dark",
+   "intensity": 0.65
+  },
+  {
+   "start": 13.8,
+   "end": 49.58,
+   "mood": "warm",
+   "intensity": 0.4
+  },
+  {
+   "start": 49.58,
+   "end": 81.02,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "start": 81.02,
+   "end": 95.0,
+   "mood": "dark",
+   "intensity": 0.4
+  },
+  {
+   "start": 95.0,
+   "end": 125.28,
+   "mood": "tension",
+   "intensity": 0.75
+  },
+  {
+   "start": 125.28,
+   "end": 153.52,
+   "mood": "dark",
+   "intensity": 0.7
+  },
+  {
+   "start": 153.52,
+   "end": 177.16,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "start": 177.16,
+   "end": 208.72,
+   "mood": "tension",
+   "intensity": 0.9
+  },
+  {
+   "start": 208.72,
+   "end": 268.1,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "start": 268.1,
+   "end": 286.06,
+   "mood": "dark",
+   "intensity": 0.45
+  },
+  {
+   "start": 286.06,
+   "end": 311.32,
+   "mood": "warm",
+   "intensity": 0.7
+  },
+  {
+   "start": 311.32,
+   "end": 341.06,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 341.06,
+   "end": 370.1,
+   "mood": "warm",
+   "intensity": 0.55
+  },
+  {
+   "start": 370.1,
+   "end": 404.76,
+   "mood": "hope",
+   "intensity": 0.75
+  },
+  {
+   "start": 404.76,
+   "end": 420.66,
+   "mood": "hope",
+   "intensity": 0.9
+  },
+  {
+   "start": 420.66,
+   "end": 465.12,
+   "mood": "warm",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.8,
+   "type": "riser",
+   "gain": 0.35
+  },
+  {
+   "t": 2.45,
+   "type": "impact",
+   "gain": 0.8
+  },
+  {
+   "t": 2.7,
+   "type": "impact",
+   "gain": 0.7
+  },
+  {
+   "t": 4.55,
+   "type": "swell",
+   "gain": 0.35
+  },
+  {
+   "t": 4.75,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 7.9,
+   "type": "boom",
+   "gain": 0.9
+  },
+  {
+   "t": 7.9,
+   "type": "riser",
+   "gain": 0.45
+  },
+  {
+   "t": 8.8,
+   "type": "shimmer",
+   "gain": 0.4
+  },
+  {
+   "t": 34.84,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 37.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 45.92,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 49.23,
+   "type": "whoosh",
+   "gain": 0.55
+  },
+  {
+   "t": 57.72,
+   "type": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 58.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 81.02,
+   "type": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 81.02,
+   "type": "boom",
+   "gain": 0.75
+  },
+  {
+   "t": 83.1,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 85.0,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 104.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 109.72,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 110.8,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 119.57000000000001,
+   "type": "whoosh",
+   "gain": 0.55
+  },
+  {
+   "t": 120.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 149.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 153.52,
+   "type": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 153.52,
+   "type": "boom",
+   "gain": 0.75
+  },
+  {
+   "t": 155.9,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 159.9,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 168.72,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 169.25,
+   "type": "impact",
+   "gain": 0.7
+  },
+  {
+   "t": 170.99,
+   "type": "whoosh",
+   "gain": 0.55
+  },
+  {
+   "t": 177.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 189.84,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 190.1,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 203.2,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 215.29999999999998,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 240.8,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 248.1,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 255.5,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 268.1,
+   "type": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 268.1,
+   "type": "boom",
+   "gain": 0.75
+  },
+  {
+   "t": 269.72,
+   "type": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 270.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 294.6,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 305.4,
+   "type": "impact",
+   "gain": 0.7
+  },
+  {
+   "t": 307.64000000000004,
+   "type": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 308.4,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 311.32,
+   "type": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 311.32,
+   "type": "boom",
+   "gain": 0.75
+  },
+  {
+   "t": 313.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 362.5,
+   "type": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 370.1,
+   "type": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 370.1,
+   "type": "boom",
+   "gain": 0.75
+  },
+  {
+   "t": 374.8,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 376.96000000000004,
+   "type": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 377.8,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 383.8,
+   "type": "shimmer",
+   "gain": 0.18
+  },
+  {
+   "t": 394.2,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 413.82000000000005,
+   "type": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 417.7,
+   "type": "whoosh",
+   "gain": 0.18
+  },
+  {
+   "t": 455.82,
+   "type": "shimmer",
+   "gain": 0.35
+  }
+ ]
+}

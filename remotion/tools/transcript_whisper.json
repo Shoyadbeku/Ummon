@@ -1,0 +1,5109 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.88,
+  "text": " Maxallangizni kozaldingizga keltiri.",
+  "words": [
+   {
+    "w": " Maxallangizni",
+    "s": 0.0,
+    "e": 0.8
+   },
+   {
+    "w": " kozaldingizga",
+    "s": 0.8,
+    "e": 1.54
+   },
+   {
+    "w": " keltiri.",
+    "s": 1.54,
+    "e": 1.88
+   }
+  ]
+ },
+ {
+  "start": 2.2,
+  "end": 6.8,
+  "text": " Ixtimal bazarda en mazali sabzili salatini satadigan kareis apabardur.",
+  "words": [
+   {
+    "w": " Ixtimal",
+    "s": 2.2,
+    "e": 2.94
+   },
+   {
+    "w": " bazarda",
+    "s": 2.94,
+    "e": 3.36
+   },
+   {
+    "w": " en",
+    "s": 3.36,
+    "e": 3.9
+   },
+   {
+    "w": " mazali",
+    "s": 3.9,
+    "e": 4.4
+   },
+   {
+    "w": " sabzili",
+    "s": 4.4,
+    "e": 4.86
+   },
+   {
+    "w": " salatini",
+    "s": 4.86,
+    "e": 5.3
+   },
+   {
+    "w": " satadigan",
+    "s": 5.3,
+    "e": 5.72
+   },
+   {
+    "w": " kareis",
+    "s": 5.72,
+    "e": 6.14
+   },
+   {
+    "w": " apabardur.",
+    "s": 6.14,
+    "e": 6.8
+   }
+  ]
+ },
+ {
+  "start": 6.98,
+  "end": 11.08,
+  "text": " Ixtimal kochangizda yashay digan tatar ayla toylarda chak-chak bishirada.",
+  "words": [
+   {
+    "w": " Ixtimal",
+    "s": 6.98,
+    "e": 7.6
+   },
+   {
+    "w": " kochangizda",
+    "s": 7.6,
+    "e": 8.38
+   },
+   {
+    "w": " yashay",
+    "s": 8.38,
+    "e": 8.6
+   },
+   {
+    "w": " digan",
+    "s": 8.6,
+    "e": 8.86
+   },
+   {
+    "w": " tatar",
+    "s": 8.86,
+    "e": 9.28
+   },
+   {
+    "w": " ayla",
+    "s": 9.28,
+    "e": 9.66
+   },
+   {
+    "w": " toylarda",
+    "s": 9.66,
+    "e": 10.12
+   },
+   {
+    "w": " chak",
+    "s": 10.12,
+    "e": 10.54
+   },
+   {
+    "w": "-chak",
+    "s": 10.54,
+    "e": 10.76
+   },
+   {
+    "w": " bishirada.",
+    "s": 10.76,
+    "e": 11.08
+   }
+  ]
+ },
+ {
+  "start": 11.3,
+  "end": 16.5,
+  "text": " Ixtimal sınıftashlaringiz arasida kim, pak, yaki, li familiali balalar bolgandir.",
+  "words": [
+   {
+    "w": " Ixtimal",
+    "s": 11.3,
+    "e": 12.04
+   },
+   {
+    "w": " sınıftashlaringiz",
+    "s": 12.04,
+    "e": 13.04
+   },
+   {
+    "w": " arasida",
+    "s": 13.04,
+    "e": 13.38
+   },
+   {
+    "w": " kim,",
+    "s": 13.38,
+    "e": 13.98
+   },
+   {
+    "w": " pak,",
+    "s": 14.22,
+    "e": 14.52
+   },
+   {
+    "w": " yaki,",
+    "s": 14.6,
+    "e": 14.86
+   },
+   {
+    "w": " li",
+    "s": 14.96,
+    "e": 15.12
+   },
+   {
+    "w": " familiali",
+    "s": 15.12,
+    "e": 15.7
+   },
+   {
+    "w": " balalar",
+    "s": 15.7,
+    "e": 15.96
+   },
+   {
+    "w": " bolgandir.",
+    "s": 15.96,
+    "e": 16.5
+   }
+  ]
+ },
+ {
+  "start": 17.3,
+  "end": 21.14,
+  "text": " Biz bunga shunchalik organib qalganmiz ki, hech oyla kormaymiz.",
+  "words": [
+   {
+    "w": " Biz",
+    "s": 17.009999999999998,
+    "e": 17.38
+   },
+   {
+    "w": " bunga",
+    "s": 17.38,
+    "e": 17.72
+   },
+   {
+    "w": " shunchalik",
+    "s": 17.72,
+    "e": 18.52
+   },
+   {
+    "w": " organib",
+    "s": 18.52,
+    "e": 18.92
+   },
+   {
+    "w": " qalganmiz",
+    "s": 18.92,
+    "e": 19.34
+   },
+   {
+    "w": " ki,",
+    "s": 19.34,
+    "e": 19.5
+   },
+   {
+    "w": " hech",
+    "s": 19.52,
+    "e": 20.16
+   },
+   {
+    "w": " oyla",
+    "s": 20.16,
+    "e": 20.52
+   },
+   {
+    "w": " kormaymiz.",
+    "s": 20.52,
+    "e": 21.14
+   }
+  ]
+ },
+ {
+  "start": 21.34,
+  "end": 22.8,
+  "text": " Lekin bir sabal berin.",
+  "words": [
+   {
+    "w": " Lekin",
+    "s": 21.34,
+    "e": 22.08
+   },
+   {
+    "w": " bir",
+    "s": 22.08,
+    "e": 22.2
+   },
+   {
+    "w": " sabal",
+    "s": 22.2,
+    "e": 22.54
+   },
+   {
+    "w": " berin.",
+    "s": 22.54,
+    "e": 22.8
+   }
+  ]
+ },
+ {
+  "start": 23.36,
+  "end": 25.4,
+  "text": " Kareislar Uzbekistange qayirdan kelgan.",
+  "words": [
+   {
+    "w": " Kareislar",
+    "s": 23.36,
+    "e": 24.1
+   },
+   {
+    "w": " Uzbekistange",
+    "s": 24.1,
+    "e": 24.58
+   },
+   {
+    "w": " qayirdan",
+    "s": 24.58,
+    "e": 25.16
+   },
+   {
+    "w": " kelgan.",
+    "s": 25.16,
+    "e": 25.4
+   }
+  ]
+ },
+ {
+  "start": 25.6,
+  "end": 28.1,
+  "text": " Kareya bu yerdan necha min kilometr uzaqda.",
+  "words": [
+   {
+    "w": " Kareya",
+    "s": 25.6,
+    "e": 26.34
+   },
+   {
+    "w": " bu",
+    "s": 26.34,
+    "e": 26.46
+   },
+   {
+    "w": " yerdan",
+    "s": 26.46,
+    "e": 26.82
+   },
+   {
+    "w": " necha",
+    "s": 26.82,
+    "e": 27.14
+   },
+   {
+    "w": " min",
+    "s": 27.14,
+    "e": 27.28
+   },
+   {
+    "w": " kilometr",
+    "s": 27.28,
+    "e": 27.78
+   },
+   {
+    "w": " uzaqda.",
+    "s": 27.78,
+    "e": 28.1
+   }
+  ]
+ },
+ {
+  "start": 28.1,
+  "end": 31.56,
+  "text": " Qarim tatarlarichi. Qarim esi qara dengiz buydi.",
+  "words": [
+   {
+    "w": " Qarim",
+    "s": 28.1,
+    "e": 29.04
+   },
+   {
+    "w": " tatarlarichi.",
+    "s": 29.04,
+    "e": 29.62
+   },
+   {
+    "w": " Qarim",
+    "s": 29.74,
+    "e": 30.46
+   },
+   {
+    "w": " esi",
+    "s": 30.46,
+    "e": 30.66
+   },
+   {
+    "w": " qara",
+    "s": 30.66,
+    "e": 30.96
+   },
+   {
+    "w": " dengiz",
+    "s": 30.96,
+    "e": 31.28
+   },
+   {
+    "w": " buydi.",
+    "s": 31.28,
+    "e": 31.56
+   }
+  ]
+ },
+ {
+  "start": 32.12,
+  "end": 35.6,
+  "text": " Jabab shundaki, ular bu yergi osxaxish bilan kelishmagan.",
+  "words": [
+   {
+    "w": " Jabab",
+    "s": 32.12,
+    "e": 32.84
+   },
+   {
+    "w": " shundaki,",
+    "s": 32.84,
+    "e": 33.16
+   },
+   {
+    "w": " ular",
+    "s": 33.26,
+    "e": 33.84
+   },
+   {
+    "w": " bu",
+    "s": 33.84,
+    "e": 34.0
+   },
+   {
+    "w": " yergi",
+    "s": 34.0,
+    "e": 34.26
+   },
+   {
+    "w": " osxaxish",
+    "s": 34.26,
+    "e": 34.86
+   },
+   {
+    "w": " bilan",
+    "s": 34.86,
+    "e": 35.12
+   },
+   {
+    "w": " kelishmagan.",
+    "s": 35.12,
+    "e": 35.6
+   }
+  ]
+ },
+ {
+  "start": 35.78,
+  "end": 39.36,
+  "text": " Ularini bir kechada, mal tashi digan wagonlarga salib,",
+  "words": [
+   {
+    "w": " Ularini",
+    "s": 35.78,
+    "e": 36.5
+   },
+   {
+    "w": " bir",
+    "s": 36.5,
+    "e": 36.78
+   },
+   {
+    "w": " kechada,",
+    "s": 36.78,
+    "e": 37.18
+   },
+   {
+    "w": " mal",
+    "s": 37.3,
+    "e": 37.76
+   },
+   {
+    "w": " tashi",
+    "s": 37.76,
+    "e": 38.12
+   },
+   {
+    "w": " digan",
+    "s": 38.12,
+    "e": 38.44
+   },
+   {
+    "w": " wagonlarga",
+    "s": 38.44,
+    "e": 39.04
+   },
+   {
+    "w": " salib,",
+    "s": 39.04,
+    "e": 39.36
+   }
+  ]
+ },
+ {
+  "start": 39.4,
+  "end": 42.24,
+  "text": " kop hallarda hech narsa chushunturmastan jonachishgan.",
+  "words": [
+   {
+    "w": " kop",
+    "s": 39.4,
+    "e": 39.78
+   },
+   {
+    "w": " hallarda",
+    "s": 39.78,
+    "e": 40.34
+   },
+   {
+    "w": " hech",
+    "s": 40.34,
+    "e": 40.68
+   },
+   {
+    "w": " narsa",
+    "s": 40.68,
+    "e": 40.96
+   },
+   {
+    "w": " chushunturmastan",
+    "s": 40.96,
+    "e": 41.76
+   },
+   {
+    "w": " jonachishgan.",
+    "s": 41.76,
+    "e": 42.24
+   }
+  ]
+ },
+ {
+  "start": 42.56,
+  "end": 44.16,
+  "text": " Bazlar yolda wafat etgan.",
+  "words": [
+   {
+    "w": " Bazlar",
+    "s": 42.56,
+    "e": 43.28
+   },
+   {
+    "w": " yolda",
+    "s": 43.28,
+    "e": 43.7
+   },
+   {
+    "w": " wafat",
+    "s": 43.7,
+    "e": 43.92
+   },
+   {
+    "w": " etgan.",
+    "s": 43.92,
+    "e": 44.16
+   }
+  ]
+ },
+ {
+  "start": 44.32,
+  "end": 47.84,
+  "text": " Trik yetip gelganlar neysa, bizning baba-bualarimiz kutubalgan.",
+  "words": [
+   {
+    "w": " Trik",
+    "s": 44.32,
+    "e": 44.84
+   },
+   {
+    "w": " yetip",
+    "s": 44.84,
+    "e": 45.12
+   },
+   {
+    "w": " gelganlar",
+    "s": 45.12,
+    "e": 45.56
+   },
+   {
+    "w": " neysa,",
+    "s": 45.56,
+    "e": 45.92
+   },
+   {
+    "w": " bizning",
+    "s": 45.92,
+    "e": 46.52
+   },
+   {
+    "w": " baba",
+    "s": 46.52,
+    "e": 46.84
+   },
+   {
+    "w": "-bualarimiz",
+    "s": 46.84,
+    "e": 47.4
+   },
+   {
+    "w": " kutubalgan.",
+    "s": 47.4,
+    "e": 47.84
+   }
+  ]
+ },
+ {
+  "start": 48.92,
+  "end": 53.14,
+  "text": " Bu videoda Uzbekistange butun-butun xalqlar qanday surgun qilinganini,",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 48.68,
+    "e": 49.04
+   },
+   {
+    "w": " videoda",
+    "s": 49.04,
+    "e": 49.5
+   },
+   {
+    "w": " Uzbekistange",
+    "s": 49.5,
+    "e": 50.42
+   },
+   {
+    "w": " butun",
+    "s": 50.42,
+    "e": 50.98
+   },
+   {
+    "w": "-butun",
+    "s": 50.98,
+    "e": 51.3
+   },
+   {
+    "w": " xalqlar",
+    "s": 51.3,
+    "e": 51.68
+   },
+   {
+    "w": " qanday",
+    "s": 51.68,
+    "e": 52.22
+   },
+   {
+    "w": " surgun",
+    "s": 52.22,
+    "e": 52.66
+   },
+   {
+    "w": " qilinganini,",
+    "s": 52.66,
+    "e": 53.14
+   }
+  ]
+ },
+ {
+  "start": 53.24,
+  "end": 56.6,
+  "text": " nega bu haqda on yiller davamida gepirish taqiqlanganini,",
+  "words": [
+   {
+    "w": " nega",
+    "s": 53.24,
+    "e": 53.86
+   },
+   {
+    "w": " bu",
+    "s": 53.86,
+    "e": 53.96
+   },
+   {
+    "w": " haqda",
+    "s": 53.96,
+    "e": 54.22
+   },
+   {
+    "w": " on",
+    "s": 54.22,
+    "e": 54.44
+   },
+   {
+    "w": " yiller",
+    "s": 54.44,
+    "e": 54.8
+   },
+   {
+    "w": " davamida",
+    "s": 54.8,
+    "e": 55.36
+   },
+   {
+    "w": " gepirish",
+    "s": 55.36,
+    "e": 55.72
+   },
+   {
+    "w": " taqiqlanganini,",
+    "s": 55.72,
+    "e": 56.6
+   }
+  ]
+ },
+ {
+  "start": 56.6,
+  "end": 60.64,
+  "text": " va atababalarimiz bu adamlargi qanday munasabatta bolganini geplashamiz.",
+  "words": [
+   {
+    "w": " va",
+    "s": 56.6,
+    "e": 56.94
+   },
+   {
+    "w": " atababalarimiz",
+    "s": 56.94,
+    "e": 57.84
+   },
+   {
+    "w": " bu",
+    "s": 57.84,
+    "e": 58.0
+   },
+   {
+    "w": " adamlargi",
+    "s": 58.0,
+    "e": 58.46
+   },
+   {
+    "w": " qanday",
+    "s": 58.46,
+    "e": 59.02
+   },
+   {
+    "w": " munasabatta",
+    "s": 59.02,
+    "e": 59.64
+   },
+   {
+    "w": " bolganini",
+    "s": 59.64,
+    "e": 60.12
+   },
+   {
+    "w": " geplashamiz.",
+    "s": 60.12,
+    "e": 60.64
+   }
+  ]
+ },
+ {
+  "start": 61.32,
+  "end": 66.92,
+  "text": " Akhri da, Tashkentta turgan, lekin kopchilik manasini bilmay digan bir yadgarli xaqda idaman.",
+  "words": [
+   {
+    "w": " Akhri",
+    "s": 61.199999999999996,
+    "e": 61.62
+   },
+   {
+    "w": " da,",
+    "s": 61.62,
+    "e": 61.78
+   },
+   {
+    "w": " Tashkentta",
+    "s": 61.84,
+    "e": 62.58
+   },
+   {
+    "w": " turgan,",
+    "s": 62.58,
+    "e": 62.82
+   },
+   {
+    "w": " lekin",
+    "s": 62.98,
+    "e": 63.4
+   },
+   {
+    "w": " kopchilik",
+    "s": 63.4,
+    "e": 63.94
+   },
+   {
+    "w": " manasini",
+    "s": 63.94,
+    "e": 64.58
+   },
+   {
+    "w": " bilmay",
+    "s": 64.58,
+    "e": 64.92
+   },
+   {
+    "w": " digan",
+    "s": 64.92,
+    "e": 65.22
+   },
+   {
+    "w": " bir",
+    "s": 65.22,
+    "e": 65.6
+   },
+   {
+    "w": " yadgarli",
+    "s": 65.6,
+    "e": 66.26
+   },
+   {
+    "w": " xaqda",
+    "s": 66.26,
+    "e": 66.62
+   },
+   {
+    "w": " idaman.",
+    "s": 66.62,
+    "e": 66.92
+   }
+  ]
+ },
+ {
+  "start": 67.22,
+  "end": 68.6,
+  "text": " Bashidan bashlayamiz.",
+  "words": [
+   {
+    "w": " Bashidan",
+    "s": 67.22,
+    "e": 68.06
+   },
+   {
+    "w": " bashlayamiz.",
+    "s": 68.06,
+    "e": 68.6
+   }
+  ]
+ },
+ {
+  "start": 69.48,
+  "end": 70.9,
+  "text": " 1937-ci il.",
+  "words": [
+   {
+    "w": " 1937",
+    "s": 69.48,
+    "e": 70.32
+   },
+   {
+    "w": "-ci",
+    "s": 70.32,
+    "e": 70.74
+   },
+   {
+    "w": " il.",
+    "s": 70.74,
+    "e": 70.9
+   }
+  ]
+ },
+ {
+  "start": 71.0,
+  "end": 74.74,
+  "text": " Sovet itifakinin en chekke sharqi, Vladivostok atrafi.",
+  "words": [
+   {
+    "w": " Sovet",
+    "s": 71.0,
+    "e": 71.74
+   },
+   {
+    "w": " itifakinin",
+    "s": 71.74,
+    "e": 72.32
+   },
+   {
+    "w": " en",
+    "s": 72.32,
+    "e": 72.58
+   },
+   {
+    "w": " chekke",
+    "s": 72.58,
+    "e": 73.0
+   },
+   {
+    "w": " sharqi,",
+    "s": 73.0,
+    "e": 73.42
+   },
+   {
+    "w": " Vladivostok",
+    "s": 73.5,
+    "e": 74.32
+   },
+   {
+    "w": " atrafi.",
+    "s": 74.32,
+    "e": 74.74
+   }
+  ]
+ },
+ {
+  "start": 74.88,
+  "end": 77.76,
+  "text": " Bu yerdda yuz yillerden beri kareislar yasharda.",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 74.88,
+    "e": 75.42
+   },
+   {
+    "w": " yerdda",
+    "s": 75.42,
+    "e": 75.74
+   },
+   {
+    "w": " yuz",
+    "s": 75.74,
+    "e": 75.92
+   },
+   {
+    "w": " yillerden",
+    "s": 75.92,
+    "e": 76.34
+   },
+   {
+    "w": " beri",
+    "s": 76.34,
+    "e": 76.64
+   },
+   {
+    "w": " kareislar",
+    "s": 76.64,
+    "e": 77.38
+   },
+   {
+    "w": " yasharda.",
+    "s": 77.38,
+    "e": 77.76
+   }
+  ]
+ },
+ {
+  "start": 77.94,
+  "end": 80.56,
+  "text": " Ular dekganchili qilip shaliyi yetishtirisharda.",
+  "words": [
+   {
+    "w": " Ular",
+    "s": 77.94,
+    "e": 78.42
+   },
+   {
+    "w": " dekganchili",
+    "s": 78.42,
+    "e": 79.04
+   },
+   {
+    "w": " qilip",
+    "s": 79.04,
+    "e": 79.32
+   },
+   {
+    "w": " shaliyi",
+    "s": 79.32,
+    "e": 79.94
+   },
+   {
+    "w": " yetishtirisharda.",
+    "s": 79.94,
+    "e": 80.56
+   }
+  ]
+ },
+ {
+  "start": 81.2,
+  "end": 85.14,
+  "text": " Moshapaytta Sovet itifaku koshni Yaponyadan katli xavatirdaydi.",
+  "words": [
+   {
+    "w": " Moshapaytta",
+    "s": 81.2,
+    "e": 82.0
+   },
+   {
+    "w": " Sovet",
+    "s": 82.0,
+    "e": 82.62
+   },
+   {
+    "w": " itifaku",
+    "s": 82.62,
+    "e": 83.12
+   },
+   {
+    "w": " koshni",
+    "s": 83.12,
+    "e": 83.48
+   },
+   {
+    "w": " Yaponyadan",
+    "s": 83.48,
+    "e": 84.02
+   },
+   {
+    "w": " katli",
+    "s": 84.02,
+    "e": 84.52
+   },
+   {
+    "w": " xavatirdaydi.",
+    "s": 84.52,
+    "e": 85.14
+   }
+  ]
+ },
+ {
+  "start": 85.14,
+  "end": 89.98,
+  "text": " Vaskibada, kareislar Yaponyaga casusli qilishi munkun digan shufa paydaa buldi.",
+  "words": [
+   {
+    "w": " Vaskibada,",
+    "s": 85.14,
+    "e": 86.22
+   },
+   {
+    "w": " kareislar",
+    "s": 86.34,
+    "e": 87.06
+   },
+   {
+    "w": " Yaponyaga",
+    "s": 87.06,
+    "e": 87.64
+   },
+   {
+    "w": " casusli",
+    "s": 87.64,
+    "e": 88.32
+   },
+   {
+    "w": " qilishi",
+    "s": 88.32,
+    "e": 88.56
+   },
+   {
+    "w": " munkun",
+    "s": 88.56,
+    "e": 88.84
+   },
+   {
+    "w": " digan",
+    "s": 88.84,
+    "e": 89.1
+   },
+   {
+    "w": " shufa",
+    "s": 89.1,
+    "e": 89.32
+   },
+   {
+    "w": " paydaa",
+    "s": 89.32,
+    "e": 89.7
+   },
+   {
+    "w": " buldi.",
+    "s": 89.7,
+    "e": 89.98
+   }
+  ]
+ },
+ {
+  "start": 90.14,
+  "end": 94.68,
+  "text": " Hechkanday dalil yog edi, lekin Stalin davrda shufganin ozi yetarli idi.",
+  "words": [
+   {
+    "w": " Hechkanday",
+    "s": 90.14,
+    "e": 90.94
+   },
+   {
+    "w": " dalil",
+    "s": 90.94,
+    "e": 91.3
+   },
+   {
+    "w": " yog",
+    "s": 91.3,
+    "e": 91.46
+   },
+   {
+    "w": " edi,",
+    "s": 91.46,
+    "e": 91.76
+   },
+   {
+    "w": " lekin",
+    "s": 91.76,
+    "e": 92.2
+   },
+   {
+    "w": " Stalin",
+    "s": 92.2,
+    "e": 92.54
+   },
+   {
+    "w": " davrda",
+    "s": 92.54,
+    "e": 93.0
+   },
+   {
+    "w": " shufganin",
+    "s": 93.0,
+    "e": 93.84
+   },
+   {
+    "w": " ozi",
+    "s": 93.84,
+    "e": 94.14
+   },
+   {
+    "w": " yetarli",
+    "s": 94.14,
+    "e": 94.54
+   },
+   {
+    "w": " idi.",
+    "s": 94.54,
+    "e": 94.68
+   }
+  ]
+ },
+ {
+  "start": 95.92,
+  "end": 101.14,
+  "text": " 1937-ci ilin sentyabridan nayabrigache qarib 172.000 kareis,",
+  "words": [
+   {
+    "w": " 1937",
+    "s": 95.92,
+    "e": 96.72
+   },
+   {
+    "w": "-ci",
+    "s": 96.72,
+    "e": 97.0
+   },
+   {
+    "w": " ilin",
+    "s": 97.0,
+    "e": 97.2
+   },
+   {
+    "w": " sentyabridan",
+    "s": 97.2,
+    "e": 97.92
+   },
+   {
+    "w": " nayabrigache",
+    "s": 97.92,
+    "e": 98.76
+   },
+   {
+    "w": " qarib",
+    "s": 98.76,
+    "e": 99.46
+   },
+   {
+    "w": " 172",
+    "s": 99.46,
+    "e": 100.48
+   },
+   {
+    "w": ".000",
+    "s": 100.48,
+    "e": 100.76
+   },
+   {
+    "w": " kareis,",
+    "s": 100.76,
+    "e": 101.14
+   }
+  ]
+ },
+ {
+  "start": 101.16,
+  "end": 106.02,
+  "text": " yani uzaq sharktaki değerli barcha kareis ahalisi poizlargi yuklandi.",
+  "words": [
+   {
+    "w": " yani",
+    "s": 101.16,
+    "e": 101.56
+   },
+   {
+    "w": " uzaq",
+    "s": 101.56,
+    "e": 102.16
+   },
+   {
+    "w": " sharktaki",
+    "s": 102.16,
+    "e": 102.58
+   },
+   {
+    "w": " değerli",
+    "s": 102.58,
+    "e": 102.98
+   },
+   {
+    "w": " barcha",
+    "s": 102.98,
+    "e": 103.52
+   },
+   {
+    "w": " kareis",
+    "s": 103.52,
+    "e": 104.06
+   },
+   {
+    "w": " ahalisi",
+    "s": 104.06,
+    "e": 104.56
+   },
+   {
+    "w": " poizlargi",
+    "s": 104.56,
+    "e": 105.48
+   },
+   {
+    "w": " yuklandi.",
+    "s": 105.48,
+    "e": 106.02
+   }
+  ]
+ },
+ {
+  "start": 106.12,
+  "end": 111.36,
+  "text": " Ularna 6.000 km-dan artiq masafaga Qazagistan va Uzbekistanga jonatishti.",
+  "words": [
+   {
+    "w": " Ularna",
+    "s": 106.12,
+    "e": 106.84
+   },
+   {
+    "w": " 6",
+    "s": 106.84,
+    "e": 107.36
+   },
+   {
+    "w": ".000",
+    "s": 107.36,
+    "e": 107.68
+   },
+   {
+    "w": " km",
+    "s": 107.68,
+    "e": 107.92
+   },
+   {
+    "w": "-dan",
+    "s": 107.92,
+    "e": 108.42
+   },
+   {
+    "w": " artiq",
+    "s": 108.42,
+    "e": 108.66
+   },
+   {
+    "w": " masafaga",
+    "s": 108.66,
+    "e": 109.1
+   },
+   {
+    "w": " Qazagistan",
+    "s": 109.1,
+    "e": 110.0
+   },
+   {
+    "w": " va",
+    "s": 110.0,
+    "e": 110.2
+   },
+   {
+    "w": " Uzbekistanga",
+    "s": 110.2,
+    "e": 110.82
+   },
+   {
+    "w": " jonatishti.",
+    "s": 110.82,
+    "e": 111.36
+   }
+  ]
+ },
+ {
+  "start": 111.48,
+  "end": 112.74,
+  "text": " Endi tasawur qiling.",
+  "words": [
+   {
+    "w": " Endi",
+    "s": 111.48,
+    "e": 111.96
+   },
+   {
+    "w": " tasawur",
+    "s": 111.96,
+    "e": 112.44
+   },
+   {
+    "w": " qiling.",
+    "s": 112.44,
+    "e": 112.74
+   }
+  ]
+ },
+ {
+  "start": 112.9,
+  "end": 115.12,
+  "text": " Bir ay davamida mal tashidi ganda.",
+  "words": [
+   {
+    "w": " Bir",
+    "s": 112.9,
+    "e": 113.4
+   },
+   {
+    "w": " ay",
+    "s": 113.4,
+    "e": 113.58
+   },
+   {
+    "w": " davamida",
+    "s": 113.58,
+    "e": 114.12
+   },
+   {
+    "w": " mal",
+    "s": 114.12,
+    "e": 114.42
+   },
+   {
+    "w": " tashidi",
+    "s": 114.42,
+    "e": 114.94
+   },
+   {
+    "w": " ganda.",
+    "s": 114.94,
+    "e": 115.12
+   }
+  ]
+ },
+ {
+  "start": 115.14,
+  "end": 116.12,
+  "text": " Qazagistan vagon da keti yapsiz.",
+  "words": [
+   {
+    "w": " Qazagistan",
+    "s": 115.14,
+    "e": 115.16
+   },
+   {
+    "w": " vagon",
+    "s": 115.16,
+    "e": 115.4
+   },
+   {
+    "w": " da",
+    "s": 115.4,
+    "e": 115.6
+   },
+   {
+    "w": " keti",
+    "s": 115.6,
+    "e": 115.8
+   },
+   {
+    "w": " yapsiz.",
+    "s": 115.8,
+    "e": 116.12
+   }
+  ]
+ },
+ {
+  "start": 116.28,
+  "end": 119.64,
+  "text": " Ichida ayallar, balalar va keksalar bor.",
+  "words": [
+   {
+    "w": " Ichida",
+    "s": 116.28,
+    "e": 117.0
+   },
+   {
+    "w": " ayallar,",
+    "s": 117.0,
+    "e": 117.82
+   },
+   {
+    "w": " balalar",
+    "s": 117.94,
+    "e": 118.64
+   },
+   {
+    "w": " va",
+    "s": 118.64,
+    "e": 118.94
+   },
+   {
+    "w": " keksalar",
+    "s": 118.94,
+    "e": 119.38
+   },
+   {
+    "w": " bor.",
+    "s": 119.38,
+    "e": 119.64
+   }
+  ]
+ },
+ {
+  "start": 120.02,
+  "end": 124.0,
+  "text": " Yolda avqat xam, su xam, issi qim xam yetishmaydi.",
+  "words": [
+   {
+    "w": " Yolda",
+    "s": 120.02,
+    "e": 120.74
+   },
+   {
+    "w": " avqat",
+    "s": 120.74,
+    "e": 121.2
+   },
+   {
+    "w": " xam,",
+    "s": 121.2,
+    "e": 121.48
+   },
+   {
+    "w": " su",
+    "s": 121.62,
+    "e": 122.02
+   },
+   {
+    "w": " xam,",
+    "s": 122.02,
+    "e": 122.54
+   },
+   {
+    "w": " issi",
+    "s": 122.54,
+    "e": 122.94
+   },
+   {
+    "w": " qim",
+    "s": 122.94,
+    "e": 123.3
+   },
+   {
+    "w": " xam",
+    "s": 123.3,
+    "e": 123.54
+   },
+   {
+    "w": " yetishmaydi.",
+    "s": 123.54,
+    "e": 124.0
+   }
+  ]
+ },
+ {
+  "start": 124.64,
+  "end": 130.18,
+  "text": " Guvahlarinin eslashiche, yolda wafat etkenlarnin jasadi qar ustada qaldirib ketilgan.",
+  "words": [
+   {
+    "w": " Guvahlarinin",
+    "s": 124.64,
+    "e": 125.36
+   },
+   {
+    "w": " eslashiche,",
+    "s": 125.36,
+    "e": 125.96
+   },
+   {
+    "w": " yolda",
+    "s": 126.1,
+    "e": 126.92
+   },
+   {
+    "w": " wafat",
+    "s": 126.92,
+    "e": 127.22
+   },
+   {
+    "w": " etkenlarnin",
+    "s": 127.22,
+    "e": 127.84
+   },
+   {
+    "w": " jasadi",
+    "s": 127.84,
+    "e": 128.26
+   },
+   {
+    "w": " qar",
+    "s": 128.26,
+    "e": 128.98
+   },
+   {
+    "w": " ustada",
+    "s": 128.98,
+    "e": 129.34
+   },
+   {
+    "w": " qaldirib",
+    "s": 129.34,
+    "e": 129.84
+   },
+   {
+    "w": " ketilgan.",
+    "s": 129.84,
+    "e": 130.18
+   }
+  ]
+ },
+ {
+  "start": 131.14,
+  "end": 134.72,
+  "text": " Ilk yillarda halak bolgan kareislar sani haqda turli bahalar bor.",
+  "words": [
+   {
+    "w": " Ilk",
+    "s": 130.79999999999998,
+    "e": 131.16
+   },
+   {
+    "w": " yillarda",
+    "s": 131.16,
+    "e": 131.56
+   },
+   {
+    "w": " halak",
+    "s": 131.56,
+    "e": 131.9
+   },
+   {
+    "w": " bolgan",
+    "s": 131.9,
+    "e": 132.24
+   },
+   {
+    "w": " kareislar",
+    "s": 132.24,
+    "e": 132.7
+   },
+   {
+    "w": " sani",
+    "s": 132.7,
+    "e": 133.04
+   },
+   {
+    "w": " haqda",
+    "s": 133.04,
+    "e": 133.28
+   },
+   {
+    "w": " turli",
+    "s": 133.28,
+    "e": 133.92
+   },
+   {
+    "w": " bahalar",
+    "s": 133.92,
+    "e": 134.44
+   },
+   {
+    "w": " bor.",
+    "s": 134.44,
+    "e": 134.72
+   }
+  ]
+ },
+ {
+  "start": 135.3,
+  "end": 139.44,
+  "text": " Tarixchilar ularna 16.000-dan 50.000-gece dep xasawlashadi.",
+  "words": [
+   {
+    "w": " Tarixchilar",
+    "s": 135.3,
+    "e": 136.02
+   },
+   {
+    "w": " ularna",
+    "s": 136.02,
+    "e": 136.38
+   },
+   {
+    "w": " 16",
+    "s": 136.38,
+    "e": 136.8
+   },
+   {
+    "w": ".000",
+    "s": 136.8,
+    "e": 137.22
+   },
+   {
+    "w": "-dan",
+    "s": 137.22,
+    "e": 137.56
+   },
+   {
+    "w": " 50",
+    "s": 137.56,
+    "e": 138.06
+   },
+   {
+    "w": ".000",
+    "s": 138.06,
+    "e": 138.48
+   },
+   {
+    "w": "-gece",
+    "s": 138.48,
+    "e": 138.68
+   },
+   {
+    "w": " dep",
+    "s": 138.68,
+    "e": 138.88
+   },
+   {
+    "w": " xasawlashadi.",
+    "s": 138.88,
+    "e": 139.44
+   }
+  ]
+ },
+ {
+  "start": 139.72,
+  "end": 141.78,
+  "text": " Endi ikkinchi tolpun geotamiz.",
+  "words": [
+   {
+    "w": " Endi",
+    "s": 139.72,
+    "e": 140.44
+   },
+   {
+    "w": " ikkinchi",
+    "s": 140.44,
+    "e": 140.96
+   },
+   {
+    "w": " tolpun",
+    "s": 140.96,
+    "e": 141.24
+   },
+   {
+    "w": " geotamiz.",
+    "s": 141.24,
+    "e": 141.78
+   }
+  ]
+ },
+ {
+  "start": 142.08,
+  "end": 144.04,
+  "text": " 1944-ci il.",
+  "words": [
+   {
+    "w": " 1944",
+    "s": 142.08,
+    "e": 142.8
+   },
+   {
+    "w": "-ci",
+    "s": 142.8,
+    "e": 143.8
+   },
+   {
+    "w": " il.",
+    "s": 143.8,
+    "e": 144.04
+   }
+  ]
+ },
+ {
+  "start": 144.04,
+  "end": 145.62,
+  "text": " Urush xali tugemagan.",
+  "words": [
+   {
+    "w": " Urush",
+    "s": 144.04,
+    "e": 144.9
+   },
+   {
+    "w": " xali",
+    "s": 144.9,
+    "e": 145.22
+   },
+   {
+    "w": " tugemagan.",
+    "s": 145.22,
+    "e": 145.62
+   }
+  ]
+ },
+ {
+  "start": 145.86,
+  "end": 149.64,
+  "text": " Qirim yarim orali fashislardan endigina azad qilin geridi.",
+  "words": [
+   {
+    "w": " Qirim",
+    "s": 145.86,
+    "e": 146.52
+   },
+   {
+    "w": " yarim",
+    "s": 146.52,
+    "e": 146.9
+   },
+   {
+    "w": " orali",
+    "s": 146.9,
+    "e": 147.32
+   },
+   {
+    "w": " fashislardan",
+    "s": 147.32,
+    "e": 147.92
+   },
+   {
+    "w": " endigina",
+    "s": 147.92,
+    "e": 148.68
+   },
+   {
+    "w": " azad",
+    "s": 148.68,
+    "e": 149.1
+   },
+   {
+    "w": " qilin",
+    "s": 149.1,
+    "e": 149.36
+   },
+   {
+    "w": " geridi.",
+    "s": 149.36,
+    "e": 149.64
+   }
+  ]
+ },
+ {
+  "start": 149.98,
+  "end": 154.9,
+  "text": " Staling kumati butun Qirim Tatar xalkini dushman bilan hamkarlik qilishta ayidladi.",
+  "words": [
+   {
+    "w": " Staling",
+    "s": 149.98,
+    "e": 150.8
+   },
+   {
+    "w": " kumati",
+    "s": 150.8,
+    "e": 151.22
+   },
+   {
+    "w": " butun",
+    "s": 151.22,
+    "e": 151.98
+   },
+   {
+    "w": " Qirim",
+    "s": 151.98,
+    "e": 152.36
+   },
+   {
+    "w": " Tatar",
+    "s": 152.36,
+    "e": 152.62
+   },
+   {
+    "w": " xalkini",
+    "s": 152.62,
+    "e": 153.04
+   },
+   {
+    "w": " dushman",
+    "s": 153.04,
+    "e": 153.44
+   },
+   {
+    "w": " bilan",
+    "s": 153.44,
+    "e": 153.7
+   },
+   {
+    "w": " hamkarlik",
+    "s": 153.7,
+    "e": 154.24
+   },
+   {
+    "w": " qilishta",
+    "s": 154.24,
+    "e": 154.52
+   },
+   {
+    "w": " ayidladi.",
+    "s": 154.52,
+    "e": 154.9
+   }
+  ]
+ },
+ {
+  "start": 155.22,
+  "end": 156.72,
+  "text": " Butun bir xalkini.",
+  "words": [
+   {
+    "w": " Butun",
+    "s": 155.22,
+    "e": 156.04
+   },
+   {
+    "w": " bir",
+    "s": 156.04,
+    "e": 156.18
+   },
+   {
+    "w": " xalkini.",
+    "s": 156.18,
+    "e": 156.72
+   }
+  ]
+ },
+ {
+  "start": 157.54,
+  "end": 163.08,
+  "text": " Xalboki Ushapaytda Minglab Qirim Tatarlari Qizil Armiyada fashislargi qarishi jang qiliyotkan idi.",
+  "words": [
+   {
+    "w": " Xalboki",
+    "s": 157.54,
+    "e": 157.96
+   },
+   {
+    "w": " Ushapaytda",
+    "s": 157.96,
+    "e": 158.6
+   },
+   {
+    "w": " Minglab",
+    "s": 158.6,
+    "e": 159.34
+   },
+   {
+    "w": " Qirim",
+    "s": 159.34,
+    "e": 159.66
+   },
+   {
+    "w": " Tatarlari",
+    "s": 159.66,
+    "e": 160.2
+   },
+   {
+    "w": " Qizil",
+    "s": 160.2,
+    "e": 160.48
+   },
+   {
+    "w": " Armiyada",
+    "s": 160.48,
+    "e": 160.94
+   },
+   {
+    "w": " fashislargi",
+    "s": 160.94,
+    "e": 161.86
+   },
+   {
+    "w": " qarishi",
+    "s": 161.86,
+    "e": 162.14
+   },
+   {
+    "w": " jang",
+    "s": 162.14,
+    "e": 162.48
+   },
+   {
+    "w": " qiliyotkan",
+    "s": 162.48,
+    "e": 162.92
+   },
+   {
+    "w": " idi.",
+    "s": 162.92,
+    "e": 163.08
+   }
+  ]
+ },
+ {
+  "start": 163.36,
+  "end": 166.38,
+  "text": " 1944-ci ilnin 18-ci mayi.",
+  "words": [
+   {
+    "w": " 1944",
+    "s": 163.36,
+    "e": 163.96
+   },
+   {
+    "w": "-ci",
+    "s": 163.96,
+    "e": 164.84
+   },
+   {
+    "w": " ilnin",
+    "s": 164.84,
+    "e": 165.12
+   },
+   {
+    "w": " 18",
+    "s": 165.12,
+    "e": 165.46
+   },
+   {
+    "w": "-ci",
+    "s": 165.46,
+    "e": 166.02
+   },
+   {
+    "w": " mayi.",
+    "s": 166.02,
+    "e": 166.38
+   }
+  ]
+ },
+ {
+  "start": 166.48,
+  "end": 171.08,
+  "text": " Tang saharda askarlar har bir Tatar xanadaninin eshigini taqqilladi.",
+  "words": [
+   {
+    "w": " Tang",
+    "s": 166.48,
+    "e": 167.16
+   },
+   {
+    "w": " saharda",
+    "s": 167.16,
+    "e": 167.66
+   },
+   {
+    "w": " askarlar",
+    "s": 167.66,
+    "e": 168.62
+   },
+   {
+    "w": " har",
+    "s": 168.62,
+    "e": 168.94
+   },
+   {
+    "w": " bir",
+    "s": 168.94,
+    "e": 169.2
+   },
+   {
+    "w": " Tatar",
+    "s": 169.2,
+    "e": 169.54
+   },
+   {
+    "w": " xanadaninin",
+    "s": 169.54,
+    "e": 170.14
+   },
+   {
+    "w": " eshigini",
+    "s": 170.14,
+    "e": 170.58
+   },
+   {
+    "w": " taqqilladi.",
+    "s": 170.58,
+    "e": 171.08
+   }
+  ]
+ },
+ {
+  "start": 171.24,
+  "end": 174.02,
+  "text": " Ulargi yiginish uchun bar yogu bir nalga.",
+  "words": [
+   {
+    "w": " Ulargi",
+    "s": 171.24,
+    "e": 172.04
+   },
+   {
+    "w": " yiginish",
+    "s": 172.04,
+    "e": 172.44
+   },
+   {
+    "w": " uchun",
+    "s": 172.44,
+    "e": 172.74
+   },
+   {
+    "w": " bar",
+    "s": 172.74,
+    "e": 172.94
+   },
+   {
+    "w": " yogu",
+    "s": 172.94,
+    "e": 173.44
+   },
+   {
+    "w": " bir",
+    "s": 173.44,
+    "e": 173.86
+   },
+   {
+    "w": " nalga.",
+    "s": 173.86,
+    "e": 174.02
+   }
+  ]
+ },
+ {
+  "start": 174.04,
+  "end": 175.44,
+  "text": " Uchgun ichi dakiqa vaqt berildi.",
+  "words": [
+   {
+    "w": " Uchgun",
+    "s": 174.04,
+    "e": 174.12
+   },
+   {
+    "w": " ichi",
+    "s": 174.12,
+    "e": 174.2
+   },
+   {
+    "w": " dakiqa",
+    "s": 174.2,
+    "e": 174.66
+   },
+   {
+    "w": " vaqt",
+    "s": 174.66,
+    "e": 174.96
+   },
+   {
+    "w": " berildi.",
+    "s": 174.96,
+    "e": 175.44
+   }
+  ]
+ },
+ {
+  "start": 176.04,
+  "end": 179.26,
+  "text": " Uchgun ichi da qarib 200.000 kishi poizlargi yuklandi.",
+  "words": [
+   {
+    "w": " Uchgun",
+    "s": 175.76999999999998,
+    "e": 176.2
+   },
+   {
+    "w": " ichi",
+    "s": 176.2,
+    "e": 176.36
+   },
+   {
+    "w": " da",
+    "s": 176.36,
+    "e": 176.5
+   },
+   {
+    "w": " qarib",
+    "s": 176.5,
+    "e": 177.1
+   },
+   {
+    "w": " 200",
+    "s": 177.1,
+    "e": 177.6
+   },
+   {
+    "w": ".000",
+    "s": 177.6,
+    "e": 177.98
+   },
+   {
+    "w": " kishi",
+    "s": 177.98,
+    "e": 178.22
+   },
+   {
+    "w": " poizlargi",
+    "s": 178.22,
+    "e": 178.78
+   },
+   {
+    "w": " yuklandi.",
+    "s": 178.78,
+    "e": 179.26
+   }
+  ]
+ },
+ {
+  "start": 179.32,
+  "end": 182.94,
+  "text": " Ularinin aksariyati ayallar, balalar va keksalar idi.",
+  "words": [
+   {
+    "w": " Ularinin",
+    "s": 179.32,
+    "e": 180.02
+   },
+   {
+    "w": " aksariyati",
+    "s": 180.02,
+    "e": 180.62
+   },
+   {
+    "w": " ayallar,",
+    "s": 180.62,
+    "e": 181.24
+   },
+   {
+    "w": " balalar",
+    "s": 181.4,
+    "e": 181.98
+   },
+   {
+    "w": " va",
+    "s": 181.98,
+    "e": 182.26
+   },
+   {
+    "w": " keksalar",
+    "s": 182.26,
+    "e": 182.72
+   },
+   {
+    "w": " idi.",
+    "s": 182.72,
+    "e": 182.94
+   }
+  ]
+ },
+ {
+  "start": 183.06,
+  "end": 185.68,
+  "text": " Cunki erkeklarinin kopchiligi frontte idi.",
+  "words": [
+   {
+    "w": " Cunki",
+    "s": 183.06,
+    "e": 183.54
+   },
+   {
+    "w": " erkeklarinin",
+    "s": 183.54,
+    "e": 184.44
+   },
+   {
+    "w": " kopchiligi",
+    "s": 184.44,
+    "e": 185.06
+   },
+   {
+    "w": " frontte",
+    "s": 185.06,
+    "e": 185.54
+   },
+   {
+    "w": " idi.",
+    "s": 185.54,
+    "e": 185.68
+   }
+  ]
+ },
+ {
+  "start": 185.94,
+  "end": 188.72,
+  "text": " Bu poizlarinin asasi manzili Uzbekistan idi.",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 185.94,
+    "e": 186.48
+   },
+   {
+    "w": " poizlarinin",
+    "s": 186.48,
+    "e": 187.04
+   },
+   {
+    "w": " asasi",
+    "s": 187.04,
+    "e": 187.48
+   },
+   {
+    "w": " manzili",
+    "s": 187.48,
+    "e": 187.94
+   },
+   {
+    "w": " Uzbekistan",
+    "s": 187.94,
+    "e": 188.56
+   },
+   {
+    "w": " idi.",
+    "s": 188.56,
+    "e": 188.72
+   }
+  ]
+ },
+ {
+  "start": 189.16,
+  "end": 194.76,
+  "text": " 1944-ci ilnin yazida Uzbekistanga 150.000-dan artiq Qirim Tatar yitib geldi.",
+  "words": [
+   {
+    "w": " 1944",
+    "s": 189.16,
+    "e": 189.72
+   },
+   {
+    "w": "-ci",
+    "s": 189.72,
+    "e": 190.46
+   },
+   {
+    "w": " ilnin",
+    "s": 190.46,
+    "e": 190.74
+   },
+   {
+    "w": " yazida",
+    "s": 190.74,
+    "e": 191.18
+   },
+   {
+    "w": " Uzbekistanga",
+    "s": 191.18,
+    "e": 192.16
+   },
+   {
+    "w": " 150",
+    "s": 192.16,
+    "e": 192.58
+   },
+   {
+    "w": ".000",
+    "s": 192.58,
+    "e": 193.16
+   },
+   {
+    "w": "-dan",
+    "s": 193.16,
+    "e": 193.36
+   },
+   {
+    "w": " artiq",
+    "s": 193.36,
+    "e": 193.7
+   },
+   {
+    "w": " Qirim",
+    "s": 193.7,
+    "e": 193.98
+   },
+   {
+    "w": " Tatar",
+    "s": 193.98,
+    "e": 194.22
+   },
+   {
+    "w": " yitib",
+    "s": 194.22,
+    "e": 194.52
+   },
+   {
+    "w": " geldi.",
+    "s": 194.52,
+    "e": 194.76
+   }
+  ]
+ },
+ {
+  "start": 194.92,
+  "end": 197.54,
+  "text": " Lekin yitib gelish bilan azab tugemadi.",
+  "words": [
+   {
+    "w": " Lekin",
+    "s": 194.92,
+    "e": 195.78
+   },
+   {
+    "w": " yitib",
+    "s": 195.78,
+    "e": 196.18
+   },
+   {
+    "w": " gelish",
+    "s": 196.18,
+    "e": 196.46
+   },
+   {
+    "w": " bilan",
+    "s": 196.46,
+    "e": 196.74
+   },
+   {
+    "w": " azab",
+    "s": 196.74,
+    "e": 197.12
+   },
+   {
+    "w": " tugemadi.",
+    "s": 197.12,
+    "e": 197.54
+   }
+  ]
+ },
+ {
+  "start": 197.76,
+  "end": 200.88,
+  "text": " Ularina mahsus kochmanchilar debataxti.",
+  "words": [
+   {
+    "w": " Ularina",
+    "s": 197.76,
+    "e": 198.62
+   },
+   {
+    "w": " mahsus",
+    "s": 198.62,
+    "e": 199.62
+   },
+   {
+    "w": " kochmanchilar",
+    "s": 199.62,
+    "e": 200.28
+   },
+   {
+    "w": " debataxti.",
+    "s": 200.28,
+    "e": 200.88
+   }
+  ]
+ },
+ {
+  "start": 201.24,
+  "end": 203.98,
+  "text": " Komendaturaya muntasam kilib royhatdan otishlari sharti.",
+  "words": [
+   {
+    "w": " Komendaturaya",
+    "s": 201.24,
+    "e": 202.1
+   },
+   {
+    "w": " muntasam",
+    "s": 202.1,
+    "e": 202.58
+   },
+   {
+    "w": " kilib",
+    "s": 202.58,
+    "e": 202.86
+   },
+   {
+    "w": " royhatdan",
+    "s": 202.86,
+    "e": 203.24
+   },
+   {
+    "w": " otishlari",
+    "s": 203.24,
+    "e": 203.7
+   },
+   {
+    "w": " sharti.",
+    "s": 203.7,
+    "e": 203.98
+   }
+  ]
+ },
+ {
+  "start": 204.04,
+  "end": 208.1,
+  "text": " Oz kishlaqidan rohsatsiz chikib ketish qatiiyan taqiqlan genidi.",
+  "words": [
+   {
+    "w": " Oz",
+    "s": 204.04,
+    "e": 204.7
+   },
+   {
+    "w": " kishlaqidan",
+    "s": 204.7,
+    "e": 205.36
+   },
+   {
+    "w": " rohsatsiz",
+    "s": 205.36,
+    "e": 205.92
+   },
+   {
+    "w": " chikib",
+    "s": 205.92,
+    "e": 206.16
+   },
+   {
+    "w": " ketish",
+    "s": 206.16,
+    "e": 206.42
+   },
+   {
+    "w": " qatiiyan",
+    "s": 206.42,
+    "e": 207.34
+   },
+   {
+    "w": " taqiqlan",
+    "s": 207.34,
+    "e": 207.84
+   },
+   {
+    "w": " genidi.",
+    "s": 207.84,
+    "e": 208.1
+   }
+  ]
+ },
+ {
+  "start": 208.28,
+  "end": 212.86,
+  "text": " Bunin ustuge Uzbekistanin issiq iqlima Qirimdan butunlay farqlardi.",
+  "words": [
+   {
+    "w": " Bunin",
+    "s": 208.28,
+    "e": 209.1
+   },
+   {
+    "w": " ustuge",
+    "s": 209.1,
+    "e": 209.34
+   },
+   {
+    "w": " Uzbekistanin",
+    "s": 209.34,
+    "e": 210.34
+   },
+   {
+    "w": " issiq",
+    "s": 210.34,
+    "e": 210.8
+   },
+   {
+    "w": " iqlima",
+    "s": 210.8,
+    "e": 211.22
+   },
+   {
+    "w": " Qirimdan",
+    "s": 211.22,
+    "e": 211.64
+   },
+   {
+    "w": " butunlay",
+    "s": 211.64,
+    "e": 212.18
+   },
+   {
+    "w": " farqlardi.",
+    "s": 212.18,
+    "e": 212.86
+   }
+  ]
+ },
+ {
+  "start": 213.08,
+  "end": 216.02,
+  "text": " U shabaytda bu yirda bezgag king targal genidi.",
+  "words": [
+   {
+    "w": " U",
+    "s": 213.08,
+    "e": 213.5
+   },
+   {
+    "w": " shabaytda",
+    "s": 213.5,
+    "e": 213.94
+   },
+   {
+    "w": " bu",
+    "s": 213.94,
+    "e": 214.08
+   },
+   {
+    "w": " yirda",
+    "s": 214.08,
+    "e": 214.48
+   },
+   {
+    "w": " bezgag",
+    "s": 214.48,
+    "e": 215.18
+   },
+   {
+    "w": " king",
+    "s": 215.18,
+    "e": 215.4
+   },
+   {
+    "w": " targal",
+    "s": 215.4,
+    "e": 215.76
+   },
+   {
+    "w": " genidi.",
+    "s": 215.76,
+    "e": 216.02
+   }
+  ]
+ },
+ {
+  "start": 216.42,
+  "end": 218.88,
+  "text": " Tarixchilarinin yazishi, aynan bezgag,",
+  "words": [
+   {
+    "w": " Tarixchilarinin",
+    "s": 216.42,
+    "e": 217.22
+   },
+   {
+    "w": " yazishi,",
+    "s": 217.22,
+    "e": 217.54
+   },
+   {
+    "w": " aynan",
+    "s": 217.8,
+    "e": 218.3
+   },
+   {
+    "w": " bezgag,",
+    "s": 218.3,
+    "e": 218.88
+   }
+  ]
+ },
+ {
+  "start": 218.94,
+  "end": 223.28,
+  "text": " kelganlar arasta kasallanish va olim kopayishinin asasi sabablaridan biri burgan.",
+  "words": [
+   {
+    "w": " kelganlar",
+    "s": 218.94,
+    "e": 219.64
+   },
+   {
+    "w": " arasta",
+    "s": 219.64,
+    "e": 220.0
+   },
+   {
+    "w": " kasallanish",
+    "s": 220.0,
+    "e": 220.58
+   },
+   {
+    "w": " va",
+    "s": 220.58,
+    "e": 220.76
+   },
+   {
+    "w": " olim",
+    "s": 220.76,
+    "e": 221.14
+   },
+   {
+    "w": " kopayishinin",
+    "s": 221.14,
+    "e": 221.64
+   },
+   {
+    "w": " asasi",
+    "s": 221.64,
+    "e": 222.12
+   },
+   {
+    "w": " sabablaridan",
+    "s": 222.12,
+    "e": 222.78
+   },
+   {
+    "w": " biri",
+    "s": 222.78,
+    "e": 222.98
+   },
+   {
+    "w": " burgan.",
+    "s": 222.98,
+    "e": 223.28
+   }
+  ]
+ },
+ {
+  "start": 223.44,
+  "end": 226.82,
+  "text": " Daslabki yillarda 10.000 lab adamlar xalag boldi.",
+  "words": [
+   {
+    "w": " Daslabki",
+    "s": 223.44,
+    "e": 224.26
+   },
+   {
+    "w": " yillarda",
+    "s": 224.26,
+    "e": 224.62
+   },
+   {
+    "w": " 10",
+    "s": 224.62,
+    "e": 225.16
+   },
+   {
+    "w": ".000",
+    "s": 225.16,
+    "e": 225.5
+   },
+   {
+    "w": " lab",
+    "s": 225.5,
+    "e": 225.7
+   },
+   {
+    "w": " adamlar",
+    "s": 225.7,
+    "e": 226.16
+   },
+   {
+    "w": " xalag",
+    "s": 226.16,
+    "e": 226.48
+   },
+   {
+    "w": " boldi.",
+    "s": 226.48,
+    "e": 226.82
+   }
+  ]
+ },
+ {
+  "start": 226.9,
+  "end": 230.7,
+  "text": " Khuddu shu yili 1944-ci ilni noyabrida",
+  "words": [
+   {
+    "w": " Khuddu",
+    "s": 226.9,
+    "e": 227.46
+   },
+   {
+    "w": " shu",
+    "s": 227.46,
+    "e": 227.64
+   },
+   {
+    "w": " yili",
+    "s": 227.64,
+    "e": 227.94
+   },
+   {
+    "w": " 1944",
+    "s": 227.94,
+    "e": 228.6
+   },
+   {
+    "w": "-ci",
+    "s": 228.6,
+    "e": 229.64
+   },
+   {
+    "w": " ilni",
+    "s": 229.64,
+    "e": 229.94
+   },
+   {
+    "w": " noyabrida",
+    "s": 229.94,
+    "e": 230.7
+   }
+  ]
+ },
+ {
+  "start": 230.7,
+  "end": 234.02,
+  "text": " Gruziyadan 90.000-dan artiq meskheti Turklari",
+  "words": [
+   {
+    "w": " Gruziyadan",
+    "s": 230.7,
+    "e": 231.74
+   },
+   {
+    "w": " 90",
+    "s": 231.74,
+    "e": 232.24
+   },
+   {
+    "w": ".000",
+    "s": 232.24,
+    "e": 232.58
+   },
+   {
+    "w": "-dan",
+    "s": 232.58,
+    "e": 232.76
+   },
+   {
+    "w": " artiq",
+    "s": 232.76,
+    "e": 233.04
+   },
+   {
+    "w": " meskheti",
+    "s": 233.04,
+    "e": 233.52
+   },
+   {
+    "w": " Turklari",
+    "s": 233.52,
+    "e": 234.02
+   }
+  ]
+ },
+ {
+  "start": 234.04,
+  "end": 237.84,
+  "text": " xam Uzbekistan, Qazaqistan va Qirghizistange surgin qilindi.",
+  "words": [
+   {
+    "w": " xam",
+    "s": 234.04,
+    "e": 234.18
+   },
+   {
+    "w": " Uzbekistan,",
+    "s": 234.18,
+    "e": 234.84
+   },
+   {
+    "w": " Qazaqistan",
+    "s": 235.0,
+    "e": 235.88
+   },
+   {
+    "w": " va",
+    "s": 235.88,
+    "e": 236.34
+   },
+   {
+    "w": " Qirghizistange",
+    "s": 236.34,
+    "e": 237.1
+   },
+   {
+    "w": " surgin",
+    "s": 237.1,
+    "e": 237.5
+   },
+   {
+    "w": " qilindi.",
+    "s": 237.5,
+    "e": 237.84
+   }
+  ]
+ },
+ {
+  "start": 238.22,
+  "end": 240.98,
+  "text": " Qirim Yunanlari xam Uzbekistange junatildi.",
+  "words": [
+   {
+    "w": " Qirim",
+    "s": 238.22,
+    "e": 239.02
+   },
+   {
+    "w": " Yunanlari",
+    "s": 239.02,
+    "e": 239.56
+   },
+   {
+    "w": " xam",
+    "s": 239.56,
+    "e": 239.8
+   },
+   {
+    "w": " Uzbekistange",
+    "s": 239.8,
+    "e": 240.4
+   },
+   {
+    "w": " junatildi.",
+    "s": 240.4,
+    "e": 240.98
+   }
+  ]
+ },
+ {
+  "start": 241.36,
+  "end": 243.58,
+  "text": " Ikinchi cahal Urushi gillarida isa",
+  "words": [
+   {
+    "w": " Ikinchi",
+    "s": 241.36,
+    "e": 242.16
+   },
+   {
+    "w": " cahal",
+    "s": 242.16,
+    "e": 242.48
+   },
+   {
+    "w": " Urushi",
+    "s": 242.48,
+    "e": 242.78
+   },
+   {
+    "w": " gillarida",
+    "s": 242.78,
+    "e": 243.26
+   },
+   {
+    "w": " isa",
+    "s": 243.26,
+    "e": 243.58
+   }
+  ]
+ },
+ {
+  "start": 243.58,
+  "end": 246.66,
+  "text": " Volga boydan Nemislar markezi Asgagi kochirildi.",
+  "words": [
+   {
+    "w": " Volga",
+    "s": 243.58,
+    "e": 244.08
+   },
+   {
+    "w": " boydan",
+    "s": 244.08,
+    "e": 244.48
+   },
+   {
+    "w": " Nemislar",
+    "s": 244.48,
+    "e": 245.08
+   },
+   {
+    "w": " markezi",
+    "s": 245.08,
+    "e": 245.54
+   },
+   {
+    "w": " Asgagi",
+    "s": 245.54,
+    "e": 246.06
+   },
+   {
+    "w": " kochirildi.",
+    "s": 246.06,
+    "e": 246.66
+   }
+  ]
+ },
+ {
+  "start": 247.06,
+  "end": 249.8,
+  "text": " Yani, bir nece yili icida Uzbekistan",
+  "words": [
+   {
+    "w": " Yani,",
+    "s": 247.06,
+    "e": 247.86
+   },
+   {
+    "w": " bir",
+    "s": 247.88,
+    "e": 248.2
+   },
+   {
+    "w": " nece",
+    "s": 248.2,
+    "e": 248.48
+   },
+   {
+    "w": " yili",
+    "s": 248.48,
+    "e": 248.78
+   },
+   {
+    "w": " icida",
+    "s": 248.78,
+    "e": 249.0
+   },
+   {
+    "w": " Uzbekistan",
+    "s": 249.0,
+    "e": 249.8
+   }
+  ]
+ },
+ {
+  "start": 249.8,
+  "end": 253.58,
+  "text": " butun-butun khalklar khaydab keltirladigan joya ilandi.",
+  "words": [
+   {
+    "w": " butun",
+    "s": 249.8,
+    "e": 250.42
+   },
+   {
+    "w": "-butun",
+    "s": 250.42,
+    "e": 250.86
+   },
+   {
+    "w": " khalklar",
+    "s": 250.86,
+    "e": 251.4
+   },
+   {
+    "w": " khaydab",
+    "s": 251.4,
+    "e": 252.16
+   },
+   {
+    "w": " keltirladigan",
+    "s": 252.16,
+    "e": 252.86
+   },
+   {
+    "w": " joya",
+    "s": 252.86,
+    "e": 253.2
+   },
+   {
+    "w": " ilandi.",
+    "s": 253.2,
+    "e": 253.58
+   }
+  ]
+ },
+ {
+  "start": 254.3,
+  "end": 256.08,
+  "text": " Endi en muhum saval.",
+  "words": [
+   {
+    "w": " Endi",
+    "s": 254.3,
+    "e": 255.1
+   },
+   {
+    "w": " en",
+    "s": 255.1,
+    "e": 255.28
+   },
+   {
+    "w": " muhum",
+    "s": 255.28,
+    "e": 255.7
+   },
+   {
+    "w": " saval.",
+    "s": 255.7,
+    "e": 256.08
+   }
+  ]
+ },
+ {
+  "start": 256.32,
+  "end": 259.48,
+  "text": " Ular bu yerga kelganida kim kutub aldi?",
+  "words": [
+   {
+    "w": " Ular",
+    "s": 256.32,
+    "e": 257.1
+   },
+   {
+    "w": " bu",
+    "s": 257.1,
+    "e": 257.3
+   },
+   {
+    "w": " yerga",
+    "s": 257.3,
+    "e": 257.62
+   },
+   {
+    "w": " kelganida",
+    "s": 257.62,
+    "e": 258.1
+   },
+   {
+    "w": " kim",
+    "s": 258.1,
+    "e": 258.78
+   },
+   {
+    "w": " kutub",
+    "s": 258.78,
+    "e": 259.18
+   },
+   {
+    "w": " aldi?",
+    "s": 259.18,
+    "e": 259.48
+   }
+  ]
+ },
+ {
+  "start": 259.74,
+  "end": 263.08,
+  "text": " Usha yillarini islang bu Urushi yillari edi.",
+  "words": [
+   {
+    "w": " Usha",
+    "s": 259.74,
+    "e": 260.54
+   },
+   {
+    "w": " yillarini",
+    "s": 260.54,
+    "e": 260.98
+   },
+   {
+    "w": " islang",
+    "s": 260.98,
+    "e": 261.32
+   },
+   {
+    "w": " bu",
+    "s": 261.32,
+    "e": 261.9
+   },
+   {
+    "w": " Urushi",
+    "s": 261.9,
+    "e": 262.56
+   },
+   {
+    "w": " yillari",
+    "s": 262.56,
+    "e": 262.88
+   },
+   {
+    "w": " edi.",
+    "s": 262.88,
+    "e": 263.08
+   }
+  ]
+ },
+ {
+  "start": 263.08,
+  "end": 265.84,
+  "text": " Uzbek ailelarnin uzi xam ac edi.",
+  "words": [
+   {
+    "w": " Uzbek",
+    "s": 263.08,
+    "e": 264.04
+   },
+   {
+    "w": " ailelarnin",
+    "s": 264.04,
+    "e": 264.68
+   },
+   {
+    "w": " uzi",
+    "s": 264.68,
+    "e": 265.04
+   },
+   {
+    "w": " xam",
+    "s": 265.04,
+    "e": 265.3
+   },
+   {
+    "w": " ac",
+    "s": 265.3,
+    "e": 265.52
+   },
+   {
+    "w": " edi.",
+    "s": 265.52,
+    "e": 265.84
+   }
+  ]
+ },
+ {
+  "start": 265.98,
+  "end": 269.92,
+  "text": " Erkeklar frontta, ayallar va balilar daleda edi.",
+  "words": [
+   {
+    "w": " Erkeklar",
+    "s": 265.98,
+    "e": 266.84
+   },
+   {
+    "w": " frontta,",
+    "s": 266.84,
+    "e": 267.34
+   },
+   {
+    "w": " ayallar",
+    "s": 267.46,
+    "e": 268.26
+   },
+   {
+    "w": " va",
+    "s": 268.26,
+    "e": 268.42
+   },
+   {
+    "w": " balilar",
+    "s": 268.42,
+    "e": 268.82
+   },
+   {
+    "w": " daleda",
+    "s": 268.82,
+    "e": 269.64
+   },
+   {
+    "w": " edi.",
+    "s": 269.64,
+    "e": 269.92
+   }
+  ]
+ },
+ {
+  "start": 269.96,
+  "end": 272.06,
+  "text": " Nan kartacga bilan berlardi.",
+  "words": [
+   {
+    "w": " Nan",
+    "s": 269.96,
+    "e": 270.74
+   },
+   {
+    "w": " kartacga",
+    "s": 270.74,
+    "e": 271.42
+   },
+   {
+    "w": " bilan",
+    "s": 271.42,
+    "e": 271.64
+   },
+   {
+    "w": " berlardi.",
+    "s": 271.64,
+    "e": 272.06
+   }
+  ]
+ },
+ {
+  "start": 272.26,
+  "end": 277.2,
+  "text": " Shumga qaramay, surgin qilinganlarinin kopchiligi keyinchalik bir xilnarsani islashgan.",
+  "words": [
+   {
+    "w": " Shumga",
+    "s": 272.26,
+    "e": 273.1
+   },
+   {
+    "w": " qaramay,",
+    "s": 273.1,
+    "e": 273.54
+   },
+   {
+    "w": " surgin",
+    "s": 273.6,
+    "e": 274.2
+   },
+   {
+    "w": " qilinganlarinin",
+    "s": 274.2,
+    "e": 274.86
+   },
+   {
+    "w": " kopchiligi",
+    "s": 274.86,
+    "e": 275.44
+   },
+   {
+    "w": " keyinchalik",
+    "s": 275.44,
+    "e": 276.1
+   },
+   {
+    "w": " bir",
+    "s": 276.1,
+    "e": 276.26
+   },
+   {
+    "w": " xilnarsani",
+    "s": 276.26,
+    "e": 276.78
+   },
+   {
+    "w": " islashgan.",
+    "s": 276.78,
+    "e": 277.2
+   }
+  ]
+ },
+ {
+  "start": 277.42,
+  "end": 280.6,
+  "text": " Uzbek koshnilar ularga uzlarida barnarsani.",
+  "words": [
+   {
+    "w": " Uzbek",
+    "s": 277.42,
+    "e": 278.3
+   },
+   {
+    "w": " koshnilar",
+    "s": 278.3,
+    "e": 278.74
+   },
+   {
+    "w": " ularga",
+    "s": 278.74,
+    "e": 279.2
+   },
+   {
+    "w": " uzlarida",
+    "s": 279.2,
+    "e": 279.82
+   },
+   {
+    "w": " barnarsani.",
+    "s": 279.82,
+    "e": 280.6
+   }
+  ]
+ },
+ {
+  "start": 280.68,
+  "end": 285.06,
+  "text": " Yani, bir burda nan, bir piyala qatig, bir khawuch un berishgan.",
+  "words": [
+   {
+    "w": " Yani,",
+    "s": 280.68,
+    "e": 281.12
+   },
+   {
+    "w": " bir",
+    "s": 281.16,
+    "e": 281.64
+   },
+   {
+    "w": " burda",
+    "s": 281.64,
+    "e": 281.92
+   },
+   {
+    "w": " nan,",
+    "s": 281.92,
+    "e": 282.14
+   },
+   {
+    "w": " bir",
+    "s": 282.36,
+    "e": 282.62
+   },
+   {
+    "w": " piyala",
+    "s": 282.62,
+    "e": 282.96
+   },
+   {
+    "w": " qatig,",
+    "s": 282.96,
+    "e": 283.4
+   },
+   {
+    "w": " bir",
+    "s": 283.56,
+    "e": 283.94
+   },
+   {
+    "w": " khawuch",
+    "s": 283.94,
+    "e": 284.4
+   },
+   {
+    "w": " un",
+    "s": 284.4,
+    "e": 284.56
+   },
+   {
+    "w": " berishgan.",
+    "s": 284.56,
+    "e": 285.06
+   }
+  ]
+ },
+ {
+  "start": 285.2,
+  "end": 287.74,
+  "text": " Ularga kulbelardan cay berishgan.",
+  "words": [
+   {
+    "w": " Ularga",
+    "s": 285.2,
+    "e": 286.08
+   },
+   {
+    "w": " kulbelardan",
+    "s": 286.08,
+    "e": 286.86
+   },
+   {
+    "w": " cay",
+    "s": 286.86,
+    "e": 287.24
+   },
+   {
+    "w": " berishgan.",
+    "s": 287.24,
+    "e": 287.74
+   }
+  ]
+ },
+ {
+  "start": 287.9,
+  "end": 290.5,
+  "text": " Balilarini uz balilarida ikorishgan.",
+  "words": [
+   {
+    "w": " Balilarini",
+    "s": 287.9,
+    "e": 288.78
+   },
+   {
+    "w": " uz",
+    "s": 288.78,
+    "e": 289.22
+   },
+   {
+    "w": " balilarida",
+    "s": 289.22,
+    "e": 289.98
+   },
+   {
+    "w": " ikorishgan.",
+    "s": 289.98,
+    "e": 290.5
+   }
+  ]
+ },
+ {
+  "start": 290.5,
+  "end": 294.12,
+  "text": " Hukumat isa ularini xalk dushmani debatagan edi.",
+  "words": [
+   {
+    "w": " Hukumat",
+    "s": 290.5,
+    "e": 291.82
+   },
+   {
+    "w": " isa",
+    "s": 291.82,
+    "e": 292.02
+   },
+   {
+    "w": " ularini",
+    "s": 292.02,
+    "e": 292.36
+   },
+   {
+    "w": " xalk",
+    "s": 292.36,
+    "e": 292.98
+   },
+   {
+    "w": " dushmani",
+    "s": 292.98,
+    "e": 293.46
+   },
+   {
+    "w": " debatagan",
+    "s": 293.46,
+    "e": 293.9
+   },
+   {
+    "w": " edi.",
+    "s": 293.9,
+    "e": 294.12
+   }
+  ]
+ },
+ {
+  "start": 294.24,
+  "end": 296.94,
+  "text": " Xalk isa ularga mehman dayxaradi.",
+  "words": [
+   {
+    "w": " Xalk",
+    "s": 294.24,
+    "e": 294.98
+   },
+   {
+    "w": " isa",
+    "s": 294.98,
+    "e": 295.36
+   },
+   {
+    "w": " ularga",
+    "s": 295.36,
+    "e": 295.94
+   },
+   {
+    "w": " mehman",
+    "s": 295.94,
+    "e": 296.36
+   },
+   {
+    "w": " dayxaradi.",
+    "s": 296.36,
+    "e": 296.94
+   }
+  ]
+ },
+ {
+  "start": 297.52,
+  "end": 299.02,
+  "text": " Endi bir saval.",
+  "words": [
+   {
+    "w": " Endi",
+    "s": 297.52,
+    "e": 298.28
+   },
+   {
+    "w": " bir",
+    "s": 298.28,
+    "e": 298.66
+   },
+   {
+    "w": " saval.",
+    "s": 298.66,
+    "e": 299.02
+   }
+  ]
+ },
+ {
+  "start": 299.3,
+  "end": 301.98,
+  "text": " Nega bu xakta maktabda okumaganmiz?",
+  "words": [
+   {
+    "w": " Nega",
+    "s": 299.3,
+    "e": 300.06
+   },
+   {
+    "w": " bu",
+    "s": 300.06,
+    "e": 300.32
+   },
+   {
+    "w": " xakta",
+    "s": 300.32,
+    "e": 300.68
+   },
+   {
+    "w": " maktabda",
+    "s": 300.68,
+    "e": 301.38
+   },
+   {
+    "w": " okumaganmiz?",
+    "s": 301.38,
+    "e": 301.98
+   }
+  ]
+ },
+ {
+  "start": 302.66,
+  "end": 305.38,
+  "text": " Chunki bu mavzu taqiqlangan edi.",
+  "words": [
+   {
+    "w": " Chunki",
+    "s": 302.66,
+    "e": 303.42
+   },
+   {
+    "w": " bu",
+    "s": 303.42,
+    "e": 304.0
+   },
+   {
+    "w": " mavzu",
+    "s": 304.0,
+    "e": 304.36
+   },
+   {
+    "w": " taqiqlangan",
+    "s": 304.36,
+    "e": 305.04
+   },
+   {
+    "w": " edi.",
+    "s": 305.04,
+    "e": 305.38
+   }
+  ]
+ },
+ {
+  "start": 305.94,
+  "end": 308.66,
+  "text": " Karaislarnin surguni xakida qayta qurush davir gacha,",
+  "words": [
+   {
+    "w": " Karaislarnin",
+    "s": 305.94,
+    "e": 306.7
+   },
+   {
+    "w": " surguni",
+    "s": 306.7,
+    "e": 307.2
+   },
+   {
+    "w": " xakida",
+    "s": 307.2,
+    "e": 307.46
+   },
+   {
+    "w": " qayta",
+    "s": 307.46,
+    "e": 307.9
+   },
+   {
+    "w": " qurush",
+    "s": 307.9,
+    "e": 308.2
+   },
+   {
+    "w": " davir",
+    "s": 308.2,
+    "e": 308.46
+   },
+   {
+    "w": " gacha,",
+    "s": 308.46,
+    "e": 308.66
+   }
+  ]
+ },
+ {
+  "start": 308.74,
+  "end": 311.88,
+  "text": " yani, birmink tokuz yus saksananchi yillarnin aqir gacha,",
+  "words": [
+   {
+    "w": " yani,",
+    "s": 308.74,
+    "e": 308.98
+   },
+   {
+    "w": " birmink",
+    "s": 309.02,
+    "e": 309.68
+   },
+   {
+    "w": " tokuz",
+    "s": 309.68,
+    "e": 310.0
+   },
+   {
+    "w": " yus",
+    "s": 310.0,
+    "e": 310.18
+   },
+   {
+    "w": " saksananchi",
+    "s": 310.18,
+    "e": 310.7
+   },
+   {
+    "w": " yillarnin",
+    "s": 310.7,
+    "e": 311.14
+   },
+   {
+    "w": " aqir",
+    "s": 311.14,
+    "e": 311.58
+   },
+   {
+    "w": " gacha,",
+    "s": 311.58,
+    "e": 311.88
+   }
+  ]
+ },
+ {
+  "start": 311.98,
+  "end": 313.58,
+  "text": " achiq gapirish mumkinimasti.",
+  "words": [
+   {
+    "w": " achiq",
+    "s": 311.98,
+    "e": 312.52
+   },
+   {
+    "w": " gapirish",
+    "s": 312.52,
+    "e": 312.94
+   },
+   {
+    "w": " mumkinimasti.",
+    "s": 312.94,
+    "e": 313.58
+   }
+  ]
+ },
+ {
+  "start": 314.26,
+  "end": 317.54,
+  "text": " Surgun qilinganlarinin uzi xam farzantlariga kop gapirmagan.",
+  "words": [
+   {
+    "w": " Surgun",
+    "s": 314.26,
+    "e": 315.02
+   },
+   {
+    "w": " qilinganlarinin",
+    "s": 315.02,
+    "e": 315.62
+   },
+   {
+    "w": " uzi",
+    "s": 315.62,
+    "e": 316.0
+   },
+   {
+    "w": " xam",
+    "s": 316.0,
+    "e": 316.22
+   },
+   {
+    "w": " farzantlariga",
+    "s": 316.22,
+    "e": 316.84
+   },
+   {
+    "w": " kop",
+    "s": 316.84,
+    "e": 317.06
+   },
+   {
+    "w": " gapirmagan.",
+    "s": 317.06,
+    "e": 317.54
+   }
+  ]
+ },
+ {
+  "start": 317.72,
+  "end": 318.94,
+  "text": " Chunki qorkishgan.",
+  "words": [
+   {
+    "w": " Chunki",
+    "s": 317.72,
+    "e": 318.14
+   },
+   {
+    "w": " qorkishgan.",
+    "s": 318.14,
+    "e": 318.94
+   }
+  ]
+ },
+ {
+  "start": 319.78,
+  "end": 324.14,
+  "text": " Qobchiligingiz, ushe Karais yaki Tatar siniftaxingiznin ailesin nimalarini",
+  "words": [
+   {
+    "w": " Qobchiligingiz,",
+    "s": 319.78,
+    "e": 320.58
+   },
+   {
+    "w": " ushe",
+    "s": 320.58,
+    "e": 320.88
+   },
+   {
+    "w": " Karais",
+    "s": 320.88,
+    "e": 321.34
+   },
+   {
+    "w": " yaki",
+    "s": 321.34,
+    "e": 321.62
+   },
+   {
+    "w": " Tatar",
+    "s": 321.62,
+    "e": 322.28
+   },
+   {
+    "w": " siniftaxingiznin",
+    "s": 322.28,
+    "e": 323.04
+   },
+   {
+    "w": " ailesin",
+    "s": 323.04,
+    "e": 323.62
+   },
+   {
+    "w": " nimalarini",
+    "s": 323.62,
+    "e": 324.14
+   }
+  ]
+ },
+ {
+  "start": 324.14,
+  "end": 326.64,
+  "text": " bashtan kechirganini hech xachan bulmagansiz.",
+  "words": [
+   {
+    "w": " bashtan",
+    "s": 324.14,
+    "e": 324.56
+   },
+   {
+    "w": " kechirganini",
+    "s": 324.56,
+    "e": 325.16
+   },
+   {
+    "w": " hech",
+    "s": 325.16,
+    "e": 325.74
+   },
+   {
+    "w": " xachan",
+    "s": 325.74,
+    "e": 326.04
+   },
+   {
+    "w": " bulmagansiz.",
+    "s": 326.04,
+    "e": 326.64
+   }
+  ]
+ },
+ {
+  "start": 327.26,
+  "end": 330.72,
+  "text": " Qirim Tatarlari uz vatanlariga qaytish xukukini faqat",
+  "words": [
+   {
+    "w": " Qirim",
+    "s": 327.26,
+    "e": 328.06
+   },
+   {
+    "w": " Tatarlari",
+    "s": 328.06,
+    "e": 328.68
+   },
+   {
+    "w": " uz",
+    "s": 328.68,
+    "e": 328.8
+   },
+   {
+    "w": " vatanlariga",
+    "s": 328.8,
+    "e": 329.42
+   },
+   {
+    "w": " qaytish",
+    "s": 329.42,
+    "e": 329.8
+   },
+   {
+    "w": " xukukini",
+    "s": 329.8,
+    "e": 330.3
+   },
+   {
+    "w": " faqat",
+    "s": 330.3,
+    "e": 330.72
+   }
+  ]
+ },
+ {
+  "start": 330.72,
+  "end": 333.52,
+  "text": " birmink tokuz yus saksananchi yillarnin aqirida aldi.",
+  "words": [
+   {
+    "w": " birmink",
+    "s": 330.72,
+    "e": 331.26
+   },
+   {
+    "w": " tokuz",
+    "s": 331.26,
+    "e": 331.56
+   },
+   {
+    "w": " yus",
+    "s": 331.56,
+    "e": 331.76
+   },
+   {
+    "w": " saksananchi",
+    "s": 331.76,
+    "e": 332.3
+   },
+   {
+    "w": " yillarnin",
+    "s": 332.3,
+    "e": 332.64
+   },
+   {
+    "w": " aqirida",
+    "s": 332.64,
+    "e": 333.16
+   },
+   {
+    "w": " aldi.",
+    "s": 333.16,
+    "e": 333.52
+   }
+  ]
+ },
+ {
+  "start": 333.8,
+  "end": 335.66,
+  "text": " Qobchiligi Qirimga qaytib getdi.",
+  "words": [
+   {
+    "w": " Qobchiligi",
+    "s": 333.8,
+    "e": 334.6
+   },
+   {
+    "w": " Qirimga",
+    "s": 334.6,
+    "e": 335.02
+   },
+   {
+    "w": " qaytib",
+    "s": 335.02,
+    "e": 335.32
+   },
+   {
+    "w": " getdi.",
+    "s": 335.32,
+    "e": 335.66
+   }
+  ]
+ },
+ {
+  "start": 335.8,
+  "end": 338.4,
+  "text": " Lekin bir kismi Uzbekistanda qaldi.",
+  "words": [
+   {
+    "w": " Lekin",
+    "s": 335.8,
+    "e": 336.6
+   },
+   {
+    "w": " bir",
+    "s": 336.6,
+    "e": 336.8
+   },
+   {
+    "w": " kismi",
+    "s": 336.8,
+    "e": 337.12
+   },
+   {
+    "w": " Uzbekistanda",
+    "s": 337.12,
+    "e": 337.96
+   },
+   {
+    "w": " qaldi.",
+    "s": 337.96,
+    "e": 338.4
+   }
+  ]
+ },
+ {
+  "start": 338.42,
+  "end": 342.2,
+  "text": " Chunki ularinin balilari va nevarilari bu yirda togulgan idi.",
+  "words": [
+   {
+    "w": " Chunki",
+    "s": 338.42,
+    "e": 338.9
+   },
+   {
+    "w": " ularinin",
+    "s": 338.9,
+    "e": 339.34
+   },
+   {
+    "w": " balilari",
+    "s": 339.34,
+    "e": 340.04
+   },
+   {
+    "w": " va",
+    "s": 340.04,
+    "e": 340.14
+   },
+   {
+    "w": " nevarilari",
+    "s": 340.14,
+    "e": 340.86
+   },
+   {
+    "w": " bu",
+    "s": 340.86,
+    "e": 341.28
+   },
+   {
+    "w": " yirda",
+    "s": 341.28,
+    "e": 341.68
+   },
+   {
+    "w": " togulgan",
+    "s": 341.68,
+    "e": 342.08
+   },
+   {
+    "w": " idi.",
+    "s": 342.08,
+    "e": 342.2
+   }
+  ]
+ },
+ {
+  "start": 342.46,
+  "end": 345.26,
+  "text": " Ular uchun bu yer xam vatanga ilangan idi.",
+  "words": [
+   {
+    "w": " Ular",
+    "s": 342.46,
+    "e": 342.96
+   },
+   {
+    "w": " uchun",
+    "s": 342.96,
+    "e": 343.28
+   },
+   {
+    "w": " bu",
+    "s": 343.28,
+    "e": 343.48
+   },
+   {
+    "w": " yer",
+    "s": 343.48,
+    "e": 343.7
+   },
+   {
+    "w": " xam",
+    "s": 343.7,
+    "e": 344.02
+   },
+   {
+    "w": " vatanga",
+    "s": 344.02,
+    "e": 344.68
+   },
+   {
+    "w": " ilangan",
+    "s": 344.68,
+    "e": 345.08
+   },
+   {
+    "w": " idi.",
+    "s": 345.08,
+    "e": 345.26
+   }
+  ]
+ },
+ {
+  "start": 346.22,
+  "end": 348.56,
+  "text": " Karaislarnin qobchiligi isa shu yirda qaldi.",
+  "words": [
+   {
+    "w": " Karaislarnin",
+    "s": 346.22,
+    "e": 347.02
+   },
+   {
+    "w": " qobchiligi",
+    "s": 347.02,
+    "e": 347.5
+   },
+   {
+    "w": " isa",
+    "s": 347.5,
+    "e": 347.74
+   },
+   {
+    "w": " shu",
+    "s": 347.74,
+    "e": 347.94
+   },
+   {
+    "w": " yirda",
+    "s": 347.94,
+    "e": 348.24
+   },
+   {
+    "w": " qaldi.",
+    "s": 348.24,
+    "e": 348.56
+   }
+  ]
+ },
+ {
+  "start": 348.56,
+  "end": 352.4,
+  "text": " Bugun Uzbekistanda yuz yetmish mindan artuk Karais yasaydi.",
+  "words": [
+   {
+    "w": " Bugun",
+    "s": 348.56,
+    "e": 349.44
+   },
+   {
+    "w": " Uzbekistanda",
+    "s": 349.44,
+    "e": 350.1
+   },
+   {
+    "w": " yuz",
+    "s": 350.1,
+    "e": 350.58
+   },
+   {
+    "w": " yetmish",
+    "s": 350.58,
+    "e": 351.04
+   },
+   {
+    "w": " mindan",
+    "s": 351.04,
+    "e": 351.38
+   },
+   {
+    "w": " artuk",
+    "s": 351.38,
+    "e": 351.64
+   },
+   {
+    "w": " Karais",
+    "s": 351.64,
+    "e": 351.96
+   },
+   {
+    "w": " yasaydi.",
+    "s": 351.96,
+    "e": 352.4
+   }
+  ]
+ },
+ {
+  "start": 352.48,
+  "end": 356.1,
+  "text": " Bu, markezi Asiadagi enkatta Karais yamasi.",
+  "words": [
+   {
+    "w": " Bu,",
+    "s": 352.48,
+    "e": 353.0
+   },
+   {
+    "w": " markezi",
+    "s": 353.14,
+    "e": 353.74
+   },
+   {
+    "w": " Asiadagi",
+    "s": 353.74,
+    "e": 354.44
+   },
+   {
+    "w": " enkatta",
+    "s": 354.44,
+    "e": 355.16
+   },
+   {
+    "w": " Karais",
+    "s": 355.16,
+    "e": 355.68
+   },
+   {
+    "w": " yamasi.",
+    "s": 355.68,
+    "e": 356.1
+   }
+  ]
+ },
+ {
+  "start": 356.3,
+  "end": 360.2,
+  "text": " Endi videonin bashida vada qilgan yadgarlikke keldik.",
+  "words": [
+   {
+    "w": " Endi",
+    "s": 356.3,
+    "e": 356.78
+   },
+   {
+    "w": " videonin",
+    "s": 356.78,
+    "e": 357.8
+   },
+   {
+    "w": " bashida",
+    "s": 357.8,
+    "e": 358.28
+   },
+   {
+    "w": " vada",
+    "s": 358.28,
+    "e": 358.68
+   },
+   {
+    "w": " qilgan",
+    "s": 358.68,
+    "e": 359.06
+   },
+   {
+    "w": " yadgarlikke",
+    "s": 359.06,
+    "e": 359.86
+   },
+   {
+    "w": " keldik.",
+    "s": 359.86,
+    "e": 360.2
+   }
+  ]
+ },
+ {
+  "start": 360.72,
+  "end": 362.92,
+  "text": " Tashkentda Karais bagi bar.",
+  "words": [
+   {
+    "w": " Tashkentda",
+    "s": 360.72,
+    "e": 361.68
+   },
+   {
+    "w": " Karais",
+    "s": 361.68,
+    "e": 362.38
+   },
+   {
+    "w": " bagi",
+    "s": 362.38,
+    "e": 362.72
+   },
+   {
+    "w": " bar.",
+    "s": 362.72,
+    "e": 362.92
+   }
+  ]
+ },
+ {
+  "start": 363.56,
+  "end": 366.18,
+  "text": " Unda Karaislar Uzbekistange qochirilganinin",
+  "words": [
+   {
+    "w": " Unda",
+    "s": 363.28,
+    "e": 363.76
+   },
+   {
+    "w": " Karaislar",
+    "s": 363.76,
+    "e": 364.72
+   },
+   {
+    "w": " Uzbekistange",
+    "s": 364.72,
+    "e": 365.44
+   },
+   {
+    "w": " qochirilganinin",
+    "s": 365.44,
+    "e": 366.18
+   }
+  ]
+ },
+ {
+  "start": 366.18,
+  "end": 369.54,
+  "text": " saksan yilligi munasabati bilan yadgarlik ornatilgan.",
+  "words": [
+   {
+    "w": " saksan",
+    "s": 366.18,
+    "e": 366.82
+   },
+   {
+    "w": " yilligi",
+    "s": 366.82,
+    "e": 367.24
+   },
+   {
+    "w": " munasabati",
+    "s": 367.24,
+    "e": 367.84
+   },
+   {
+    "w": " bilan",
+    "s": 367.84,
+    "e": 368.08
+   },
+   {
+    "w": " yadgarlik",
+    "s": 368.08,
+    "e": 368.98
+   },
+   {
+    "w": " ornatilgan.",
+    "s": 368.98,
+    "e": 369.54
+   }
+  ]
+ },
+ {
+  "start": 369.72,
+  "end": 373.72,
+  "text": " Bu yadgarlik Karais xalqi ushe agir yillarda",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 369.72,
+    "e": 370.42
+   },
+   {
+    "w": " yadgarlik",
+    "s": 370.42,
+    "e": 371.0
+   },
+   {
+    "w": " Karais",
+    "s": 371.0,
+    "e": 371.78
+   },
+   {
+    "w": " xalqi",
+    "s": 371.78,
+    "e": 372.12
+   },
+   {
+    "w": " ushe",
+    "s": 372.12,
+    "e": 372.7
+   },
+   {
+    "w": " agir",
+    "s": 372.7,
+    "e": 373.24
+   },
+   {
+    "w": " yillarda",
+    "s": 373.24,
+    "e": 373.72
+   }
+  ]
+ },
+ {
+  "start": 373.72,
+  "end": 378.54,
+  "text": " ozlarini qabul qilgan Uzbek xalqiga minnattarchilik bilgi sifatta qoyilgan.",
+  "words": [
+   {
+    "w": " ozlarini",
+    "s": 373.72,
+    "e": 374.32
+   },
+   {
+    "w": " qabul",
+    "s": 374.32,
+    "e": 374.72
+   },
+   {
+    "w": " qilgan",
+    "s": 374.72,
+    "e": 375.1
+   },
+   {
+    "w": " Uzbek",
+    "s": 375.1,
+    "e": 375.62
+   },
+   {
+    "w": " xalqiga",
+    "s": 375.62,
+    "e": 376.1
+   },
+   {
+    "w": " minnattarchilik",
+    "s": 376.1,
+    "e": 377.3
+   },
+   {
+    "w": " bilgi",
+    "s": 377.3,
+    "e": 377.66
+   },
+   {
+    "w": " sifatta",
+    "s": 377.66,
+    "e": 378.06
+   },
+   {
+    "w": " qoyilgan.",
+    "s": 378.06,
+    "e": 378.54
+   }
+  ]
+ },
+ {
+  "start": 378.56,
+  "end": 380.04,
+  "text": " Oylab korin.",
+  "words": [
+   {
+    "w": " Oylab",
+    "s": 378.56,
+    "e": 379.82
+   },
+   {
+    "w": " korin.",
+    "s": 379.82,
+    "e": 380.04
+   }
+  ]
+ },
+ {
+  "start": 380.18,
+  "end": 384.2,
+  "text": " Bir xalq bashqa xalqga saksan yildankiin rakhmat,",
+  "words": [
+   {
+    "w": " Bir",
+    "s": 380.18,
+    "e": 380.76
+   },
+   {
+    "w": " xalq",
+    "s": 380.76,
+    "e": 381.14
+   },
+   {
+    "w": " bashqa",
+    "s": 381.14,
+    "e": 381.86
+   },
+   {
+    "w": " xalqga",
+    "s": 381.86,
+    "e": 382.24
+   },
+   {
+    "w": " saksan",
+    "s": 382.24,
+    "e": 382.8
+   },
+   {
+    "w": " yildankiin",
+    "s": 382.8,
+    "e": 383.46
+   },
+   {
+    "w": " rakhmat,",
+    "s": 383.46,
+    "e": 384.2
+   }
+  ]
+ },
+ {
+  "start": 384.34,
+  "end": 387.38,
+  "text": " bizni ac qaldirmadingizdib yadgarlik qoygan.",
+  "words": [
+   {
+    "w": " bizni",
+    "s": 384.34,
+    "e": 384.92
+   },
+   {
+    "w": " ac",
+    "s": 384.92,
+    "e": 385.14
+   },
+   {
+    "w": " qaldirmadingizdib",
+    "s": 385.14,
+    "e": 386.22
+   },
+   {
+    "w": " yadgarlik",
+    "s": 386.22,
+    "e": 387.04
+   },
+   {
+    "w": " qoygan.",
+    "s": 387.04,
+    "e": 387.38
+   }
+  ]
+ },
+ {
+  "start": 387.5,
+  "end": 390.5,
+  "text": " Bu, baba vuvalaringizdin qilgan ishi.",
+  "words": [
+   {
+    "w": " Bu,",
+    "s": 387.5,
+    "e": 388.36
+   },
+   {
+    "w": " baba",
+    "s": 388.5,
+    "e": 389.06
+   },
+   {
+    "w": " vuvalaringizdin",
+    "s": 389.06,
+    "e": 389.92
+   },
+   {
+    "w": " qilgan",
+    "s": 389.92,
+    "e": 390.24
+   },
+   {
+    "w": " ishi.",
+    "s": 390.24,
+    "e": 390.5
+   }
+  ]
+ },
+ {
+  "start": 390.96,
+  "end": 394.56,
+  "text": " Bugun bazarda karey salati satibali yadganingizda,",
+  "words": [
+   {
+    "w": " Bugun",
+    "s": 390.96,
+    "e": 391.88
+   },
+   {
+    "w": " bazarda",
+    "s": 391.88,
+    "e": 392.66
+   },
+   {
+    "w": " karey",
+    "s": 392.66,
+    "e": 393.14
+   },
+   {
+    "w": " salati",
+    "s": 393.14,
+    "e": 393.54
+   },
+   {
+    "w": " satibali",
+    "s": 393.54,
+    "e": 393.94
+   },
+   {
+    "w": " yadganingizda,",
+    "s": 393.94,
+    "e": 394.56
+   }
+  ]
+ },
+ {
+  "start": 394.7,
+  "end": 398.56,
+  "text": " ya ki toyda tatar ashpas pishirgan chakchakni yiyadganingizda,",
+  "words": [
+   {
+    "w": " ya",
+    "s": 394.7,
+    "e": 395.08
+   },
+   {
+    "w": " ki",
+    "s": 395.08,
+    "e": 395.24
+   },
+   {
+    "w": " toyda",
+    "s": 395.24,
+    "e": 395.9
+   },
+   {
+    "w": " tatar",
+    "s": 395.9,
+    "e": 396.68
+   },
+   {
+    "w": " ashpas",
+    "s": 396.68,
+    "e": 397.14
+   },
+   {
+    "w": " pishirgan",
+    "s": 397.14,
+    "e": 397.56
+   },
+   {
+    "w": " chakchakni",
+    "s": 397.56,
+    "e": 398.22
+   },
+   {
+    "w": " yiyadganingizda,",
+    "s": 398.22,
+    "e": 398.68
+   }
+  ]
+ },
+ {
+  "start": 399.24,
+  "end": 400.18,
+  "text": " buni eslang.",
+  "words": [
+   {
+    "w": " buni",
+    "s": 399.24,
+    "e": 399.74
+   },
+   {
+    "w": " eslang.",
+    "s": 399.74,
+    "e": 400.18
+   }
+  ]
+ },
+ {
+  "start": 400.42,
+  "end": 403.92,
+  "text": " Bullarinin harbira artida agir tarix va",
+  "words": [
+   {
+    "w": " Bullarinin",
+    "s": 400.42,
+    "e": 401.34
+   },
+   {
+    "w": " harbira",
+    "s": 401.34,
+    "e": 401.9
+   },
+   {
+    "w": " artida",
+    "s": 401.9,
+    "e": 402.24
+   },
+   {
+    "w": " agir",
+    "s": 402.24,
+    "e": 403.06
+   },
+   {
+    "w": " tarix",
+    "s": 403.06,
+    "e": 403.56
+   },
+   {
+    "w": " va",
+    "s": 403.56,
+    "e": 403.92
+   }
+  ]
+ },
+ {
+  "start": 403.92,
+  "end": 406.54,
+  "text": " Ozbek xalqinin katta yuragi turibdi.",
+  "words": [
+   {
+    "w": " Ozbek",
+    "s": 403.92,
+    "e": 404.68
+   },
+   {
+    "w": " xalqinin",
+    "s": 404.68,
+    "e": 405.14
+   },
+   {
+    "w": " katta",
+    "s": 405.14,
+    "e": 405.82
+   },
+   {
+    "w": " yuragi",
+    "s": 405.82,
+    "e": 406.18
+   },
+   {
+    "w": " turibdi.",
+    "s": 406.18,
+    "e": 406.54
+   }
+  ]
+ },
+ {
+  "start": 406.86,
+  "end": 408.14,
+  "text": " Izaqlarda yazin.",
+  "words": [
+   {
+    "w": " Izaqlarda",
+    "s": 406.86,
+    "e": 407.78
+   },
+   {
+    "w": " yazin.",
+    "s": 407.78,
+    "e": 408.14
+   }
+  ]
+ },
+ {
+  "start": 408.14,
+  "end": 411.14,
+  "text": " Mahallangizda, sınıfingizda, ya ki ishhanangizda",
+  "words": [
+   {
+    "w": " Mahallangizda,",
+    "s": 408.14,
+    "e": 409.38
+   },
+   {
+    "w": " sınıfingizda,",
+    "s": 409.54,
+    "e": 410.46
+   },
+   {
+    "w": " ya",
+    "s": 410.48,
+    "e": 410.56
+   },
+   {
+    "w": " ki",
+    "s": 410.56,
+    "e": 410.7
+   },
+   {
+    "w": " ishhanangizda",
+    "s": 410.7,
+    "e": 411.14
+   }
+  ]
+ },
+ {
+  "start": 411.76,
+  "end": 414.48,
+  "text": " Karais, tatar, turk dostlaringiz bolganma?",
+  "words": [
+   {
+    "w": " Karais,",
+    "s": 411.76,
+    "e": 412.3
+   },
+   {
+    "w": " tatar,",
+    "s": 412.44,
+    "e": 412.96
+   },
+   {
+    "w": " turk",
+    "s": 413.04,
+    "e": 413.48
+   },
+   {
+    "w": " dostlaringiz",
+    "s": 413.48,
+    "e": 414.02
+   },
+   {
+    "w": " bolganma?",
+    "s": 414.02,
+    "e": 414.48
+   }
+  ]
+ },
+ {
+  "start": 414.58,
+  "end": 418.3,
+  "text": " Ular oz ailalarinin tarixi xaqida nimalarini ayitib bergan.",
+  "words": [
+   {
+    "w": " Ular",
+    "s": 414.58,
+    "e": 415.3
+   },
+   {
+    "w": " oz",
+    "s": 415.3,
+    "e": 415.84
+   },
+   {
+    "w": " ailalarinin",
+    "s": 415.84,
+    "e": 416.46
+   },
+   {
+    "w": " tarixi",
+    "s": 416.46,
+    "e": 417.04
+   },
+   {
+    "w": " xaqida",
+    "s": 417.04,
+    "e": 417.32
+   },
+   {
+    "w": " nimalarini",
+    "s": 417.32,
+    "e": 417.8
+   },
+   {
+    "w": " ayitib",
+    "s": 417.8,
+    "e": 418.06
+   },
+   {
+    "w": " bergan.",
+    "s": 418.06,
+    "e": 418.3
+   }
+  ]
+ },
+ {
+  "start": 418.8,
+  "end": 422.72,
+  "text": " Ixtimal, baba vuvalaringiz sorgun qilingallarga yardan bergandir.",
+  "words": [
+   {
+    "w": " Ixtimal,",
+    "s": 418.8,
+    "e": 419.6
+   },
+   {
+    "w": " baba",
+    "s": 419.66,
+    "e": 420.08
+   },
+   {
+    "w": " vuvalaringiz",
+    "s": 420.08,
+    "e": 420.86
+   },
+   {
+    "w": " sorgun",
+    "s": 420.86,
+    "e": 421.26
+   },
+   {
+    "w": " qilingallarga",
+    "s": 421.26,
+    "e": 421.84
+   },
+   {
+    "w": " yardan",
+    "s": 421.84,
+    "e": 422.24
+   },
+   {
+    "w": " bergandir.",
+    "s": 422.24,
+    "e": 422.72
+   }
+  ]
+ },
+ {
+  "start": 422.82,
+  "end": 424.8,
+  "text": " Bu hatiralarini yazib xaldirin.",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 422.82,
+    "e": 423.44
+   },
+   {
+    "w": " hatiralarini",
+    "s": 423.44,
+    "e": 424.14
+   },
+   {
+    "w": " yazib",
+    "s": 424.14,
+    "e": 424.46
+   },
+   {
+    "w": " xaldirin.",
+    "s": 424.46,
+    "e": 424.8
+   }
+  ]
+ },
+ {
+  "start": 424.88,
+  "end": 425.78,
+  "text": " Xar barini oqiyimiz.",
+  "words": [
+   {
+    "w": " Xar",
+    "s": 424.88,
+    "e": 425.2
+   },
+   {
+    "w": " barini",
+    "s": 425.2,
+    "e": 425.44
+   },
+   {
+    "w": " oqiyimiz.",
+    "s": 425.44,
+    "e": 425.78
+   }
+  ]
+ },
+ {
+  "start": 426.3,
+  "end": 429.6,
+  "text": " Agar atababalarimiz tarixi dagi yasirib gelingen",
+  "words": [
+   {
+    "w": " Agar",
+    "s": 426.3,
+    "e": 427.1
+   },
+   {
+    "w": " atababalarimiz",
+    "s": 427.1,
+    "e": 428.22
+   },
+   {
+    "w": " tarixi",
+    "s": 428.22,
+    "e": 428.64
+   },
+   {
+    "w": " dagi",
+    "s": 428.64,
+    "e": 428.94
+   },
+   {
+    "w": " yasirib",
+    "s": 428.94,
+    "e": 429.3
+   },
+   {
+    "w": " gelingen",
+    "s": 429.3,
+    "e": 429.6
+   }
+  ]
+ },
+ {
+  "start": 429.6,
+  "end": 431.4,
+  "text": " hakikatlarini bilishini istasangiz,",
+  "words": [
+   {
+    "w": " hakikatlarini",
+    "s": 429.6,
+    "e": 430.38
+   },
+   {
+    "w": " bilishini",
+    "s": 430.38,
+    "e": 430.74
+   },
+   {
+    "w": " istasangiz,",
+    "s": 430.74,
+    "e": 431.4
+   }
+  ]
+ },
+ {
+  "start": 431.48,
+  "end": 434.18,
+  "text": " xaziraq, qiziqaq kanaliga abuna borin",
+  "words": [
+   {
+    "w": " xaziraq,",
+    "s": 431.48,
+    "e": 432.36
+   },
+   {
+    "w": " qiziqaq",
+    "s": 432.36,
+    "e": 433.0
+   },
+   {
+    "w": " kanaliga",
+    "s": 433.0,
+    "e": 433.5
+   },
+   {
+    "w": " abuna",
+    "s": 433.5,
+    "e": 433.92
+   },
+   {
+    "w": " borin",
+    "s": 433.92,
+    "e": 434.18
+   }
+  ]
+ },
+ {
+  "start": 434.18,
+  "end": 435.7,
+  "text": " va konguraq cani basin.",
+  "words": [
+   {
+    "w": " va",
+    "s": 434.18,
+    "e": 434.52
+   },
+   {
+    "w": " konguraq",
+    "s": 434.52,
+    "e": 435.24
+   },
+   {
+    "w": " cani",
+    "s": 435.24,
+    "e": 435.44
+   },
+   {
+    "w": " basin.",
+    "s": 435.44,
+    "e": 435.7
+   }
+  ]
+ },
+ {
+  "start": 435.7,
+  "end": 439.78,
+  "text": " Bu videonu Karais, tatar, yagi turk dostingizga yibarin.",
+  "words": [
+   {
+    "w": " Bu",
+    "s": 435.7,
+    "e": 436.36
+   },
+   {
+    "w": " videonu",
+    "s": 436.36,
+    "e": 436.78
+   },
+   {
+    "w": " Karais,",
+    "s": 436.78,
+    "e": 437.52
+   },
+   {
+    "w": " tatar,",
+    "s": 437.62,
+    "e": 438.16
+   },
+   {
+    "w": " yagi",
+    "s": 438.16,
+    "e": 438.42
+   },
+   {
+    "w": " turk",
+    "s": 438.42,
+    "e": 438.96
+   },
+   {
+    "w": " dostingizga",
+    "s": 438.96,
+    "e": 439.48
+   },
+   {
+    "w": " yibarin.",
+    "s": 439.48,
+    "e": 439.78
+   }
+  ]
+ },
+ {
+  "start": 439.9,
+  "end": 440.82,
+  "text": " Ular xam kursin.",
+  "words": [
+   {
+    "w": " Ular",
+    "s": 439.9,
+    "e": 440.3
+   },
+   {
+    "w": " xam",
+    "s": 440.3,
+    "e": 440.48
+   },
+   {
+    "w": " kursin.",
+    "s": 440.48,
+    "e": 440.82
+   }
+  ]
+ },
+ {
+  "start": 441.46,
+  "end": 442.2,
+  "text": " Qorishkuncha.",
+  "words": [
+   {
+    "w": " Qorishkuncha.",
+    "s": 441.46,
+    "e": 442.2
+   }
+  ]
+ }
+]
