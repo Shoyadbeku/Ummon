@@ -1,0 +1,27 @@
+{
+  "name": "ummon-hikoya-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tayyorla": "node scripts/tayyorla.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Hikoya out/hikoya.mp4 --codec=h264 --crf=20",
+    "nashr": "node scripts/nashr.mjs",
+    "hammasi": "npm run tayyorla && npm run render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.380",
+    "@remotion/captions": "4.0.380",
+    "@remotion/install-whisper-cpp": "4.0.380",
+    "@remotion/media-utils": "4.0.380",
+    "@remotion/transitions": "4.0.380",
+    "@remotion/google-fonts": "4.0.380",
+    "remotion": "4.0.380",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.6.3"
+  }
+}

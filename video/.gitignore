@@ -1,0 +1,10 @@
+node_modules/
+.whisper/
+.ish/
+kirish/
+out/
+public/ovoz.mp3
+public/musiqa.mp3
+public/sfx/
+public/rasmlar/
+public/loyiha.json

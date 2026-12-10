@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ummon Videolar</title>
+<meta name="description" content="Remotion bilan montaj qilingan hikoya videolarini ko‘rish va yuklab olish.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .vd { padding-block: 48px 80px; display: grid; gap: 28px; }
+  .vd-list { display: grid; gap: 28px; }
+  .vd-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+  .vd-item video { display: block; width: 100%; max-height: 78vh; background: #000; }
+  .vd-meta { padding: 18px 20px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
+  .vd-meta h2 { font-family: var(--f-display); font-size: 20px; font-weight: 700; }
+  .vd-meta p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  .vd-empty { border: 1px dashed var(--line); border-radius: var(--r); padding: 40px 24px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="index.html#bosh" aria-label="Ummon bosh sahifa">
+      <span class="logo-mark">U</span><span class="logo-word">Ummon<b>Video</b></span>
+    </a>
+    <nav class="nav" aria-label="Asosiy menyu">
+      <a href="index.html#bosh">Bosh sahifa</a>
+      <a href="index.html#muharrir">Muharrir</a>
+      <a href="ovoz.html">Ovoz klon</a>
+      <a href="matn.html">Matn → Ovoz</a>
+      <a href="video.html" class="active">Videolar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap vd">
+  <section>
+    <p class="eyebrow">Remotion · hook · subtitr · musiqa</p>
+    <h1>Tayyor <span class="hl">videolar</span></h1>
+    <p class="lead">Ovoz va rasmlar asosida montaj qilingan hikoya videolari. Ko‘ring va bitta tugma bilan MP4 faylni yuklab oling.</p>
+  </section>
+  <section class="vd-list" id="list" aria-live="polite">
+    <p class="vd-empty">Yuklanmoqda…</p>
+  </section>
+</main>
+
+<script>
+  const list = document.getElementById('list');
+  const hajm = (b) => b > 1e6 ? (b / 1e6).toFixed(1) + ' MB' : Math.round(b / 1e3) + ' KB';
+  const daq = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  fetch('videolar/royxat.json', {cache: 'no-cache'})
+    .then((r) => r.ok ? r.json() : [])
+    .catch(() => [])
+    .then((videolar) => {
+      list.replaceChildren();
+      if (!videolar.length) {
+        list.innerHTML = '<p class="vd-empty">Hozircha video yo‘q. Ovoz va rasmlar yuklangach, montaj qilingan video shu yerda paydo bo‘ladi.</p>';
+        return;
+      }
+      for (const v of videolar) {
+        const el = document.createElement('article');
+        el.className = 'vd-item';
+        const video = Object.assign(document.createElement('video'), {controls: true, preload: 'metadata', playsInline: true, src: v.fayl});
+        if (v.poster) video.poster = v.poster;
+        const meta = document.createElement('div');
+        meta.className = 'vd-meta';
+        const matn = document.createElement('div');
+        const h = Object.assign(document.createElement('h2'), {textContent: v.nom});
+        const p = Object.assign(document.createElement('p'), {textContent: [v.olcham, v.davomiylik && daq(v.davomiylik), v.hajm && hajm(v.hajm), v.sana].filter(Boolean).join(' · ')});
+        matn.append(h, p);
+        const a = Object.assign(document.createElement('a'), {className: 'btn btn-primary', href: v.fayl, textContent: 'MP4 yuklab olish'});
+        a.setAttribute('download', v.fayl.split('/').pop());
+        meta.append(matn, a);
+        el.append(video, meta);
+        list.append(el);
+      }
+    });
+</script>
+</body>
+</html>
