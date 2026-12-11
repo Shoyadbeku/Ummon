@@ -55,7 +55,7 @@ sc(0.00, "jd78WAvjakI", 87.0, "J", nat=0.35, fx=["impact"])               # Oxir
 sc(2.20, "DEofpj_3tw0", 40.5, "DE", nat=0.3)                               # Raqib qo'l uzatdi
 sc(3.65, "2weYbhGcxrw", 400.0, nat=0.45, fx=["flash", "whoosh"])          # Jenevada O'zbek bayrog'i
 sc(5.50, "2weYbhGcxrw", 342.0, nat=0.45)
-sc(7.40, "2weYbhGcxrw", 77.0, nat=0.4)                                    # Millionlab odamlar ekran oldida
+sc(7.40, "2weYbhGcxrw", 36.0, nat=0.4)                                    # Millionlab odamlar ekran oldida
 sc(9.10, "2weYbhGcxrw", 305.0, nat=0.45)
 sc(10.90, "2weYbhGcxrw", 665.0, ov=[("hl_champion", 0.15)], nat=0.25, fx=["impact", "flash"], speed=0.7)  # 19-mutlaq jahon chempioni
 sc(14.55, "v9ni9YS4SoE", 1600.0, "FP", ov=[("lt_sindarov_champ", 0.2)])   # Ismi Javohir Sindarov

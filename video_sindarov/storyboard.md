@@ -6,7 +6,7 @@
 | 2 | 00:02.20–00:03.65 | 1.4s | [DEofpj_3tw0](https://www.youtube.com/watch?v=DEofpj_3tw0&t=40s) | 00:40.50 | clip | — |
 | 3 | 00:03.65–00:05.50 | 1.9s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=400s) | 06:40.00 | clip | — · SFX: flash, whoosh |
 | 4 | 00:05.50–00:07.40 | 1.9s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=342s) | 05:42.00 | clip | — |
-| 5 | 00:07.40–00:09.10 | 1.7s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=77s) | 01:17.00 | clip | — |
+| 5 | 00:07.40–00:09.10 | 1.7s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=36s) | 00:36.00 | clip | — |
 | 6 | 00:09.10–00:10.90 | 1.8s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=305s) | 05:05.00 | clip | — |
 | 7 | 00:10.90–00:14.55 | 3.7s | [2weYbhGcxrw](https://www.youtube.com/watch?v=2weYbhGcxrw&t=665s) | 11:05.00 | clip | hl_champion · SFX: impact, flash · slow-mo 0.7x |
 | 8 | 00:14.55–00:16.80 | 2.2s | [v9ni9YS4SoE](https://www.youtube.com/watch?v=v9ni9YS4SoE&t=1600s) | 26:40.00 | clip | lt_sindarov_champ |

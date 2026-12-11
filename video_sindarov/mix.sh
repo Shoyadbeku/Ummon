@@ -16,6 +16,6 @@ ffmpeg -loglevel error -y \
     [3:a]volume=0.55[fx];
     [0:a]volume=1.0[nat];
     [vo][duck][fx][nat]amix=inputs=4:weights='1 0.55 0.6 0.8':normalize=0:duration=first,
-         alimiter=limit=0.93,loudnorm=I=-14:TP=-1.5:LRA=11[aout]" \
-  -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart -shortest "$OUT"
+         alimiter=limit=0.93,loudnorm=I=-14:TP=-1.5:LRA=11,apad,atrim=0:272[aout]" \
+  -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart -t 272 "$OUT"
 echo "OK: $OUT"
