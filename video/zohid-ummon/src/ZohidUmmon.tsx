@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import shotsJson from "./shots.json";
 import { Shot, ShotData } from "./Shot";
-import { FPS, TOTAL_FRAMES, f } from "./timing";
+import { FPS, f } from "./timing";
 import { GOLD, OCEAN, SERIF } from "./fonts";
 import {
   AgeFlip,
@@ -65,13 +65,6 @@ const Grain: React.FC = () => {
         <rect width="100%" height="100%" filter={`url(#n${frame})`} />
       </svg>
     </AbsoluteFill>
-  );
-};
-
-const Progress: React.FC = () => {
-  const frame = useCurrentFrame();
-  return (
-    <div style={{ position: "absolute", top: 0, left: 0, height: 6, width: `${(frame / TOTAL_FRAMES) * 100}%`, background: `linear-gradient(90deg, ${GOLD}, #fff)`, opacity: 0.85 }} />
   );
 };
 
@@ -321,7 +314,6 @@ export const ZohidUmmon: React.FC = () => {
       <Flash at={88.08} color="#fff" peak={0.5} len={12} />
 
       <Grain />
-      <Progress />
 
       {/* ===== AUDIO ===== */}
       <Audio src={staticFile("audio/voice_clean.wav")} volume={1} />
