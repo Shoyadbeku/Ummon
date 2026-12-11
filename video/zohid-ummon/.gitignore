@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Katta manba videolar (snapyt.app orqali qayta yuklanadi, Media_Sources.md ga qarang)
+public/yt/
+public/cuts/

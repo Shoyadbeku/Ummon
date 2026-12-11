@@ -1,0 +1,20 @@
+{
+  "name": "zohid-ummon-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ummon studio: Zohid haqida vertikal hujjatli short (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render ZohidUmmon out/Final_Video_raw.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@types/react": "^19.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549",
+    "typescript": "^7.0.2"
+  }
+}
