@@ -1,0 +1,1653 @@
+{
+  "meta": {
+    "sarlavha": "Buyuk Ipak yo'li: Chan'andan Konstantinopolgacha",
+    "eni": 1080,
+    "boyi": 1920,
+    "fps": 30,
+    "davomiylik": 75.25,
+    "taxminiyVaqt": false
+  },
+  "audio": {
+    "diktor": "ovoz.mp3",
+    "musiqaBalandligi": 0.16,
+    "musiqaNutqdaBalandligi": 0.06,
+    "musiqa": "musiqa.wav"
+  },
+  "subtitr": {
+    "yoqilgan": true,
+    "jumlalar": [
+      {
+        "matn": "Ikki ming yildan ortiq vaqt oldin bitta savdo yo'li Xitoyni O'rta yer dengizi bilan bog'lagan.",
+        "boshi": 0.62,
+        "oxiri": 4.77,
+        "sozlar": [
+          {
+            "s": "Ikki",
+            "boshi": 0.62,
+            "oxiri": 0.81
+          },
+          {
+            "s": "ming",
+            "boshi": 0.81,
+            "oxiri": 1.0
+          },
+          {
+            "s": "yildan",
+            "boshi": 1.0,
+            "oxiri": 1.26
+          },
+          {
+            "s": "ortiq",
+            "boshi": 1.26,
+            "oxiri": 1.49
+          },
+          {
+            "s": "vaqt",
+            "boshi": 1.49,
+            "oxiri": 1.68
+          },
+          {
+            "s": "oldin",
+            "boshi": 1.68,
+            "oxiri": 2.29
+          },
+          {
+            "s": "bitta",
+            "boshi": 2.29,
+            "oxiri": 2.51
+          },
+          {
+            "s": "savdo",
+            "boshi": 2.51,
+            "oxiri": 2.74
+          },
+          {
+            "s": "yo'li",
+            "boshi": 2.74,
+            "oxiri": 2.93
+          },
+          {
+            "s": "Xitoyni",
+            "boshi": 2.93,
+            "oxiri": 3.23
+          },
+          {
+            "s": "O'rta",
+            "boshi": 3.23,
+            "oxiri": 3.42
+          },
+          {
+            "s": "yer",
+            "boshi": 3.42,
+            "oxiri": 3.58
+          },
+          {
+            "s": "dengizi",
+            "boshi": 3.58,
+            "oxiri": 4.21
+          },
+          {
+            "s": "bilan",
+            "boshi": 4.21,
+            "oxiri": 4.44
+          },
+          {
+            "s": "bog'lagan.",
+            "boshi": 4.44,
+            "oxiri": 4.77
+          }
+        ]
+      },
+      {
+        "matn": "Bugun biz uni Buyuk Ipak yo'li deb ataymiz.",
+        "boshi": 5.65,
+        "oxiri": 7.66,
+        "sozlar": [
+          {
+            "s": "Bugun",
+            "boshi": 5.65,
+            "oxiri": 5.93
+          },
+          {
+            "s": "biz",
+            "boshi": 5.93,
+            "oxiri": 6.13
+          },
+          {
+            "s": "uni",
+            "boshi": 6.13,
+            "oxiri": 6.33
+          },
+          {
+            "s": "Buyuk",
+            "boshi": 6.33,
+            "oxiri": 6.61
+          },
+          {
+            "s": "Ipak",
+            "boshi": 6.61,
+            "oxiri": 6.85
+          },
+          {
+            "s": "yo'li",
+            "boshi": 6.85,
+            "oxiri": 7.09
+          },
+          {
+            "s": "deb",
+            "boshi": 7.09,
+            "oxiri": 7.29
+          },
+          {
+            "s": "ataymiz.",
+            "boshi": 7.29,
+            "oxiri": 7.66
+          }
+        ]
+      },
+      {
+        "matn": "Bu nomni 1877-yilda nemis geografi Ferdinand fon Rixtgofen ommalashtirgan.",
+        "boshi": 8.65,
+        "oxiri": 13.81,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 8.65,
+            "oxiri": 8.83
+          },
+          {
+            "s": "nomni",
+            "boshi": 8.83,
+            "oxiri": 9.17
+          },
+          {
+            "s": "1877-yilda",
+            "boshi": 9.17,
+            "oxiri": 9.71
+          },
+          {
+            "s": "nemis",
+            "boshi": 9.71,
+            "oxiri": 10.37
+          },
+          {
+            "s": "geografi",
+            "boshi": 10.37,
+            "oxiri": 11.48
+          },
+          {
+            "s": "Ferdinand",
+            "boshi": 11.48,
+            "oxiri": 12.23
+          },
+          {
+            "s": "fon",
+            "boshi": 12.23,
+            "oxiri": 12.46
+          },
+          {
+            "s": "Rixtgofen",
+            "boshi": 12.46,
+            "oxiri": 13.01
+          },
+          {
+            "s": "ommalashtirgan.",
+            "boshi": 13.01,
+            "oxiri": 13.81
+          }
+        ]
+      },
+      {
+        "matn": "Yo'l Xitoyning qadimiy poytaxti Chan'andan boshlangan, bugun u Si'an deb ataladi.",
+        "boshi": 14.67,
+        "oxiri": 18.42,
+        "sozlar": [
+          {
+            "s": "Yo'l",
+            "boshi": 14.67,
+            "oxiri": 14.86
+          },
+          {
+            "s": "Xitoyning",
+            "boshi": 14.86,
+            "oxiri": 15.3
+          },
+          {
+            "s": "qadimiy",
+            "boshi": 15.3,
+            "oxiri": 15.66
+          },
+          {
+            "s": "poytaxti",
+            "boshi": 15.66,
+            "oxiri": 16.05
+          },
+          {
+            "s": "Chan'andan",
+            "boshi": 16.05,
+            "oxiri": 16.49
+          },
+          {
+            "s": "boshlangan,",
+            "boshi": 16.49,
+            "oxiri": 16.98
+          },
+          {
+            "s": "bugun",
+            "boshi": 16.98,
+            "oxiri": 17.54
+          },
+          {
+            "s": "u",
+            "boshi": 17.54,
+            "oxiri": 17.64
+          },
+          {
+            "s": "Si'an",
+            "boshi": 17.64,
+            "oxiri": 17.87
+          },
+          {
+            "s": "deb",
+            "boshi": 17.87,
+            "oxiri": 18.06
+          },
+          {
+            "s": "ataladi.",
+            "boshi": 18.06,
+            "oxiri": 18.42
+          }
+        ]
+      },
+      {
+        "matn": "Miloddan avvalgi ikkinchi asrda Xan sulolasi elchisi Chjan Szyan G'arbga yo'l olgan.",
+        "boshi": 19.34,
+        "oxiri": 23.39,
+        "sozlar": [
+          {
+            "s": "Miloddan",
+            "boshi": 19.34,
+            "oxiri": 19.68
+          },
+          {
+            "s": "avvalgi",
+            "boshi": 19.68,
+            "oxiri": 19.99
+          },
+          {
+            "s": "ikkinchi",
+            "boshi": 19.99,
+            "oxiri": 20.8
+          },
+          {
+            "s": "asrda",
+            "boshi": 20.8,
+            "oxiri": 21.03
+          },
+          {
+            "s": "Xan",
+            "boshi": 21.03,
+            "oxiri": 21.2
+          },
+          {
+            "s": "sulolasi",
+            "boshi": 21.2,
+            "oxiri": 21.54
+          },
+          {
+            "s": "elchisi",
+            "boshi": 21.54,
+            "oxiri": 22.07
+          },
+          {
+            "s": "Chjan",
+            "boshi": 22.07,
+            "oxiri": 22.49
+          },
+          {
+            "s": "Szyan",
+            "boshi": 22.49,
+            "oxiri": 22.72
+          },
+          {
+            "s": "G'arbga",
+            "boshi": 22.72,
+            "oxiri": 22.99
+          },
+          {
+            "s": "yo'l",
+            "boshi": 22.99,
+            "oxiri": 23.16
+          },
+          {
+            "s": "olgan.",
+            "boshi": 23.16,
+            "oxiri": 23.39
+          }
+        ]
+      },
+      {
+        "matn": "Uning safarlari bu yo'nalishlarni ochishga turtki bo'lgan.",
+        "boshi": 24.47,
+        "oxiri": 26.78,
+        "sozlar": [
+          {
+            "s": "Uning",
+            "boshi": 24.47,
+            "oxiri": 24.72
+          },
+          {
+            "s": "safarlari",
+            "boshi": 24.72,
+            "oxiri": 25.13
+          },
+          {
+            "s": "bu",
+            "boshi": 25.13,
+            "oxiri": 25.27
+          },
+          {
+            "s": "yo'nalishlarni",
+            "boshi": 25.27,
+            "oxiri": 25.83
+          },
+          {
+            "s": "ochishga",
+            "boshi": 25.83,
+            "oxiri": 26.2
+          },
+          {
+            "s": "turtki",
+            "boshi": 26.2,
+            "oxiri": 26.49
+          },
+          {
+            "s": "bo'lgan.",
+            "boshi": 26.49,
+            "oxiri": 26.78
+          }
+        ]
+      },
+      {
+        "matn": "Karvonlar tog' va cho'llardan o'tib, Samarqand va Buxoroga yetib kelgan.",
+        "boshi": 27.55,
+        "oxiri": 31.11,
+        "sozlar": [
+          {
+            "s": "Karvonlar",
+            "boshi": 27.55,
+            "oxiri": 28.06
+          },
+          {
+            "s": "tog'",
+            "boshi": 28.06,
+            "oxiri": 28.28
+          },
+          {
+            "s": "va",
+            "boshi": 28.28,
+            "oxiri": 28.45
+          },
+          {
+            "s": "cho'llardan",
+            "boshi": 28.45,
+            "oxiri": 29.01
+          },
+          {
+            "s": "o'tib,",
+            "boshi": 29.01,
+            "oxiri": 29.28
+          },
+          {
+            "s": "Samarqand",
+            "boshi": 29.28,
+            "oxiri": 29.79
+          },
+          {
+            "s": "va",
+            "boshi": 29.79,
+            "oxiri": 29.96
+          },
+          {
+            "s": "Buxoroga",
+            "boshi": 29.96,
+            "oxiri": 30.43
+          },
+          {
+            "s": "yetib",
+            "boshi": 30.43,
+            "oxiri": 30.74
+          },
+          {
+            "s": "kelgan.",
+            "boshi": 30.74,
+            "oxiri": 31.11
+          }
+        ]
+      },
+      {
+        "matn": "Samarqandning 2750 yillik yubileyi 2007-yilda nishonlangan.",
+        "boshi": 32.0,
+        "oxiri": 35.45,
+        "sozlar": [
+          {
+            "s": "Samarqandning",
+            "boshi": 32.0,
+            "oxiri": 32.69
+          },
+          {
+            "s": "2750",
+            "boshi": 32.69,
+            "oxiri": 32.95
+          },
+          {
+            "s": "yillik",
+            "boshi": 32.95,
+            "oxiri": 33.3
+          },
+          {
+            "s": "yubileyi",
+            "boshi": 33.3,
+            "oxiri": 33.75
+          },
+          {
+            "s": "2007-yilda",
+            "boshi": 33.75,
+            "oxiri": 34.81
+          },
+          {
+            "s": "nishonlangan.",
+            "boshi": 34.81,
+            "oxiri": 35.45
+          }
+        ]
+      },
+      {
+        "matn": "Bu yerda so'g'd savdogarlari Sharq bilan G'arb o'rtasida asosiy vositachilarga aylangan.",
+        "boshi": 35.64,
+        "oxiri": 41.37,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 35.64,
+            "oxiri": 35.83
+          },
+          {
+            "s": "yerda",
+            "boshi": 35.83,
+            "oxiri": 36.18
+          },
+          {
+            "s": "so'g'd",
+            "boshi": 36.18,
+            "oxiri": 37.35
+          },
+          {
+            "s": "savdogarlari",
+            "boshi": 37.35,
+            "oxiri": 38.08
+          },
+          {
+            "s": "Sharq",
+            "boshi": 38.08,
+            "oxiri": 38.44
+          },
+          {
+            "s": "bilan",
+            "boshi": 38.44,
+            "oxiri": 38.79
+          },
+          {
+            "s": "G'arb",
+            "boshi": 38.79,
+            "oxiri": 39.09
+          },
+          {
+            "s": "o'rtasida",
+            "boshi": 39.09,
+            "oxiri": 39.61
+          },
+          {
+            "s": "asosiy",
+            "boshi": 39.61,
+            "oxiri": 40.01
+          },
+          {
+            "s": "vositachilarga",
+            "boshi": 40.01,
+            "oxiri": 40.85
+          },
+          {
+            "s": "aylangan.",
+            "boshi": 40.85,
+            "oxiri": 41.37
+          }
+        ]
+      },
+      {
+        "matn": "Yo'l Marv vohasi orqali Eron yerlariga davom etgan.",
+        "boshi": 42.27,
+        "oxiri": 44.73,
+        "sozlar": [
+          {
+            "s": "Yo'l",
+            "boshi": 42.27,
+            "oxiri": 42.48
+          },
+          {
+            "s": "Marv",
+            "boshi": 42.48,
+            "oxiri": 42.73
+          },
+          {
+            "s": "vohasi",
+            "boshi": 42.73,
+            "oxiri": 43.07
+          },
+          {
+            "s": "orqali",
+            "boshi": 43.07,
+            "oxiri": 43.41
+          },
+          {
+            "s": "Eron",
+            "boshi": 43.41,
+            "oxiri": 43.66
+          },
+          {
+            "s": "yerlariga",
+            "boshi": 43.66,
+            "oxiri": 44.14
+          },
+          {
+            "s": "davom",
+            "boshi": 44.14,
+            "oxiri": 44.43
+          },
+          {
+            "s": "etgan.",
+            "boshi": 44.43,
+            "oxiri": 44.73
+          }
+        ]
+      },
+      {
+        "matn": "Abbosiylar poytaxti Bag'dod esa savdo va ilm markaziga aylangan.",
+        "boshi": 45.56,
+        "oxiri": 47.75,
+        "sozlar": [
+          {
+            "s": "Abbosiylar",
+            "boshi": 45.56,
+            "oxiri": 45.93
+          },
+          {
+            "s": "poytaxti",
+            "boshi": 45.93,
+            "oxiri": 46.24
+          },
+          {
+            "s": "Bag'dod",
+            "boshi": 46.24,
+            "oxiri": 46.48
+          },
+          {
+            "s": "esa",
+            "boshi": 46.48,
+            "oxiri": 46.63
+          },
+          {
+            "s": "savdo",
+            "boshi": 46.63,
+            "oxiri": 46.84
+          },
+          {
+            "s": "va",
+            "boshi": 46.84,
+            "oxiri": 46.96
+          },
+          {
+            "s": "ilm",
+            "boshi": 46.96,
+            "oxiri": 47.1
+          },
+          {
+            "s": "markaziga",
+            "boshi": 47.1,
+            "oxiri": 47.44
+          },
+          {
+            "s": "aylangan.",
+            "boshi": 47.44,
+            "oxiri": 47.75
+          }
+        ]
+      },
+      {
+        "matn": "G'arbiy darvozalardan biri Konstantinopol, bugungi Istanbul edi.",
+        "boshi": 47.97,
+        "oxiri": 51.73,
+        "sozlar": [
+          {
+            "s": "G'arbiy",
+            "boshi": 47.97,
+            "oxiri": 48.3
+          },
+          {
+            "s": "darvozalardan",
+            "boshi": 48.3,
+            "oxiri": 49.8
+          },
+          {
+            "s": "biri",
+            "boshi": 49.8,
+            "oxiri": 50.04
+          },
+          {
+            "s": "Konstantinopol,",
+            "boshi": 50.04,
+            "oxiri": 50.73
+          },
+          {
+            "s": "bugungi",
+            "boshi": 50.73,
+            "oxiri": 51.11
+          },
+          {
+            "s": "Istanbul",
+            "boshi": 51.11,
+            "oxiri": 51.53
+          },
+          {
+            "s": "edi.",
+            "boshi": 51.53,
+            "oxiri": 51.73
+          }
+        ]
+      },
+      {
+        "matn": "Bu yo'l bo'ylab faqat ipak emas, qog'oz, ziravorlar, g'oyalar va dinlar ham tarqalgan.",
+        "boshi": 52.13,
+        "oxiri": 58.08,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 52.13,
+            "oxiri": 52.33
+          },
+          {
+            "s": "yo'l",
+            "boshi": 52.33,
+            "oxiri": 52.58
+          },
+          {
+            "s": "bo'ylab",
+            "boshi": 52.58,
+            "oxiri": 53.89
+          },
+          {
+            "s": "faqat",
+            "boshi": 53.89,
+            "oxiri": 54.25
+          },
+          {
+            "s": "ipak",
+            "boshi": 54.25,
+            "oxiri": 54.56
+          },
+          {
+            "s": "emas,",
+            "boshi": 54.56,
+            "oxiri": 54.87
+          },
+          {
+            "s": "qog'oz,",
+            "boshi": 54.87,
+            "oxiri": 55.24
+          },
+          {
+            "s": "ziravorlar,",
+            "boshi": 55.24,
+            "oxiri": 56.13
+          },
+          {
+            "s": "g'oyalar",
+            "boshi": 56.13,
+            "oxiri": 56.61
+          },
+          {
+            "s": "va",
+            "boshi": 56.61,
+            "oxiri": 56.81
+          },
+          {
+            "s": "dinlar",
+            "boshi": 56.81,
+            "oxiri": 57.23
+          },
+          {
+            "s": "ham",
+            "boshi": 57.23,
+            "oxiri": 57.49
+          },
+          {
+            "s": "tarqalgan.",
+            "boshi": 57.49,
+            "oxiri": 58.08
+          }
+        ]
+      },
+      {
+        "matn": "2023-yilda Ipak yo'lining Zarafshon–Qoraqum yo'lagi YuNESKO Butunjahon merosi ro'yxatiga kiritildi.",
+        "boshi": 59.52,
+        "oxiri": 64.54,
+        "sozlar": [
+          {
+            "s": "2023-yilda",
+            "boshi": 59.52,
+            "oxiri": 59.96
+          },
+          {
+            "s": "Ipak",
+            "boshi": 59.96,
+            "oxiri": 60.19
+          },
+          {
+            "s": "yo'lining",
+            "boshi": 60.19,
+            "oxiri": 60.58
+          },
+          {
+            "s": "Zarafshon–Qoraqum",
+            "boshi": 60.58,
+            "oxiri": 61.78
+          },
+          {
+            "s": "yo'lagi",
+            "boshi": 61.78,
+            "oxiri": 62.52
+          },
+          {
+            "s": "YuNESKO",
+            "boshi": 62.52,
+            "oxiri": 62.87
+          },
+          {
+            "s": "Butunjahon",
+            "boshi": 62.87,
+            "oxiri": 63.35
+          },
+          {
+            "s": "merosi",
+            "boshi": 63.35,
+            "oxiri": 63.66
+          },
+          {
+            "s": "ro'yxatiga",
+            "boshi": 63.66,
+            "oxiri": 64.1
+          },
+          {
+            "s": "kiritildi.",
+            "boshi": 64.1,
+            "oxiri": 64.54
+          }
+        ]
+      },
+      {
+        "matn": "Bu yo'lak O'zbekiston, Tojikiston va Turkmaniston hududlarini qamrab oladi.",
+        "boshi": 65.4,
+        "oxiri": 68.87,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 65.4,
+            "oxiri": 65.56
+          },
+          {
+            "s": "yo'lak",
+            "boshi": 65.56,
+            "oxiri": 65.85
+          },
+          {
+            "s": "O'zbekiston,",
+            "boshi": 65.85,
+            "oxiri": 66.38
+          },
+          {
+            "s": "Tojikiston",
+            "boshi": 66.38,
+            "oxiri": 66.9
+          },
+          {
+            "s": "va",
+            "boshi": 66.9,
+            "oxiri": 67.06
+          },
+          {
+            "s": "Turkmaniston",
+            "boshi": 67.06,
+            "oxiri": 67.67
+          },
+          {
+            "s": "hududlarini",
+            "boshi": 67.67,
+            "oxiri": 68.23
+          },
+          {
+            "s": "qamrab",
+            "boshi": 68.23,
+            "oxiri": 68.58
+          },
+          {
+            "s": "oladi.",
+            "boshi": 68.58,
+            "oxiri": 68.87
+          }
+        ]
+      },
+      {
+        "matn": "Ipak yo'li tarixda qolgan, lekin u bog'lagan dunyo hamon shu yerda.",
+        "boshi": 69.66,
+        "oxiri": 73.12,
+        "sozlar": [
+          {
+            "s": "Ipak",
+            "boshi": 69.66,
+            "oxiri": 69.92
+          },
+          {
+            "s": "yo'li",
+            "boshi": 69.92,
+            "oxiri": 70.18
+          },
+          {
+            "s": "tarixda",
+            "boshi": 70.18,
+            "oxiri": 70.57
+          },
+          {
+            "s": "qolgan,",
+            "boshi": 70.57,
+            "oxiri": 70.93
+          },
+          {
+            "s": "lekin",
+            "boshi": 70.93,
+            "oxiri": 71.43
+          },
+          {
+            "s": "u",
+            "boshi": 71.43,
+            "oxiri": 71.55
+          },
+          {
+            "s": "bog'lagan",
+            "boshi": 71.55,
+            "oxiri": 71.99
+          },
+          {
+            "s": "dunyo",
+            "boshi": 71.99,
+            "oxiri": 72.3
+          },
+          {
+            "s": "hamon",
+            "boshi": 72.3,
+            "oxiri": 72.6
+          },
+          {
+            "s": "shu",
+            "boshi": 72.6,
+            "oxiri": 72.82
+          },
+          {
+            "s": "yerda.",
+            "boshi": 72.82,
+            "oxiri": 73.12
+          }
+        ]
+      }
+    ]
+  },
+  "sahnalar": [
+    {
+      "id": "s01",
+      "turi": "xarita",
+      "boshi": 0.0,
+      "oxiri": 5.53,
+      "matn": "Ikki ming yildan ortiq vaqt oldin bitta savdo yo'li Xitoyni O'rta yer dengizi bilan bog'lagan.",
+      "otish": "xira",
+      "manba": "xarita",
+      "xarita": {
+        "shaharlar": [
+          {
+            "nom": "Chan'an",
+            "lon": 108.94,
+            "lat": 34.34,
+            "vaqt": 2.93
+          },
+          {
+            "nom": "Konstantinopol",
+            "lon": 28.98,
+            "lat": 41.01,
+            "vaqt": 3.58
+          }
+        ],
+        "yonalish": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            103.83,
+            36.06
+          ],
+          [
+            94.66,
+            40.14
+          ],
+          [
+            75.99,
+            39.47
+          ],
+          [
+            66.96,
+            39.65
+          ],
+          [
+            64.42,
+            39.77
+          ],
+          [
+            61.83,
+            37.66
+          ],
+          [
+            58.8,
+            36.21
+          ],
+          [
+            51.43,
+            35.6
+          ],
+          [
+            44.36,
+            33.31
+          ],
+          [
+            37.16,
+            36.2
+          ],
+          [
+            28.98,
+            41.01
+          ]
+        ],
+        "davlatlar": [],
+        "kamera": {
+          "markaz": [
+            68.96,
+            37.2583
+          ],
+          "zoom": 3.215
+        }
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.93,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.58,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.0,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "turi": "sarlavha",
+      "boshi": 5.53,
+      "oxiri": 8.53,
+      "matn": "Bugun biz uni Buyuk Ipak yo'li deb ataymiz.",
+      "otish": "zoom",
+      "manba": "grafika",
+      "sarlavha": {
+        "ustki": "Tarix · 1-qism",
+        "asosiy": "BUYUK IPAK YO'LI",
+        "kichik": "Sharq va G'arbni bog'lagan yo'l"
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        },
+        {
+          "fayl": "@/sfx/zarba.wav",
+          "vaqt": 0.05,
+          "balandlik": 0.55
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "turi": "rasm",
+      "boshi": 8.53,
+      "oxiri": 14.55,
+      "matn": "Bu nomni 1877-yilda nemis geografi Ferdinand fon Rixtgofen ommalashtirgan.",
+      "otish": "xira",
+      "manba": "ai",
+      "yorliq": "Germaniya, 1877",
+      "kamera": {
+        "harakat": "zoom_in"
+      },
+      "rasm": "rasmlar/s03.jpg",
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "turi": "xarita",
+      "boshi": 14.55,
+      "oxiri": 19.22,
+      "matn": "Yo'l Xitoyning qadimiy poytaxti Chan'andan boshlangan, bugun u Si'an deb ataladi.",
+      "otish": "xira",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Xitoy",
+            "rang": "#8E1414",
+            "yorliq": true,
+            "vaqt": 0.31
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Si'an (Chan'an)",
+            "lon": 108.94,
+            "lat": 34.34,
+            "vaqt": 1.5
+          }
+        ],
+        "kamera": {
+          "markaz": [
+            104.1796,
+            38.8164
+          ],
+          "zoom": 3.728
+        }
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.5,
+          "balandlik": 0.35
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "turi": "rasm",
+      "boshi": 19.22,
+      "oxiri": 24.37,
+      "matn": "Miloddan avvalgi ikkinchi asrda Xan sulolasi elchisi Chjan Szyan G'arbga yo'l olgan. Uning safarlari bu yo'nalishlarni ochishga turtki bo'lgan.",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "yorliq": "Mil. av. II asr",
+      "kamera": {
+        "harakat": "parallax"
+      },
+      "rasm": "rasmlar/s05a.jpg",
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s05b",
+      "turi": "rasm",
+      "boshi": 24.37,
+      "oxiri": 27.43,
+      "matn": "",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "yorliq": "Mil. av. II asr",
+      "kamera": {
+        "harakat": "ongga"
+      },
+      "rasm": "rasmlar/s05b.jpg"
+    },
+    {
+      "id": "s06",
+      "turi": "xarita",
+      "boshi": 27.43,
+      "oxiri": 31.88,
+      "matn": "Karvonlar tog' va cho'llardan o'tib, Samarqand va Buxoroga yetib kelgan.",
+      "otish": "zoom",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "O'zbekiston",
+            "rang": "#F9B40C",
+            "yorliq": false
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Samarqand",
+            "lon": 66.96,
+            "lat": 39.65,
+            "vaqt": 1.85
+          },
+          {
+            "nom": "Buxoro",
+            "lon": 64.42,
+            "lat": 39.77,
+            "vaqt": 2.53
+          }
+        ],
+        "yonalish": [
+          [
+            75.99,
+            39.47
+          ],
+          [
+            70.0,
+            40.3
+          ],
+          [
+            66.96,
+            39.65
+          ],
+          [
+            64.42,
+            39.77
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            64.5558,
+            41.499
+          ],
+          "zoom": 5.561
+        }
+      },
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s06_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Samarqand",
+          "vaqt": 1.85
+        },
+        {
+          "rasm": "rasmlar/s06_k2.jpg",
+          "manba": "ai",
+          "sarlavha": "Buxoro",
+          "vaqt": 2.53
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.85,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.53,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.85,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.53,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "turi": "statistika",
+      "boshi": 31.88,
+      "oxiri": 35.52,
+      "matn": "Samarqandning 2750 yillik yubileyi 2007-yilda nishonlangan.",
+      "otish": "chaqnash",
+      "manba": "grafika",
+      "statistika": {
+        "qiymat": 2750,
+        "suffiks": " yil",
+        "izoh": "Samarqand yubileyi nishonlangan yil: 2007",
+        "manba": "YuNESKO qarori, 2005"
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/chaqnash.wav",
+          "vaqt": -0.1,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/tik.wav",
+          "vaqt": 0.2,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "turi": "rasm",
+      "boshi": 35.52,
+      "oxiri": 42.15,
+      "matn": "Bu yerda so'g'd savdogarlari Sharq bilan G'arb o'rtasida asosiy vositachilarga aylangan.",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "kamera": {
+        "harakat": "zoom_out"
+      },
+      "rasm": "rasmlar/s08.jpg",
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "turi": "xarita",
+      "boshi": 42.15,
+      "oxiri": 45.44,
+      "matn": "Yo'l Marv vohasi orqali Eron yerlariga davom etgan.",
+      "otish": "xira",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Turkmaniston",
+            "rang": "#2F5BFF",
+            "vaqt": 0.33
+          },
+          {
+            "nom": "Eron",
+            "rang": "#A06BFF",
+            "yorliq": true,
+            "vaqt": 1.26
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Marv",
+            "lon": 61.83,
+            "lat": 37.66,
+            "vaqt": 0.33
+          }
+        ],
+        "yonalish": [
+          [
+            64.42,
+            39.77
+          ],
+          [
+            61.83,
+            37.66
+          ],
+          [
+            58.8,
+            36.21
+          ],
+          [
+            51.43,
+            35.6
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            55.3254,
+            34.4051
+          ],
+          "zoom": 5.163
+        }
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.33,
+          "balandlik": 0.35
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "turi": "xarita",
+      "boshi": 45.44,
+      "oxiri": 47.85,
+      "matn": "Abbosiylar poytaxti Bag'dod esa savdo va ilm markaziga aylangan.",
+      "otish": "kesim",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Iroq",
+            "rang": "#8B3DFF",
+            "yorliq": true,
+            "vaqt": 0.3
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Bag'dod",
+            "lon": 44.36,
+            "lat": 33.31,
+            "vaqt": 0.8
+          }
+        ],
+        "yonalish": [
+          [
+            51.43,
+            35.6
+          ],
+          [
+            47.0,
+            34.3
+          ],
+          [
+            44.36,
+            33.31
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            43.6594,
+            33.3162
+          ],
+          "zoom": 6.373
+        },
+        "saqlanganDavlatlar": [
+          {
+            "nom": "Turkmaniston",
+            "rang": "#2F5BFF"
+          },
+          {
+            "nom": "Eron",
+            "rang": "#A06BFF"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.8,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": 0.0,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "turi": "xarita",
+      "boshi": 47.85,
+      "oxiri": 52.01,
+      "matn": "G'arbiy darvozalardan biri Konstantinopol, bugungi Istanbul edi.",
+      "otish": "kesim",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Turkiya",
+            "rang": "#E78BF0",
+            "yorliq": true,
+            "vaqt": 0.3
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Istanbul",
+            "lon": 28.98,
+            "lat": 41.01,
+            "vaqt": 2.19
+          }
+        ],
+        "yonalish": [
+          [
+            44.36,
+            33.31
+          ],
+          [
+            37.16,
+            36.2
+          ],
+          [
+            32.85,
+            39.93
+          ],
+          [
+            28.98,
+            41.01
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            35.4568,
+            39.0165
+          ],
+          "zoom": 5.435
+        },
+        "saqlanganDavlatlar": [
+          {
+            "nom": "Turkmaniston",
+            "rang": "#2F5BFF"
+          },
+          {
+            "nom": "Eron",
+            "rang": "#A06BFF"
+          },
+          {
+            "nom": "Iroq",
+            "rang": "#8B3DFF"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.19,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": 0.0,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "turi": "rasm",
+      "boshi": 52.01,
+      "oxiri": 59.4,
+      "matn": "Bu yo'l bo'ylab faqat ipak emas, qog'oz, ziravorlar, g'oyalar va dinlar ham tarqalgan.",
+      "otish": "whip",
+      "manba": "rekonstruksiya",
+      "kamera": {
+        "harakat": "parallax"
+      },
+      "rasm": "rasmlar/s12.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s12_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Ipak",
+          "vaqt": 2.24
+        },
+        {
+          "rasm": "rasmlar/s12_k2.jpg",
+          "manba": "ai",
+          "sarlavha": "Qog'oz",
+          "vaqt": 2.86
+        },
+        {
+          "rasm": "rasmlar/s12_k3.jpg",
+          "manba": "ai",
+          "sarlavha": "Ziravorlar",
+          "vaqt": 3.23
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.24,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.86,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.23,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/whoosh-qisqa.wav",
+          "vaqt": -0.2,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "turi": "vaqt_chizigi",
+      "boshi": 59.4,
+      "oxiri": 65.28,
+      "matn": "2023-yilda Ipak yo'lining Zarafshon–Qoraqum yo'lagi YuNESKO Butunjahon merosi ro'yxatiga kiritildi.",
+      "otish": "surish",
+      "manba": "grafika",
+      "vaqtChizigi": {
+        "nuqtalar": [
+          {
+            "yil": "Mil. av. II asr",
+            "matn": "Chjan Szyan safari"
+          },
+          {
+            "yil": "1877",
+            "matn": "«Ipak yo'li» nomi ommalashadi"
+          },
+          {
+            "yil": "2007",
+            "matn": "Samarqand yubileyi"
+          },
+          {
+            "yil": "2023",
+            "matn": "Zarafshon–Qoraqum yo'lagi YuNESKO ro'yxatida"
+          }
+        ],
+        "oldingiFaol": 1,
+        "faol": 3
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        },
+        {
+          "fayl": "@/sfx/tik.wav",
+          "vaqt": 0.5,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "turi": "xarita",
+      "boshi": 65.28,
+      "oxiri": 69.54,
+      "matn": "Bu yo'lak O'zbekiston, Tojikiston va Turkmaniston hududlarini qamrab oladi.",
+      "otish": "zoom",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "O'zbekiston",
+            "rang": "#F9B40C",
+            "vaqt": 0.57
+          },
+          {
+            "nom": "Tojikiston",
+            "rang": "#8B3DFF",
+            "vaqt": 1.1
+          },
+          {
+            "nom": "Turkmaniston",
+            "rang": "#2F5BFF",
+            "vaqt": 1.78
+          }
+        ],
+        "kamera": {
+          "markaz": [
+            63.807,
+            40.5637
+          ],
+          "zoom": 5.162
+        }
+      }
+    },
+    {
+      "id": "s15",
+      "turi": "sarlavha",
+      "boshi": 69.54,
+      "oxiri": 75.25,
+      "matn": "Ipak yo'li tarixda qolgan, lekin u bog'lagan dunyo hamon shu yerda.",
+      "otish": "xira",
+      "manba": "ai",
+      "rasm": "rasmlar/s15.jpg",
+      "sarlavha": {
+        "asosiy": "Yo'l tugadi. Dunyo qoldi.",
+        "kichik": "Sharq va G'arb chorrahasi"
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        },
+        {
+          "fayl": "@/sfx/zarba.wav",
+          "vaqt": 0.05,
+          "balandlik": 0.55
+        }
+      ]
+    }
+  ],
+  "uslub": {
+    "aksent": "#F9B40C",
+    "subtitrUslubi": "soz"
+  }
+}

@@ -1,3 +1,10 @@
 # Ovoz modellari ochiq repozitoriyga qo'yilmaydi
 *.pth
 *.index
+# AI hujjatli video skill: loyiha media fayllari (video, ovoz, rasmlar) repozitoriyga qo'yilmaydi
+loyihalar/*/chiqish/
+loyihalar/*/rasmlar/
+loyihalar/*/*.mp3
+loyihalar/*/*.wav
+loyihalar/*/*.m4a
+__pycache__/

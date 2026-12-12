@@ -1,0 +1,10 @@
+node_modules/
+out/
+# Har bir loyihaning aktivlari (rasm, ovoz) public/loyiha/ ga nusxalanadi
+public/loyiha/
+# Katta zoom plitkalari loyihaga qarab qayta yuklanadi
+public/xarita/plitkalar/5/
+public/xarita/plitkalar/6/
+public/xarita/plitkalar/7/
+public/xarita/plitkalar/8/
+public/xarita/plitkalar.json

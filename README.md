@@ -68,3 +68,20 @@ Ovoz klonlash Illinoys, Texas, Yevropa iqtisodiy hududi, Buyuk Britaniya, Shveyt
 1. `space/` papkasidagi fayllarni yangi Hugging Face Space'ga (Gradio, CPU basic) yuklang. Batafsil: `space/README.md`.
 2. Ovoz modelini (`.pth`) Space'ga `myvoice.pth` nomi bilan yoki yopiq model repozitoriyga yuklang. Model bu ochiq repozitoriyga qo‘yilmaydi (`.gitignore`).
 3. `matn.html` → «Sozlamalar» → Space manzilini kiriting (standart: `Baxtbek97/ummon-ovoz`).
+
+## AI hujjatli video prodyuser (Claude Code skill)
+
+`.claude/skills/ai-documentary-producer/` — Claude Code uchun qayta ishlatiladigan skill: mavzu, ssenariy, diktor ovozi yoki
+rasmlardan namunaviy "xarita bo'ylab uchish" uslubidagi vertikal (9:16, 1080×1920) hujjatli videolar tayyorlaydi.
+Tarkibi: vizual uslub va ssenariy/prompt/storyboard/montaj/ovoz/sifat qo'llanmalari, Python skriptlari (video/audio tahlil,
+storyboard, rasm, xarita, SFX, sifat nazorati, orkestrator) va Remotion (React + TypeScript) render loyihasi.
+
+```bash
+S=.claude/skills/ai-documentary-producer
+(cd $S/remotion && npm install)
+python3 $S/scripts/xarita-tayyorlash.py
+python3 $S/scripts/ishlab-chiqarish.py hammasi loyihalar/ipak-yoli --rasm pollinations
+```
+
+Namuna loyiha: `loyihalar/ipak-yoli/` (ssenariy, sahna rejasi, storyboard, rasm promptlari; media fayllar git'ga qo'yilmaydi — `hammasi` buyrug'i bilan qayta yaratiladi).
+Claude Code'da: "ai-documentary-producer skill bilan ... mavzusida video tayyorla".
