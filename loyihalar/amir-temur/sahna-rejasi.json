@@ -1,183 +1,156 @@
 {
-  "sarlavha": "Buyuk Ipak yo'li: Chan'andan Konstantinopolgacha",
+  "sarlavha": "Amir Temur: Dehlidan Anqaragacha",
   "format": "9:16",
   "fps": 30,
   "uslub": { "aksent": "#F9B40C", "subtitrUslubi": "soz" },
   "vizual_uslub": "cinematic historical documentary still, photorealistic, natural warm film lighting, rich earthy colors, atmospheric haze, high detail, sharp focus",
   "salbiy_prompt": "text, letters, watermark, logo, signature, modern buildings, cars, power lines, plastic, anachronism, extra fingers, deformed hands, distorted face, blurry, low quality, cartoon",
-  "personajlar": {
-    "savdogar": "a Sogdian silk merchant in his 40s with a short dark beard, wearing a red-brown silk kaftan with a round brocade collar and a tall pointed felt cap"
-  },
-  "musiqa_izoh": "Sokin, sirli ambient (Am–F–C–G), nutq paytida past",
+  "personajlar": {},
+  "musiqa_izoh": "Sokin, sirli, epik ambient (Dm–Bb–F–C), nutq paytida past",
   "sahnalar": [
     {
-      "matn": "Ikki ming yildan ortiq vaqt oldin bitta savdo yo'li Xitoyni O'rta yer dengizi bilan bog'lagan.",
+      "matn": "Dehlidan Anqaragacha. Bu yurishlarning hammasini bitta odam boshqargan.",
       "turi": "xarita",
-      "tasvir": "Yevrosiyo xaritasi: Chan'andan Konstantinopolgacha oltin marshrut chizig'i chiziladi",
+      "tasvir": "Hindiston va Turkiya bo'yaladi, Dehli → Samarqand → Anqara oltin marshrut chiziladi",
       "xarita": {
-        "shaharlar": [
-          { "nom": "Chan'an", "lon": 108.94, "lat": 34.34, "soz": "Xitoyni" },
-          { "nom": "Konstantinopol", "lon": 28.98, "lat": 41.01, "soz": "dengizi" }
+        "davlatlar": [
+          { "nom": "Hindiston", "rang": "#8E1414", "yorliq": false, "soz": "Dehlidan" },
+          { "nom": "Turkiya", "rang": "#2F5BFF", "yorliq": false, "soz": "Anqaragacha" }
         ],
-        "yonalish": [[108.94, 34.34], [103.83, 36.06], [94.66, 40.14], [75.99, 39.47], [66.96, 39.65], [64.42, 39.77], [61.83, 37.66], [58.8, 36.21], [51.43, 35.6], [44.36, 33.31], [37.16, 36.2], [28.98, 41.01]]
+        "shaharlar": [
+          { "nom": "Dehli", "lon": 77.21, "lat": 28.61, "soz": "Dehlidan" },
+          { "nom": "Anqara", "lon": 32.85, "lat": 39.93, "soz": "Anqaragacha" }
+        ],
+        "yonalish": [[77.21, 28.61], [71.5, 34.0], [66.96, 39.65], [58.8, 36.21], [51.43, 35.6], [44.0, 38.5], [32.85, 39.93]]
       }
     },
     {
-      "matn": "Bugun biz uni Buyuk Ipak yo'li deb ataymiz.",
+      "matn": "Uning ismi — Amir Temur.",
       "turi": "sarlavha",
       "otish": "zoom",
-      "sarlavha": { "ustki": "Tarix · 1-qism", "asosiy": "BUYUK IPAK YO'LI", "kichik": "Sharq va G'arbni bog'lagan yo'l" }
-    },
-    {
-      "matn": "Bu nomni 1877-yilda nemis geografi Ferdinand fon Rixtgofen ommalashtirgan.",
-      "turi": "rasm",
       "manba": "ai",
-      "kamera": "zoom_in",
-      "yorliq": "Germaniya, 1877",
-      "prompt": "an empty 19th-century European geographer's study desk by a window, a large hand-drawn map of Central Asia and China spread on it, brass compass, dip pen and inkwell, leather notebooks, candlelight, no people"
+      "prompt": "seen from behind and far away, silhouette of a 14th-century Central Asian commander on horseback on a hill overlooking a vast steppe army camp at dawn, banners in the wind, dust in golden light, face not visible",
+      "sarlavha": { "ustki": "Tarix · 1-qism", "asosiy": "AMIR TEMUR", "kichik": "1336 – 1405" }
     },
     {
-      "matn": "Yo'l Xitoyning qadimiy poytaxti Chan'andan boshlangan, bugun u Si'an deb ataladi.",
+      "matn": "U 1336-yilda Kesh shahri yaqinida tug'ilgan. Bugun bu shahar Shahrisabz deb ataladi.",
       "turi": "xarita",
+      "otish": "zoom",
       "xarita": {
-        "davlatlar": [{ "nom": "Xitoy", "rang": "#8E1414", "yorliq": true, "soz": "Xitoyning" }],
-        "shaharlar": [{ "nom": "Si'an (Chan'an)", "lon": 108.94, "lat": 34.34, "soz": "Chan'andan" }]
+        "davlatlar": [{ "nom": "O'zbekiston", "rang": "#F9B40C", "yorliq": true, "soz": "Kesh" }],
+        "shaharlar": [{ "nom": "Shahrisabz (Kesh)", "lon": 66.83, "lat": 39.05, "soz": "Shahrisabz" }],
+        "kamera": { "markaz": [66.5, 40.2], "zoom": 6.2 }
       }
     },
     {
-      "matn": "Miloddan avvalgi ikkinchi asrda Xan sulolasi elchisi Chjan Szyan G'arbga yo'l olgan. Uning safarlari bu yo'nalishlarni ochishga turtki bo'lgan.",
+      "matn": "1370-yil atrofida u Movarounnahrni qo'lga oldi va Samarqandni poytaxt qildi.",
       "turi": "rasm",
       "manba": "rekonstruksiya",
-      "yorliq": "Mil. av. II asr",
+      "yorliq": "Samarqand, XIV asr",
       "rasmlar": [
         {
-          "kamera": "parallax",
-          "prompt": "seen from behind and far away, a Han dynasty envoy in flowing dark robes on horseback leading a small diplomatic caravan out of a massive rammed-earth fortress gate at dawn, banners, dust in golden light, 2nd century BC China, faces not visible"
+          "kamera": "zoom_out",
+          "prompt": "aerial view of a 14th-century Central Asian walled city in a green river oasis, mud-brick walls and gates, turquoise domes under construction with wooden scaffolding, Zarafshan valley mountains in the distance, golden hour"
         },
         {
-          "soz": "Uning",
+          "soz": "Samarqandni",
           "kamera": "ongga",
-          "prompt": "epic wide shot of a long caravan of Bactrian camels loaded with bales of silk crossing vast golden sand dunes of the Taklamakan desert at sunset, tiny human figures, long shadows"
+          "prompt": "a 14th-century Central Asian royal encampment of large ornate felt and silk tents outside a city wall, horsemen and banners, morning light, no faces visible"
         }
+      ],
+      "kartochkalar": [
+        { "soz": "Samarqandni", "sarlavha": "Poytaxt: Samarqand", "prompt": "the Registan-like monumental tiled portals and turquoise domes of medieval Samarkand at sunset, warm light, no people" }
       ]
     },
     {
-      "matn": "Karvonlar tog' va cho'llardan o'tib, Samarqand va Buxoroga yetib kelgan.",
+      "matn": "1398-yilda uning qo'shini Hindistonga kirib, Dehlini egalladi.",
       "turi": "xarita",
-      "otish": "zoom",
       "xarita": {
-        "davlatlar": [{ "nom": "O'zbekiston", "rang": "#F9B40C", "yorliq": false }],
-        "shaharlar": [
-          { "nom": "Samarqand", "lon": 66.96, "lat": 39.65, "soz": "Samarqand" },
-          { "nom": "Buxoro", "lon": 64.42, "lat": 39.77, "soz": "Buxoroga" }
-        ],
-        "yonalish": [[75.99, 39.47], [70.0, 40.3], [66.96, 39.65], [64.42, 39.77]]
+        "davlatlar": [{ "nom": "Hindiston", "rang": "#8E1414", "yorliq": true, "soz": "Hindistonga" }],
+        "shaharlar": [{ "nom": "Dehli", "lon": 77.21, "lat": 28.61, "soz": "Dehlini" }],
+        "yonalish": [[66.96, 39.65], [69.2, 34.5], [71.5, 33.0], [74.3, 31.5], [77.21, 28.61]]
       },
       "kartochkalar": [
+        { "soz": "1398", "sarlavha": "1398", "prompt": "a medieval Central Asian cavalry army with banners crossing a wide river at dusk, dust and mountains, seen from far away, no faces" }
+      ]
+    },
+    {
+      "matn": "Oradan to'rt yil o'tib, Anqara yonidagi jangda Usmonli sulton Boyazid Birinchini asirga oldi.",
+      "turi": "xarita",
+      "xarita": {
+        "davlatlar": [{ "nom": "Turkiya", "rang": "#2F5BFF", "yorliq": true, "soz": "Anqara" }],
+        "shaharlar": [{ "nom": "Anqara, 1402", "lon": 32.85, "lat": 39.93, "soz": "Anqara" }],
+        "yonalish": [[66.96, 39.65], [58.8, 36.21], [51.43, 35.6], [44.0, 38.5], [38.0, 39.7], [32.85, 39.93]]
+      },
+      "kartochkalar": [
+        { "soz": "jangda", "sarlavha": "Anqara jangi, 1402", "prompt": "epic wide shot of a medieval battle on a dusty Anatolian plain in 1402, cavalry charge and war elephants in the distance, banners, smoke and dust, seen from far away, no faces" },
+        { "soz": "Boyazid", "sarlavha": "Sulton Boyazid I", "prompt": "an empty ornate Ottoman sultan's tent interior abandoned after battle, overturned golden throne chair, silk cushions, dropped scimitar, dim light, no people" }
+      ]
+    },
+    {
+      "matn": "1404-yil oxirida u Xitoyga yurish boshladi. Biroq 1405-yil fevralida, yo'lda, O'tror shahrida vafot etdi.",
+      "turi": "xarita",
+      "xarita": {
+        "davlatlar": [
+          { "nom": "Xitoy", "rang": "#A06BFF", "yorliq": true, "soz": "Xitoyga" },
+          { "nom": "Qozog'iston", "rang": "#F9B40C", "yorliq": false, "soz": "O'tror" }
+        ],
+        "shaharlar": [{ "nom": "O'tror, 1405", "lon": 68.30, "lat": 42.85, "soz": "O'tror" }],
+        "yonalish": [[66.96, 39.65], [68.30, 42.85]],
+        "kamera": { "markaz": [80.0, 40.0], "zoom": 3.6 }
+      }
+    },
+    {
+      "matn": "Uning nabirasi Ulug'bek keyinchalik Samarqandda mashhur rasadxona qurdirdi.",
+      "turi": "rasm",
+      "manba": "rekonstruksiya",
+      "kamera": "parallax",
+      "yorliq": "Samarqand, 1420-yillar",
+      "prompt": "interior of a 15th-century Samarkand astronomical observatory, a giant curved marble meridian arc descending into the ground, brass astrolabes and manuscripts on carpets, starlight through an opening, candlelight, no people",
+      "kartochkalar": [
+        { "soz": "Ulug'bek", "sarlavha": "Ulug'bek rasadxonasi", "prompt": "night sky full of stars above a round three-story tiled 15th-century observatory building on a hill near Samarkand, turquoise tiles, moonlight, no people" }
+      ]
+    },
+    {
+      "matn": "Avlodi Bobur esa 1526-yilda Hindistonda Boburiylar imperiyasiga asos soldi.",
+      "turi": "xarita",
+      "otish": "whip",
+      "xarita": {
+        "davlatlar": [{ "nom": "Hindiston", "rang": "#2FA36B", "yorliq": true, "soz": "Hindistonda" }],
+        "shaharlar": [{ "nom": "Panipat, 1526", "lon": 76.97, "lat": 29.39, "soz": "1526" }],
+        "yonalish": [[66.96, 39.65], [69.2, 34.5], [71.5, 33.0], [74.3, 31.5], [76.97, 29.39]],
+        "saqlash": false
+      },
+      "kartochkalar": [
+        { "soz": "Bobur", "sarlavha": "Bobur, 1526", "prompt": "a 16th-century Mughal-style garden pavilion with red sandstone arches and water channels at sunrise, cypress trees, no people" }
+      ]
+    },
+    {
+      "matn": "Bugun Samarqand YuNESKO merosi ro'yxatida. Temur esa shu shahardagi Go'ri Amir maqbarasida yotibdi.",
+      "turi": "rasm",
+      "manba": "ai",
+      "rasmlar": [
         {
-          "soz": "Samarqand",
-          "sarlavha": "Samarqand",
-          "prompt": "aerial view of the ancient Sogdian city of Samarkand (Afrasiab) on a hill, thick mud-brick walls and towers above a green river oasis, early medieval period, golden hour"
+          "kamera": "zoom_in",
+          "prompt": "the Gur-e Amir mausoleum in Samarkand, a ribbed turquoise melon-shaped dome on a tall drum with blue tilework, tiled entrance portal, clear evening sky, warm sunset light, no people"
         },
         {
-          "soz": "Buxoroga",
-          "sarlavha": "Buxoro",
-          "prompt": "an early medieval Bukhara oasis town with a massive mud-brick citadel on a mound, camel caravans arriving through orchards, warm evening light"
+          "soz": "Go'ri",
+          "kamera": "chapga",
+          "prompt": "interior of the Gur-e Amir mausoleum, gilded and blue ornamented walls and dome, carved marble screen around dark green jade and marble cenotaphs, soft golden light, no people"
         }
-      ]
-    },
-    {
-      "matn": "Samarqandning 2750 yillik yubileyi 2007-yilda nishonlangan.",
-      "turi": "statistika",
-      "otish": "chaqnash",
-      "statistika": { "qiymat": 2750, "suffiks": " yil", "izoh": "Samarqand yubileyi nishonlangan yil: 2007", "manba": "YuNESKO qarori, 2005" }
-    },
-    {
-      "matn": "Bu yerda so'g'd savdogarlari Sharq bilan G'arb o'rtasida asosiy vositachilarga aylangan.",
-      "turi": "rasm",
-      "manba": "rekonstruksiya",
-      "kamera": "zoom_out",
-      "prompt": "{savdogar} examining a bolt of colorful silk with a Chinese trader in a bustling early medieval Silk Road bazaar, carpets with ceramics and spices, mud-brick arcades, warm afternoon light"
-    },
-    {
-      "matn": "Yo'l Marv vohasi orqali Eron yerlariga davom etgan.",
-      "turi": "xarita",
-      "xarita": {
-        "davlatlar": [
-          { "nom": "Turkmaniston", "rang": "#2F5BFF", "soz": "Marv" },
-          { "nom": "Eron", "rang": "#A06BFF", "yorliq": true, "soz": "Eron" }
-        ],
-        "shaharlar": [{ "nom": "Marv", "lon": 61.83, "lat": 37.66, "soz": "Marv" }],
-        "yonalish": [[64.42, 39.77], [61.83, 37.66], [58.8, 36.21], [51.43, 35.6]]
-      }
-    },
-    {
-      "matn": "Abbosiylar poytaxti Bag'dod esa savdo va ilm markaziga aylangan.",
-      "turi": "xarita",
-      "otish": "kesim",
-      "xarita": {
-        "davlatlar": [{ "nom": "Iroq", "rang": "#8B3DFF", "yorliq": true, "soz": "Abbosiylar" }],
-        "shaharlar": [{ "nom": "Bag'dod", "lon": 44.36, "lat": 33.31, "soz": "Bag'dod" }],
-        "yonalish": [[51.43, 35.6], [47.0, 34.3], [44.36, 33.31]]
-      }
-    },
-    {
-      "matn": "G'arbiy darvozalardan biri Konstantinopol, bugungi Istanbul edi.",
-      "turi": "xarita",
-      "otish": "kesim",
-      "xarita": {
-        "davlatlar": [{ "nom": "Turkiya", "rang": "#E78BF0", "yorliq": true, "soz": "G'arbiy" }],
-        "shaharlar": [{ "nom": "Istanbul", "lon": 28.98, "lat": 41.01, "soz": "Konstantinopol" }],
-        "yonalish": [[44.36, 33.31], [37.16, 36.2], [32.85, 39.93], [28.98, 41.01]]
-      }
-    },
-    {
-      "matn": "Bu yo'l bo'ylab faqat ipak emas, qog'oz, ziravorlar, g'oyalar va dinlar ham tarqalgan.",
-      "turi": "rasm",
-      "manba": "rekonstruksiya",
-      "otish": "whip",
-      "kamera": "parallax",
-      "prompt": "interior courtyard of a Silk Road caravanserai at dusk, resting camels, merchants unloading goods under mud-brick arches, oil lanterns glowing, dust in the air",
+      ],
       "kartochkalar": [
-        { "soz": "ipak", "sarlavha": "Ipak", "prompt": "still life of shimmering silk fabric bolts in deep red, gold and turquoise, folded on a wooden table, dark background, soft side light" },
-        { "soz": "qog'oz", "sarlavha": "Qog'oz", "prompt": "still life of early handmade paper sheets with visible fibers, an ink brush and an inkstone, dark wooden table, soft light" },
-        { "soz": "ziravorlar", "sarlavha": "Ziravorlar", "prompt": "close-up of heaps of colorful spices, saffron, cinnamon sticks, black pepper and cumin in sacks at an old bazaar, warm light" }
+        { "soz": "YuNESKO", "sarlavha": "YuNESKO, 2001", "prompt": "panoramic view of historic Samarkand old town with many turquoise domes and tiled minarets at golden hour, aerial, no modern buildings" }
       ]
     },
     {
-      "matn": "2023-yilda Ipak yo'lining Zarafshon–Qoraqum yo'lagi YuNESKO Butunjahon merosi ro'yxatiga kiritildi.",
-      "turi": "vaqt_chizigi",
-      "otish": "surish",
-      "vaqtChizigi": {
-        "nuqtalar": [
-          { "yil": "Mil. av. II asr", "matn": "Chjan Szyan safari" },
-          { "yil": "1877", "matn": "«Ipak yo'li» nomi ommalashadi" },
-          { "yil": "2007", "matn": "Samarqand yubileyi" },
-          { "yil": "2023", "matn": "Zarafshon–Qoraqum yo'lagi YuNESKO ro'yxatida" }
-        ],
-        "oldingiFaol": 1,
-        "faol": 3
-      }
-    },
-    {
-      "matn": "Bu yo'lak O'zbekiston, Tojikiston va Turkmaniston hududlarini qamrab oladi.",
-      "turi": "xarita",
-      "otish": "zoom",
-      "xarita": {
-        "davlatlar": [
-          { "nom": "O'zbekiston", "rang": "#F9B40C", "soz": "O'zbekiston" },
-          { "nom": "Tojikiston", "rang": "#8B3DFF", "soz": "Tojikiston" },
-          { "nom": "Turkmaniston", "rang": "#2F5BFF", "soz": "Turkmaniston" }
-        ]
-      }
-    },
-    {
-      "matn": "Ipak yo'li tarixda qolgan, lekin u bog'lagan dunyo hamon shu yerda.",
+      "matn": "Ammo bunday ulkan imperiya bor-yo'g'i o'ttiz besh yilda qanday qurildi? Bu haqda — keyingi qismda.",
       "turi": "sarlavha",
       "otish": "xira",
       "manba": "ai",
-      "prompt": "silhouette of a camel caravan walking along a high sand dune ridge against a huge setting sun, cinematic, warm orange sky",
-      "sarlavha": { "asosiy": "Yo'l tugadi. Dunyo qoldi.", "kichik": "Sharq va G'arb chorrahasi" }
+      "prompt": "silhouette of a medieval cavalry army riding along a high steppe ridge against a huge setting sun, cinematic, warm orange and red sky, seen from far away",
+      "sarlavha": { "asosiy": "35 YIL. 1 IMPERIYA.", "kichik": "Davomi — keyingi qismda" }
     }
   ]
 }

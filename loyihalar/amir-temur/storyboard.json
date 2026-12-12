@@ -1,0 +1,1383 @@
+{
+  "meta": {
+    "sarlavha": "Amir Temur: Dehlidan Anqaragacha",
+    "eni": 1080,
+    "boyi": 1920,
+    "fps": 30,
+    "davomiylik": 70.42,
+    "taxminiyVaqt": false
+  },
+  "audio": {
+    "diktor": "ovoz.mp3",
+    "musiqaBalandligi": 0.16,
+    "musiqaNutqdaBalandligi": 0.06
+  },
+  "subtitr": {
+    "yoqilgan": true,
+    "jumlalar": [
+      {
+        "matn": "Dehlidan Anqaragacha.",
+        "boshi": 0.26,
+        "oxiri": 1.49,
+        "sozlar": [
+          {
+            "s": "Dehlidan",
+            "boshi": 0.26,
+            "oxiri": 0.79
+          },
+          {
+            "s": "Anqaragacha.",
+            "boshi": 0.79,
+            "oxiri": 1.49
+          }
+        ]
+      },
+      {
+        "matn": "Bu yurishlarning hammasini bitta odam boshqargan.",
+        "boshi": 2.46,
+        "oxiri": 7.04,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 2.46,
+            "oxiri": 2.66
+          },
+          {
+            "s": "yurishlarning",
+            "boshi": 2.66,
+            "oxiri": 3.49
+          },
+          {
+            "s": "hammasini",
+            "boshi": 3.49,
+            "oxiri": 4.57
+          },
+          {
+            "s": "bitta",
+            "boshi": 4.57,
+            "oxiri": 4.94
+          },
+          {
+            "s": "odam",
+            "boshi": 4.94,
+            "oxiri": 6.38
+          },
+          {
+            "s": "boshqargan.",
+            "boshi": 6.38,
+            "oxiri": 7.04
+          }
+        ]
+      },
+      {
+        "matn": "Uning ismi — Amir Temur.",
+        "boshi": 8.23,
+        "oxiri": 10.06,
+        "sozlar": [
+          {
+            "s": "Uning",
+            "boshi": 8.23,
+            "oxiri": 8.68
+          },
+          {
+            "s": "ismi",
+            "boshi": 8.68,
+            "oxiri": 9.06
+          },
+          {
+            "s": "—",
+            "boshi": 9.06,
+            "oxiri": 9.23
+          },
+          {
+            "s": "Amir",
+            "boshi": 9.23,
+            "oxiri": 9.61
+          },
+          {
+            "s": "Temur.",
+            "boshi": 9.61,
+            "oxiri": 10.06
+          }
+        ]
+      },
+      {
+        "matn": "U 1336-yilda Kesh shahri yaqinida tug'ilgan.",
+        "boshi": 10.27,
+        "oxiri": 11.91,
+        "sozlar": [
+          {
+            "s": "U",
+            "boshi": 10.27,
+            "oxiri": 10.35
+          },
+          {
+            "s": "1336-yilda",
+            "boshi": 10.35,
+            "oxiri": 10.67
+          },
+          {
+            "s": "Kesh",
+            "boshi": 10.67,
+            "oxiri": 10.84
+          },
+          {
+            "s": "shahri",
+            "boshi": 10.84,
+            "oxiri": 11.07
+          },
+          {
+            "s": "yaqinida",
+            "boshi": 11.07,
+            "oxiri": 11.37
+          },
+          {
+            "s": "tug'ilgan.",
+            "boshi": 11.37,
+            "oxiri": 11.91
+          }
+        ]
+      },
+      {
+        "matn": "Bugun bu shahar Shahrisabz deb ataladi.",
+        "boshi": 12.93,
+        "oxiri": 15.02,
+        "sozlar": [
+          {
+            "s": "Bugun",
+            "boshi": 12.93,
+            "oxiri": 13.25
+          },
+          {
+            "s": "bu",
+            "boshi": 13.25,
+            "oxiri": 13.43
+          },
+          {
+            "s": "shahar",
+            "boshi": 13.43,
+            "oxiri": 13.8
+          },
+          {
+            "s": "Shahrisabz",
+            "boshi": 13.8,
+            "oxiri": 14.37
+          },
+          {
+            "s": "deb",
+            "boshi": 14.37,
+            "oxiri": 14.6
+          },
+          {
+            "s": "ataladi.",
+            "boshi": 14.6,
+            "oxiri": 15.02
+          }
+        ]
+      },
+      {
+        "matn": "1370-yil atrofida u Movarounnahrni qo'lga oldi va Samarqandni poytaxt qildi.",
+        "boshi": 16.24,
+        "oxiri": 21.28,
+        "sozlar": [
+          {
+            "s": "1370-yil",
+            "boshi": 16.24,
+            "oxiri": 16.74
+          },
+          {
+            "s": "atrofida",
+            "boshi": 16.74,
+            "oxiri": 17.29
+          },
+          {
+            "s": "u",
+            "boshi": 17.29,
+            "oxiri": 17.44
+          },
+          {
+            "s": "Movarounnahrni",
+            "boshi": 17.44,
+            "oxiri": 18.35
+          },
+          {
+            "s": "qo'lga",
+            "boshi": 18.35,
+            "oxiri": 18.73
+          },
+          {
+            "s": "oldi",
+            "boshi": 18.73,
+            "oxiri": 19.23
+          },
+          {
+            "s": "va",
+            "boshi": 19.23,
+            "oxiri": 19.44
+          },
+          {
+            "s": "Samarqandni",
+            "boshi": 19.44,
+            "oxiri": 20.17
+          },
+          {
+            "s": "poytaxt",
+            "boshi": 20.17,
+            "oxiri": 20.9
+          },
+          {
+            "s": "qildi.",
+            "boshi": 20.9,
+            "oxiri": 21.28
+          }
+        ]
+      },
+      {
+        "matn": "1398-yilda uning qo'shini Hindistonga kirib, Dehlini egalladi.",
+        "boshi": 22.54,
+        "oxiri": 26.86,
+        "sozlar": [
+          {
+            "s": "1398-yilda",
+            "boshi": 22.54,
+            "oxiri": 23.12
+          },
+          {
+            "s": "uning",
+            "boshi": 23.12,
+            "oxiri": 23.49
+          },
+          {
+            "s": "qo'shini",
+            "boshi": 23.49,
+            "oxiri": 24.25
+          },
+          {
+            "s": "Hindistonga",
+            "boshi": 24.25,
+            "oxiri": 24.95
+          },
+          {
+            "s": "kirib,",
+            "boshi": 24.95,
+            "oxiri": 25.86
+          },
+          {
+            "s": "Dehlini",
+            "boshi": 25.86,
+            "oxiri": 26.33
+          },
+          {
+            "s": "egalladi.",
+            "boshi": 26.33,
+            "oxiri": 26.86
+          }
+        ]
+      },
+      {
+        "matn": "Oradan to'rt yil o'tib, Anqara yonidagi jangda Usmonli sulton Boyazid Birinchini asirga oldi.",
+        "boshi": 27.76,
+        "oxiri": 33.01,
+        "sozlar": [
+          {
+            "s": "Oradan",
+            "boshi": 27.76,
+            "oxiri": 28.13
+          },
+          {
+            "s": "to'rt",
+            "boshi": 28.13,
+            "oxiri": 28.41
+          },
+          {
+            "s": "yil",
+            "boshi": 28.41,
+            "oxiri": 28.63
+          },
+          {
+            "s": "o'tib,",
+            "boshi": 28.63,
+            "oxiri": 28.9
+          },
+          {
+            "s": "Anqara",
+            "boshi": 28.9,
+            "oxiri": 29.27
+          },
+          {
+            "s": "yonidagi",
+            "boshi": 29.27,
+            "oxiri": 29.75
+          },
+          {
+            "s": "jangda",
+            "boshi": 29.75,
+            "oxiri": 30.12
+          },
+          {
+            "s": "Usmonli",
+            "boshi": 30.12,
+            "oxiri": 30.54
+          },
+          {
+            "s": "sulton",
+            "boshi": 30.54,
+            "oxiri": 31.15
+          },
+          {
+            "s": "Boyazid",
+            "boshi": 31.15,
+            "oxiri": 31.57
+          },
+          {
+            "s": "Birinchini",
+            "boshi": 31.57,
+            "oxiri": 32.36
+          },
+          {
+            "s": "asirga",
+            "boshi": 32.36,
+            "oxiri": 32.74
+          },
+          {
+            "s": "oldi.",
+            "boshi": 32.74,
+            "oxiri": 33.01
+          }
+        ]
+      },
+      {
+        "matn": "1404-yil oxirida u Xitoyga yurish boshladi.",
+        "boshi": 34.34,
+        "oxiri": 37.2,
+        "sozlar": [
+          {
+            "s": "1404-yil",
+            "boshi": 34.34,
+            "oxiri": 34.82
+          },
+          {
+            "s": "oxirida",
+            "boshi": 34.82,
+            "oxiri": 35.3
+          },
+          {
+            "s": "u",
+            "boshi": 35.3,
+            "oxiri": 35.44
+          },
+          {
+            "s": "Xitoyga",
+            "boshi": 35.44,
+            "oxiri": 35.92
+          },
+          {
+            "s": "yurish",
+            "boshi": 35.92,
+            "oxiri": 36.66
+          },
+          {
+            "s": "boshladi.",
+            "boshi": 36.66,
+            "oxiri": 37.2
+          }
+        ]
+      },
+      {
+        "matn": "Biroq 1405-yil fevralida, yo'lda, O'tror shahrida vafot etdi.",
+        "boshi": 38.16,
+        "oxiri": 42.69,
+        "sozlar": [
+          {
+            "s": "Biroq",
+            "boshi": 38.16,
+            "oxiri": 38.62
+          },
+          {
+            "s": "1405-yil",
+            "boshi": 38.62,
+            "oxiri": 39.5
+          },
+          {
+            "s": "fevralida,",
+            "boshi": 39.5,
+            "oxiri": 40.25
+          },
+          {
+            "s": "yo'lda,",
+            "boshi": 40.25,
+            "oxiri": 40.71
+          },
+          {
+            "s": "O'tror",
+            "boshi": 40.71,
+            "oxiri": 41.17
+          },
+          {
+            "s": "shahrida",
+            "boshi": 41.17,
+            "oxiri": 41.84
+          },
+          {
+            "s": "vafot",
+            "boshi": 41.84,
+            "oxiri": 42.3
+          },
+          {
+            "s": "etdi.",
+            "boshi": 42.3,
+            "oxiri": 42.69
+          }
+        ]
+      },
+      {
+        "matn": "Uning nabirasi Ulug'bek keyinchalik Samarqandda mashhur rasadxona qurdirdi.",
+        "boshi": 43.88,
+        "oxiri": 47.53,
+        "sozlar": [
+          {
+            "s": "Uning",
+            "boshi": 43.88,
+            "oxiri": 44.15
+          },
+          {
+            "s": "nabirasi",
+            "boshi": 44.15,
+            "oxiri": 44.8
+          },
+          {
+            "s": "Ulug'bek",
+            "boshi": 44.8,
+            "oxiri": 45.34
+          },
+          {
+            "s": "keyinchalik",
+            "boshi": 45.34,
+            "oxiri": 45.85
+          },
+          {
+            "s": "Samarqandda",
+            "boshi": 45.85,
+            "oxiri": 46.36
+          },
+          {
+            "s": "mashhur",
+            "boshi": 46.36,
+            "oxiri": 46.71
+          },
+          {
+            "s": "rasadxona",
+            "boshi": 46.71,
+            "oxiri": 47.14
+          },
+          {
+            "s": "qurdirdi.",
+            "boshi": 47.14,
+            "oxiri": 47.53
+          }
+        ]
+      },
+      {
+        "matn": "Avlodi Bobur esa 1526-yilda Hindistonda Boburiylar imperiyasiga asos soldi.",
+        "boshi": 48.41,
+        "oxiri": 51.45,
+        "sozlar": [
+          {
+            "s": "Avlodi",
+            "boshi": 48.41,
+            "oxiri": 48.66
+          },
+          {
+            "s": "Bobur",
+            "boshi": 48.66,
+            "oxiri": 48.87
+          },
+          {
+            "s": "esa",
+            "boshi": 48.87,
+            "oxiri": 49.02
+          },
+          {
+            "s": "1526-yilda",
+            "boshi": 49.02,
+            "oxiri": 49.36
+          },
+          {
+            "s": "Hindistonda",
+            "boshi": 49.36,
+            "oxiri": 49.77
+          },
+          {
+            "s": "Boburiylar",
+            "boshi": 49.77,
+            "oxiri": 50.15
+          },
+          {
+            "s": "imperiyasiga",
+            "boshi": 50.15,
+            "oxiri": 50.85
+          },
+          {
+            "s": "asos",
+            "boshi": 50.85,
+            "oxiri": 51.03
+          },
+          {
+            "s": "soldi.",
+            "boshi": 51.03,
+            "oxiri": 51.45
+          }
+        ]
+      },
+      {
+        "matn": "Bugun Samarqand YuNESKO merosi ro'yxatida.",
+        "boshi": 51.71,
+        "oxiri": 55.82,
+        "sozlar": [
+          {
+            "s": "Bugun",
+            "boshi": 51.71,
+            "oxiri": 52.17
+          },
+          {
+            "s": "Samarqand",
+            "boshi": 52.17,
+            "oxiri": 52.91
+          },
+          {
+            "s": "YuNESKO",
+            "boshi": 52.91,
+            "oxiri": 53.5
+          },
+          {
+            "s": "merosi",
+            "boshi": 53.5,
+            "oxiri": 55.08
+          },
+          {
+            "s": "ro'yxatida.",
+            "boshi": 55.08,
+            "oxiri": 55.82
+          }
+        ]
+      },
+      {
+        "matn": "Temur esa shu shahardagi Go'ri Amir maqbarasida yotibdi.",
+        "boshi": 56.13,
+        "oxiri": 59.91,
+        "sozlar": [
+          {
+            "s": "Temur",
+            "boshi": 56.13,
+            "oxiri": 56.45
+          },
+          {
+            "s": "esa",
+            "boshi": 56.45,
+            "oxiri": 56.67
+          },
+          {
+            "s": "shu",
+            "boshi": 56.67,
+            "oxiri": 56.89
+          },
+          {
+            "s": "shahardagi",
+            "boshi": 56.89,
+            "oxiri": 58.34
+          },
+          {
+            "s": "Go'ri",
+            "boshi": 58.34,
+            "oxiri": 58.61
+          },
+          {
+            "s": "Amir",
+            "boshi": 58.61,
+            "oxiri": 58.88
+          },
+          {
+            "s": "maqbarasida",
+            "boshi": 58.88,
+            "oxiri": 59.49
+          },
+          {
+            "s": "yotibdi.",
+            "boshi": 59.49,
+            "oxiri": 59.91
+          }
+        ]
+      },
+      {
+        "matn": "Ammo bunday ulkan imperiya bor-yo'g'i o'ttiz besh yilda qanday qurildi?",
+        "boshi": 60.14,
+        "oxiri": 65.73,
+        "sozlar": [
+          {
+            "s": "Ammo",
+            "boshi": 60.14,
+            "oxiri": 60.48
+          },
+          {
+            "s": "bunday",
+            "boshi": 60.48,
+            "oxiri": 60.95
+          },
+          {
+            "s": "ulkan",
+            "boshi": 60.95,
+            "oxiri": 62.23
+          },
+          {
+            "s": "imperiya",
+            "boshi": 62.23,
+            "oxiri": 62.82
+          },
+          {
+            "s": "bor-yo'g'i",
+            "boshi": 62.82,
+            "oxiri": 63.57
+          },
+          {
+            "s": "o'ttiz",
+            "boshi": 63.57,
+            "oxiri": 63.98
+          },
+          {
+            "s": "besh",
+            "boshi": 63.98,
+            "oxiri": 64.32
+          },
+          {
+            "s": "yilda",
+            "boshi": 64.32,
+            "oxiri": 64.73
+          },
+          {
+            "s": "qanday",
+            "boshi": 64.73,
+            "oxiri": 65.2
+          },
+          {
+            "s": "qurildi?",
+            "boshi": 65.2,
+            "oxiri": 65.73
+          }
+        ]
+      },
+      {
+        "matn": "Bu haqda — keyingi qismda.",
+        "boshi": 66.71,
+        "oxiri": 68.23,
+        "sozlar": [
+          {
+            "s": "Bu",
+            "boshi": 66.71,
+            "oxiri": 66.84
+          },
+          {
+            "s": "haqda",
+            "boshi": 66.84,
+            "oxiri": 67.07
+          },
+          {
+            "s": "—",
+            "boshi": 67.07,
+            "oxiri": 67.16
+          },
+          {
+            "s": "keyingi",
+            "boshi": 67.16,
+            "oxiri": 67.47
+          },
+          {
+            "s": "qismda.",
+            "boshi": 67.47,
+            "oxiri": 68.23
+          }
+        ]
+      }
+    ]
+  },
+  "sahnalar": [
+    {
+      "id": "s01",
+      "turi": "xarita",
+      "boshi": 0.0,
+      "oxiri": 8.11,
+      "matn": "Dehlidan Anqaragacha. Bu yurishlarning hammasini bitta odam boshqargan.",
+      "otish": "xira",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Hindiston",
+            "rang": "#8E1414",
+            "yorliq": false,
+            "vaqt": 0.3
+          },
+          {
+            "nom": "Turkiya",
+            "rang": "#2F5BFF",
+            "yorliq": false,
+            "vaqt": 0.79
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Dehli",
+            "lon": 77.21,
+            "lat": 28.61,
+            "vaqt": 0.26
+          },
+          {
+            "nom": "Anqara",
+            "lon": 32.85,
+            "lat": 39.93,
+            "vaqt": 0.79
+          }
+        ],
+        "yonalish": [
+          [
+            77.21,
+            28.61
+          ],
+          [
+            71.5,
+            34.0
+          ],
+          [
+            66.96,
+            39.65
+          ],
+          [
+            58.8,
+            36.21
+          ],
+          [
+            51.43,
+            35.6
+          ],
+          [
+            44.0,
+            38.5
+          ],
+          [
+            32.85,
+            39.93
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            61.719,
+            26.3011
+          ],
+          "zoom": 3.507
+        }
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.26,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.79,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.0,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "turi": "sarlavha",
+      "boshi": 8.11,
+      "oxiri": 10.15,
+      "matn": "Uning ismi — Amir Temur.",
+      "otish": "zoom",
+      "manba": "ai",
+      "rasm": "rasmlar/s02.jpg",
+      "sarlavha": {
+        "ustki": "Tarix · 1-qism",
+        "asosiy": "AMIR TEMUR",
+        "kichik": "1336 – 1405"
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        },
+        {
+          "fayl": "@/sfx/zarba.wav",
+          "vaqt": 0.05,
+          "balandlik": 0.55
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "turi": "xarita",
+      "boshi": 10.15,
+      "oxiri": 16.12,
+      "matn": "U 1336-yilda Kesh shahri yaqinida tug'ilgan. Bugun bu shahar Shahrisabz deb ataladi.",
+      "otish": "zoom",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "O'zbekiston",
+            "rang": "#F9B40C",
+            "yorliq": true,
+            "vaqt": 0.52
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Shahrisabz (Kesh)",
+            "lon": 66.83,
+            "lat": 39.05,
+            "vaqt": 3.65
+          }
+        ],
+        "kamera": {
+          "markaz": [
+            66.5,
+            40.2
+          ],
+          "zoom": 6.2
+        }
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.65,
+          "balandlik": 0.35
+        }
+      ]
+    },
+    {
+      "id": "s04a",
+      "turi": "rasm",
+      "boshi": 16.12,
+      "oxiri": 19.34,
+      "matn": "1370-yil atrofida u Movarounnahrni qo'lga oldi va Samarqandni poytaxt qildi.",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "yorliq": "Samarqand, XIV asr",
+      "kamera": {
+        "harakat": "zoom_out"
+      },
+      "rasm": "rasmlar/s04a.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s04a_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Poytaxt: Samarqand",
+          "vaqt": 3.32
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.32,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s04b",
+      "turi": "rasm",
+      "boshi": 19.34,
+      "oxiri": 22.42,
+      "matn": "",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "yorliq": "Samarqand, XIV asr",
+      "kamera": {
+        "harakat": "ongga"
+      },
+      "rasm": "rasmlar/s04b.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s04b_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Poytaxt: Samarqand",
+          "vaqt": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.2,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "turi": "xarita",
+      "boshi": 22.42,
+      "oxiri": 27.64,
+      "matn": "1398-yilda uning qo'shini Hindistonga kirib, Dehlini egalladi.",
+      "otish": "xira",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Hindiston",
+            "rang": "#8E1414",
+            "yorliq": true,
+            "vaqt": 1.83
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Dehli",
+            "lon": 77.21,
+            "lat": 28.61,
+            "vaqt": 3.44
+          }
+        ],
+        "yonalish": [
+          [
+            66.96,
+            39.65
+          ],
+          [
+            69.2,
+            34.5
+          ],
+          [
+            71.5,
+            33.0
+          ],
+          [
+            74.3,
+            31.5
+          ],
+          [
+            77.21,
+            28.61
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            82.754,
+            22.4607
+          ],
+          "zoom": 4.795
+        }
+      },
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s05_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "1398",
+          "vaqt": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.44,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.2,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "turi": "xarita",
+      "boshi": 27.64,
+      "oxiri": 34.22,
+      "matn": "Oradan to'rt yil o'tib, Anqara yonidagi jangda Usmonli sulton Boyazid Birinchini asirga oldi.",
+      "otish": "kesim",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Turkiya",
+            "rang": "#2F5BFF",
+            "yorliq": true,
+            "vaqt": 1.26
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Anqara, 1402",
+            "lon": 32.85,
+            "lat": 39.93,
+            "vaqt": 1.26
+          }
+        ],
+        "yonalish": [
+          [
+            66.96,
+            39.65
+          ],
+          [
+            58.8,
+            36.21
+          ],
+          [
+            51.43,
+            35.6
+          ],
+          [
+            44.0,
+            38.5
+          ],
+          [
+            38.0,
+            39.7
+          ],
+          [
+            32.85,
+            39.93
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            35.4568,
+            39.0165
+          ],
+          "zoom": 5.435
+        },
+        "saqlanganDavlatlar": [
+          {
+            "nom": "Hindiston",
+            "rang": "#8E1414"
+          }
+        ]
+      },
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s06_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Anqara jangi, 1402",
+          "vaqt": 2.11
+        },
+        {
+          "rasm": "rasmlar/s06_k2.jpg",
+          "manba": "ai",
+          "sarlavha": "Sulton Boyazid I",
+          "vaqt": 3.51
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.26,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": 0.0,
+          "balandlik": 0.45
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 2.11,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 3.51,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "turi": "xarita",
+      "boshi": 34.22,
+      "oxiri": 43.76,
+      "matn": "1404-yil oxirida u Xitoyga yurish boshladi. Biroq 1405-yil fevralida, yo'lda, O'tror shahrida vafot etdi.",
+      "otish": "kesim",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Xitoy",
+            "rang": "#A06BFF",
+            "yorliq": true,
+            "vaqt": 1.22
+          },
+          {
+            "nom": "Qozog'iston",
+            "rang": "#F9B40C",
+            "yorliq": false,
+            "vaqt": 6.49
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "O'tror, 1405",
+            "lon": 68.3,
+            "lat": 42.85,
+            "vaqt": 6.49
+          }
+        ],
+        "yonalish": [
+          [
+            66.96,
+            39.65
+          ],
+          [
+            68.3,
+            42.85
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            80.0,
+            40.0
+          ],
+          "zoom": 3.6
+        },
+        "saqlanganDavlatlar": [
+          {
+            "nom": "Hindiston",
+            "rang": "#8E1414"
+          },
+          {
+            "nom": "Turkiya",
+            "rang": "#2F5BFF"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 6.49,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": 0.0,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "turi": "rasm",
+      "boshi": 43.76,
+      "oxiri": 48.29,
+      "matn": "Uning nabirasi Ulug'bek keyinchalik Samarqandda mashhur rasadxona qurdirdi.",
+      "otish": "xira",
+      "manba": "rekonstruksiya",
+      "yorliq": "Samarqand, 1420-yillar",
+      "kamera": {
+        "harakat": "parallax"
+      },
+      "rasm": "rasmlar/s08.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s08_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Ulug'bek rasadxonasi",
+          "vaqt": 1.04
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.04,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "turi": "xarita",
+      "boshi": 48.29,
+      "oxiri": 51.59,
+      "matn": "Avlodi Bobur esa 1526-yilda Hindistonda Boburiylar imperiyasiga asos soldi.",
+      "otish": "whip",
+      "manba": "xarita",
+      "xarita": {
+        "davlatlar": [
+          {
+            "nom": "Hindiston",
+            "rang": "#2FA36B",
+            "yorliq": true,
+            "vaqt": 1.07
+          }
+        ],
+        "shaharlar": [
+          {
+            "nom": "Panipat, 1526",
+            "lon": 76.97,
+            "lat": 29.39,
+            "vaqt": 0.73
+          }
+        ],
+        "yonalish": [
+          [
+            66.96,
+            39.65
+          ],
+          [
+            69.2,
+            34.5
+          ],
+          [
+            71.5,
+            33.0
+          ],
+          [
+            74.3,
+            31.5
+          ],
+          [
+            76.97,
+            29.39
+          ]
+        ],
+        "kamera": {
+          "markaz": [
+            82.754,
+            22.4607
+          ],
+          "zoom": 4.795
+        }
+      },
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s09_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "Bobur, 1526",
+          "vaqt": 0.37
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.73,
+          "balandlik": 0.35
+        },
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.37,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/whoosh-qisqa.wav",
+          "vaqt": -0.2,
+          "balandlik": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s10a",
+      "turi": "rasm",
+      "boshi": 51.59,
+      "oxiri": 58.24,
+      "matn": "Bugun Samarqand YuNESKO merosi ro'yxatida. Temur esa shu shahardagi Go'ri Amir maqbarasida yotibdi.",
+      "otish": "xira",
+      "manba": "ai",
+      "kamera": {
+        "harakat": "zoom_in"
+      },
+      "rasm": "rasmlar/s10a.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s10a_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "YuNESKO, 2001",
+          "vaqt": 1.32
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 1.32,
+          "balandlik": 0.4
+        },
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s10b",
+      "turi": "rasm",
+      "boshi": 58.24,
+      "oxiri": 60.02,
+      "matn": "",
+      "otish": "xira",
+      "manba": "ai",
+      "kamera": {
+        "harakat": "chapga"
+      },
+      "rasm": "rasmlar/s10b.jpg",
+      "kartochkalar": [
+        {
+          "rasm": "rasmlar/s10b_k1.jpg",
+          "manba": "ai",
+          "sarlavha": "YuNESKO, 2001"
+        }
+      ],
+      "sfx": [
+        {
+          "fayl": "@/sfx/pop.wav",
+          "vaqt": 0.6,
+          "balandlik": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "turi": "sarlavha",
+      "boshi": 60.02,
+      "oxiri": 70.42,
+      "matn": "Ammo bunday ulkan imperiya bor-yo'g'i o'ttiz besh yilda qanday qurildi? Bu haqda — keyingi qismda.",
+      "otish": "xira",
+      "manba": "ai",
+      "rasm": "rasmlar/s11.jpg",
+      "sarlavha": {
+        "asosiy": "35 YIL. 1 IMPERIYA.",
+        "kichik": "Davomi — keyingi qismda"
+      },
+      "sfx": [
+        {
+          "fayl": "@/sfx/whoosh.wav",
+          "vaqt": -0.35,
+          "balandlik": 0.3
+        },
+        {
+          "fayl": "@/sfx/zarba.wav",
+          "vaqt": 0.05,
+          "balandlik": 0.55
+        }
+      ]
+    }
+  ],
+  "uslub": {
+    "aksent": "#F9B40C",
+    "subtitrUslubi": "soz"
+  }
+}

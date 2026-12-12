@@ -7,3 +7,5 @@
 .claude/skills/ai-documentary-producer/remotion/out/
 .claude/skills/ai-documentary-producer/remotion/public/loyiha/
 __pycache__/
+# Diktor ovoz yozuvlari ochiq repozitoriyga qo'yilmaydi
+loyihalar/*/ovoz.*

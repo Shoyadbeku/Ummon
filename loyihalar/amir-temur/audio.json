@@ -1,0 +1,946 @@
+{
+  "fayl": "ovoz.mp3",
+  "davomiylik": 65.323,
+  "audio": {
+    "kodek": "mp3",
+    "profil": null,
+    "chastota": 24000,
+    "kanallar": 1,
+    "bitreyt_kbps": 96
+  },
+  "balandlik": {
+    "lufs": -21.4,
+    "lra": 4.8,
+    "true_peak_dbfs": -2.2
+  },
+  "nutq_segmentlari": [
+    [
+      0.24,
+      0.52
+    ],
+    [
+      0.73,
+      2.03
+    ],
+    [
+      2.52,
+      2.99
+    ],
+    [
+      3.23,
+      3.48
+    ],
+    [
+      3.66,
+      4.45
+    ],
+    [
+      4.99,
+      5.16
+    ],
+    [
+      5.35,
+      8.62
+    ],
+    [
+      9.08,
+      10.7
+    ],
+    [
+      10.92,
+      11.4
+    ],
+    [
+      12.47,
+      14.01
+    ],
+    [
+      14.24,
+      17.73
+    ],
+    [
+      18.49,
+      19.96
+    ],
+    [
+      20.15,
+      22.21
+    ],
+    [
+      22.66,
+      22.89
+    ],
+    [
+      23.1,
+      23.75
+    ],
+    [
+      24.32,
+      25.48
+    ],
+    [
+      25.78,
+      28.33
+    ],
+    [
+      28.58,
+      29.02
+    ],
+    [
+      29.41,
+      30.15
+    ],
+    [
+      31.3,
+      32.66
+    ],
+    [
+      32.94,
+      34.36
+    ],
+    [
+      34.61,
+      34.99
+    ],
+    [
+      35.22,
+      37.2
+    ],
+    [
+      37.46,
+      38.91
+    ],
+    [
+      39.26,
+      39.93
+    ],
+    [
+      40.28,
+      44.88
+    ],
+    [
+      45.51,
+      48.69
+    ],
+    [
+      48.96,
+      49.29
+    ],
+    [
+      49.61,
+      49.93
+    ],
+    [
+      50.17,
+      51.65
+    ],
+    [
+      52.3,
+      53.21
+    ],
+    [
+      53.5,
+      54.81
+    ],
+    [
+      55.21,
+      55.84
+    ],
+    [
+      56.08,
+      58.54
+    ],
+    [
+      58.89,
+      62.05
+    ],
+    [
+      62.27,
+      63.7
+    ],
+    [
+      64.36,
+      64.77
+    ]
+  ],
+  "nutq_vaqti_s": 50.44,
+  "pauzalar_soni": 36,
+  "ortacha_pauza_s": 0.391,
+  "uzun_pauzalar": [
+    [
+      2.03,
+      2.52
+    ],
+    [
+      4.45,
+      4.99
+    ],
+    [
+      8.62,
+      9.08
+    ],
+    [
+      11.4,
+      12.47
+    ],
+    [
+      17.73,
+      18.49
+    ],
+    [
+      22.21,
+      22.66
+    ],
+    [
+      23.75,
+      24.32
+    ],
+    [
+      29.02,
+      29.41
+    ],
+    [
+      30.15,
+      31.3
+    ],
+    [
+      38.91,
+      39.26
+    ],
+    [
+      39.93,
+      40.28
+    ],
+    [
+      44.88,
+      45.51
+    ],
+    [
+      51.65,
+      52.3
+    ],
+    [
+      54.81,
+      55.21
+    ],
+    [
+      58.54,
+      58.89
+    ],
+    [
+      63.7,
+      64.36
+    ]
+  ],
+  "bogin_surati_s": 9.64,
+  "fon_musiqa": {
+    "fon_bor": false,
+    "pauzadagi_daraja_db": -34.7,
+    "nutqdan_pastligi_db": 36.2,
+    "spektral_tekislik": 0.046,
+    "past_chastota_ulushi": 0.259,
+    "baho": "Pauzalar deyarli jim — fon musiqasi yo'q yoki juda past",
+    "tempo_bpm_taxmin": 65.2
+  },
+  "moslash_usuli": "energiya-VAD + ssenariy (harf soni bo'yicha)",
+  "jumlalar": [
+    {
+      "id": 1,
+      "matn": "Dehlidan Anqaragacha.",
+      "boshi": 0.24,
+      "oxiri": 2.03,
+      "sozlar": [
+        {
+          "s": "Dehlidan",
+          "boshi": 0.24,
+          "oxiri": 1.13
+        },
+        {
+          "s": "Anqaragacha.",
+          "boshi": 1.13,
+          "oxiri": 2.03
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "matn": "Bu yurishlarning hammasini bitta odam boshqargan.",
+      "boshi": 2.52,
+      "oxiri": 5.16,
+      "sozlar": [
+        {
+          "s": "Bu",
+          "boshi": 2.52,
+          "oxiri": 2.63
+        },
+        {
+          "s": "yurishlarning",
+          "boshi": 2.63,
+          "oxiri": 3.34
+        },
+        {
+          "s": "hammasini",
+          "boshi": 3.34,
+          "oxiri": 3.86
+        },
+        {
+          "s": "bitta",
+          "boshi": 3.86,
+          "oxiri": 4.07
+        },
+        {
+          "s": "odam",
+          "boshi": 4.07,
+          "oxiri": 4.25
+        },
+        {
+          "s": "boshqargan.",
+          "boshi": 4.25,
+          "oxiri": 5.16
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "matn": "Uning ismi — Amir Temur.",
+      "boshi": 5.35,
+      "oxiri": 8.62,
+      "sozlar": [
+        {
+          "s": "Uning",
+          "boshi": 5.35,
+          "oxiri": 6.15
+        },
+        {
+          "s": "ismi",
+          "boshi": 6.15,
+          "oxiri": 6.83
+        },
+        {
+          "s": "—",
+          "boshi": 6.83,
+          "oxiri": 7.14
+        },
+        {
+          "s": "Amir",
+          "boshi": 7.14,
+          "oxiri": 7.82
+        },
+        {
+          "s": "Temur.",
+          "boshi": 7.82,
+          "oxiri": 8.62
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "matn": "U 1336-yilda Kesh shahri yaqinida tug'ilgan.",
+      "boshi": 9.08,
+      "oxiri": 11.4,
+      "sozlar": [
+        {
+          "s": "U",
+          "boshi": 9.08,
+          "oxiri": 9.2
+        },
+        {
+          "s": "1336-yilda",
+          "boshi": 9.2,
+          "oxiri": 9.69
+        },
+        {
+          "s": "Kesh",
+          "boshi": 9.69,
+          "oxiri": 9.94
+        },
+        {
+          "s": "shahri",
+          "boshi": 9.94,
+          "oxiri": 10.29
+        },
+        {
+          "s": "yaqinida",
+          "boshi": 10.29,
+          "oxiri": 10.96
+        },
+        {
+          "s": "tug'ilgan.",
+          "boshi": 10.96,
+          "oxiri": 11.4
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "matn": "Bugun bu shahar Shahrisabz deb ataladi.",
+      "boshi": 12.47,
+      "oxiri": 14.01,
+      "sozlar": [
+        {
+          "s": "Bugun",
+          "boshi": 12.47,
+          "oxiri": 12.71
+        },
+        {
+          "s": "bu",
+          "boshi": 12.71,
+          "oxiri": 12.84
+        },
+        {
+          "s": "shahar",
+          "boshi": 12.84,
+          "oxiri": 13.11
+        },
+        {
+          "s": "Shahrisabz",
+          "boshi": 13.11,
+          "oxiri": 13.53
+        },
+        {
+          "s": "deb",
+          "boshi": 13.53,
+          "oxiri": 13.7
+        },
+        {
+          "s": "ataladi.",
+          "boshi": 13.7,
+          "oxiri": 14.01
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "matn": "1370-yil atrofida u Movarounnahrni qo'lga oldi va Samarqandni poytaxt qildi.",
+      "boshi": 14.24,
+      "oxiri": 19.96,
+      "sozlar": [
+        {
+          "s": "1370-yil",
+          "boshi": 14.24,
+          "oxiri": 14.77
+        },
+        {
+          "s": "atrofida",
+          "boshi": 14.77,
+          "oxiri": 15.37
+        },
+        {
+          "s": "u",
+          "boshi": 15.37,
+          "oxiri": 15.53
+        },
+        {
+          "s": "Movarounnahrni",
+          "boshi": 15.53,
+          "oxiri": 16.5
+        },
+        {
+          "s": "qo'lga",
+          "boshi": 16.5,
+          "oxiri": 16.91
+        },
+        {
+          "s": "oldi",
+          "boshi": 16.91,
+          "oxiri": 17.25
+        },
+        {
+          "s": "va",
+          "boshi": 17.25,
+          "oxiri": 17.47
+        },
+        {
+          "s": "Samarqandni",
+          "boshi": 17.47,
+          "oxiri": 19.02
+        },
+        {
+          "s": "poytaxt",
+          "boshi": 19.02,
+          "oxiri": 19.55
+        },
+        {
+          "s": "qildi.",
+          "boshi": 19.55,
+          "oxiri": 19.96
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "matn": "1398-yilda uning qo'shini Hindistonga kirib, Dehlini egalladi.",
+      "boshi": 20.15,
+      "oxiri": 25.48,
+      "sozlar": [
+        {
+          "s": "1398-yilda",
+          "boshi": 20.15,
+          "oxiri": 20.84
+        },
+        {
+          "s": "uning",
+          "boshi": 20.84,
+          "oxiri": 21.27
+        },
+        {
+          "s": "qo'shini",
+          "boshi": 21.27,
+          "oxiri": 21.82
+        },
+        {
+          "s": "Hindistonga",
+          "boshi": 21.82,
+          "oxiri": 23.3
+        },
+        {
+          "s": "kirib,",
+          "boshi": 23.3,
+          "oxiri": 23.73
+        },
+        {
+          "s": "Dehlini",
+          "boshi": 23.73,
+          "oxiri": 24.86
+        },
+        {
+          "s": "egalladi.",
+          "boshi": 24.86,
+          "oxiri": 25.48
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "matn": "Oradan to'rt yil o'tib, Anqara yonidagi jangda Usmonli sulton Boyazid Birinchini asirga oldi.",
+      "boshi": 25.78,
+      "oxiri": 32.66,
+      "sozlar": [
+        {
+          "s": "Oradan",
+          "boshi": 25.78,
+          "oxiri": 26.18
+        },
+        {
+          "s": "to'rt",
+          "boshi": 26.18,
+          "oxiri": 26.47
+        },
+        {
+          "s": "yil",
+          "boshi": 26.47,
+          "oxiri": 26.7
+        },
+        {
+          "s": "o'tib,",
+          "boshi": 26.7,
+          "oxiri": 26.99
+        },
+        {
+          "s": "Anqara",
+          "boshi": 26.99,
+          "oxiri": 27.39
+        },
+        {
+          "s": "yonidagi",
+          "boshi": 27.39,
+          "oxiri": 27.89
+        },
+        {
+          "s": "jangda",
+          "boshi": 27.89,
+          "oxiri": 28.29
+        },
+        {
+          "s": "Usmonli",
+          "boshi": 28.29,
+          "oxiri": 28.98
+        },
+        {
+          "s": "sulton",
+          "boshi": 28.98,
+          "oxiri": 29.77
+        },
+        {
+          "s": "Boyazid",
+          "boshi": 29.77,
+          "oxiri": 31.37
+        },
+        {
+          "s": "Birinchini",
+          "boshi": 31.37,
+          "oxiri": 31.97
+        },
+        {
+          "s": "asirga",
+          "boshi": 31.97,
+          "oxiri": 32.37
+        },
+        {
+          "s": "oldi.",
+          "boshi": 32.37,
+          "oxiri": 32.66
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "matn": "1404-yil oxirida u Xitoyga yurish boshladi.",
+      "boshi": 32.94,
+      "oxiri": 34.99,
+      "sozlar": [
+        {
+          "s": "1404-yil",
+          "boshi": 32.94,
+          "oxiri": 33.28
+        },
+        {
+          "s": "oxirida",
+          "boshi": 33.28,
+          "oxiri": 33.62
+        },
+        {
+          "s": "u",
+          "boshi": 33.62,
+          "oxiri": 33.72
+        },
+        {
+          "s": "Xitoyga",
+          "boshi": 33.72,
+          "oxiri": 34.06
+        },
+        {
+          "s": "yurish",
+          "boshi": 34.06,
+          "oxiri": 34.36
+        },
+        {
+          "s": "boshladi.",
+          "boshi": 34.36,
+          "oxiri": 34.99
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "matn": "Biroq 1405-yil fevralida, yo'lda, O'tror shahrida vafot etdi.",
+      "boshi": 35.22,
+      "oxiri": 39.93,
+      "sozlar": [
+        {
+          "s": "Biroq",
+          "boshi": 35.22,
+          "oxiri": 35.66
+        },
+        {
+          "s": "1405-yil",
+          "boshi": 35.66,
+          "oxiri": 36.24
+        },
+        {
+          "s": "fevralida,",
+          "boshi": 36.24,
+          "oxiri": 36.96
+        },
+        {
+          "s": "yo'lda,",
+          "boshi": 36.96,
+          "oxiri": 37.67
+        },
+        {
+          "s": "O'tror",
+          "boshi": 37.67,
+          "oxiri": 38.11
+        },
+        {
+          "s": "shahrida",
+          "boshi": 38.11,
+          "oxiri": 38.76
+        },
+        {
+          "s": "vafot",
+          "boshi": 38.76,
+          "oxiri": 39.55
+        },
+        {
+          "s": "etdi.",
+          "boshi": 39.55,
+          "oxiri": 39.93
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "matn": "Uning nabirasi Ulug'bek keyinchalik Samarqandda mashhur rasadxona qurdirdi.",
+      "boshi": 40.28,
+      "oxiri": 44.88,
+      "sozlar": [
+        {
+          "s": "Uning",
+          "boshi": 40.28,
+          "oxiri": 40.66
+        },
+        {
+          "s": "nabirasi",
+          "boshi": 40.66,
+          "oxiri": 41.22
+        },
+        {
+          "s": "Ulug'bek",
+          "boshi": 41.22,
+          "oxiri": 41.72
+        },
+        {
+          "s": "keyinchalik",
+          "boshi": 41.72,
+          "oxiri": 42.46
+        },
+        {
+          "s": "Samarqandda",
+          "boshi": 42.46,
+          "oxiri": 43.2
+        },
+        {
+          "s": "mashhur",
+          "boshi": 43.2,
+          "oxiri": 43.7
+        },
+        {
+          "s": "rasadxona",
+          "boshi": 43.7,
+          "oxiri": 44.32
+        },
+        {
+          "s": "qurdirdi.",
+          "boshi": 44.32,
+          "oxiri": 44.88
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "matn": "Avlodi Bobur esa 1526-yilda Hindistonda Boburiylar imperiyasiga asos soldi.",
+      "boshi": 45.51,
+      "oxiri": 49.93,
+      "sozlar": [
+        {
+          "s": "Avlodi",
+          "boshi": 45.51,
+          "oxiri": 45.88
+        },
+        {
+          "s": "Bobur",
+          "boshi": 45.88,
+          "oxiri": 46.19
+        },
+        {
+          "s": "esa",
+          "boshi": 46.19,
+          "oxiri": 46.41
+        },
+        {
+          "s": "1526-yilda",
+          "boshi": 46.41,
+          "oxiri": 46.92
+        },
+        {
+          "s": "Hindistonda",
+          "boshi": 46.92,
+          "oxiri": 47.53
+        },
+        {
+          "s": "Boburiylar",
+          "boshi": 47.53,
+          "oxiri": 48.1
+        },
+        {
+          "s": "imperiyasiga",
+          "boshi": 48.1,
+          "oxiri": 49.02
+        },
+        {
+          "s": "asos",
+          "boshi": 49.02,
+          "oxiri": 49.61
+        },
+        {
+          "s": "soldi.",
+          "boshi": 49.61,
+          "oxiri": 49.93
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "matn": "Bugun Samarqand YuNESKO merosi ro'yxatida.",
+      "boshi": 50.17,
+      "oxiri": 53.21,
+      "sozlar": [
+        {
+          "s": "Bugun",
+          "boshi": 50.17,
+          "oxiri": 50.53
+        },
+        {
+          "s": "Samarqand",
+          "boshi": 50.53,
+          "oxiri": 51.1
+        },
+        {
+          "s": "YuNESKO",
+          "boshi": 51.1,
+          "oxiri": 51.57
+        },
+        {
+          "s": "merosi",
+          "boshi": 51.57,
+          "oxiri": 52.63
+        },
+        {
+          "s": "ro'yxatida.",
+          "boshi": 52.63,
+          "oxiri": 53.21
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "matn": "Temur esa shu shahardagi Go'ri Amir maqbarasida yotibdi.",
+      "boshi": 53.5,
+      "oxiri": 58.54,
+      "sozlar": [
+        {
+          "s": "Temur",
+          "boshi": 53.5,
+          "oxiri": 53.98
+        },
+        {
+          "s": "esa",
+          "boshi": 53.98,
+          "oxiri": 54.32
+        },
+        {
+          "s": "shu",
+          "boshi": 54.32,
+          "oxiri": 54.66
+        },
+        {
+          "s": "shahardagi",
+          "boshi": 54.66,
+          "oxiri": 56.15
+        },
+        {
+          "s": "Go'ri",
+          "boshi": 56.15,
+          "oxiri": 56.56
+        },
+        {
+          "s": "Amir",
+          "boshi": 56.56,
+          "oxiri": 56.97
+        },
+        {
+          "s": "maqbarasida",
+          "boshi": 56.97,
+          "oxiri": 57.91
+        },
+        {
+          "s": "yotibdi.",
+          "boshi": 57.91,
+          "oxiri": 58.54
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "matn": "Ammo bunday ulkan imperiya bor-yo'g'i o'ttiz besh yilda qanday qurildi?",
+      "boshi": 58.89,
+      "oxiri": 62.05,
+      "sozlar": [
+        {
+          "s": "Ammo",
+          "boshi": 58.89,
+          "oxiri": 59.13
+        },
+        {
+          "s": "bunday",
+          "boshi": 59.13,
+          "oxiri": 59.46
+        },
+        {
+          "s": "ulkan",
+          "boshi": 59.46,
+          "oxiri": 59.75
+        },
+        {
+          "s": "imperiya",
+          "boshi": 59.75,
+          "oxiri": 60.16
+        },
+        {
+          "s": "bor-yo'g'i",
+          "boshi": 60.16,
+          "oxiri": 60.54
+        },
+        {
+          "s": "o'ttiz",
+          "boshi": 60.54,
+          "oxiri": 60.82
+        },
+        {
+          "s": "besh",
+          "boshi": 60.82,
+          "oxiri": 61.06
+        },
+        {
+          "s": "yilda",
+          "boshi": 61.06,
+          "oxiri": 61.35
+        },
+        {
+          "s": "qanday",
+          "boshi": 61.35,
+          "oxiri": 61.68
+        },
+        {
+          "s": "qurildi?",
+          "boshi": 61.68,
+          "oxiri": 62.05
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "matn": "Bu haqda — keyingi qismda.",
+      "boshi": 62.27,
+      "oxiri": 64.77,
+      "sozlar": [
+        {
+          "s": "Bu",
+          "boshi": 62.27,
+          "oxiri": 62.5
+        },
+        {
+          "s": "haqda",
+          "boshi": 62.5,
+          "oxiri": 62.92
+        },
+        {
+          "s": "—",
+          "boshi": 62.92,
+          "oxiri": 63.08
+        },
+        {
+          "s": "keyingi",
+          "boshi": 63.08,
+          "oxiri": 63.63
+        },
+        {
+          "s": "qismda.",
+          "boshi": 63.63,
+          "oxiri": 64.77
+        }
+      ]
+    }
+  ]
+}
