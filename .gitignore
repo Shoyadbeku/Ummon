@@ -1,3 +1,9 @@
 # Ovoz modellari ochiq repozitoriyga qo'yilmaydi
 *.pth
 *.index
+
+# ai-documentary-producer skill
+.claude/skills/ai-documentary-producer/remotion/node_modules/
+.claude/skills/ai-documentary-producer/remotion/out/
+.claude/skills/ai-documentary-producer/remotion/public/loyiha/
+__pycache__/
