@@ -82,19 +82,26 @@ Ultra-realistic satellite view of [Asia / whole world], NASA Blue Marble style, 
 countries, no labels, soft lighting, vertical 9:16
 ```
 
-**C. Kartochka (poster) — ikki yo'l:**
-- *Tavsiya etiladi:* asl rasmiy posterni (IMDb, TMDB, rasmiy sahifa) o'zingiz yuklab, montajda kartochka qilish
-  — tanilishi uchun shart. Mualliflik huquqi: posterni "sharh/tanishtirish" ko'rinishida qisqa ishlatish
-  odatda ko'p uchraydi, lekin platforma qoidalarini o'zingiz tekshiring.
-- *AI bilan uslubiy kartochka* (taom, mashina, joy kabi mualliflik huquqisiz mavzular uchun ideal):
+**C. Kartochka (poster) — AI bilan yaratiladi (har bir element uchun alohida prompt yozing):**
+
+Har bir serial/film/element uchun uning **tanilib turadigan belgilarini** (rang palitrasi, kiyim,
+joy, buyumlar, kayfiyat, janr) tasvirlab, sarlavhasini pastga yozdiring. Tomoshabin bir qarashda
+tanishi kerak. Andoza:
 ```
-Vertical poster card of [SUBJECT DESCRIPTION — mood, colors, key objects, setting], dramatic cinematic
-lighting, rich saturated colors, centered composition, bold title text "[TITLE]" at the bottom,
-movie-poster style, 2:3 aspect ratio
+Cinematic vertical poster card for the series "[TITLE]": [ICONIC SCENE — setting, signature costume
+or object, color palette, mood], dramatic lighting, rich saturated colors, centered composition,
+bold title text "[TITLE]" at the bottom in [FONT STYLE matching the show], movie-poster style,
+rounded corners, 2:3 aspect ratio
 ```
-AI promptlarda real aktyorlar yuzini yoki rasmiy logotiplarni ko'chirishni so'ramang — mavzu kayfiyatini
-tasvirlang (masalan "a chemistry teacher in a yellow hazmat suit sitting in a desert lab" emas, umumiy
-"desert, yellow hazmat suit, meth-lab mood" kabi atmosferani).
+Qoidalar:
+- Real aktyorlarning yuzini so'ramang ("Bryan Cranston" kabi ism yozmang) — personajni orqadan,
+  siluetda, niqobda yoki umumiy tasvirda bering. Anime/multfilm uchun "fan-art style" + personajning
+  tashqi belgilari (soch rangi, kiyim, qurol) yetarli.
+- Rasmiy posterni piksel-bapiksel ko'chirishni so'ramang — o'sha kayfiyatdagi **yangi** kompozitsiya.
+- Sarlavha matni AI'da buzilsa, matnsiz yarating va nomni montajda qo'shing (prompt oxiriga
+  "no text" yozing).
+- Bitta videoda barcha kartochkalar bir xil uslubda bo'lsin (bir xil yorug'lik, ramka, sifat so'zlari).
+- Tayyor namunalar: `references/kartochka-promptlar.md`.
 
 **D. (Ixtiyoriy) AI-video prompt (Kling / Runway / Veo) — xarita harakati uchun:**
 ```
@@ -139,7 +146,7 @@ Smooth cinematic drone-style camera glide over a satellite map from [COUNTRY A] 
 ### Xarita kadrlari
 1. [Davlat] — `prompt`
 ### Kartochkalar
-1. [Nomi] — manba: rasmiy poster / AI prompt: `prompt`
+1. [Nomi] — `AI prompt`
 ### Yakuniy kadr — `prompt`
 
 ## 4. Montaj ko'rsatmasi (qisqa, shu videoga xos)
