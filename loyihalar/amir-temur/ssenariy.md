@@ -75,5 +75,5 @@ Iqtiboslar: yo'q.
 - [x] Hook ≤ 5 s, birinchi jumlada
 - [x] Har fakt manbali; ❌ faktlar ssenariyda yo'q
 - [x] Jumlalar asosan 8–16 so'z
-- [x] Uzunlik: ~135 so'z (≈ 55–62 s)
+- [x] Uzunlik: 112 so'z (≈ 45–55 s; o'zbekcha so'zlar uzun bo'lgani uchun sekinroq o'qiladi)
 - [ ] Ovoz chiqarib o'qib ko'rish (diktor)
