@@ -1,5 +1,5 @@
 # Har bir davlatning eng mashhur seriali — xarita video
-**Davomiylik:** ~37 s | **Til:** o'zbek (lotin) | **Format:** 9:16, 1080×1920, 30 fps | **Kartochkalar:** 21 ta
+**Davomiylik:** ~37 s | **Til:** o'zbek (lotin) | **Format:** 9:16, 1080×1920, 30 fps | **Kartochkalar:** 22 ta + yakuniy
 
 ## 1. Ssenariy (ovoz matni)
 Har bir davlatning eng mashhur seriali! Amerikada — Breaking Bad, Stranger Things, Wednesday, Prison Break va Simpsonlar bor. Angliyada — Peaky Blinders, Sherlock, Adolescence va Mister Bin. Ispaniyada — Money Heist va Elite. Germaniyada — Dark. Fransiyada — Lupin. Turkiyada — Kuruluş Usmon. Eronda — Shahrzod. Rossiyada — Masha va Ayiq. Yaponiyaning faxri — One Piece, Dragon Ball, Naruto va Attack on Titan. Koreyada esa — Squid Game va Solo Leveling. Lekin O'zbekistonda nima bor? Izohda yozing!
