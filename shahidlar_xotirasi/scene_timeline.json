@@ -1,0 +1,2080 @@
+{
+ "title": "Shahidlar xotirasi (1937–1938)",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "duration": 394.104,
+ "audio": "narration (original, untouched) + ambient music + sfx",
+ "subtitles": false,
+ "scenes": [
+  {
+   "start": 0.0,
+   "kind": "map",
+   "props": {
+    "cams": [
+     {
+      "f": 0,
+      "lon": 22,
+      "lat": 28,
+      "scale": 360
+     },
+     {
+      "f": 34,
+      "lon": 62,
+      "lat": 41,
+      "scale": 1250
+     },
+     {
+      "f": 58,
+      "lon": 69.0,
+      "lat": 41.2,
+      "scale": 7200
+     }
+    ],
+    "highlight": [
+     {
+      "names": [
+       "Uzbekistan"
+      ],
+      "at": 18
+     }
+    ],
+    "labels": [
+     {
+      "lon": 63.6,
+      "lat": 41.9,
+      "text": "O‘zbekiston",
+      "at": 26,
+      "size": 30
+     }
+    ],
+    "markers": [
+     {
+      "lon": 69.2797,
+      "lat": 41.3111,
+      "label": "Toshkent",
+      "sub": "41.31° N · 69.28° E",
+      "at": 40,
+      "big": true
+     }
+    ]
+   },
+   "id": "hook_map",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0
+    },
+    {
+     "type": "riser",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "start": 1.95,
+   "kind": "icon",
+   "props": {
+    "img": "01_toshkent_teleminorasi",
+    "kicker": "Toshkent",
+    "title": [
+     "Teleminora"
+    ],
+    "body": "Shaharning eng taniqli belgisi",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "tower",
+   "tin": "zoom",
+   "hud": {
+    "label": "TOSHKENT",
+    "right": "41.35° N · 69.29° E"
+   },
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "start": 3.75,
+   "kind": "icon",
+   "props": {
+    "img": "02_shahar_odamlari",
+    "move": "panL",
+    "layout": "center"
+   },
+   "id": "people",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 3.7
+    }
+   ]
+  },
+  {
+   "start": 6.34,
+   "kind": "icon",
+   "props": {
+    "img": "03_bozsuv_kanali",
+    "kicker": "Bo‘zsuv kanali bo‘yida",
+    "title": [
+     "Chiroyli",
+     "bir bog‘"
+    ],
+    "move": "rise",
+    "layout": "left"
+   },
+   "id": "canal",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 6.2
+    }
+   ]
+  },
+  {
+   "start": 10.04,
+   "kind": "split",
+   "props": {
+    "a": {
+     "img": "04_bog_daraxtlari",
+     "label": "Archalar · qarag‘aylar · oq qayinlar"
+    },
+    "b": {
+     "img": "05_kichkina_koprik",
+     "label": "Kichkina ko‘prik",
+     "at": 116
+    }
+   },
+   "id": "garden",
+   "tin": "wipeUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 10.0
+    },
+    {
+     "type": "whoosh_down",
+     "at": 13.9
+    }
+   ]
+  },
+  {
+   "start": 15.62,
+   "kind": "icon",
+   "props": {
+    "img": "06_sayr_va_surat",
+    "move": "drift",
+    "layout": "center"
+   },
+   "id": "walk",
+   "tin": "blur"
+  },
+  {
+   "start": 19.28,
+   "kind": "title",
+   "props": {
+    "img": "07_yer_ostidagi_sir"
+   },
+   "id": "title",
+   "tin": "flash",
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 17.6
+    },
+    {
+     "type": "impact",
+     "at": 19.28
+    }
+   ]
+  },
+  {
+   "start": 24.66,
+   "kind": "icon",
+   "props": {
+    "img": "08_1990_qurilish",
+    "kicker": "1990-yillar oxiri",
+    "title": [
+     "Qurilish",
+     "ishlari"
+    ],
+    "move": "panR",
+    "layout": "right"
+   },
+   "id": "construction",
+   "tin": "wipeUp",
+   "hud": {
+    "label": "TOSHKENT · 1990-YILLAR"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 24.6
+    }
+   ]
+  },
+  {
+   "start": 28.96,
+   "kind": "spot",
+   "props": {
+    "img": "09_yer_qazish_topilma",
+    "caption": "Inson suyaklari"
+   },
+   "id": "bones",
+   "tin": "iris",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 31.5
+    }
+   ]
+  },
+  {
+   "start": 33.74,
+   "kind": "statement",
+   "props": {
+    "text": "Bitta emas. Ko‘p.",
+    "img": "10_kop_qabrlar",
+    "serif": false,
+    "size": 190,
+    "center": true,
+    "wordAt": [
+     2,
+     17,
+     43
+    ]
+   },
+   "id": "many",
+   "tin": "cut",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 35.18
+    }
+   ]
+  },
+  {
+   "start": 36.96,
+   "kind": "icon",
+   "props": {
+    "img": "11_maxfiy_qabriston",
+    "kicker": "Ma’lum bo‘lishicha",
+    "title": [
+     "Maxfiy",
+     "qabriston"
+    ],
+    "body": "Hech kimga aytilmagan joy",
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "secret",
+   "tin": "fade",
+   "sfx": [
+    {
+     "type": "whoosh_down",
+     "at": 36.9
+    }
+   ]
+  },
+  {
+   "start": 42.46,
+   "kind": "date",
+   "props": {
+    "text": "1930",
+    "kicker": "Bu yerda",
+    "sub": "-yillarda odamlar otilgan",
+    "img": "12_1930_yillar_qatllar"
+   },
+   "id": "d1930",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 42.46
+    }
+   ]
+  },
+  {
+   "start": 46.3,
+   "kind": "icon",
+   "props": {
+    "img": "13_yashirin_dafn",
+    "move": "tiltIn",
+    "layout": "center"
+   },
+   "id": "burial",
+   "tin": "blur"
+  },
+  {
+   "start": 48.9,
+   "kind": "icon",
+   "props": {
+    "img": "14_otasiz_qolgan_oilalar",
+    "kicker": "Bu videoda",
+    "title": [
+     "Bir kechada",
+     "minglab oilalar"
+    ],
+    "body": "otasiz, akasiz qolgan o‘zbek xonadonlari",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "families",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 48.8
+    }
+   ]
+  },
+  {
+   "start": 57.28,
+   "kind": "icon",
+   "props": {
+    "img": "15_shivirlab_gapirish",
+    "kicker": "Va nega",
+    "title": [
+     "Butun umr",
+     "shivirlab",
+     "gapirishgan"
+    ],
+    "move": "drift",
+    "layout": "left"
+   },
+   "id": "whisper",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 57.2
+    }
+   ]
+  },
+  {
+   "start": 63.38,
+   "kind": "icon",
+   "props": {
+    "img": "16_arxiv_qidirish",
+    "kicker": "Oxirida",
+    "title": [
+     "Bobolaringiz",
+     "izidan"
+    ],
+    "body": "Bugun har bir oila qanday ma’lumot topishi mumkin",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "archive_tease",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 63.3
+    }
+   ]
+  },
+  {
+   "start": 70.86,
+   "kind": "statement",
+   "props": {
+    "text": "Avval o‘sha yillarning manzarasini ko‘z oldingizga keltiring.",
+    "kicker": "Tasavvur qiling",
+    "size": 80,
+    "wordAt": [
+     1,
+     14,
+     27,
+     40,
+     53,
+     65,
+     78
+    ]
+   },
+   "id": "imagine",
+   "tin": "blur",
+   "sfx": [
+    {
+     "type": "whoosh_down",
+     "at": 70.8
+    }
+   ]
+  },
+  {
+   "start": 74.86,
+   "kind": "date",
+   "props": {
+    "text": "1937",
+    "sub": "Tun",
+    "img": "17_1937_qishloq_tuni"
+   },
+   "id": "d1937",
+   "tin": "flash",
+   "chapter": {
+    "num": "I",
+    "text": "1937-yil tuni"
+   },
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 74.86
+    }
+   ]
+  },
+  {
+   "start": 76.96,
+   "kind": "icon",
+   "props": {
+    "img": "18_uxlayotgan_mahalla",
+    "kicker": "Qishloq yoki mahalla",
+    "title": [
+     "Hamma",
+     "uxlagan"
+    ],
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "sleep",
+   "tin": "fade"
+  },
+  {
+   "start": 79.6,
+   "kind": "icon",
+   "props": {
+    "img": "19_mashina_tovushi",
+    "kicker": "Birdan",
+    "title": [
+     "Mashina",
+     "tovushi"
+    ],
+    "body": "O‘sha paytda qishloqda mashina juda kam edi.",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "car_sound",
+   "tin": "cut",
+   "sfx": [
+    {
+     "type": "engine",
+     "at": 79.4
+    }
+   ]
+  },
+  {
+   "start": 85.22,
+   "kind": "icon",
+   "props": {
+    "img": "20_qorquv_yurak",
+    "kicker": "Hamma uyg‘onib ketardi",
+    "title": [
+     "Yurak",
+     "orqaga",
+     "tortardi"
+    ],
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "fear",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 88.9
+    },
+    {
+     "type": "heartbeat",
+     "at": 89.9
+    },
+    {
+     "type": "heartbeat",
+     "at": 90.9
+    }
+   ]
+  },
+  {
+   "start": 91.42,
+   "kind": "icon",
+   "props": {
+    "img": "21_qora_mashina_darvoza",
+    "move": "panR",
+    "layout": "center"
+   },
+   "id": "car_gate",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "engine",
+     "at": 91.3
+    }
+   ]
+  },
+  {
+   "start": 94.96,
+   "kind": "icon",
+   "props": {
+    "img": "22_eshik_taqillashi",
+    "move": "pushIn",
+    "layout": "center"
+   },
+   "id": "knock",
+   "tin": "cut",
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 94.96
+    }
+   ]
+  },
+  {
+   "start": 96.22,
+   "kind": "icon",
+   "props": {
+    "img": "23_uyni_tintuv_qilish",
+    "kicker": "Tintuv",
+    "title": [
+     "Kitoblar,",
+     "qog‘ozlar"
+    ],
+    "move": "panL",
+    "layout": "right"
+   },
+   "id": "search",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 96.1
+    }
+   ]
+  },
+  {
+   "start": 102.96,
+   "kind": "icon",
+   "props": {
+    "img": "24_uy_egasini_olib_ketish",
+    "move": "panL",
+    "layout": "center"
+   },
+   "id": "taken",
+   "tin": "wipeR",
+   "sfx": [
+    {
+     "type": "whoosh_down",
+     "at": 102.9
+    }
+   ]
+  },
+  {
+   "start": 105.62,
+   "kind": "spot",
+   "props": {
+    "img": "25_eshik_oldida_oila",
+    "caption": "Boshqa hech qachon ko‘rishmaydi"
+   },
+   "id": "left_behind",
+   "tin": "iris"
+  },
+  {
+   "start": 111.76,
+   "kind": "icon",
+   "props": {
+    "img": "26_qora_quzgun",
+    "kicker": "Xalq uni shunday atagan",
+    "title": [
+     "«Qora",
+     "quzg‘un»"
+    ],
+    "move": "pullOut",
+    "layout": "right"
+   },
+   "id": "raven",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 114.42
+    }
+   ]
+  },
+  {
+   "start": 121.08,
+   "kind": "statement",
+   "props": {
+    "text": "Xo‘sh, bu nima edi?",
+    "serif": false,
+    "size": 150,
+    "center": true,
+    "wordAt": [
+     1,
+     12,
+     23,
+     34
+    ]
+   },
+   "id": "what",
+   "tin": "blur"
+  },
+  {
+   "start": 123.32,
+   "kind": "date",
+   "props": {
+    "text": "1937–1938",
+    "size": 300,
+    "kicker": "Sovet Ittifoqi",
+    "sub": "«Katta terror»",
+    "img": "27_katta_terror_1937"
+   },
+   "id": "terror",
+   "tin": "flash",
+   "chapter": {
+    "num": "II",
+    "text": "Katta terror"
+   },
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 123.32
+    }
+   ]
+  },
+  {
+   "start": 131.22,
+   "kind": "icon",
+   "props": {
+    "img": "28_stalin_buyrugi",
+    "kicker": "Kreml",
+    "title": [
+     "Stalin",
+     "buyrug‘i"
+    ],
+    "body": "Butun mamlakat bo‘ylab qidiruv boshlandi",
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "order",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 131.1
+    }
+   ]
+  },
+  {
+   "start": 134.24,
+   "kind": "icon",
+   "props": {
+    "img": "29_xalq_dushmani_tamgasi",
+    "kicker": "Qidiruv",
+    "title": [
+     "«Xalq",
+     "dushmanlari»"
+    ],
+    "move": "tiltIn",
+    "layout": "right"
+   },
+   "id": "enemy",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "stamp",
+     "at": 134.9
+    }
+   ]
+  },
+  {
+   "start": 136.94,
+   "kind": "map",
+   "props": {
+    "cams": [
+     {
+      "f": 0,
+      "lon": 52,
+      "lat": 48,
+      "scale": 900
+     },
+     {
+      "f": 40,
+      "lon": 54,
+      "lat": 47,
+      "scale": 960
+     },
+     {
+      "f": 72,
+      "lon": 64.2,
+      "lat": 41.3,
+      "scale": 3500
+     }
+    ],
+    "highlight": [
+     {
+      "names": [
+       "Uzbekistan",
+       "Kazakhstan",
+       "Kyrgyzstan",
+       "Tajikistan",
+       "Turkmenistan"
+      ],
+      "at": 6,
+      "color": "#c0392b"
+     },
+     {
+      "names": [
+       "Uzbekistan"
+      ],
+      "at": 44
+     }
+    ],
+    "dim": true,
+    "markers": [
+     {
+      "lon": 37.6173,
+      "lat": 55.7558,
+      "label": "Moskva",
+      "at": 0,
+      "side": "l"
+     }
+    ],
+    "routes": [
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       69.28,
+       41.31
+      ],
+      "at": 4
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       76.9,
+       43.25
+      ],
+      "at": 7
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       74.6,
+       42.87
+      ],
+      "at": 10
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       68.78,
+       38.56
+      ],
+      "at": 13
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       58.38,
+       37.95
+      ],
+      "at": 16
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       44.8,
+       41.7
+      ],
+      "at": 19
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       49.87,
+       40.41
+      ],
+      "at": 22
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 8
+     },
+     {
+      "from": [
+       37.6173,
+       55.7558
+      ],
+      "to": [
+       27.56,
+       53.9
+      ],
+      "at": 12
+     }
+    ],
+    "regions": {
+     "at": 56,
+     "seq": true,
+     "every": 3
+    },
+    "labels": [
+     {
+      "lon": 64.5,
+      "lat": 44.6,
+      "text": "Har bir viloyatga reja",
+      "at": 60,
+      "size": 34,
+      "color": "#f2c230"
+     }
+    ]
+   },
+   "id": "plan_map",
+   "tin": "fade",
+   "hud": {
+    "label": "SSSR · 1937",
+    "right": "REJA"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 136.9
+    },
+    {
+     "type": "whoosh_down",
+     "at": 138.3
+    }
+   ]
+  },
+  {
+   "start": 140.96,
+   "kind": "statement",
+   "props": {
+    "text": "Shuncha odam hibsga olinishi, shunchasi otilishi kerak.",
+    "img": "30_viloyatlar_rejasi",
+    "serif": false,
+    "size": 92,
+    "kicker": "Reja",
+    "wordAt": [
+     1,
+     12,
+     23,
+     35,
+     46,
+     57,
+     68
+    ]
+   },
+   "id": "quota",
+   "tin": "cut",
+   "sfx": [
+    {
+     "type": "type",
+     "at": 141.0
+    }
+   ]
+  },
+  {
+   "start": 144.62,
+   "kind": "icon",
+   "props": {
+    "img": "31_reja_asosida_otish",
+    "kicker": "To‘g‘ri eshitdingiz",
+    "title": [
+     "Otish ham",
+     "reja asosida"
+    ],
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "shoot_plan",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 146.6
+    }
+   ]
+  },
+  {
+   "start": 149.16,
+   "kind": "map",
+   "props": {
+    "cams": [
+     {
+      "f": 0,
+      "lon": 66,
+      "lat": 43.5,
+      "scale": 1500
+     },
+     {
+      "f": 130,
+      "lon": 65,
+      "lat": 42,
+      "scale": 1900
+     }
+    ],
+    "highlight": [
+     {
+      "names": [
+       "Uzbekistan",
+       "Kazakhstan",
+       "Kyrgyzstan",
+       "Tajikistan",
+       "Turkmenistan"
+      ],
+      "at": 4
+     }
+    ],
+    "labels": [
+     {
+      "lon": 67.5,
+      "lat": 48.2,
+      "text": "Qozog‘iston",
+      "at": 10
+     },
+     {
+      "lon": 63.8,
+      "lat": 41.6,
+      "text": "O‘zbekiston",
+      "at": 13
+     },
+     {
+      "lon": 59.0,
+      "lat": 39.2,
+      "text": "Turkmaniston",
+      "at": 16
+     },
+     {
+      "lon": 74.6,
+      "lat": 41.6,
+      "text": "Qirg‘iziston",
+      "at": 19
+     },
+     {
+      "lon": 71.0,
+      "lat": 38.7,
+      "text": "Tojikiston",
+      "at": 22
+     }
+    ],
+    "markers": [
+     {
+      "lon": 69.2797,
+      "lat": 41.3111,
+      "label": "Toshkent",
+      "at": 30
+     }
+    ]
+   },
+   "id": "ca_map",
+   "tin": "blur",
+   "hud": {
+    "label": "O‘RTA OSIYO",
+    "right": "1937-YIL 10-AVGUST"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 149.1
+    }
+   ]
+  },
+  {
+   "start": 153.48,
+   "kind": "timeline",
+   "props": {
+    "kicker": "Operatsiya",
+    "img": "32_orta_osiyo_xaritasi",
+    "items": [
+     {
+      "year": "10.08.1937",
+      "label": "Operatsiya boshlandi",
+      "at": 6
+     },
+     {
+      "year": "1.01.1938",
+      "label": "Bir necha oy ichida",
+      "at": 166
+     }
+    ]
+   },
+   "id": "op_timeline",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 153.4
+    },
+    {
+     "type": "tick",
+     "at": 159.0
+    }
+   ]
+  },
+  {
+   "start": 160.56,
+   "kind": "counter",
+   "props": {
+    "value": 10700,
+    "kicker": "O‘zbekistonda",
+    "label": "kishi hibsga olindi",
+    "sub": "1937-yil 10-avgust — 1938-yil 1-yanvar",
+    "img": "33_ozbekiston_hibslar",
+    "at": 4
+   },
+   "id": "c10700",
+   "tin": "flash",
+   "chapter": {
+    "num": "III",
+    "text": "Raqamlar"
+   },
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 160.56
+    }
+   ]
+  },
+  {
+   "start": 164.18,
+   "kind": "icon",
+   "props": {
+    "img": "34_sobiq_quloq",
+    "kicker": "Yarmidan ko‘pi",
+    "title": [
+     "«Sobiq",
+     "quloq»"
+    ],
+    "body": "deb ayblandi",
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "kulak",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "stamp",
+     "at": 164.1
+    }
+   ]
+  },
+  {
+   "start": 168.14,
+   "kind": "counter",
+   "props": {
+    "value": 7000,
+    "prefix": "~",
+    "kicker": "Rasmiy ma’lumotlar · 1937–1938",
+    "label": "yurtdoshimiz otib tashlangan",
+    "sub": "Faqat ikki yil ichida, O‘zbekistonda",
+    "img": "35_yetti_ming_qurbon",
+    "at": 203
+   },
+   "id": "c7000",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 174.9
+    }
+   ]
+  },
+  {
+   "start": 178.96,
+   "kind": "counter",
+   "props": {
+    "value": 100000,
+    "kicker": "1937 — 1953",
+    "label": "kishi qatag‘on qilingan",
+    "sub": "Ulardan 13 000 kishi otilgan",
+    "img": "36_yuz_ming_qatagon",
+    "at": 61,
+    "color": "#f3f1ea"
+   },
+   "id": "c100000",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 182.3
+    }
+   ]
+  },
+  {
+   "start": 186.74,
+   "kind": "list",
+   "props": {
+    "kicker": "Ular kimlar edi?",
+    "img": "37_ziyolilar_va_dehqonlar",
+    "items": [
+     {
+      "text": "Mullalar",
+      "at": 65
+     },
+     {
+      "text": "O‘qituvchilar",
+      "at": 128
+     },
+     {
+      "text": "Shoirlar",
+      "at": 155
+     },
+     {
+      "text": "Kolxoz raislari",
+      "at": 182
+     },
+     {
+      "text": "Partiya xodimlari",
+      "at": 215
+     },
+     {
+      "text": "Dehqonlar va hunarmandlar",
+      "at": 248
+     }
+    ]
+   },
+   "id": "victims",
+   "tin": "wipeUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 186.7
+    }
+   ]
+  },
+  {
+   "start": 197.52,
+   "kind": "statement",
+   "props": {
+    "text": "Ba’zilari Stalinni tanqid qilgan edi. Lekin ko‘pchiligi hech qanday ayb qilmagan edi.",
+    "size": 72,
+    "wordAt": [
+     2,
+     15,
+     27,
+     40,
+     52,
+     65,
+     77,
+     90,
+     102,
+     115,
+     127,
+     140
+    ]
+   },
+   "id": "innocent",
+   "tin": "blur"
+  },
+  {
+   "start": 202.98,
+   "kind": "icon",
+   "props": {
+    "img": "38_chaqimchilik_royxat",
+    "kicker": "Chaqimchilik",
+    "title": [
+     "Kimdir",
+     "yozib bergan"
+    ],
+    "body": "yoki ularning nomi ro‘yxatda chiqib qolgan edi, xolos.",
+    "move": "panR",
+    "layout": "right"
+   },
+   "id": "denounce",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "type",
+     "at": 202.9
+    }
+   ]
+  },
+  {
+   "start": 208.68,
+   "kind": "statement",
+   "props": {
+    "text": "Endi eng og‘ir qismga keldik.",
+    "serif": false,
+    "size": 120,
+    "center": true,
+    "wordAt": [
+     1,
+     15,
+     29,
+     44,
+     58
+    ]
+   },
+   "id": "hardest",
+   "tin": "blur",
+   "sfx": [
+    {
+     "type": "whoosh_down",
+     "at": 208.6
+    }
+   ]
+  },
+  {
+   "start": 211.82,
+   "kind": "icon",
+   "props": {
+    "img": "39_harbiy_kollegiya",
+    "kicker": "1938-yil oktabr · Toshkent",
+    "title": [
+     "SSSR Oliy sudi",
+     "Harbiy kollegiyasi"
+    ],
+    "titleSize": 74,
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "court",
+   "tin": "flash",
+   "chapter": {
+    "num": "IV",
+    "text": "1938-yil oktabr"
+   },
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 211.82
+    }
+   ]
+  },
+  {
+   "start": 217.62,
+   "kind": "statement",
+   "props": {
+    "text": "Bir necha kun ichida yuzlab odamlarni otishga hukm qildi.",
+    "serif": false,
+    "size": 96,
+    "wordAt": [
+     2,
+     15,
+     28,
+     40,
+     53,
+     66,
+     78,
+     91,
+     104
+    ]
+   },
+   "id": "hundreds",
+   "tin": "cut",
+   "sfx": [
+    {
+     "type": "stamp",
+     "at": 219.0
+    },
+    {
+     "type": "stamp",
+     "at": 220.4
+    }
+   ]
+  },
+  {
+   "start": 222.18,
+   "kind": "icon",
+   "props": {
+    "img": "40_bir_necha_daqiqalik_sud",
+    "kicker": "Hukm darhol ijro etilardi",
+    "title": [
+     "Sud bir necha",
+     "daqiqa davom",
+     "etardi"
+    ],
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "minutes",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "tick",
+     "at": 224.4
+    },
+    {
+     "type": "tick",
+     "at": 225.4
+    },
+    {
+     "type": "tick",
+     "at": 226.4
+    },
+    {
+     "type": "tick",
+     "at": 227.4
+    }
+   ]
+  },
+  {
+   "start": 228.08,
+   "kind": "date",
+   "props": {
+    "text": "4–5 OKTABR",
+    "size": 230,
+    "kicker": "1938-yil",
+    "sub": "kechasi",
+    "img": "44_uch_buyuk_adib"
+   },
+   "id": "oct45",
+   "tin": "flash",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 228.08
+    }
+   ]
+  },
+  {
+   "start": 234.4,
+   "kind": "panels",
+   "props": {
+    "kicker": "O‘zbek adabiyotining eng buyuk vakillari",
+    "items": [
+     {
+      "img": "41_abdulla_qodiriy",
+      "name": "Abdulla Qodiriy",
+      "role": "«O‘tkan kunlar» muallifi",
+      "at": 6
+     },
+     {
+      "img": "42_cholpon",
+      "name": "Cho‘lpon",
+      "role": "Shoir",
+      "at": 108
+     },
+     {
+      "img": "43_abdurauf_fitrat",
+      "name": "Abdurauf Fitrat",
+      "role": "Olim",
+      "at": 138
+     }
+    ]
+   },
+   "id": "writers",
+   "tin": "fade",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 234.5
+    },
+    {
+     "type": "whoosh",
+     "at": 238.0
+    },
+    {
+     "type": "whoosh",
+     "at": 239.0
+    },
+    {
+     "type": "impact",
+     "at": 240.6
+    }
+   ]
+  },
+  {
+   "start": 241.86,
+   "kind": "statement",
+   "props": {
+    "text": "Ularni qayerda otishgan?",
+    "serif": false,
+    "size": 130,
+    "center": true,
+    "wordAt": [
+     1,
+     15,
+     29
+    ]
+   },
+   "id": "where",
+   "tin": "blur"
+  },
+  {
+   "start": 244.4,
+   "kind": "map",
+   "props": {
+    "cams": [
+     {
+      "f": 0,
+      "lon": 66,
+      "lat": 41.5,
+      "scale": 3000
+     },
+     {
+      "f": 70,
+      "lon": 69.29,
+      "lat": 41.34,
+      "scale": 26000
+     }
+    ],
+    "highlight": [
+     {
+      "names": [
+       "Uzbekistan"
+      ],
+      "at": 0
+     }
+    ],
+    "regions": {
+     "at": 0
+    },
+    "markers": [
+     {
+      "lon": 69.2856,
+      "lat": 41.3459,
+      "label": "Shahidlar xotirasi",
+      "sub": "Teleminora yonida · Bo‘zsuv bo‘yi",
+      "at": 66,
+      "big": true
+     }
+    ]
+   },
+   "id": "site_map",
+   "tin": "iris",
+   "hud": {
+    "label": "TOSHKENT",
+    "right": "41.35° N · 69.29° E"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 244.3
+    },
+    {
+     "type": "impact",
+     "at": 246.6
+    }
+   ]
+  },
+  {
+   "start": 249.38,
+   "kind": "icon",
+   "props": {
+    "img": "45_shahidlar_xotirasi_joyi",
+    "kicker": "Prezident matbuot xizmati tasdiqlagan",
+    "title": [
+     "Qatl joyi —",
+     "bugungi xiyobon"
+    ],
+    "move": "pushIn",
+    "layout": "left",
+    "titleSize": 84
+   },
+   "id": "confirmed",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 249.3
+    }
+   ]
+  },
+  {
+   "start": 257.04,
+   "kind": "icon",
+   "props": {
+    "img": "47_otkan_kunlar_kozyosh",
+    "kicker": "O‘ylab ko‘ring",
+    "title": [
+     "«O‘tkan",
+     "kunlar»"
+    ],
+    "body": "Uni o‘qib yig‘lagan bo‘lsangiz…",
+    "move": "drift",
+    "layout": "right"
+   },
+   "id": "novel",
+   "tin": "blur",
+   "sfx": [
+    {
+     "type": "shimmer",
+     "at": 257.0
+    }
+   ]
+  },
+  {
+   "start": 262.22,
+   "kind": "spot",
+   "props": {
+    "img": "46_nomsiz_qabr",
+    "caption": "Nomsiz qabr"
+   },
+   "id": "unmarked",
+   "tin": "iris"
+  },
+  {
+   "start": 266.44,
+   "kind": "icon",
+   "props": {
+    "img": "48_oilaga_tamga",
+    "kicker": "Oilalar-chi?",
+    "title": [
+     "Ular ham",
+     "jazolandi"
+    ],
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "families_punished",
+   "tin": "wipeL",
+   "chapter": {
+    "num": "V",
+    "text": "Oilalar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 266.4
+    },
+    {
+     "type": "stamp",
+     "at": 268.8
+    }
+   ]
+  },
+  {
+   "start": 269.92,
+   "kind": "statement",
+   "props": {
+    "text": "«Xalq dushmanining xotini» va «xalq dushmanining farzandi» degan tamg‘a bilan yashashga majbur bo‘ldi.",
+    "size": 64,
+    "img": "29_xalq_dushmani_tamgasi",
+    "wordAt": [
+     2,
+     14,
+     26,
+     38,
+     50,
+     62,
+     74,
+     86,
+     98,
+     110,
+     122,
+     134,
+     146
+    ]
+   },
+   "id": "stigma",
+   "tin": "fade"
+  },
+  {
+   "start": 275.3,
+   "kind": "icon",
+   "props": {
+    "img": "49_ishdan_va_oqishdan_haydalish",
+    "kicker": "Ko‘plari",
+    "title": [
+     "Ishdan haydaldi",
+     "O‘qishga olinmadi"
+    ],
+    "titleSize": 80,
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "expelled",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 275.2
+    }
+   ]
+  },
+  {
+   "start": 278.12,
+   "kind": "icon",
+   "props": {
+    "img": "50_kochib_ketish_va_familiya",
+    "kicker": "Ba’zi oilalar",
+    "title": [
+     "Boshqa joyga",
+     "ko‘chib ketdi"
+    ],
+    "body": "Ba’zilari familiyasini o‘zgartirdi.",
+    "move": "panR",
+    "layout": "left"
+   },
+   "id": "moved",
+   "tin": "wipeR",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 278.0
+    }
+   ]
+  },
+  {
+   "start": 282.56,
+   "kind": "icon",
+   "props": {
+    "img": "51_qorquv_avloddan_avlodga",
+    "kicker": "Mana shuning uchun",
+    "title": [
+     "Qo‘rquv",
+     "avloddan",
+     "avlodga"
+    ],
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "fear_gen",
+   "tin": "blur"
+  },
+  {
+   "start": 290.06,
+   "kind": "statement",
+   "props": {
+    "text": "«Ko‘p gapirma.» «Siyosatga aralashma.» «Tilingni tiy.»",
+    "img": "52_tilingni_tiy",
+    "kicker": "O‘sha yillardan qolgan gaplar",
+    "size": 84,
+    "wordAt": [
+     1,
+     13,
+     37,
+     49,
+     70,
+     82
+    ]
+   },
+   "id": "silence",
+   "tin": "zoom"
+  },
+  {
+   "start": 295.16,
+   "kind": "statement",
+   "props": {
+    "text": "Endi videoning boshida va’da qilgan narsaga keldik.",
+    "serif": false,
+    "size": 92,
+    "center": true,
+    "wordAt": [
+     1,
+     13,
+     25,
+     37,
+     49,
+     61,
+     73
+    ]
+   },
+   "id": "promise",
+   "tin": "blur",
+   "sfx": [
+    {
+     "type": "whoosh_down",
+     "at": 295.1
+    }
+   ]
+  },
+  {
+   "start": 298.46,
+   "kind": "icon",
+   "props": {
+    "img": "53_mustaqillik_tarix_ochilishi",
+    "kicker": "Mustaqillikdan keyin",
+    "title": [
+     "Tarix",
+     "ochila",
+     "boshladi"
+    ],
+    "move": "rise",
+    "layout": "left"
+   },
+   "id": "independence",
+   "tin": "iris",
+   "chapter": {
+    "num": "VI",
+    "text": "Xotira"
+   },
+   "sfx": [
+    {
+     "type": "shimmer",
+     "at": 298.4
+    }
+   ]
+  },
+  {
+   "start": 302.3,
+   "kind": "icon",
+   "props": {
+    "img": "54_shahidlar_xotirasi_majmuasi",
+    "kicker": "2000-yil",
+    "title": [
+     "«Shahidlar xotirasi»",
+     "yodgorlik majmuasi"
+    ],
+    "titleSize": 72,
+    "body": "Qabrlar topilgan joyda ochildi",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "memorial",
+   "tin": "slideL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 302.2
+    }
+   ]
+  },
+  {
+   "start": 306.22,
+   "kind": "icon",
+   "props": {
+    "img": "55_qatagon_qurbonlari_muzeyi",
+    "kicker": "2002-yil",
+    "title": [
+     "Qatag‘on qurbonlari",
+     "xotirasi muzeyi"
+    ],
+    "titleSize": 72,
+    "move": "pushIn",
+    "layout": "left"
+   },
+   "id": "museum",
+   "tin": "wipeL",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 306.1
+    }
+   ]
+  },
+  {
+   "start": 311.2,
+   "kind": "date",
+   "props": {
+    "text": "31 AVGUST",
+    "size": 240,
+    "kicker": "Har yili",
+    "sub": "Qatag‘on qurbonlarini yod etish kuni",
+    "img": "56_31_avgust_xotira"
+   },
+   "id": "aug31",
+   "tin": "flash",
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 311.2
+    }
+   ]
+  },
+  {
+   "start": 316.5,
+   "kind": "icon",
+   "props": {
+    "img": "57_arxiv_va_oqlash",
+    "kicker": "Bugungi kunda",
+    "title": [
+     "Nomlar",
+     "tiklanmoqda"
+    ],
+    "body": "Olimlar arxivlardan nomlarni tiklab, oqlash ishlarini davom ettirmoqda.",
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "rehab",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 316.4
+    }
+   ]
+  },
+  {
+   "start": 322.82,
+   "kind": "icon",
+   "props": {
+    "img": "58_xotira_lavhasi",
+    "kicker": "Qurbonlar yashagan uylarga",
+    "title": [
+     "Xotira",
+     "lavhalari"
+    ],
+    "move": "drift",
+    "layout": "left"
+   },
+   "id": "plaques",
+   "tin": "wipeR"
+  },
+  {
+   "start": 327.0,
+   "kind": "icon",
+   "props": {
+    "img": "59_boboni_izlash",
+    "kicker": "Agar oilangizda",
+    "title": [
+     "Qaytib kelmagan",
+     "bobo bo‘lsa"
+    ],
+    "body": "Uning taqdiri haqida ma’lumot topish mumkin.",
+    "titleSize": 84,
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "search_grandpa",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 326.9
+    }
+   ]
+  },
+  {
+   "start": 336.0,
+   "kind": "split",
+   "props": {
+    "kicker": "Murojaat qiling",
+    "a": {
+     "img": "55_qatagon_qurbonlari_muzeyi",
+     "label": "Qatag‘on qurbonlari xotirasi muzeyi"
+    },
+    "b": {
+     "img": "57_arxiv_va_oqlash",
+     "label": "Arxivlar",
+     "at": 60
+    }
+   },
+   "id": "where_to",
+   "tin": "wipeUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 335.9
+    },
+    {
+     "type": "whoosh_down",
+     "at": 338.0
+    }
+   ]
+  },
+  {
+   "start": 339.84,
+   "kind": "statement",
+   "props": {
+    "text": "Ko‘p oilalar shu yo‘l bilan bobolari qachon, nima uchun hukm qilingani va keyinchalik oqlanganini bilib oldi.",
+    "size": 66,
+    "img": "16_arxiv_qidirish",
+    "wordAt": [
+     2,
+     13,
+     25,
+     37,
+     48,
+     60,
+     72,
+     83,
+     95,
+     106,
+     118,
+     130,
+     141,
+     153,
+     165,
+     176
+    ]
+   },
+   "id": "found",
+   "tin": "blur"
+  },
+  {
+   "start": 346.24,
+   "kind": "icon",
+   "props": {
+    "img": "60_toxtang_va_eslang",
+    "kicker": "Keyingi safar",
+    "title": [
+     "Bir lahza",
+     "to‘xtang"
+    ],
+    "move": "pushIn",
+    "layout": "right"
+   },
+   "id": "pause",
+   "tin": "fade",
+   "sfx": [
+    {
+     "type": "shimmer",
+     "at": 346.2
+    }
+   ]
+  },
+  {
+   "start": 354.04,
+   "kind": "statement",
+   "props": {
+    "text": "Oyog‘ingiz ostidagi yer hech qachon uyiga qaytmagan minglab otalarning so‘nggi manzili bo‘lgan.",
+    "size": 70,
+    "img": "10_kop_qabrlar",
+    "wordAt": [
+     2,
+     17,
+     32,
+     48,
+     63,
+     78,
+     93,
+     109,
+     124,
+     139,
+     154,
+     170
+    ]
+   },
+   "id": "ground",
+   "tin": "blur"
+  },
+  {
+   "start": 360.84,
+   "kind": "statement",
+   "props": {
+    "text": "Oilangizda 1930-yillarda olib ketilgan bobolar bormi?",
+    "kicker": "Izohlarda yozing",
+    "size": 80,
+    "wordAt": [
+     41,
+     61,
+     82,
+     102,
+     123,
+     143
+    ]
+   },
+   "id": "comment",
+   "tin": "slideUp",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 360.8
+    }
+   ]
+  },
+  {
+   "start": 366.48,
+   "kind": "icon",
+   "props": {
+    "img": "21_qora_mashina_darvoza",
+    "kicker": "Bobo-buvingizdan eshitgandirsiz",
+    "title": [
+     "Qora mashina",
+     "haqidagi",
+     "hikoyalar"
+    ],
+    "move": "panL",
+    "layout": "left"
+   },
+   "id": "stories",
+   "tin": "wipeL"
+  },
+  {
+   "start": 374.2,
+   "kind": "statement",
+   "props": {
+    "text": "Bu xotiralarni yozib qoldiring — har birini o‘qiymiz.",
+    "serif": false,
+    "size": 96,
+    "center": true,
+    "wordAt": [
+     0,
+     12,
+     25,
+     37,
+     50,
+     62,
+     74,
+     87
+    ]
+   },
+   "id": "write",
+   "tin": "blur",
+   "sfx": [
+    {
+     "type": "type",
+     "at": 374.1
+    }
+   ]
+  },
+  {
+   "start": 378.3,
+   "kind": "cta",
+   "props": {
+    "img": "53_mustaqillik_tarix_ochilishi",
+    "bellAt": 219
+   },
+   "id": "cta",
+   "tin": "zoom",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 378.2
+    },
+    {
+     "type": "tick",
+     "at": 380.3
+    },
+    {
+     "type": "shimmer",
+     "at": 385.6
+    }
+   ]
+  },
+  {
+   "start": 388.3,
+   "kind": "icon",
+   "props": {
+    "img": "15_shivirlab_gapirish",
+    "kicker": "Undan so‘rang",
+    "title": [
+     "Eng keksa",
+     "odamga",
+     "ko‘rsating"
+    ],
+    "move": "pullOut",
+    "layout": "right"
+   },
+   "id": "outro",
+   "tin": "fade",
+   "sfx": [
+    {
+     "type": "shimmer",
+     "at": 392.6
+    }
+   ]
+  }
+ ]
+}
