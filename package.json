@@ -1,0 +1,37 @@
+{
+  "name": "ummon-ricks-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ricks Clips uslubidagi YouTube Shorts (1080x1920, 30fps) uchun Remotion + React Three Fiber tizimi",
+  "scripts": {
+    "studio": "remotion studio",
+    "preview": "node scripts/preview.mjs",
+    "render": "node scripts/render.mjs",
+    "fetch-model": "node scripts/fetch_model.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "dotenv": "^18.0.10",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.187.0",
+    "undici": "^8.14.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

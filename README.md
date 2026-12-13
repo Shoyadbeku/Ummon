@@ -68,3 +68,17 @@ Ovoz klonlash Illinoys, Texas, Yevropa iqtisodiy hududi, Buyuk Britaniya, Shveyt
 1. `space/` papkasidagi fayllarni yangi Hugging Face Space'ga (Gradio, CPU basic) yuklang. Batafsil: `space/README.md`.
 2. Ovoz modelini (`.pth`) Space'ga `myvoice.pth` nomi bilan yoki yopiq model repozitoriyga yuklang. Model bu ochiq repozitoriyga qo‘yilmaydi (`.gitignore`).
 3. `matn.html` → «Sozlamalar» → Space manzilini kiriting (standart: `Baxtbek97/ummon-ovoz`).
+
+## Ricks Shorts — 3D video tizimi (Remotion + React Three Fiber)
+
+Ricks Clips uslubidagi YouTube Shorts (1080x1920, 30fps): `assets/characters/` dagi PNG personajlar
+3D muhitda, realistik yorug'lik, soya, fon xiraligi, harakatlanuvchi kamera va so'zma-so'z subtitr.
+
+```bash
+npm install
+cp .env.example .env            # SKETCHFAB_API_TOKEN ni yozing
+npm run preview -- demo         # out/preview/ ga test kadrlar
+npm run render  -- demo         # out/demo.mp4 (preview tasdiqlangandan keyin)
+npm run fetch-model -- "chair"  # assets/models/ ga .glb
+```
+Batafsil qoidalar va tuzilma: [CLAUDE.md](CLAUDE.md).
