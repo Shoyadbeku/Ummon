@@ -996,8 +996,8 @@ for i, f_ in enumerate(range(LI0 + 2, LI1 - 3, 7)):
     g = spark_burst(f"li_sp{i}", (0.0, 0.0, -0.5), f_, 16, 0.03, 120 + i, life=(4, 8), size=(0.002, 0.004), parent=LC)
     vis(g, [(LI0, LI1)])
 for o in room_objs: vis(o, ROOM)
-for o in cab_parts:
-    vis(o, ROOM + [S["replay"]])
+for o in cab_parts:                              # POV da kamera eshikka juda yaqin (ichiga kirib qoladi): yashiriladi
+    vis(o, rng("hook", "stars", "final", "replay"))
 door.hide_render = False
 
 # ======================================================================
