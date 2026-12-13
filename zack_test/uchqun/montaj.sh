@@ -2,6 +2,7 @@
 # Kadrlarni 24 fps MP4 ga yig'ish (432x768 -> 1080x1920) + ovoz (wav) + tovush effektlari (sfx.py) + ZUCK FILMS logosi.
 # Zack D. montaji: zarba (1.46 s), rentgen (6.79 s), neyronlar (20.13 s), yonish (23.92 s), yorug'lik (27.79 s) da oq,
 # miya ensaga urilganda (19.42 s) qizil chaqnash; vinyetka, kino donadorligi. Effektlar ovoz eshitilganda pasayadi (sidechain).
+# Screen aralashma RGB (gbrp) da: YUV da rang kanallari ham qo'shilib, kadr pushti bo'lib ketadi.
 # Logo: butun video davomida o'ng yuqori burchakda kichik (screen aralashma), oxirida 2.5 s lik logo kartasi
 # (kattalashib chiqadi, oq chaqnash, nur o'tadi).
 # montaj.sh <kadrlar_papkasi> <ovoz.wav> <logo.png> <chiqish.mp4> [sfx.wav]
@@ -15,10 +16,10 @@ ffmpeg -y -v error -framerate 24 -i "$FR/%04d.png" -i "$VO" -i "$SFX" -loop 1 -f
     [0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.4,setsar=1,
       lutrgb=r='min(255,val*1.5+60)':g='val*0.55':b='val*0.55':enable='between(t,19.417,19.54)',
       lutyuv=y='min(255,val*1.8+90)':enable='between(t,1.458,1.54)+between(t,6.792,6.86)+between(t,20.125,20.17)+between(t,23.917,23.99)+between(t,27.79,27.87)',
-      vignette=PI/5,noise=alls=5:allf=t,fade=t=in:st=0:d=0.06,format=yuv420p[main];
+      vignette=PI/5,noise=alls=5:allf=t,fade=t=in:st=0:d=0.06,format=gbrp[main];
     [3:v]split=2[lg1][lg2];
-    [lg1]crop=1100:520:70:350,scale=250:-2,format=rgb24,pad=1080:1920:800:70:black,format=yuv420p,trim=duration=$TM,setpts=PTS-STARTPTS[wm];
-    [main][wm]blend=all_mode=screen:all_opacity=0.85,setpts=PTS-STARTPTS[mainw];
+    [lg1]crop=1100:520:70:350,scale=250:-2,format=rgb24,pad=1080:1920:800:70:black,format=gbrp,trim=duration=$TM,setpts=PTS-STARTPTS[wm];
+    [main][wm]blend=all_mode=screen:all_opacity=0.85,format=yuv420p,setpts=PTS-STARTPTS[mainw];
     [lg2]crop=1180:620:30:300,format=rgb24,scale=784:-2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,
       zoompan=z='1+0.25*(1-pow(1-min(1,on/13),3))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=24,format=yuv420p,trim=duration=$TE,setpts=PTS-STARTPTS,
       geq=lum='min(255,lum(X,Y)+gt(lum(X,Y),35)*170*exp(-pow((X+0.45*Y)-(T-0.7)*2400-300,2)/9000))':cb='cb(X,Y)':cr='cr(X,Y)',

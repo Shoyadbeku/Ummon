@@ -387,3 +387,7 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Logo PNG shaffof fonli (straight alpha) bo'lsa, `format=rgb24` porlash joylarini to'liq qizil qilib yuboradi: avval PIL bilan qora fonga
   `alpha_composite` qil. Qora fonli logoni videoga `blend=all_mode=screen` bilan qo'y (1080x1920 ga `pad` qilingan). Kattalashuvchi logo uchun
   `scale=...:eval=frame` + `pad` buziladi (o'lcham birinchi kadrda qotadi): `zoompan` ishlat; nur o'tishi `geq` (T bo'yicha diagonal chiziq).
+- Logoni `blend=all_mode=screen` bilan qo'yishda ikkala kirishni `format=gbrp` qil, keyin `format=yuv420p`: YUV da aralashsa,
+  qora fonning U/V (128) qiymatlari ham qo'shilib, butun video pushti-binafsha bo'lib ketadi.
+- POV kamera ochiq shkaf eshigiga juda yaqin (ichida) qolib, qora/kulrang kadrlar berdi: POV kadrlarida shkafni yashir.
+- 40% (432x768), 8 sample, 2 ishchi (THREADS=2): xona/rentgen/neyronlar birgalikda ~9 s/kadr (751 kadr ≈ 1 soat 55 daqiqa).

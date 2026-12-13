@@ -40,3 +40,7 @@ Manbalar: Mixamo (HF `Linzhan/Mixamo-Animations-Characters`): Megan; harakatlar 
 `desk_lamp_arm_01`, `Shelf_01`, `book_encyclopedia_set_01`. BlenderKit (bepul): ayol bosh suyagi `49c13194`.
 Shkaf, miya, ko'rish markazi, neyronlar, uchqun/yulduzchalar: Python kodi bilan (`uchqun.py`).
 Render 432x768 (40%), ffmpeg bilan 1080x1920 ga kattalashtiriladi; tovush effektlari sintez qilinadi (`sfx.py`).
+
+## Render vaqti
+40% (432x768), 8 sample, 2 ishchi: ~9 s/kadr birgalikda, 751 kadr ≈ 1 soat 55 daqiqa. POV (121–163) shkaf yashirilib qayta render qilindi.
+Natija: `bosh_urilsa_uchqun.mp4` (1080x1920, 24 fps, 33.8 s, oxirida 2.5 s ZUCK FILMS logo kartasi).
