@@ -358,7 +358,7 @@ def shot_thief_lasers(t, f):
     pos = lerp((4.2, -0.3, 0), (1.0, 2.4, 0), ease(t * 1.05))
     img = "thief_sneaky" if t < 0.55 else "thief_scheming"
     cards["thief"].show(img, pos, night=True, bob=f * .4)
-    cam.location = lerp((5.0, -2.5, 7.0), (3.6, -0.8, 6.2), ease(t)); look(cam, lerp((2.6, 1.0, 0.4), (0.6, 2.8, 0.6), ease(t)))
+    cam.location = lerp((4.0, -2.2, 6.3), (3.2, -0.7, 5.9), ease(t)); look(cam, lerp((2.6, 1.0, 0.4), (0.6, 2.8, 0.6), ease(t)))
     cam_d.lens = 28
     return False
 
