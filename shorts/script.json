@@ -2,10 +2,10 @@
  "lines": [
   {"text": "This guard had one job.", "shot": "guard_intro"},
   {"text": "Protect the biggest diamond in the world.", "shot": "diamond_orbit"},
-  {"text": "Every night, he watched it for eight hours straight.", "shot": "topdown_day"},
+  {"text": "The museum director was terrified of thieves.", "shot": "director"},
   {"text": "Then one night, a thief slipped past the lasers,", "shot": "thief_lasers"},
   {"text": "and grabbed it.", "shot": "thief_grab"},
-  {"text": "But the guard didn't even move.", "shot": "guard_night"},
-  {"text": "Because the real one was already in his pocket.", "shot": "guard_reveal"}
+  {"text": "The guard saw everything, and did nothing.", "shot": "guard_night"},
+  {"text": "Because the real diamond was already in his pocket.", "shot": "guard_reveal"}
  ]
 }

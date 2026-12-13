@@ -1,0 +1,34 @@
+{
+ "director_worried": {
+  "w": 1004,
+  "h": 1896
+ },
+ "guard_neutral": {
+  "w": 1067,
+  "h": 2093
+ },
+ "guard_suspicious": {
+  "w": 1067,
+  "h": 2093
+ },
+ "guard_wink_diamond": {
+  "w": 1067,
+  "h": 2093
+ },
+ "guard_neutral_blink": {
+  "w": 1067,
+  "h": 2093
+ },
+ "thief_grin_diamond": {
+  "w": 1059,
+  "h": 2040
+ },
+ "thief_scheming": {
+  "w": 1059,
+  "h": 2040
+ },
+ "thief_sneaky": {
+  "w": 1059,
+  "h": 2040
+ }
+}
