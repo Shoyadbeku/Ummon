@@ -14,7 +14,7 @@ python3 cutout.py      # assets/src/*.jpg (white background) -> assets/chars/*.p
 python3 voice.py       # script.json -> build/line*.wav, build/narration.wav, build/timings.json
 python3 scene.py --preview --res 360 --samples 16   # one still per shot -> build/preview/
 python3 scene.py --res 576 --samples 20              # all frames -> build/frames/ (resumable)
-python3 assemble.py    # -> output/test_short.mp4
+python3 assemble.py    # -> output/test_short.mp4 (sound effects only; add --voice / --subs, or --silent)
 ```
 
 ## Files

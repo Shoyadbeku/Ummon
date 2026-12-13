@@ -1,6 +1,12 @@
 """Assemble rendered frames + narration + sound effects + word-by-word subtitles into the final MP4."""
-import json, math, os, subprocess, wave
+import argparse, json, math, os, subprocess, wave
 import numpy as np
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--voice", action="store_true", help="mix in the narration")
+ap.add_argument("--subs", action="store_true", help="burn in word-by-word captions")
+ap.add_argument("--silent", action="store_true", help="no audio track at all")
+args = ap.parse_args()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HERE, "build")
@@ -85,15 +91,21 @@ with wave.open(os.path.join(B, "sfx.wav"), "wb") as w:
     w.writeframes((mix * 32767).astype(np.int16).tobytes())
 
 # ---------------------------------------------------------------- mux
-final = os.path.join(OUT, "test_short.mp4")
+final = os.path.join(OUT, "test_short" + ("_silent" if args.silent else "") + ".mp4")
 subs = os.path.join(B, "subs.ass").replace(":", r"\:")
-cmd = ["ffmpeg", "-y", "-v", "error", "-framerate", str(F["fps"]), "-i", os.path.join(B, "frames", "%04d.png"),
-       "-i", os.path.join(B, "narration.wav"), "-i", os.path.join(B, "sfx.wav"),
-       "-filter_complex",
-       f"[0:v]scale=1080:1920:flags=lanczos,subtitles='{subs}'[v];"
-       "[1:a]aresample=44100,volume=1.6[n];[2:a]volume=1.0[s];[n][s]amix=inputs=2:normalize=0:duration=longest[a]",
-       "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}",
-       "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-pix_fmt", "yuv420p",
-       "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final]
+vf = "[0:v]scale=1080:1920:flags=lanczos" + (f",subtitles='{subs}'" if args.subs else "") + "[v]"
+inputs = ["-framerate", str(F["fps"]), "-i", os.path.join(B, "frames", "%04d.png")]
+if args.silent:
+    fc, maps = vf, ["-map", "[v]", "-an"]
+else:
+    inputs += ["-i", os.path.join(B, "sfx.wav")]
+    if args.voice:
+        inputs += ["-i", os.path.join(B, "narration.wav")]
+        fc = vf + ";[2:a]aresample=44100,volume=1.6[n];[n][1:a]amix=inputs=2:normalize=0:duration=longest[a]"
+    else:
+        fc = vf + ";[1:a]anull[a]"
+    maps = ["-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
+cmd = ["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", fc, *maps, "-t", f"{dur:.3f}",
+       "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", final]
 subprocess.run(cmd, check=True)
 print("wrote", final)
