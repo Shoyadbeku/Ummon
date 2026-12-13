@@ -1,10 +1,10 @@
 import type {SceneConfig} from '../../src/lib/types';
 
-// Namuna sahna: tizim ishlashini tekshirish uchun (8 soniya).
+// Namuna sahna: tizim ishlashini tekshirish uchun (10 soniya).
 // Erkak paydo bo'ladi va gapiradi, o'g'ri yurib keladi, erkak hayratlanadi.
 const scene: SceneConfig = {
   id: 'demo',
-  durationSec: 8,
+  durationSec: 10,
   environment: {
     sky: '#bcd7ee',
     floorColor: '#cdb894',
@@ -29,6 +29,7 @@ const scene: SceneConfig = {
         {at: 3.6, action: 'idle'},
         {at: 5.0, action: 'shock'},
         {at: 6.2, action: 'talk'},
+        {at: 8.0, action: 'walk', to: [-3.8, 0.6], duration: 1.6},
       ],
     },
     {
@@ -41,6 +42,8 @@ const scene: SceneConfig = {
         {at: 2.2, action: 'walk', to: [1.0, 0], duration: 2.2},
         {at: 4.6, action: 'talk'},
         {at: 6.2, action: 'idle'},
+        {at: 8.3, action: 'shock'},
+        {at: 9.0, action: 'talk'},
       ],
     },
   ],
@@ -50,15 +53,17 @@ const scene: SceneConfig = {
     {type: 'pan', duration: 2.2, fromTarget: [3.5, 1.3, -0.4], toTarget: [1.5, 1.3, -0.1], dist: 5.5, angle: -15},
     {type: 'orbit', duration: 1.8, target: [0, 1.3, 0], dist: 5.4, fromAngle: -28, toAngle: 4},
     {type: 'zoom', duration: 2.0, target: [-0.9, 1.6, 0], fromDist: 4.5, toDist: 2.9, angle: 20},
+    {type: 'pan', duration: 2.0, fromTarget: [0.8, 1.3, 0], toTarget: [-3.7, 1.3, 0.6], dist: 5.5, angle: 12},
   ],
   subtitles: [
     {text: 'Salom! Bugun sizga qiziq voqea aytaman', start: 1.0, end: 3.5},
     {text: 'Kim kelyapti?', start: 3.6, end: 4.9},
     {text: 'Voy! Bu o‘g‘ri-ku!', start: 5.0, end: 6.2},
     {text: 'Qochdik tezroq!', start: 6.3, end: 7.8},
+    {text: 'Hey, to‘xta! Qayoqqa?', start: 8.2, end: 9.8},
   ],
   depthOfField: 2.5,
-  previewAt: [0.6, 3.0, 4.3, 5.4],
+  previewAt: [0.6, 3.0, 5.4, 8.8],
 };
 
 export default scene;

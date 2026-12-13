@@ -53,6 +53,8 @@ export const Subtitles: React.FC<{cues: SubtitleCue[]; uppercase?: boolean}> = (
   const local = frame - Math.round(chunk.start * fps);
   const pop = spring({frame: local, fps, config: {damping: 12, stiffness: 260, mass: 0.5}});
   const scale = 0.7 + 0.3 * pop;
+  // Bo'lak bir qatorga sig'sin: uzun matnda shrift avtomatik kichrayadi (Montserrat 900 ≈ 0.68em/harf).
+  const fontSize = Math.min(112, Math.floor(920 / (chunk.text.length * 0.68)));
 
   return (
     <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', pointerEvents: 'none'}}>
@@ -65,7 +67,8 @@ export const Subtitles: React.FC<{cues: SubtitleCue[]; uppercase?: boolean}> = (
           transform: `translateY(-50%) scale(${scale})`,
           fontFamily: 'Montserrat, Arial Black, sans-serif',
           fontWeight: 900,
-          fontSize: 112,
+          fontSize,
+          whiteSpace: 'nowrap',
           lineHeight: 1.05,
           color: '#ffffff',
           WebkitTextStroke: '16px #000000',
