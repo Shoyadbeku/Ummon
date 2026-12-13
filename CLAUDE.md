@@ -269,3 +269,22 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Bola qahramon: kattalar modelini `root.scale=0.68`, `Head` pose bone scale 1.22 (harakat nusxasidan Head scale kanallarini o'chir: `drop_scale`).
 - Bosh/bo'yinni harakat ustidan burish: alohida action, NLA strip `blend_type="COMBINE"` (`kino.py: additive`).
 - 40% (432x768), 8 sample: kinoteatr/ko'cha/yotoqxona ~11 s/kadr (750 kadr ≈ 2.3 soat).
+
+- Tirnoqdagi oq dog'lar misoli: `zack_test/tools/get_tirnoq.sh`, sahna `zack_test/tirnoq/tirnoq.py` (mehmonxona: divan + kofe stoli;
+  haqiqiy o'lchamdagi makro barmoq **stol ustida** — orqa fonda xira xona tabiiy bokeh beradi; UV li tirnoq plastinkasi, oq dog'lar
+  shader'da `s{i}u/v/r` qiymatlari bilan; rentgen `xr`; mikro dunyo: hujayralar zarba to'lqini, keratin plastinkalar + havo pufakchalari;
+  tirnoq olgich). Logo: `logo_prep.py` (qora fon -> alfa), `endcard.py` (2.5 s logo kartasi), `montaj.sh` (burchakdagi kichik logo + karta).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_35" -> tirnoqdagi oq dog'lar).
+- HF dataset'dan ko'p `curl` qilinsa 429 (rate limit) qaytadi: bir necha daqiqa kutib qayta urin; katta faylni hf_fs bilan o'qima.
+- Constraint `influence` ni `keyframe_insert` qilish qahramonning **aktiv harakatini** yaratadi. Keyin qo'shimcha harakat (lean) uchun
+  `animation_data.action` ni almashtirib `None` qilsang, influence kalitlari yo'qoladi (IK ishlamaydi): oldingi harakatni saqlab,
+  oxirida qayta tayinla (+ `action_slot`).
+- Mixamo `Sitting_Idle_5`: Hips 0.60; Sofa_01 o'rindig'i 0.38 (old tomoni -Y) -> root z = -0.12, y = divan + (-0.28).
+  `Sitting_Drinking` 215–330 (30 fps): qahramon 180° burilgan, Hips (-0.33, -2.79, 0.51), o'ng qo'l og'izda ~260–330.
+  `Sitting_Laughing` boshida qahramon oldinga engashgan (bosh y -0.32): oldingi kadrga kirib ketmasin, strip'ni kadrdan 3 kadr oldin boshla.
+- Barmoq bukish TRANSFORM constraint: `from_min_x=-1, from_max_x=0` (qiymat 0 -> to'liq bukilish), `to_max_x_rot=70°`, `mix_mode_rot="ADD"`.
+- Real o'lchamdagi makroda (1–3 sm) AREA chiroq 0.2 m masofada 0.5–1 W yetarli: 9 W teri va tirnoqni oppoq qilib yuboradi (AgX).
+- Tirnoqni barmoq yuzasiga ray_cast bilan to'liq yopishtirma (yon tomonlari burishadi): markaz chizig'i z(y) − 32·x² (ko'ndalang
+  egrilik), uchida (y < 3.5 mm) to'g'ri davom ettir. Haqiqiy ko'rsatkich barmoq tirnog'i ~13 mm uzun, ~11.6 mm keng.
+- Oq dog' shakli: UV'da v masofani ~3.6 ga ko'paytir (ko'ndalang cho'zilgan dog'), r 0.17–0.3; aks holda dog' 0.5 mm bo'lib ko'rinmaydi.
+- 40% (432x768), 8 sample: mehmonxona ~9 s, makro barmoq (SSS teri) ~15–18 s, mikro dunyo ~15 s/kadr; sahna qurilishi ~3 daqiqa.
