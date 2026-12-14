@@ -237,3 +237,11 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - `Laying_Idle` (inplace=False): Hips 1.08, bosh +Y da 0.55; operatsiya stoli 0.88 da root z = -0.1.
 - Shaffof (transmission ≥ 0.7) yupqa shox parda qora fonda ko'rinmay qoladi: 0.4 + emissiya.
 - 40% (432x768), 8 sample: xona/rentgen/kesim ~10 s/kadr (1056 kadr ≈ 3 soat).
+
+- Janjal (qiz onasi bilan urushib mashinada ketadi) misoli: sahna `zack_test/janjal/janjal.py` (ilgakli 6 kadr, qo'l kamerasi `handheld`,
+  zarba `jolt`, crash zoom `lens_key`), tovush `janjal/sfx.py`, montaj `janjal/montaj.sh`, Google Colab: `zack_test/colab/zack_janjal_colab.ipynb`.
+- `scene3.py` da uy eshigi 103-kadrda ochilardi, qiz esa 91 dan yurib yopiq eshikdan o'tib ketardi: eshikni qiz chiqishidan oldin (89–95) och.
+- `STUB=1`: assetlarsiz (qo'g'irchoq qahramon, quti-mashina, oddiy osmon) sahnani tekshirish — kamera rejasini assetlar yuklanmasdan ko'rish uchun.
+- `bpy==5.2.3` faqat Python 3.13 uchun: Colab'da `uv python install 3.13` + `uv venv -p 3.13` + `uv pip install bpy==5.2.3`.
+  GPU: `DEVICE=GPU` (OPTIX, bo'lmasa CUDA; topilmasa CPU).
+- `use_placeholder=True` bilan uzilgan render bo'sh (0 bayt) PNG qoldiradi va qayta ishga tushirganda o'sha kadr o'tkazib yuboriladi: avval 0 baytlilarni o'chir.
