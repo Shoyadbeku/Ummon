@@ -443,8 +443,8 @@ def lens_key(c, f, lens):
 
 # 1) ILGAK (1-26): pastdan, keng ob'ektiv — onaning barmog'i to'g'ri kameraga, crash zoom
 mh = empty("mom_head_t", (-0.72, 2.65, 1.5))
-c1, r1 = camera("cam1_hook", (0.3, 2.35, 0.95), mh, 16, 2.8)
-key(c1, 1, loc=(0.3, 2.35, 0.95)); key(c1, 26, loc=(-0.12, 2.55, 1.2))
+c1, r1 = camera("cam1_hook", (0.3, 2.25, 0.95), mh, 16, 2.8)
+key(c1, 1, loc=(0.3, 2.25, 0.95)); key(c1, 26, loc=(-0.12, 2.5, 1.2))
 lens_key(c1, 1, 16); lens_key(c1, 14, 16); lens_key(c1, 20, 26); lens_key(c1, 26, 28)
 set_interp(c1, "EXPO", "location", "EASE_IN"); handheld(r1, 0.01, 4, 1)
 # 2) YUZGA YAQIN (27-58): qiz qo'l siltab, bosh chayqaydi — 50 mm, f/2, orqa fon xira, sekin aylanma
