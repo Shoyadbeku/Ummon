@@ -8,8 +8,8 @@ Yuklangan audio fayl nomi — `Neytron_yulduzining_aql_bovar_qilmas_og_irligi_Sa
 |---|---|
 | Format | MP4, H.264 (CRF 18), AAC |
 | O‘lcham / FPS | 1920×1080, 16:9, 30 fps |
-| Davomiylik | 596.0 s (581.35 s asl hikoya + 14.6 s “VIDEO MANBALARI” titrlari) |
-| Ovoz balandligi | −14.6 LUFS integrated, true-peak ≈ −4.4 dBFS (YouTube normasi) |
+| Davomiylik | 596.0 s (581.35 s asl hikoya + 14.65 s “VIDEO MANBALARI” titrlari); fayl hajmi 409 MB |
+| Ovoz balandligi | Yakuniy MP4 da o‘lchandi: −14.6 LUFS integrated, true-peak −3.9 dBFS |
 | Ovoz tozalash | highpass 75 Hz, FFT shovqin kamaytirish, EQ (−2 dB 250 Hz, +2.5 dB 3.2 kHz), de-esser, kompressor 3:1, loudnorm |
 | Musiqa | Original (shu video uchun kodda generatsiya qilingan ambient), sidechain ducking — hikoya paytida ovozdan ~19 dB past |
 | SFX | Original whoosh (sarlavha kartalarida, 32 ta) va impact (bo‘lim boshlarida, 11 ta) |
@@ -43,3 +43,9 @@ Yuklangan audio fayl nomi — `Neytron_yulduzining_aql_bovar_qilmas_og_irligi_Sa
 - Ba’zi manbalar past sifatli (360p/480p — 1990-yillar arxivlari); ular blur-fon bilan joylandi, lekin 1080p darajasida tiniq emas.
 - YouTube litsenziya maydonlari avtomatik tekshirilmadi (HTTP 429). Mualliflardan ruxsat olinmagan — Fair_Use_Assessment.md ga qarang.
 - 3 ta video snapyt.app orqali yuklanmadi (YouTube_Download_Report.md).
+
+## 8. Yakuniy QC (bajarilgan)
+- Barcha 121 kesilgan parcha uchun boshi/o‘rtasi/oxiri kadrlari kontakt-varaqda tekshirildi. Topilgan va **tuzatilgan** xatolar: 193 s da konservatoriya kanalidagi stadion kadri (konservatoriya yozuvli kadr bilan almashtirildi); Gavhar Rahimova va Saodat Qobulova sahnalari boshidagi boshqa odamlar kadrlari; turk klipidagi raqqosalar kadrlari; Nilufar Usmonova sahnasidagi tomoshabin kadri.
+- Render qilingan MP4 dan 13 ta nazorat kadri tekshirildi (manba yozuvlari, pastki titrlar, bo‘lim belgilari to‘g‘ri).
+- Video va audio davomiyligi: 596.0 / 596.01 s — sinxron.
+- Foydalanuvchi talabi bilan videoga subtitr yozilmagan.

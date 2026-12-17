@@ -118,13 +118,13 @@ clip(142.7, 150.4, "o6X0VU1eo7c", 20, "in", "«Birgina sahna»")
 clip(150.4, 156.5, "VxmF7Mu_jAc", 7, "in", "Marg‘ilon")
 clip(156.5, 160.6, "o6X0VU1eo7c", 160, "in", "Yosh Yulduz kuylamoqda")
 clip(160.6, 165.4, "cajRNa-LJ6o", 9, "in", "Tamaraxonim — mashhur raqqosa", lower=("Tamaraxonim", "Mashhur raqqosa · 1935-yil arxivi"))
-clip(165.4, 169.2, "ltEXw63IuK4", 29, "in", "Gavhar Rahimova", lower=("Gavhar Rahimova", "Yulduz Usmonovaning ilk ustozi"))
+clip(165.4, 169.2, "ltEXw63IuK4", 30.5, "in", "Gavhar Rahimova", lower=("Gavhar Rahimova", "Yulduz Usmonovaning ilk ustozi"))
 clip(169.2, 173.7, "ltEXw63IuK4", 47, "in", "Gavhar Rahimova suhbatda")
-clip(173.7, 178.5, "ltEXw63IuK4", 9.5, "right", "Toshkent ko‘chasi (arxiv)")
+clip(173.7, 178.5, "ltEXw63IuK4", 10.5, "right", "Toshkent ko‘chasi (arxiv)")
 clip(178.5, 182.3, "ltEXw63IuK4", 57, "in", "Gavhar Rahimova")
-clip(182.3, 187.2, "n-khVepfSdE", 69, "in", "Saodat Qobulova", lower=("Saodat Qobulova", "Atoqli ustoz · 1959-yil arxivi"))
-clip(187.2, 191.4, "KSkCuG7-vbs", 27, "in", "Konservatoriya binosi")
-clip(191.4, 193.8, "KSkCuG7-vbs", 41, "in", "Konservatoriya")
+clip(182.3, 187.2, "n-khVepfSdE", 71, "in", "Saodat Qobulova", lower=("Saodat Qobulova", "Atoqli ustoz · 1959-yil arxivi"))
+clip(187.2, 191.4, "KSkCuG7-vbs", 15, "in", "Konservatoriya binosi")
+clip(191.4, 193.8, "KSkCuG7-vbs", 24, "in", "Konservatoriya")
 g(193.8, 197.8, type="timeline", items=[dict(year="1963", text="Marg‘ilon"), dict(year="1988", text="Konservatoriyani tamomladi")], highlight=1)
 
 # 3-FAKT
@@ -157,7 +157,7 @@ g(279.0, 284.2, type="stat", value=10, prefix="TOP ", suffix="", label="«Alma-A
 clip(284.2, 288.0, "mPBOG0D4lEo", 62, "in", "Yevropa sahnasi")
 clip(288.0, 291.0, "mPBOG0D4lEo", 140, "out", "Yevropa tomoshabinlari")
 g(291.0, 295.9, type="title", kicker="1999 · NIDERLANDIYA", title="Qirolicha Beatriks ishtirokidagi festival", bgvid="mPBOG0D4lEo", bgfrm=0.5, source="mPBOG0D4lEo")
-clip(295.9, 302.0, "mPBOG0D4lEo", 146, "in", "Niderlandiyadagi festival (Tilburg, 1995)")
+clip(295.9, 302.0, "mPBOG0D4lEo", 155.5, "in", "Niderlandiyadagi festival (Tilburg, 1995)")
 clip(302.0, 306.3, "txEzgXt-kP0", 6, "in", "Amerika — Nyu-York")
 clip(306.3, 309.9, "K8X8TdHaMIM", 99, "in", "Dunyo sahnalari")
 
@@ -167,7 +167,7 @@ g(309.9, 313.8, type="title", kicker="5-FAKT", title="O‘nga yaqin tilda", bgvi
 clip(313.8, 316.2, "NOQMBl5qxoM", 140, "in", "O‘zbek tilida")
 g(316.2, 322.4, type="title", kicker="KUYLAGAN TILLARI", title="turk · rus · tojik · qozoq · uyg‘ur · arab · hind · tatar", bgvid="YFcPmuSKANI", bgfrm=320, source="YFcPmuSKANI")
 clip(322.4, 326.5, "b6bEd-Rs7-4", 8, "in", "Tojikistonda tojikcha kuylamoqda")
-clip(326.5, 331.6, "tI6H-P5aKV0", 101, "in", "Turkcha qo‘shiq")
+clip(326.5, 331.6, "tI6H-P5aKV0", 103, "in", "Turkcha qo‘shiq")  # cut manually at 0.74x speed (103–107.1 s) to avoid dancer frames
 g(331.6, 336.6, type="quote", text="«Sharq qo‘shiqlari malikasi»", who="Turkiya, 2002", bgvid="gngZW2ljwEY", bgfrm=191, source="gngZW2ljwEY")
 g(336.6, 342.7, type="quote", text="«O‘rta Osiyo san’ati malikasi»", who="2002", bgvid="YFcPmuSKANI", bgfrm=343, source="YFcPmuSKANI")
 
@@ -186,7 +186,7 @@ clip(379.6, 384.4, "tI6H-P5aKV0", 0.5, "in", "Turkiyada suratga olingan klip")
 clip(384.4, 390.5, "gngZW2ljwEY", 10, "in", "Turk shou-biznesi")
 g(390.5, 394.8, type="split", items=[dict(vid="uWWS_Tp-94w", frm=10, caption="«Bir Şans Ver»"), dict(vid="wNO2BbfWFoA", frm=10, caption="«İnadım»")])
 clip(394.8, 397.0, "gngZW2ljwEY", 91, "in", "Serdar Ortaç", lower=("Serdar Ortaç", "Duet: «Diyemem»"))
-clip(397.0, 399.3, "tI6H-P5aKV0", 153, "in", "Fatih Erkoç", lower=("Fatih Erkoç", "Duet: «Görmesem Olmaz»"))
+clip(397.0, 399.3, "tI6H-P5aKV0", 156, "in", "Fatih Erkoç", lower=("Fatih Erkoç", "Duet: «Görmesem Olmaz»"))
 clip(399.3, 400.4, "gngZW2ljwEY", 132, "in", "Duet")
 clip(400.4, 408.6, "AfwGgCq-0zI", 78, "in", "Mansur Ag‘aliyev", lower=("Mansur Ag‘aliyev", "Turmush o‘rtog‘i va prodyuseri"))
 clip(408.6, 414.7, "AfwGgCq-0zI", 309, "in", "Mansur Ag‘aliyev")
@@ -222,8 +222,8 @@ clip(511.1, 517.8, "b6bEd-Rs7-4", 0.3, "in", "Faxriy unvon medali bilan")
 g(517.8, 526.6, type="title", kicker="XALQ ARTISTI", title="O‘zbekiston · Qoraqalpog‘iston", sub="+ Qozog‘iston, Turkmaniston va Tojikistonning faxriy unvonlari", bgvid="SIy7NXWVs9c", bgfrm=280)
 clip(526.6, 529.0, "b6bEd-Rs7-4", 15, "in", "Tojikiston, 2024")
 clip(529.0, 533.2, "Aggtih5EdSI", 30, "in", "«Hamdo‘stlik yulduzlari»", lower=("«Hamdo‘stlik yulduzlari»", "Xalqaro mukofot"))
-clip(533.2, 537.5, "7n3aqDD4-0U", 11.5, "in", "Yulduz va Nilufar")
-clip(537.5, 542.6, "7n3aqDD4-0U", 232, "in", "Nilufar Usmonova", lower=("Nilufar Usmonova", "Qizi, xonanda"))
+clip(533.2, 537.5, "7n3aqDD4-0U", 17, "in", "Yulduz va Nilufar")
+clip(537.5, 542.6, "7n3aqDD4-0U", 21.8, "in", "Nilufar Usmonova", lower=("Nilufar Usmonova", "Qizi, xonanda"))
 
 # OUTRO
 clip(542.6, 546.3, "pFD5OYYDGFs", 300, "in", "Primadonna")
@@ -288,6 +288,8 @@ def main(do_cut):
                     yt_rows.append([f"https://www.youtube.com/watch?v={it['vid']}", S[it["vid"]]["ch"], S[it["vid"]]["title"], f"{it['frm']:.1f}–{it['frm'] + dur:.1f}s",
                                     f"{a:.1f}–{b:.1f}s", f"{b - a:.1f}s", "Tekshirildi: " + S[it["vid"]]["auth"], "Fair Use bahosi: Fair_Use_Assessment.md", "snapyt.app", S[it["vid"]]["label"]])
                 o["items"] = items
+            if s["type"] == "timeline":
+                o["items"] = s["items"]
             if s["type"] == "credits":
                 o["lines"] = credits_lines()
         scenes_out.append(o)

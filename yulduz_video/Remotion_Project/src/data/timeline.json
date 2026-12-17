@@ -624,7 +624,17 @@
    "end": 197.8,
    "note": "",
    "type": "timeline",
-   "highlight": 1
+   "highlight": 1,
+   "items": [
+    {
+     "year": "1963",
+     "text": "Marg‘ilon"
+    },
+    {
+     "year": "1988",
+     "text": "Konservatoriyani tamomladi"
+    }
+   ]
   },
   {
    "start": 197.8,
@@ -1137,7 +1147,17 @@
    "end": 363.2,
    "note": "",
    "type": "timeline",
-   "highlight": 0
+   "highlight": 0,
+   "items": [
+    {
+     "year": "1995",
+     "text": "Oliy Majlis deputati"
+    },
+    {
+     "year": "2000",
+     "text": "Vakolat yakuni"
+    }
+   ]
   },
   {
    "start": 363.2,
