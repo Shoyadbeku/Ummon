@@ -288,3 +288,14 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   egrilik), uchida (y < 3.5 mm) to'g'ri davom ettir. Haqiqiy ko'rsatkich barmoq tirnog'i ~13 mm uzun, ~11.6 mm keng.
 - Oq dog' shakli: UV'da v masofani ~3.6 ga ko'paytir (ko'ndalang cho'zilgan dog'), r 0.17–0.3; aks holda dog' 0.5 mm bo'lib ko'rinmaydi.
 - 40% (432x768), 8 sample: mehmonxona ~9 s, makro barmoq (SSS teri) ~15–18 s, mikro dunyo ~15 s/kadr; sahna qurilishi ~3 daqiqa.
+
+- Sovuq shok refleksi misoli: `zack_test/tools/get_sovuq.sh`, sahna `zack_test/sovuq/sovuq.py` (muzlagan ko'l: HDRI `winter_lake_01`, qor `snow_02`,
+  prorub (boolean teshik), yog'och zinapoya, sachrash (ballistik tomchilar + toj + ko'pik, Wave modifikatori), og'izdan bug' (hajmli shar);
+  suv osti (muz shifti, nur ustuni); rentgen (teri retseptorlari, orqa miya, yurak shakli); teri kesimi makro; tomir torayishi).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_37" -> sovuq shok refleksi).
+- Inplace harakat (Hips X/Z kanallari o'chirilgan) pastki NLA trekdagi inplace=False harakat ustida turganda, o'sha kanallar pastdan "sizib"
+  chiqadi (qahramon 1.3 m siljib ketdi): inplace=False strip'ga `extrapolation = "NOTHING"` qo'y.
+- `strip.use_animated_time = True` + `strip_time` kalitlari bilan Mixamo harakatini slow-motion/tezlatish mumkin (sakrash havoda sekin).
+- Muz qatlamini 4 ta quti bilan yasama: bevel choklari dron kadrida uzun chiziq bo'lib ko'rinadi — bitta quti + BOOLEAN teshik.
+- Prorub atrofida kamerani muz ichiga qo'yib yuborma (z < 0, |y| > HY): kadr qop-qora/xira chiqadi; kamera suv ustida, teshik ichida tursin.
+- `bpy_prop_collection` qadamli kesimni (`me.vertices[::7]`) qo'llamaydi: `list(me.vertices)[::7]`.
