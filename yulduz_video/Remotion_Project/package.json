@@ -1,0 +1,17 @@
+{
+  "name": "yulduz-usmonova-documentary",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Documentary out/Final_YouTube_Video_16x9.mp4 --codec h264 --audio-codec aac --crf 18"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.550",
+    "@remotion/media-utils": "^4.0.550",
+    "@types/react": "^18.3.33",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.550",
+    "typescript": "^5.9.3"
+  }
+}

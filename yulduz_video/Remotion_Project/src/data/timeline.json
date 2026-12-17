@@ -1,0 +1,8873 @@
+{
+ "duration": 596.0,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.7,
+   "note": "Katta sahna — «O‘zbekiston sahnasi»",
+   "type": "clip",
+   "src": "media/s000.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 3.7,
+   "end": 7.5,
+   "note": "To‘la zal — «eng ko‘p sevilgan»",
+   "type": "clip",
+   "src": "media/s001.mp4",
+   "move": "out",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 7.5,
+   "end": 10.0,
+   "note": "Yaqin plan — savol",
+   "type": "clip",
+   "src": "media/s002.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 10.0,
+   "end": 13.1,
+   "note": "Ism tilga olinganda sarlavha",
+   "type": "title",
+   "kicker": "O‘ZBEK ESTRADASI PRIMADONNASI",
+   "title": "Yulduz Usmonova",
+   "sub": "Ko‘pchilik bilmaydigan 10 ta fakt",
+   "bg": "media/s003.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   }
+  },
+  {
+   "start": 13.1,
+   "end": 15.1,
+   "note": "«Butun bir davr» — 1990",
+   "type": "clip",
+   "src": "media/s004.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Murodjon Samarxo’jayev / YouTube",
+    "date": "1990"
+   },
+   "from": 0
+  },
+  {
+   "start": 15.1,
+   "end": 17.1,
+   "note": "1995",
+   "type": "clip",
+   "src": "media/s005.mp4",
+   "move": "in",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   },
+   "from": 0
+  },
+  {
+   "start": 17.1,
+   "end": 18.6,
+   "note": "Bugun",
+   "type": "clip",
+   "src": "media/s006.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2025"
+   },
+   "from": 0
+  },
+  {
+   "start": 18.6,
+   "end": 20.6,
+   "note": "Televizor",
+   "type": "clip",
+   "src": "media/s007.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   },
+   "from": 0
+  },
+  {
+   "start": 20.6,
+   "end": 22.6,
+   "note": "Katta sahnalar",
+   "type": "clip",
+   "src": "media/s008.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 22.6,
+   "end": 26.3,
+   "note": "Qo‘shiqlari har xonadonda",
+   "type": "clip",
+   "src": "media/s009.mp4",
+   "move": "right",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2021"
+   },
+   "from": 0
+  },
+  {
+   "start": 26.3,
+   "end": 30.6,
+   "note": "Sahna ortidagi hayot — arxiv suhbat",
+   "type": "clip",
+   "src": "media/s010.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 30.6,
+   "end": 35.1,
+   "note": "Kam ma’lum arxiv",
+   "type": "clip",
+   "src": "media/s011.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 35.1,
+   "end": 40.8,
+   "note": "Sahnada",
+   "type": "clip",
+   "src": "media/s012.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 40.8,
+   "end": 45.5,
+   "note": "«Eng yorqin yulduz»",
+   "type": "clip",
+   "src": "media/s013.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Osiyo ovozi»"
+   },
+   "from": 0
+  },
+  {
+   "start": 45.5,
+   "end": 49.0,
+   "note": "Hayot yo‘li",
+   "type": "clip",
+   "src": "media/s014.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: «Osiyo ovozi» · YouTube: TarasikhaT",
+    "date": "«Qizil olma»"
+   },
+   "from": 0
+  },
+  {
+   "start": 49.0,
+   "end": 52.6,
+   "note": "Boshladik",
+   "type": "clip",
+   "src": "media/s015.mp4",
+   "move": "in",
+   "source": {
+    "label": "Albom muqovasi: «Uyqudagi qiz» / YouTube",
+    "date": "1993"
+   },
+   "from": 0
+  },
+  {
+   "start": 52.6,
+   "end": 57.1,
+   "note": "",
+   "type": "title",
+   "kicker": "1-FAKT",
+   "title": "Bolaligi va kutilmagan laqab",
+   "bg": "media/s016.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   }
+  },
+  {
+   "start": 57.1,
+   "end": 62.0,
+   "note": "Marg‘ilon ko‘chalari",
+   "type": "clip",
+   "src": "media/s017.mp4",
+   "move": "right",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 62.0,
+   "end": 66.1,
+   "note": "Marg‘ilon",
+   "type": "clip",
+   "src": "media/s018.mp4",
+   "move": "left",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 66.1,
+   "end": 72.1,
+   "note": "Tug‘ilgan joy xaritada",
+   "type": "map",
+   "caption": "MARG‘ILON · 1963-YIL 12-DEKABR",
+   "pins": [
+    {
+     "name": "Marg‘ilon",
+     "lon": 71.72,
+     "lat": 40.47,
+     "main": true
+    },
+    {
+     "name": "Toshkent",
+     "lon": 69.24,
+     "lat": 41.31
+    }
+   ]
+  },
+  {
+   "start": 72.1,
+   "end": 79.2,
+   "note": "",
+   "type": "stat",
+   "value": 8,
+   "suffix": "farzand",
+   "label": "Oltinchi farzand bo‘lib dunyoga kelgan",
+   "sub": "O‘raymaxon Usmonov va Rahimaxon Akbarova oilasi",
+   "bg": "media/s020.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   }
+  },
+  {
+   "start": 79.2,
+   "end": 82.9,
+   "note": "",
+   "type": "stat",
+   "value": 52,
+   "suffix": "yil",
+   "label": "Otasi — Marg‘ilon ipak kombinatida",
+   "bg": "media/s021.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Net-Film / YouTube",
+    "date": "1954"
+   }
+  },
+  {
+   "start": 82.9,
+   "end": 86.1,
+   "note": "",
+   "type": "stat",
+   "value": 41,
+   "suffix": "yil",
+   "label": "Onasi — oddiy ishchi bo‘lib",
+   "bg": "media/s022.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Net-Film / YouTube",
+    "date": "1963"
+   }
+  },
+  {
+   "start": 86.1,
+   "end": 90.2,
+   "note": "Kombinat yozuvi — zavod ishchisi",
+   "type": "clip",
+   "src": "media/s023.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Net-Film / YouTube",
+    "date": "1954"
+   },
+   "from": 0
+  },
+  {
+   "start": 90.2,
+   "end": 93.9,
+   "note": "Kombinat sexi",
+   "type": "clip",
+   "src": "media/s024.mp4",
+   "move": "out",
+   "source": {
+    "label": "Arxiv: Net-Film / YouTube",
+    "date": "1963"
+   },
+   "from": 0
+  },
+  {
+   "start": 93.9,
+   "end": 101.7,
+   "note": "",
+   "type": "quote",
+   "text": "«Boyning qizi»",
+   "who": "Kichkina Yulduzning mahalladagi laqabi",
+   "bg": "media/s025.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Albom muqovasi: «To‘kilma jonim» / YouTube",
+    "date": "1991"
+   }
+  },
+  {
+   "start": 101.7,
+   "end": 107.2,
+   "note": "",
+   "type": "title",
+   "kicker": "OTASI",
+   "title": "Halol mehnat va mohir yog‘och ustasi",
+   "bg": "media/s026.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Net-Film / YouTube",
+    "date": "1954"
+   }
+  },
+  {
+   "start": 107.2,
+   "end": 114.2,
+   "note": "Marg‘ilon hunarmandlar maskani (bugun)",
+   "type": "clip",
+   "src": "media/s027.mp4",
+   "move": "in",
+   "source": {
+    "label": "Marg‘ilon · YouTube: AKKOS MEDIA",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 114.2,
+   "end": 118.0,
+   "note": "Marg‘ilon",
+   "type": "clip",
+   "src": "media/s028.mp4",
+   "move": "right",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 118.0,
+   "end": 123.5,
+   "note": "",
+   "type": "quote",
+   "text": "Puli yetmagan xaridorga — deyarli tekinga",
+   "who": "Otasi haqida",
+   "bg": "media/s029.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   }
+  },
+  {
+   "start": 123.5,
+   "end": 127.6,
+   "note": "Yulduz o‘zi haqida (arxiv)",
+   "type": "clip",
+   "src": "media/s030.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 127.6,
+   "end": 132.0,
+   "note": "",
+   "type": "stat",
+   "value": 8,
+   "suffix": "bola",
+   "label": "Ularni tarbiyalagan qat’iyatli ona",
+   "bg": "media/s031.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   }
+  },
+  {
+   "start": 132.0,
+   "end": 138.5,
+   "note": "Yosh Yulduz — mehnat qadri",
+   "type": "clip",
+   "src": "media/s032.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 138.5,
+   "end": 142.7,
+   "note": "",
+   "type": "title",
+   "kicker": "2-FAKT",
+   "title": "Taqdirni o‘zgartirgan uchrashuv",
+   "bg": "media/s033.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   }
+  },
+  {
+   "start": 142.7,
+   "end": 150.4,
+   "note": "«Birgina sahna»",
+   "type": "clip",
+   "src": "media/s034.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 150.4,
+   "end": 156.5,
+   "note": "Marg‘ilon",
+   "type": "clip",
+   "src": "media/s035.mp4",
+   "move": "in",
+   "source": {
+    "label": "Marg‘ilon · YouTube: Uzbekistan Marg'ilon",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 156.5,
+   "end": 160.6,
+   "note": "Yosh Yulduz kuylamoqda",
+   "type": "clip",
+   "src": "media/s036.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 160.6,
+   "end": 165.4,
+   "note": "Tamaraxonim — mashhur raqqosa",
+   "type": "clip",
+   "src": "media/s037.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv (1935) · YouTube: Par si, par la",
+    "date": "1935"
+   },
+   "from": 0
+  },
+  {
+   "start": 165.4,
+   "end": 169.2,
+   "note": "Gavhar Rahimova",
+   "type": "clip",
+   "src": "media/s038.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 169.2,
+   "end": 173.7,
+   "note": "Gavhar Rahimova suhbatda",
+   "type": "clip",
+   "src": "media/s039.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 173.7,
+   "end": 178.5,
+   "note": "Toshkent ko‘chasi (arxiv)",
+   "type": "clip",
+   "src": "media/s040.mp4",
+   "move": "right",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 178.5,
+   "end": 182.3,
+   "note": "Gavhar Rahimova",
+   "type": "clip",
+   "src": "media/s041.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Niderlandiya TV hujjatli filmi · YouTube: Mr.Dilshod Malikov",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 182.3,
+   "end": 187.2,
+   "note": "Saodat Qobulova",
+   "type": "clip",
+   "src": "media/s042.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv film (1959) · YouTube: Абдужаббор Вахобов",
+    "date": "1959"
+   },
+   "from": 0
+  },
+  {
+   "start": 187.2,
+   "end": 191.4,
+   "note": "Konservatoriya binosi",
+   "type": "clip",
+   "src": "media/s043.mp4",
+   "move": "in",
+   "source": {
+    "label": "O‘zbekiston davlat konservatoriyasi (rasmiy) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 191.4,
+   "end": 193.8,
+   "note": "Konservatoriya",
+   "type": "clip",
+   "src": "media/s044.mp4",
+   "move": "in",
+   "source": {
+    "label": "O‘zbekiston davlat konservatoriyasi (rasmiy) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 193.8,
+   "end": 197.8,
+   "note": "",
+   "type": "timeline",
+   "highlight": 1
+  },
+  {
+   "start": 197.8,
+   "end": 202.1,
+   "note": "",
+   "type": "title",
+   "kicker": "3-FAKT",
+   "title": "Aql bovar qilmas mahsuldorlik",
+   "bg": "media/s046.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": null
+   }
+  },
+  {
+   "start": 202.1,
+   "end": 210.0,
+   "note": "",
+   "type": "stat",
+   "value": 3,
+   "prefix": "2–",
+   "suffix": "qo‘shiq",
+   "label": "Bir yilda — ko‘plab zamonaviy xonandalar"
+  },
+  {
+   "start": 210.0,
+   "end": 214.9,
+   "note": "",
+   "type": "stat",
+   "value": 1800,
+   "suffix": "+",
+   "label": "qo‘shiq kuylagan",
+   "bg": "media/s048.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   }
+  },
+  {
+   "start": 214.9,
+   "end": 217.7,
+   "note": "",
+   "type": "stat",
+   "value": 70,
+   "prefix": "~",
+   "suffix": "albom",
+   "label": "70 ga yaqin albom",
+   "bg": "media/s049.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2015"
+   }
+  },
+  {
+   "start": 217.7,
+   "end": 220.4,
+   "note": "Albom taqdimoti",
+   "type": "clip",
+   "src": "media/s050.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2015"
+   },
+   "from": 0
+  },
+  {
+   "start": 220.4,
+   "end": 224.5,
+   "note": "Ijod jarayoni",
+   "type": "clip",
+   "src": "media/s051.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2025"
+   },
+   "from": 0
+  },
+  {
+   "start": 224.5,
+   "end": 231.3,
+   "note": "So‘z va musiqa muallifi",
+   "type": "clip",
+   "src": "media/s052.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 231.3,
+   "end": 235.0,
+   "note": "Muhammad Yusuf",
+   "type": "clip",
+   "src": "media/s053.mp4",
+   "move": "in",
+   "source": {
+    "label": "Muhammad Yusuf (rasmiy kanal) / YouTube",
+    "date": "arxiv"
+   },
+   "from": 0
+  },
+  {
+   "start": 235.0,
+   "end": 240.1,
+   "note": "Muhammad Yusuf",
+   "type": "clip",
+   "src": "media/s054.mp4",
+   "move": "in",
+   "source": {
+    "label": "Muhammad Yusuf (rasmiy kanal) / YouTube",
+    "date": "arxiv"
+   },
+   "from": 0
+  },
+  {
+   "start": 240.1,
+   "end": 242.8,
+   "note": "«Hech kimga bermaymiz seni, O‘zbekiston»",
+   "type": "clip",
+   "src": "media/s055.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   },
+   "from": 0
+  },
+  {
+   "start": 242.8,
+   "end": 246.5,
+   "note": "«O‘zingdan qo‘ymasin, xalqim» (Navro‘z 1999)",
+   "type": "clip",
+   "src": "media/s056.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Navro‘z 1999 · YouTube: Mirazim Khaydarov",
+    "date": "1999"
+   },
+   "from": 0
+  },
+  {
+   "start": 246.5,
+   "end": 250.6,
+   "note": "«Qizil olma» jonli",
+   "type": "clip",
+   "src": "media/s057.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: «Osiyo ovozi» · YouTube: TarasikhaT",
+    "date": "«Qizil olma»"
+   },
+   "from": 0
+  },
+  {
+   "start": 250.6,
+   "end": 252.9,
+   "note": "Avlodlar yuragida",
+   "type": "clip",
+   "src": "media/s058.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   },
+   "from": 0
+  },
+  {
+   "start": 252.9,
+   "end": 258.4,
+   "note": "",
+   "type": "title",
+   "kicker": "4-FAKT",
+   "title": "Yevropani zabt etgan ovoz",
+   "bg": "media/s059.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   }
+  },
+  {
+   "start": 258.4,
+   "end": 261.8,
+   "note": "1980-yillar oxiri — Vatanda tanildi",
+   "type": "clip",
+   "src": "media/s060.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Yulduz Kemasi / YouTube",
+    "date": "1980-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 261.8,
+   "end": 264.2,
+   "note": "«Osiyo ovozi» logotipi",
+   "type": "clip",
+   "src": "media/s061.mp4",
+   "move": "none",
+   "source": {
+    "label": "«Азия дауысы» festivali logotipi · YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 264.2,
+   "end": 266.6,
+   "note": "",
+   "type": "map",
+   "caption": "OLMAOTA · 1990 · «OSIYO OVOZI»",
+   "pins": [
+    {
+     "name": "Olmaota",
+     "lon": 76.95,
+     "lat": 43.24,
+     "main": true
+    },
+    {
+     "name": "Toshkent",
+     "lon": 69.24,
+     "lat": 41.31
+    }
+   ]
+  },
+  {
+   "start": 266.6,
+   "end": 269.7,
+   "note": "Festival sahnasida",
+   "type": "clip",
+   "src": "media/s063.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Osiyo ovozi»"
+   },
+   "from": 0
+  },
+  {
+   "start": 269.7,
+   "end": 272.8,
+   "note": "Festival zali",
+   "type": "clip",
+   "src": "media/s064.mp4",
+   "move": "out",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Osiyo ovozi»"
+   },
+   "from": 0
+  },
+  {
+   "start": 272.8,
+   "end": 275.5,
+   "note": "Xalqaro e’tirof",
+   "type": "clip",
+   "src": "media/s065.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 275.5,
+   "end": 279.0,
+   "note": "Xalqaro sahna",
+   "type": "clip",
+   "src": "media/s066.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 279.0,
+   "end": 284.2,
+   "note": "",
+   "type": "stat",
+   "value": 10,
+   "prefix": "TOP ",
+   "suffix": "",
+   "label": "«Alma-Alma» — Yevropa jahon musiqasi reytingida",
+   "sub": "AQSh va Germaniyadagi kompaniyalar orqali chop etilgan"
+  },
+  {
+   "start": 284.2,
+   "end": 288.0,
+   "note": "Yevropa sahnasi",
+   "type": "clip",
+   "src": "media/s068.mp4",
+   "move": "in",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   },
+   "from": 0
+  },
+  {
+   "start": 288.0,
+   "end": 291.0,
+   "note": "Yevropa tomoshabinlari",
+   "type": "clip",
+   "src": "media/s069.mp4",
+   "move": "out",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   },
+   "from": 0
+  },
+  {
+   "start": 291.0,
+   "end": 295.9,
+   "note": "",
+   "type": "title",
+   "kicker": "1999 · NIDERLANDIYA",
+   "title": "Qirolicha Beatriks ishtirokidagi festival",
+   "bg": "media/s070.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   }
+  },
+  {
+   "start": 295.9,
+   "end": 302.0,
+   "note": "Niderlandiyadagi festival (Tilburg, 1995)",
+   "type": "clip",
+   "src": "media/s071.mp4",
+   "move": "in",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   },
+   "from": 0
+  },
+  {
+   "start": 302.0,
+   "end": 306.3,
+   "note": "Amerika — Nyu-York",
+   "type": "clip",
+   "src": "media/s072.mp4",
+   "move": "in",
+   "source": {
+    "label": "Amerika Ovozi / YouTube",
+    "date": "Nyu-York"
+   },
+   "from": 0
+  },
+  {
+   "start": 306.3,
+   "end": 309.9,
+   "note": "Dunyo sahnalari",
+   "type": "clip",
+   "src": "media/s073.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1990-yillar"
+   },
+   "from": 0
+  },
+  {
+   "start": 309.9,
+   "end": 313.8,
+   "note": "",
+   "type": "title",
+   "kicker": "5-FAKT",
+   "title": "O‘nga yaqin tilda",
+   "bg": "media/s074.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   }
+  },
+  {
+   "start": 313.8,
+   "end": 316.2,
+   "note": "O‘zbek tilida",
+   "type": "clip",
+   "src": "media/s075.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   },
+   "from": 0
+  },
+  {
+   "start": 316.2,
+   "end": 322.4,
+   "note": "",
+   "type": "title",
+   "kicker": "KUYLAGAN TILLARI",
+   "title": "turk · rus · tojik · qozoq · uyg‘ur · arab · hind · tatar",
+   "bg": "media/s076.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Osiyo ovozi»"
+   }
+  },
+  {
+   "start": 322.4,
+   "end": 326.5,
+   "note": "Tojikistonda tojikcha kuylamoqda",
+   "type": "clip",
+   "src": "media/s077.mp4",
+   "move": "in",
+   "source": {
+    "label": "YouTube: Abbosjon Kamol",
+    "date": "2024"
+   },
+   "from": 0
+  },
+  {
+   "start": 326.5,
+   "end": 331.6,
+   "note": "Turkcha qo‘shiq",
+   "type": "clip",
+   "src": "media/s078.mp4",
+   "move": "in",
+   "source": {
+    "label": "Şafak Karaman Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 331.6,
+   "end": 336.6,
+   "note": "",
+   "type": "quote",
+   "text": "«Sharq qo‘shiqlari malikasi»",
+   "who": "Turkiya, 2002",
+   "bg": "media/s079.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   }
+  },
+  {
+   "start": 336.6,
+   "end": 342.7,
+   "note": "",
+   "type": "quote",
+   "text": "«O‘rta Osiyo san’ati malikasi»",
+   "who": "2002",
+   "bg": "media/s080.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Osiyo ovozi»"
+   }
+  },
+  {
+   "start": 342.7,
+   "end": 346.2,
+   "note": "",
+   "type": "title",
+   "kicker": "6-FAKT",
+   "title": "Sahnadan parlament minbarigacha",
+   "bg": "media/s081.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   }
+  },
+  {
+   "start": 346.2,
+   "end": 354.1,
+   "note": "Deputatlik yillaridagi chiqish (Navro‘z 1999)",
+   "type": "clip",
+   "src": "media/s082.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Navro‘z 1999 · YouTube: Mirazim Khaydarov",
+    "date": "1999"
+   },
+   "from": 0
+  },
+  {
+   "start": 354.1,
+   "end": 363.2,
+   "note": "",
+   "type": "timeline",
+   "highlight": 0
+  },
+  {
+   "start": 363.2,
+   "end": 371.0,
+   "note": "",
+   "type": "title",
+   "kicker": "1995–2000",
+   "title": "Xalq san’atkori va xalq deputati",
+   "bg": "media/s084.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Arxiv: Old School_video / YouTube",
+    "date": "1998"
+   }
+  },
+  {
+   "start": 371.0,
+   "end": 375.6,
+   "note": "1999",
+   "type": "clip",
+   "src": "media/s085.mp4",
+   "move": "in",
+   "source": {
+    "label": "Arxiv: Navro‘z 1999 · YouTube: Mirazim Khaydarov",
+    "date": "1999"
+   },
+   "from": 0
+  },
+  {
+   "start": 375.6,
+   "end": 379.6,
+   "note": "",
+   "type": "title",
+   "kicker": "7-FAKT",
+   "title": "Turkiya davri va oilaviy tayanch",
+   "bg": "media/s086.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   }
+  },
+  {
+   "start": 379.6,
+   "end": 384.4,
+   "note": "Turkiyada suratga olingan klip",
+   "type": "clip",
+   "src": "media/s087.mp4",
+   "move": "in",
+   "source": {
+    "label": "Şafak Karaman Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 384.4,
+   "end": 390.5,
+   "note": "Turk shou-biznesi",
+   "type": "clip",
+   "src": "media/s088.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 390.5,
+   "end": 394.8,
+   "note": "",
+   "type": "split",
+   "items": [
+    {
+     "src": "media/s089_0.mp4",
+     "from": 0,
+     "kind": "clip",
+     "caption": "«Bir Şans Ver»",
+     "source": "Yenikapı Müzik"
+    },
+    {
+     "src": "media/s089_1.mp4",
+     "from": 0,
+     "kind": "clip",
+     "caption": "«İnadım»",
+     "source": "YouTube: D_O_R"
+    }
+   ]
+  },
+  {
+   "start": 394.8,
+   "end": 397.0,
+   "note": "Serdar Ortaç",
+   "type": "clip",
+   "src": "media/s090.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 397.0,
+   "end": 399.3,
+   "note": "Fatih Erkoç",
+   "type": "clip",
+   "src": "media/s091.mp4",
+   "move": "in",
+   "source": {
+    "label": "Şafak Karaman Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 399.3,
+   "end": 400.4,
+   "note": "Duet",
+   "type": "clip",
+   "src": "media/s092.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yenikapı Müzik / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 400.4,
+   "end": 408.6,
+   "note": "Mansur Ag‘aliyev",
+   "type": "clip",
+   "src": "media/s093.mp4",
+   "move": "in",
+   "source": {
+    "label": "intervyuTV / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 408.6,
+   "end": 414.7,
+   "note": "Mansur Ag‘aliyev",
+   "type": "clip",
+   "src": "media/s094.mp4",
+   "move": "in",
+   "source": {
+    "label": "intervyuTV / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 414.7,
+   "end": 418.8,
+   "note": "Katta loyihalar",
+   "type": "clip",
+   "src": "media/s095.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2015"
+   },
+   "from": 0
+  },
+  {
+   "start": 418.8,
+   "end": 425.6,
+   "note": "",
+   "type": "title",
+   "kicker": "8-FAKT",
+   "title": "11 yildan keyingi shov-shuvli qaytish",
+   "bg": "media/s096.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   }
+  },
+  {
+   "start": 425.6,
+   "end": 434.5,
+   "note": "",
+   "type": "stat",
+   "value": 11,
+   "suffix": "yil",
+   "label": "Toshkentdagi bosh konsert saroyida yakkaxon konsertsiz",
+   "bg": "media/s097.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   }
+  },
+  {
+   "start": 434.5,
+   "end": 438.1,
+   "note": "Kutish",
+   "type": "clip",
+   "src": "media/s098.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 438.1,
+   "end": 443.4,
+   "note": "«Ey aziz inson» 2017",
+   "type": "clip",
+   "src": "media/s099.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 443.4,
+   "end": 445.8,
+   "note": "Sahnaga qaytish",
+   "type": "clip",
+   "src": "media/s100.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 445.8,
+   "end": 451.6,
+   "note": "Muxlislar qarsaklari",
+   "type": "clip",
+   "src": "media/s101.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 451.6,
+   "end": 455.0,
+   "note": "To‘la zal",
+   "type": "clip",
+   "src": "media/s102.mp4",
+   "move": "out",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 455.0,
+   "end": 458.8,
+   "note": "Unutilmas voqea",
+   "type": "clip",
+   "src": "media/s103.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 458.8,
+   "end": 464.5,
+   "note": "",
+   "type": "title",
+   "kicker": "9-FAKT",
+   "title": "To‘ylardagi qat’iy qoida va kino",
+   "bg": "media/s104.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "To‘y, Isfara 2024 · YouTube: KHUSHBAKHT MEDIA",
+    "date": "2024"
+   }
+  },
+  {
+   "start": 464.5,
+   "end": 471.7,
+   "note": "",
+   "type": "stat",
+   "value": 10,
+   "suffix": "daqiqa",
+   "label": "«Bir zarb»: ikki qo‘shiq, fonogramma"
+  },
+  {
+   "start": 471.7,
+   "end": 479.2,
+   "note": "To‘yda jonli ijro",
+   "type": "clip",
+   "src": "media/s106.mp4",
+   "move": "in",
+   "source": {
+    "label": "To‘yda jonli ijro · YouTube: Halim Drummer",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 479.2,
+   "end": 482.4,
+   "note": "",
+   "type": "stat",
+   "value": 30,
+   "prefix": "",
+   "suffix": "daqiqa",
+   "label": "Kamida yarim soat — faqat jonli ijro",
+   "bg": "media/s107.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "To‘yda jonli ijro · YouTube: Halim Drummer",
+    "date": null
+   }
+  },
+  {
+   "start": 482.4,
+   "end": 486.2,
+   "note": "Jonli ijro, to‘y",
+   "type": "clip",
+   "src": "media/s108.mp4",
+   "move": "in",
+   "source": {
+    "label": "To‘y, Isfara 2024 · YouTube: KHUSHBAKHT MEDIA",
+    "date": "2024"
+   },
+   "from": 0
+  },
+  {
+   "start": 486.2,
+   "end": 488.4,
+   "note": "Barchani raqsga tushiradi",
+   "type": "clip",
+   "src": "media/s109.mp4",
+   "move": "in",
+   "source": {
+    "label": "To‘yda jonli ijro · YouTube: Halim Drummer",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 488.4,
+   "end": 492.5,
+   "note": "«Фильмда:» — film",
+   "type": "clip",
+   "src": "media/s110.mp4",
+   "move": "none",
+   "source": {
+    "label": "«Temir erkak» (1991) · Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1991"
+   },
+   "from": 0
+  },
+  {
+   "start": 492.5,
+   "end": 496.3,
+   "note": "«Temir erkak» (1991)",
+   "type": "clip",
+   "src": "media/s111.mp4",
+   "move": "in",
+   "source": {
+    "label": "«Temir erkak» (1991) · Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1991"
+   },
+   "from": 0
+  },
+  {
+   "start": 496.3,
+   "end": 505.8,
+   "note": "",
+   "type": "title",
+   "kicker": "FILMLARI",
+   "title": "«Tohir va Zuhra. Yangi talqin» · «Muhabbat sinovlari 2» · «Sarvinoz»",
+   "bg": "media/s112.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "«Temir erkak» (1991) · Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "1991"
+   }
+  },
+  {
+   "start": 505.8,
+   "end": 511.1,
+   "note": "",
+   "type": "title",
+   "kicker": "10-FAKT",
+   "title": "Xalqaro e’tirof va davomchi",
+   "bg": "media/s113.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "«Звезды Содружества» · YouTube: Yulduz Usmonova fan club",
+    "date": null
+   }
+  },
+  {
+   "start": 511.1,
+   "end": 517.8,
+   "note": "Faxriy unvon medali bilan",
+   "type": "clip",
+   "src": "media/s114.mp4",
+   "move": "in",
+   "source": {
+    "label": "YouTube: Abbosjon Kamol",
+    "date": "2024"
+   },
+   "from": 0
+  },
+  {
+   "start": 517.8,
+   "end": 526.6,
+   "note": "",
+   "type": "title",
+   "kicker": "XALQ ARTISTI",
+   "title": "O‘zbekiston · Qoraqalpog‘iston",
+   "sub": "+ Qozog‘iston, Turkmaniston va Tojikistonning faxriy unvonlari",
+   "bg": "media/s115.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": null
+   }
+  },
+  {
+   "start": 526.6,
+   "end": 529.0,
+   "note": "Tojikiston, 2024",
+   "type": "clip",
+   "src": "media/s116.mp4",
+   "move": "in",
+   "source": {
+    "label": "YouTube: Abbosjon Kamol",
+    "date": "2024"
+   },
+   "from": 0
+  },
+  {
+   "start": 529.0,
+   "end": 533.2,
+   "note": "«Hamdo‘stlik yulduzlari»",
+   "type": "clip",
+   "src": "media/s117.mp4",
+   "move": "in",
+   "source": {
+    "label": "«Звезды Содружества» · YouTube: Yulduz Usmonova fan club",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 533.2,
+   "end": 537.5,
+   "note": "Yulduz va Nilufar",
+   "type": "clip",
+   "src": "media/s118.mp4",
+   "move": "in",
+   "source": {
+    "label": "Nilufar Usmonova (rasmiy kanal) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 537.5,
+   "end": 542.6,
+   "note": "Nilufar Usmonova",
+   "type": "clip",
+   "src": "media/s119.mp4",
+   "move": "in",
+   "source": {
+    "label": "Nilufar Usmonova (rasmiy kanal) / YouTube",
+    "date": null
+   },
+   "from": 0
+  },
+  {
+   "start": 542.6,
+   "end": 546.3,
+   "note": "Primadonna",
+   "type": "clip",
+   "src": "media/s120.mp4",
+   "move": "in",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "«Ey aziz inson», 2017"
+   },
+   "from": 0
+  },
+  {
+   "start": 546.3,
+   "end": 550.3,
+   "note": "Yakun",
+   "type": "clip",
+   "src": "media/s121.mp4",
+   "move": "in",
+   "source": {
+    "label": "Mundial Festival, Tilburg · YouTube: Michel Holla",
+    "date": "1995"
+   },
+   "from": 0
+  },
+  {
+   "start": 550.3,
+   "end": 554.8,
+   "note": "",
+   "type": "title",
+   "kicker": "SIZ-CHI?",
+   "title": "Qaysi fakt sizni eng ko‘p ajablantirdi?"
+  },
+  {
+   "start": 554.8,
+   "end": 562.2,
+   "note": "",
+   "type": "split",
+   "items": [
+    {
+     "src": "media/s123_0.mp4",
+     "from": 0,
+     "kind": "clip",
+     "caption": "Deputat",
+     "source": "YouTube: Mirazim Khaydarov"
+    },
+    {
+     "src": "media/s123_1.mp4",
+     "from": 0,
+     "kind": "clip",
+     "caption": "Yevropa sahnasi",
+     "source": "YouTube: Michel Holla"
+    },
+    {
+     "src": "media/s123_2.mp4",
+     "from": 0,
+     "kind": "clip",
+     "caption": "«Boyning qizi»",
+     "source": "Albom muqovasi: «To‘kilma jonim»"
+    }
+   ]
+  },
+  {
+   "start": 562.2,
+   "end": 569.3,
+   "note": "",
+   "type": "title",
+   "kicker": "IZOHLARDA",
+   "title": "Fikringizni yozib qoldiring",
+   "sub": "Keyingi «10 fakt» qaysi san’atkor haqida bo‘lsin?",
+   "bg": "media/s124.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2021"
+   }
+  },
+  {
+   "start": 569.3,
+   "end": 581.35,
+   "note": "",
+   "type": "title",
+   "kicker": "OBUNA BO‘LING",
+   "title": "Ko‘rishguncha, xayr!",
+   "bg": "media/s125.mp4",
+   "bgFrom": 0,
+   "bgType": "clip",
+   "source": {
+    "label": "Yulduz Usmanova (rasmiy kanal) / YouTube",
+    "date": "2025"
+   }
+  },
+  {
+   "start": 581.35,
+   "end": 596.0,
+   "note": "",
+   "type": "credits",
+   "lines": [
+    "# YouTube kanallari va arxivlar",
+    "# Yulduz Usmanova",
+    "Yulduz Usmonova - Ey aziz inson (2017)",
+    "Yulduz Usmonova - Ertaga (Ey aziz inson 2017)",
+    "Yulduz Usmonova - Onamga aytmang (official video)",
+    "Yulduz Usmonova - Bebaho (Premyera) 2021",
+    "Yulduz Usmonova Intervyu",
+    "Yulduz Usmonova - Ey yor (Official video)",
+    "Юлдуз Усмонова - Азия даусы (1991) | Yulduz Usmonova - Voice of Asia (1991)",
+    "Yulduz Usmonova - Yo Mansur, Giriftor (Albom taqdimoti 2015)",
+    "Yulduz Usmanova - Temir erkak (film trayler)",
+    "# Murodjon Samarxo’jayev",
+    "Yulduz Usmonova—Yor Yor (1990)",
+    "Yulduz Usmonova—Uyqudagi qiz (1993)",
+    "Yulduz Usmonova—To’kilma jonim (1991)",
+    "# Michel Holla",
+    "Yulduz Usmanova - Live Mundial Festival Tilburg 1995",
+    "# Old School_video",
+    "Yulduz Usmonova - Hech Kimga Bermaymiz Seni O'zbekiston (1998)",
+    "# Mr.Dilshod Malikov",
+    "Yulduz Usmonova ustozi Gavhar Rahimova haqida nmalar didi",
+    "# TarasikhaT",
+    "Yulduz Usmonova-Qizil olma jonli ijro(Aziya Dousi 1991)",
+    "# Uzbekistan Marg'ilon",
+    "Margilon ( Маргилан )",
+    "# Вячеслав Степанов",
+    "1954. Margilan. Silk factory. Fergana region. Uzbekistan",
+    "1963 Margilan. Silk weaving mill, Uzbekistan",
+    "# AKKOS MEDIA",
+    "Marg'ilon 4K: Shaharning yangi qiyofasi!",
+    "# Yulduz Kemasi",
+    "Yulduz Usmonovani ilk sahnadagi chiqishlari 1980 yillar.",
+    "# Par si, par la",
+    "Tamara Khanum filmée après sa participation au « London Folk Dance Festival » en 1935",
+    "# Абдужаббор Вахобов",
+    "СССР Халк артисти Саодат Кобулова 1959 йил",
+    "# State conservatory of Uzbekistan",
+    "O'zbekiston davlat konservatoriyasi haqida",
+    "# Muhammad Yusuf",
+    "Muhammad Yusuf | Noyob kadrlar | Toshpo‘lat Matkarimov konsertida...",
+    "# Mirazim Khaydarov",
+    "Yulduz Usmonova - O'zingdan qo'ymasin xalqim (Navro'z 1999)",
+    "# Tv and radio cis",
+    "Для тех кто помнит \"Азия дауысы\"",
+    "# Amerika Ovozi",
+    "Юлдуз Усмонова б-н суҳбат (тўлиқ) - Yulduz Usmonova @AmerikaOvozi",
+    "# Yenikapı Müzik",
+    "Yıldız Usmonova & Serdar Ortaç - Diyemem (Official Video)",
+    "Yıldız Usmanova - Bir Şans Ver (Official Video)",
+    "# Abbosjon Kamol",
+    "O‘zbekiston xalq artisti Yulduz Usmonova Tojikiston xalq hofizi faxriy unvoni bilan taq…",
+    "# ŞAFAK KARAMAN MÜZİK",
+    "Görmesem Olmaz-Yıldız Usmonova feat.Fatih Erkoç (Official Video)",
+    "# D_O_R",
+    "Yildiz Usmanova - Inadim",
+    "# intervyuTV",
+    "Men o‘ynash emasman! Yulduz Usmonovani eri, prodyuseri Mansur Agaliyev bilan eksklyuziv…",
+    "# KHUSHBAKHT MEDIA",
+    "Yulduz Usmonovа Wedding Isfara 2024",
+    "# Halim Drummer",
+    "YULDUZ USMONOVA VA HALIM DRUMMER TO'YLARDAGI SUPER IJRO",
+    "# Yulduz Usmonova fan club",
+    "'Hamdo'stlik Yulduzlari' ordeni bilan taqdirlandi",
+    "# Nilufar Usmonova",
+    "Nilufar Usmonova va Yulduz Usmanova - Qirolichaman (Sevimli TV)",
+    "# Arxiv tashkilotlari",
+    "Net-Film (kinoxronika arxivi) · Niderlandiya TV hujjatli filmi · Amerika Ovozi",
+    "# Xarita",
+    "Natural Earth — public domain",
+    "# Ovoz",
+    "Asl hikoya ovozi — muallif · Musiqa va SFX — original",
+    "# Eslatma",
+    "Barcha parchalar sharh va hujjatli tahlil maqsadida qisqa shaklda ishlatildi.",
+    "To‘liq havolalar video tavsifida."
+   ]
+  }
+ ],
+ "lowers": [
+  {
+   "start": 123.8,
+   "end": 127.6,
+   "name": "Yulduz Usmonova",
+   "role": "1990-yillar, arxiv suhbat"
+  },
+  {
+   "start": 160.9,
+   "end": 165.1,
+   "name": "Tamaraxonim",
+   "role": "Mashhur raqqosa · 1935-yil arxivi"
+  },
+  {
+   "start": 165.70000000000002,
+   "end": 169.2,
+   "name": "Gavhar Rahimova",
+   "role": "Yulduz Usmonovaning ilk ustozi"
+  },
+  {
+   "start": 182.60000000000002,
+   "end": 186.8,
+   "name": "Saodat Qobulova",
+   "role": "Atoqli ustoz · 1959-yil arxivi"
+  },
+  {
+   "start": 231.60000000000002,
+   "end": 235.0,
+   "name": "Muhammad Yusuf",
+   "role": "Xalq shoiri"
+  },
+  {
+   "start": 395.1,
+   "end": 397.0,
+   "name": "Serdar Ortaç",
+   "role": "Duet: «Diyemem»"
+  },
+  {
+   "start": 397.3,
+   "end": 399.3,
+   "name": "Fatih Erkoç",
+   "role": "Duet: «Görmesem Olmaz»"
+  },
+  {
+   "start": 400.7,
+   "end": 404.9,
+   "name": "Mansur Ag‘aliyev",
+   "role": "Turmush o‘rtog‘i va prodyuseri"
+  },
+  {
+   "start": 492.8,
+   "end": 496.3,
+   "name": "«Temir erkak»",
+   "role": "1991-yil, film"
+  },
+  {
+   "start": 529.3,
+   "end": 533.2,
+   "name": "«Hamdo‘stlik yulduzlari»",
+   "role": "Xalqaro mukofot"
+  },
+  {
+   "start": 537.8,
+   "end": 542.0,
+   "name": "Nilufar Usmonova",
+   "role": "Qizi, xonanda"
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.0,
+   "end": 3.72,
+   "words": [
+    {
+     "w": "O‘zbekiston",
+     "s": 0.0,
+     "e": 0.4
+    },
+    {
+     "w": "sahnasida",
+     "s": 0.4,
+     "e": 1.02
+    },
+    {
+     "w": "undan",
+     "s": 1.02,
+     "e": 1.7
+    },
+    {
+     "w": "ko‘ra",
+     "s": 1.7,
+     "e": 1.98
+    },
+    {
+     "w": "ko‘proq",
+     "s": 1.98,
+     "e": 2.4
+    },
+    {
+     "w": "muhokama",
+     "s": 2.4,
+     "e": 2.94
+    },
+    {
+     "w": "qilinadigan,",
+     "s": 2.94,
+     "e": 3.6
+    }
+   ]
+  },
+  {
+   "start": 3.74,
+   "end": 7.5,
+   "words": [
+    {
+     "w": "undan",
+     "s": 3.74,
+     "e": 4.344
+    },
+    {
+     "w": "ko‘ra",
+     "s": 4.344,
+     "e": 4.614
+    },
+    {
+     "w": "ko‘proq",
+     "s": 4.614,
+     "e": 5.009
+    },
+    {
+     "w": "sevilib,",
+     "s": 5.009,
+     "e": 5.551
+    },
+    {
+     "w": "shu",
+     "s": 5.551,
+     "e": 5.684
+    },
+    {
+     "w": "bilan",
+     "s": 5.684,
+     "e": 5.907
+    },
+    {
+     "w": "birga",
+     "s": 5.907,
+     "e": 6.129
+    },
+    {
+     "w": "eng",
+     "s": 6.129,
+     "e": 6.519
+    },
+    {
+     "w": "ko‘p",
+     "s": 6.519,
+     "e": 6.916
+    },
+    {
+     "w": "bahslarga",
+     "s": 6.916,
+     "e": 7.52
+    }
+   ]
+  },
+  {
+   "start": 7.52,
+   "end": 9.76,
+   "words": [
+    {
+     "w": "sabab",
+     "s": 7.52,
+     "e": 7.781
+    },
+    {
+     "w": "bo‘ladigan",
+     "s": 7.781,
+     "e": 8.229
+    },
+    {
+     "w": "boshqa",
+     "s": 8.229,
+     "e": 8.572
+    },
+    {
+     "w": "san’atkor",
+     "s": 8.572,
+     "e": 8.958
+    },
+    {
+     "w": "bormi?",
+     "s": 8.958,
+     "e": 9.26
+    }
+   ]
+  },
+  {
+   "start": 10.01,
+   "end": 13.1,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 10.01,
+     "e": 10.4
+    },
+    {
+     "w": "Usmonova",
+     "s": 10.4,
+     "e": 10.94
+    },
+    {
+     "w": "—",
+     "s": 10.94,
+     "e": 11.12
+    },
+    {
+     "w": "bu",
+     "s": 11.12,
+     "e": 11.52
+    },
+    {
+     "w": "shunchaki",
+     "s": 11.52,
+     "e": 11.76
+    },
+    {
+     "w": "mashhur",
+     "s": 11.76,
+     "e": 12.3
+    },
+    {
+     "w": "xonanda",
+     "s": 12.3,
+     "e": 12.62
+    },
+    {
+     "w": "emas,",
+     "s": 12.62,
+     "e": 13.02
+    }
+   ]
+  },
+  {
+   "start": 13.12,
+   "end": 17.12,
+   "words": [
+    {
+     "w": "balki",
+     "s": 13.12,
+     "e": 13.56
+    },
+    {
+     "w": "butun",
+     "s": 13.56,
+     "e": 14.04
+    },
+    {
+     "w": "bir",
+     "s": 14.04,
+     "e": 14.14
+    },
+    {
+     "w": "davr,",
+     "s": 14.14,
+     "e": 14.64
+    },
+    {
+     "w": "o‘ziga",
+     "s": 14.66,
+     "e": 15.2
+    },
+    {
+     "w": "xos",
+     "s": 15.2,
+     "e": 15.5
+    },
+    {
+     "w": "maktab",
+     "s": 15.5,
+     "e": 15.9
+    },
+    {
+     "w": "va",
+     "s": 15.9,
+     "e": 16.04
+    },
+    {
+     "w": "millionlab",
+     "s": 16.04,
+     "e": 16.66
+    },
+    {
+     "w": "insonlar",
+     "s": 16.66,
+     "e": 17.14
+    }
+   ]
+  },
+  {
+   "start": 17.14,
+   "end": 18.61,
+   "words": [
+    {
+     "w": "hayotining",
+     "s": 17.14,
+     "e": 17.7
+    },
+    {
+     "w": "bir",
+     "s": 17.7,
+     "e": 17.8
+    },
+    {
+     "w": "qismi.",
+     "s": 17.8,
+     "e": 18.12
+    }
+   ]
+  },
+  {
+   "start": 18.63,
+   "end": 22.6,
+   "words": [
+    {
+     "w": "Biz",
+     "s": 18.63,
+     "e": 19.02
+    },
+    {
+     "w": "uni",
+     "s": 19.02,
+     "e": 19.16
+    },
+    {
+     "w": "har",
+     "s": 19.16,
+     "e": 19.48
+    },
+    {
+     "w": "kuni",
+     "s": 19.48,
+     "e": 19.74
+    },
+    {
+     "w": "televizorda,",
+     "s": 19.74,
+     "e": 20.46
+    },
+    {
+     "w": "ijtimoiy",
+     "s": 20.54,
+     "e": 20.92
+    },
+    {
+     "w": "tarmoqlarda",
+     "s": 20.92,
+     "e": 21.5
+    },
+    {
+     "w": "va",
+     "s": 21.5,
+     "e": 21.72
+    },
+    {
+     "w": "katta",
+     "s": 21.72,
+     "e": 22.1
+    },
+    {
+     "w": "sahnalarda",
+     "s": 22.1,
+     "e": 22.62
+    }
+   ]
+  },
+  {
+   "start": 22.62,
+   "end": 26.28,
+   "words": [
+    {
+     "w": "ko‘ramiz.",
+     "s": 22.62,
+     "e": 23.06
+    },
+    {
+     "w": "Uning",
+     "s": 23.51,
+     "e": 23.9
+    },
+    {
+     "w": "qo‘shiqlarini",
+     "s": 23.9,
+     "e": 24.42
+    },
+    {
+     "w": "deyarli",
+     "s": 24.42,
+     "e": 24.78
+    },
+    {
+     "w": "har",
+     "s": 24.78,
+     "e": 25.14
+    },
+    {
+     "w": "bir",
+     "s": 25.14,
+     "e": 25.3
+    },
+    {
+     "w": "o‘zbek",
+     "s": 25.3,
+     "e": 25.68
+    },
+    {
+     "w": "xonadonida",
+     "s": 25.68,
+     "e": 26.3
+    }
+   ]
+  },
+  {
+   "start": 26.3,
+   "end": 30.54,
+   "words": [
+    {
+     "w": "yoddan",
+     "s": 26.3,
+     "e": 26.72
+    },
+    {
+     "w": "bilishadi.",
+     "s": 26.72,
+     "e": 27.1
+    },
+    {
+     "w": "Biroq",
+     "s": 27.1,
+     "e": 28.66
+    },
+    {
+     "w": "primadonnaning",
+     "s": 28.66,
+     "e": 29.36
+    },
+    {
+     "w": "sahna",
+     "s": 29.36,
+     "e": 29.66
+    },
+    {
+     "w": "ortidagi",
+     "s": 29.66,
+     "e": 30.08
+    },
+    {
+     "w": "hayotida",
+     "s": 30.08,
+     "e": 30.56
+    }
+   ]
+  },
+  {
+   "start": 30.56,
+   "end": 35.076,
+   "words": [
+    {
+     "w": "shunday",
+     "s": 30.56,
+     "e": 31.26
+    },
+    {
+     "w": "hayratlanarli,",
+     "s": 31.26,
+     "e": 32.1
+    },
+    {
+     "w": "kutilmagan",
+     "s": 32.22,
+     "e": 32.793
+    },
+    {
+     "w": "va",
+     "s": 32.793,
+     "e": 33.084
+    },
+    {
+     "w": "ko‘pchilik",
+     "s": 33.084,
+     "e": 34.041
+    },
+    {
+     "w": "eshitmagan",
+     "s": 34.041,
+     "e": 34.603
+    },
+    {
+     "w": "faktlar",
+     "s": 34.603,
+     "e": 35.096
+    }
+   ]
+  },
+  {
+   "start": 35.096,
+   "end": 39.08,
+   "words": [
+    {
+     "w": "borki,",
+     "s": 35.096,
+     "e": 35.46
+    },
+    {
+     "w": "ularni",
+     "s": 35.54,
+     "e": 36.14
+    },
+    {
+     "w": "bilganingizdan",
+     "s": 36.14,
+     "e": 36.76
+    },
+    {
+     "w": "keyin",
+     "s": 36.76,
+     "e": 36.94
+    },
+    {
+     "w": "bu",
+     "s": 36.96,
+     "e": 37.2
+    },
+    {
+     "w": "san’atkorga",
+     "s": 37.2,
+     "e": 37.88
+    },
+    {
+     "w": "mutlaqo",
+     "s": 37.88,
+     "e": 38.6
+    },
+    {
+     "w": "boshqacha",
+     "s": 38.6,
+     "e": 39.1
+    }
+   ]
+  },
+  {
+   "start": 39.1,
+   "end": 40.8,
+   "words": [
+    {
+     "w": "nazar",
+     "s": 39.1,
+     "e": 39.52
+    },
+    {
+     "w": "bilan",
+     "s": 39.52,
+     "e": 39.7
+    },
+    {
+     "w": "qaray",
+     "s": 39.7,
+     "e": 39.88
+    },
+    {
+     "w": "boshlaysiz.",
+     "s": 39.88,
+     "e": 40.32
+    }
+   ]
+  },
+  {
+   "start": 40.82,
+   "end": 45.48,
+   "words": [
+    {
+     "w": "Agar",
+     "s": 40.82,
+     "e": 41.289
+    },
+    {
+     "w": "siz",
+     "s": 41.289,
+     "e": 41.64
+    },
+    {
+     "w": "o‘zbek",
+     "s": 41.64,
+     "e": 42.058
+    },
+    {
+     "w": "estradasining",
+     "s": 42.058,
+     "e": 42.82
+    },
+    {
+     "w": "eng",
+     "s": 42.82,
+     "e": 43.304
+    },
+    {
+     "w": "yorqin",
+     "s": 43.304,
+     "e": 43.875
+    },
+    {
+     "w": "yulduzi",
+     "s": 43.875,
+     "e": 44.2
+    },
+    {
+     "w": "Yulduz",
+     "s": 44.36,
+     "e": 44.92
+    },
+    {
+     "w": "Usmonovaning",
+     "s": 44.92,
+     "e": 45.5
+    }
+   ]
+  },
+  {
+   "start": 45.5,
+   "end": 48.98,
+   "words": [
+    {
+     "w": "haqiqiy",
+     "s": 45.5,
+     "e": 46.06
+    },
+    {
+     "w": "hayot",
+     "s": 46.06,
+     "e": 46.5
+    },
+    {
+     "w": "yo‘li",
+     "s": 46.5,
+     "e": 46.72
+    },
+    {
+     "w": "va",
+     "s": 46.72,
+     "e": 46.9
+    },
+    {
+     "w": "eng",
+     "s": 46.9,
+     "e": 47.3
+    },
+    {
+     "w": "qiziqarli",
+     "s": 47.3,
+     "e": 47.92
+    },
+    {
+     "w": "sirlarini",
+     "s": 47.92,
+     "e": 48.42
+    },
+    {
+     "w": "bilishga",
+     "s": 48.42,
+     "e": 48.7
+    },
+    {
+     "w": "tayyor",
+     "s": 48.7,
+     "e": 49.0
+    }
+   ]
+  },
+  {
+   "start": 49.0,
+   "end": 52.56,
+   "words": [
+    {
+     "w": "bo‘lsangiz,",
+     "s": 49.0,
+     "e": 49.52
+    },
+    {
+     "w": "qulayroq",
+     "s": 49.56,
+     "e": 50.243
+    },
+    {
+     "w": "o‘rnashib",
+     "s": 50.243,
+     "e": 50.603
+    },
+    {
+     "w": "oling,",
+     "s": 50.603,
+     "e": 50.935
+    },
+    {
+     "w": "biz",
+     "s": 50.935,
+     "e": 51.36
+    },
+    {
+     "w": "esa",
+     "s": 51.36,
+     "e": 51.526
+    },
+    {
+     "w": "boshladik.",
+     "s": 51.526,
+     "e": 52.18
+    }
+   ]
+  },
+  {
+   "start": 52.58,
+   "end": 57.08,
+   "words": [
+    {
+     "w": "Birinchi",
+     "s": 52.58,
+     "e": 53.42
+    },
+    {
+     "w": "fakt:",
+     "s": 53.42,
+     "e": 53.66
+    },
+    {
+     "w": "uning",
+     "s": 53.78,
+     "e": 54.12
+    },
+    {
+     "w": "bolaligi",
+     "s": 54.12,
+     "e": 54.56
+    },
+    {
+     "w": "va",
+     "s": 54.56,
+     "e": 54.8
+    },
+    {
+     "w": "mahalladagi",
+     "s": 54.8,
+     "e": 55.56
+    },
+    {
+     "w": "kutilmagan",
+     "s": 55.56,
+     "e": 56.16
+    },
+    {
+     "w": "laqab",
+     "s": 56.16,
+     "e": 56.66
+    },
+    {
+     "w": "haqida.",
+     "s": 56.66,
+     "e": 56.98
+    }
+   ]
+  },
+  {
+   "start": 57.1,
+   "end": 61.96,
+   "words": [
+    {
+     "w": "Ko‘pchilik",
+     "s": 57.1,
+     "e": 58.34
+    },
+    {
+     "w": "Yulduz",
+     "s": 58.34,
+     "e": 58.7
+    },
+    {
+     "w": "Usmonovani",
+     "s": 58.7,
+     "e": 59.36
+    },
+    {
+     "w": "bolaligidan",
+     "s": 59.36,
+     "e": 60.1
+    },
+    {
+     "w": "boy",
+     "s": 60.1,
+     "e": 60.64
+    },
+    {
+     "w": "va",
+     "s": 60.64,
+     "e": 60.76
+    },
+    {
+     "w": "san’atkor",
+     "s": 60.76,
+     "e": 61.58
+    },
+    {
+     "w": "oilada",
+     "s": 61.58,
+     "e": 61.98
+    }
+   ]
+  },
+  {
+   "start": 61.98,
+   "end": 66.04,
+   "words": [
+    {
+     "w": "ulg‘aygan",
+     "s": 61.98,
+     "e": 62.46
+    },
+    {
+     "w": "deb",
+     "s": 62.46,
+     "e": 62.62
+    },
+    {
+     "w": "o‘ylaydi,",
+     "s": 62.62,
+     "e": 63.04
+    },
+    {
+     "w": "ammo",
+     "s": 63.08,
+     "e": 63.64
+    },
+    {
+     "w": "aslida",
+     "s": 63.64,
+     "e": 64.24
+    },
+    {
+     "w": "hammasi",
+     "s": 64.24,
+     "e": 65.18
+    },
+    {
+     "w": "butunlay",
+     "s": 65.18,
+     "e": 65.7
+    },
+    {
+     "w": "boshqacha",
+     "s": 65.7,
+     "e": 66.06
+    }
+   ]
+  },
+  {
+   "start": 66.06,
+   "end": 72.06,
+   "words": [
+    {
+     "w": "bo‘lgan.",
+     "s": 66.06,
+     "e": 66.44
+    },
+    {
+     "w": "U",
+     "s": 66.74,
+     "e": 67.173
+    },
+    {
+     "w": "1963-yil",
+     "s": 67.173,
+     "e": 68.984
+    },
+    {
+     "w": "12-dekabrda",
+     "s": 68.984,
+     "e": 70.047
+    },
+    {
+     "w": "Marg‘ilon",
+     "s": 70.047,
+     "e": 70.687
+    },
+    {
+     "w": "shahrida",
+     "s": 70.687,
+     "e": 71.132
+    },
+    {
+     "w": "oddiy",
+     "s": 71.132,
+     "e": 71.641
+    },
+    {
+     "w": "ishchilar",
+     "s": 71.641,
+     "e": 72.08
+    }
+   ]
+  },
+  {
+   "start": 72.08,
+   "end": 77.12,
+   "words": [
+    {
+     "w": "O‘raymaxon",
+     "s": 72.08,
+     "e": 73.08
+    },
+    {
+     "w": "Usmonov",
+     "s": 73.08,
+     "e": 73.66
+    },
+    {
+     "w": "va",
+     "s": 73.66,
+     "e": 73.9
+    },
+    {
+     "w": "Rahimaxon",
+     "s": 73.9,
+     "e": 74.7
+    },
+    {
+     "w": "Akbarovalar",
+     "s": 74.7,
+     "e": 75.38
+    },
+    {
+     "w": "oilasida",
+     "s": 75.38,
+     "e": 75.84
+    },
+    {
+     "w": "sakkiz",
+     "s": 75.84,
+     "e": 76.42
+    },
+    {
+     "w": "farzandning",
+     "s": 76.42,
+     "e": 77.14
+    }
+   ]
+  },
+  {
+   "start": 77.14,
+   "end": 79.22,
+   "words": [
+    {
+     "w": "oltinchisi",
+     "s": 77.14,
+     "e": 77.74
+    },
+    {
+     "w": "bo‘lib",
+     "s": 77.74,
+     "e": 78.04
+    },
+    {
+     "w": "dunyoga",
+     "s": 78.04,
+     "e": 78.4
+    },
+    {
+     "w": "kelgan.",
+     "s": 78.4,
+     "e": 78.78
+    }
+   ]
+  },
+  {
+   "start": 79.24,
+   "end": 82.84,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 79.24,
+     "e": 79.7
+    },
+    {
+     "w": "otasi",
+     "s": 79.7,
+     "e": 80.02
+    },
+    {
+     "w": "Marg‘ilon",
+     "s": 80.02,
+     "e": 80.44
+    },
+    {
+     "w": "ipak",
+     "s": 80.44,
+     "e": 80.84
+    },
+    {
+     "w": "kombinatida",
+     "s": 80.84,
+     "e": 81.36
+    },
+    {
+     "w": "naq",
+     "s": 81.36,
+     "e": 81.64
+    },
+    {
+     "w": "52",
+     "s": 81.64,
+     "e": 82.2
+    },
+    {
+     "w": "yil,",
+     "s": 82.2,
+     "e": 82.78
+    }
+   ]
+  },
+  {
+   "start": 82.86,
+   "end": 86.12,
+   "words": [
+    {
+     "w": "onasi",
+     "s": 82.86,
+     "e": 83.241
+    },
+    {
+     "w": "esa",
+     "s": 83.241,
+     "e": 83.47
+    },
+    {
+     "w": "41",
+     "s": 83.47,
+     "e": 83.703
+    },
+    {
+     "w": "yil",
+     "s": 83.703,
+     "e": 84.361
+    },
+    {
+     "w": "oddiy",
+     "s": 84.361,
+     "e": 85.027
+    },
+    {
+     "w": "ishchi",
+     "s": 85.027,
+     "e": 85.289
+    },
+    {
+     "w": "bo‘lib",
+     "s": 85.289,
+     "e": 85.6
+    },
+    {
+     "w": "mehnat",
+     "s": 85.6,
+     "e": 85.873
+    },
+    {
+     "w": "qilgan.",
+     "s": 85.873,
+     "e": 86.14
+    }
+   ]
+  },
+  {
+   "start": 86.14,
+   "end": 90.22,
+   "words": [
+    {
+     "w": "Eng",
+     "s": 86.14,
+     "e": 87.077
+    },
+    {
+     "w": "qizig‘i",
+     "s": 87.077,
+     "e": 87.415
+    },
+    {
+     "w": "shundaki,",
+     "s": 87.415,
+     "e": 88.027
+    },
+    {
+     "w": "oddiy",
+     "s": 88.027,
+     "e": 88.491
+    },
+    {
+     "w": "zavod",
+     "s": 88.491,
+     "e": 88.825
+    },
+    {
+     "w": "ishchisi",
+     "s": 88.825,
+     "e": 89.211
+    },
+    {
+     "w": "bo‘lishiga",
+     "s": 89.211,
+     "e": 89.692
+    },
+    {
+     "w": "qaramay,",
+     "s": 89.692,
+     "e": 90.12
+    }
+   ]
+  },
+  {
+   "start": 90.24,
+   "end": 93.871,
+   "words": [
+    {
+     "w": "qo‘ni-qo‘shnilar",
+     "s": 90.24,
+     "e": 91.388
+    },
+    {
+     "w": "va",
+     "s": 91.388,
+     "e": 91.476
+    },
+    {
+     "w": "qarindoshlar",
+     "s": 91.476,
+     "e": 92.058
+    },
+    {
+     "w": "ularning",
+     "s": 92.058,
+     "e": 92.599
+    },
+    {
+     "w": "oilasini",
+     "s": 92.599,
+     "e": 93.137
+    },
+    {
+     "w": "«boylar»",
+     "s": 93.137,
+     "e": 93.711
+    },
+    {
+     "w": "deb",
+     "s": 93.711,
+     "e": 93.891
+    }
+   ]
+  },
+  {
+   "start": 93.891,
+   "end": 97.36,
+   "words": [
+    {
+     "w": "atashgan.",
+     "s": 93.891,
+     "e": 94.24
+    },
+    {
+     "w": "Kichkina",
+     "s": 94.34,
+     "e": 94.96
+    },
+    {
+     "w": "Yulduzga",
+     "s": 94.96,
+     "e": 95.4
+    },
+    {
+     "w": "esa",
+     "s": 95.4,
+     "e": 95.64
+    },
+    {
+     "w": "bolaligida",
+     "s": 95.64,
+     "e": 96.14
+    },
+    {
+     "w": "«boyning",
+     "s": 96.14,
+     "e": 96.74
+    },
+    {
+     "w": "qizi»",
+     "s": 96.74,
+     "e": 97.14
+    },
+    {
+     "w": "degan",
+     "s": 97.14,
+     "e": 97.38
+    }
+   ]
+  },
+  {
+   "start": 97.38,
+   "end": 101.68,
+   "words": [
+    {
+     "w": "laqab",
+     "s": 97.38,
+     "e": 97.7
+    },
+    {
+     "w": "qo‘yishgan.",
+     "s": 97.7,
+     "e": 98.08
+    },
+    {
+     "w": "Buning",
+     "s": 98.5,
+     "e": 99.22
+    },
+    {
+     "w": "siri",
+     "s": 99.22,
+     "e": 99.44
+    },
+    {
+     "w": "esa",
+     "s": 99.44,
+     "e": 99.74
+    },
+    {
+     "w": "otasining",
+     "s": 99.74,
+     "e": 100.18
+    },
+    {
+     "w": "tinim",
+     "s": 100.18,
+     "e": 100.74
+    },
+    {
+     "w": "bilmas,",
+     "s": 100.74,
+     "e": 101.14
+    },
+    {
+     "w": "halol",
+     "s": 101.38,
+     "e": 101.7
+    }
+   ]
+  },
+  {
+   "start": 101.7,
+   "end": 105.04,
+   "words": [
+    {
+     "w": "mehnatida",
+     "s": 101.7,
+     "e": 102.24
+    },
+    {
+     "w": "edi.",
+     "s": 102.24,
+     "e": 102.42
+    },
+    {
+     "w": "Otasi",
+     "s": 102.68,
+     "e": 103.4
+    },
+    {
+     "w": "zavoddagi",
+     "s": 103.4,
+     "e": 103.88
+    },
+    {
+     "w": "og‘ir",
+     "s": 103.88,
+     "e": 104.28
+    },
+    {
+     "w": "ishdan",
+     "s": 104.28,
+     "e": 104.54
+    },
+    {
+     "w": "tashqari,",
+     "s": 104.54,
+     "e": 104.94
+    }
+   ]
+  },
+  {
+   "start": 105.06,
+   "end": 107.16,
+   "words": [
+    {
+     "w": "juda",
+     "s": 105.06,
+     "e": 105.38
+    },
+    {
+     "w": "mohir",
+     "s": 105.38,
+     "e": 106.02
+    },
+    {
+     "w": "yog‘och",
+     "s": 106.02,
+     "e": 106.4
+    },
+    {
+     "w": "ustasi",
+     "s": 106.4,
+     "e": 106.66
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 106.66,
+     "e": 107.04
+    }
+   ]
+  },
+  {
+   "start": 107.18,
+   "end": 110.766,
+   "words": [
+    {
+     "w": "Bo‘sh",
+     "s": 107.18,
+     "e": 107.754
+    },
+    {
+     "w": "vaqtlarida",
+     "s": 107.754,
+     "e": 108.476
+    },
+    {
+     "w": "u",
+     "s": 108.476,
+     "e": 108.56
+    },
+    {
+     "w": "uydagi",
+     "s": 108.56,
+     "e": 108.853
+    },
+    {
+     "w": "ustaxonada",
+     "s": 108.853,
+     "e": 109.3
+    },
+    {
+     "w": "pishiq",
+     "s": 109.4,
+     "e": 109.889
+    },
+    {
+     "w": "va",
+     "s": 109.889,
+     "e": 110.04
+    },
+    {
+     "w": "qulay",
+     "s": 110.04,
+     "e": 110.297
+    },
+    {
+     "w": "kursi,",
+     "s": 110.297,
+     "e": 110.565
+    },
+    {
+     "w": "stol,",
+     "s": 110.565,
+     "e": 110.786
+    }
+   ]
+  },
+  {
+   "start": 110.786,
+   "end": 114.159,
+   "words": [
+    {
+     "w": "shkaflar",
+     "s": 110.786,
+     "e": 111.14
+    },
+    {
+     "w": "hamda",
+     "s": 111.24,
+     "e": 111.486
+    },
+    {
+     "w": "yog‘och",
+     "s": 111.486,
+     "e": 112.157
+    },
+    {
+     "w": "buyumlar",
+     "s": 112.157,
+     "e": 112.502
+    },
+    {
+     "w": "yasab,",
+     "s": 112.502,
+     "e": 112.894
+    },
+    {
+     "w": "dam",
+     "s": 112.894,
+     "e": 113.098
+    },
+    {
+     "w": "olish",
+     "s": 113.098,
+     "e": 113.438
+    },
+    {
+     "w": "kunlari",
+     "s": 113.438,
+     "e": 113.893
+    },
+    {
+     "w": "bozorda",
+     "s": 113.893,
+     "e": 114.179
+    }
+   ]
+  },
+  {
+   "start": 114.179,
+   "end": 117.38,
+   "words": [
+    {
+     "w": "sotgan.",
+     "s": 114.179,
+     "e": 114.5
+    },
+    {
+     "w": "Ba’zan",
+     "s": 114.5,
+     "e": 115.76
+    },
+    {
+     "w": "buyumni",
+     "s": 115.76,
+     "e": 116.2
+    },
+    {
+     "w": "juda",
+     "s": 116.2,
+     "e": 116.54
+    },
+    {
+     "w": "yoqtirib",
+     "s": 116.54,
+     "e": 116.96
+    },
+    {
+     "w": "qolgan,",
+     "s": 116.96,
+     "e": 117.28
+    }
+   ]
+  },
+  {
+   "start": 117.4,
+   "end": 120.32,
+   "words": [
+    {
+     "w": "lekin",
+     "s": 117.4,
+     "e": 117.78
+    },
+    {
+     "w": "sotib",
+     "s": 117.78,
+     "e": 118.098
+    },
+    {
+     "w": "olishga",
+     "s": 118.098,
+     "e": 118.56
+    },
+    {
+     "w": "puli",
+     "s": 118.56,
+     "e": 118.836
+    },
+    {
+     "w": "yetmagan",
+     "s": 118.836,
+     "e": 119.12
+    },
+    {
+     "w": "xaridorlarni",
+     "s": 119.12,
+     "e": 119.877
+    },
+    {
+     "w": "ko‘rsa,",
+     "s": 119.877,
+     "e": 120.2
+    }
+   ]
+  },
+  {
+   "start": 120.34,
+   "end": 123.38,
+   "words": [
+    {
+     "w": "ularni",
+     "s": 120.34,
+     "e": 121.0
+    },
+    {
+     "w": "deyarli",
+     "s": 121.0,
+     "e": 121.72
+    },
+    {
+     "w": "tekinga",
+     "s": 121.72,
+     "e": 122.28
+    },
+    {
+     "w": "berib",
+     "s": 122.28,
+     "e": 122.54
+    },
+    {
+     "w": "yuborgan.",
+     "s": 122.54,
+     "e": 122.88
+    }
+   ]
+  },
+  {
+   "start": 123.48,
+   "end": 127.58,
+   "words": [
+    {
+     "w": "Yulduzning",
+     "s": 123.48,
+     "e": 124.26
+    },
+    {
+     "w": "o‘zi",
+     "s": 124.26,
+     "e": 124.52
+    },
+    {
+     "w": "ham",
+     "s": 124.52,
+     "e": 124.8
+    },
+    {
+     "w": "xarakteri",
+     "s": 124.8,
+     "e": 125.38
+    },
+    {
+     "w": "ko‘proq",
+     "s": 125.38,
+     "e": 125.7
+    },
+    {
+     "w": "onasiga",
+     "s": 125.7,
+     "e": 126.2
+    },
+    {
+     "w": "tortganini",
+     "s": 126.2,
+     "e": 126.74
+    },
+    {
+     "w": "ko‘p",
+     "s": 126.74,
+     "e": 126.98
+    },
+    {
+     "w": "aytadi.",
+     "s": 126.98,
+     "e": 127.4
+    }
+   ]
+  },
+  {
+   "start": 127.6,
+   "end": 131.98,
+   "words": [
+    {
+     "w": "Sakkiz",
+     "s": 127.6,
+     "e": 128.3
+    },
+    {
+     "w": "bolani",
+     "s": 128.3,
+     "e": 128.56
+    },
+    {
+     "w": "tarbiyalagan",
+     "s": 128.56,
+     "e": 129.06
+    },
+    {
+     "w": "onasi",
+     "s": 129.06,
+     "e": 129.5
+    },
+    {
+     "w": "juda",
+     "s": 129.58,
+     "e": 130.1
+    },
+    {
+     "w": "qat’iyatli,",
+     "s": 130.1,
+     "e": 130.84
+    },
+    {
+     "w": "hech",
+     "s": 130.96,
+     "e": 131.44
+    },
+    {
+     "w": "qachon",
+     "s": 131.44,
+     "e": 131.7
+    },
+    {
+     "w": "o‘zini",
+     "s": 131.7,
+     "e": 132.0
+    }
+   ]
+  },
+  {
+   "start": 132.0,
+   "end": 135.8,
+   "words": [
+    {
+     "w": "xafa",
+     "s": 132.0,
+     "e": 132.4
+    },
+    {
+     "w": "qildirib",
+     "s": 132.4,
+     "e": 132.72
+    },
+    {
+     "w": "qo‘ymaydigan",
+     "s": 132.72,
+     "e": 133.0
+    },
+    {
+     "w": "jangovar",
+     "s": 133.0,
+     "e": 133.94
+    },
+    {
+     "w": "ayol",
+     "s": 133.94,
+     "e": 134.28
+    },
+    {
+     "w": "bo‘lgan",
+     "s": 134.28,
+     "e": 134.64
+    },
+    {
+     "w": "va",
+     "s": 134.74,
+     "e": 135.1
+    },
+    {
+     "w": "farzandlariga",
+     "s": 135.1,
+     "e": 135.82
+    }
+   ]
+  },
+  {
+   "start": 135.82,
+   "end": 138.52,
+   "words": [
+    {
+     "w": "bolalikdan",
+     "s": 135.82,
+     "e": 136.5
+    },
+    {
+     "w": "mehnatning",
+     "s": 136.5,
+     "e": 137.08
+    },
+    {
+     "w": "qadrini",
+     "s": 137.08,
+     "e": 137.62
+    },
+    {
+     "w": "singdirgan.",
+     "s": 137.62,
+     "e": 138.12
+    }
+   ]
+  },
+  {
+   "start": 138.54,
+   "end": 142.72,
+   "words": [
+    {
+     "w": "Ikkinchi",
+     "s": 138.54,
+     "e": 139.32
+    },
+    {
+     "w": "fakt:",
+     "s": 139.32,
+     "e": 139.6
+    },
+    {
+     "w": "uning",
+     "s": 139.78,
+     "e": 140.08
+    },
+    {
+     "w": "butun",
+     "s": 140.08,
+     "e": 140.56
+    },
+    {
+     "w": "taqdirini",
+     "s": 140.56,
+     "e": 141.04
+    },
+    {
+     "w": "o‘zgartirib",
+     "s": 141.04,
+     "e": 141.64
+    },
+    {
+     "w": "yuborgan",
+     "s": 141.64,
+     "e": 142.0
+    },
+    {
+     "w": "tasodifiy",
+     "s": 142.0,
+     "e": 142.74
+    }
+   ]
+  },
+  {
+   "start": 142.74,
+   "end": 146.56,
+   "words": [
+    {
+     "w": "uchrashuv",
+     "s": 142.74,
+     "e": 143.4
+    },
+    {
+     "w": "haqida.",
+     "s": 143.4,
+     "e": 143.74
+    },
+    {
+     "w": "Hayotda",
+     "s": 143.74,
+     "e": 145.04
+    },
+    {
+     "w": "ba’zan",
+     "s": 145.04,
+     "e": 145.68
+    },
+    {
+     "w": "birgina",
+     "s": 145.68,
+     "e": 146.12
+    },
+    {
+     "w": "kun,",
+     "s": 146.12,
+     "e": 146.4
+    }
+   ]
+  },
+  {
+   "start": 146.58,
+   "end": 150.4,
+   "words": [
+    {
+     "w": "birgina",
+     "s": 146.58,
+     "e": 147.129
+    },
+    {
+     "w": "sahna",
+     "s": 147.129,
+     "e": 147.579
+    },
+    {
+     "w": "insonning",
+     "s": 147.579,
+     "e": 148.421
+    },
+    {
+     "w": "butun",
+     "s": 148.421,
+     "e": 148.784
+    },
+    {
+     "w": "kelajagini",
+     "s": 148.784,
+     "e": 149.472
+    },
+    {
+     "w": "hal",
+     "s": 149.472,
+     "e": 149.644
+    },
+    {
+     "w": "qilib",
+     "s": 149.644,
+     "e": 149.913
+    },
+    {
+     "w": "qo‘yadi.",
+     "s": 149.913,
+     "e": 150.32
+    }
+   ]
+  },
+  {
+   "start": 150.42,
+   "end": 153.06,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 150.42,
+     "e": 151.26
+    },
+    {
+     "w": "Usmonovada",
+     "s": 151.26,
+     "e": 151.78
+    },
+    {
+     "w": "ham",
+     "s": 151.78,
+     "e": 151.98
+    },
+    {
+     "w": "xuddi",
+     "s": 151.98,
+     "e": 152.32
+    },
+    {
+     "w": "shunday",
+     "s": 152.32,
+     "e": 152.635
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 152.635,
+     "e": 152.96
+    }
+   ]
+  },
+  {
+   "start": 153.08,
+   "end": 157.22,
+   "words": [
+    {
+     "w": "U",
+     "s": 153.08,
+     "e": 153.76
+    },
+    {
+     "w": "Marg‘ilonda",
+     "s": 153.76,
+     "e": 154.62
+    },
+    {
+     "w": "oddiygina",
+     "s": 154.62,
+     "e": 155.2
+    },
+    {
+     "w": "musiqa",
+     "s": 155.2,
+     "e": 155.56
+    },
+    {
+     "w": "muhitida",
+     "s": 155.56,
+     "e": 156.08
+    },
+    {
+     "w": "ulg‘ayib",
+     "s": 156.08,
+     "e": 156.44
+    },
+    {
+     "w": "yurgan",
+     "s": 156.44,
+     "e": 156.66
+    },
+    {
+     "w": "kezlarida",
+     "s": 156.66,
+     "e": 157.16
+    }
+   ]
+  },
+  {
+   "start": 157.24,
+   "end": 160.56,
+   "words": [
+    {
+     "w": "korporativ",
+     "s": 157.24,
+     "e": 158.2
+    },
+    {
+     "w": "tadbirlardan",
+     "s": 158.2,
+     "e": 158.72
+    },
+    {
+     "w": "birida",
+     "s": 158.72,
+     "e": 159.04
+    },
+    {
+     "w": "qo‘shiq",
+     "s": 159.04,
+     "e": 159.72
+    },
+    {
+     "w": "kuylashga",
+     "s": 159.72,
+     "e": 160.14
+    },
+    {
+     "w": "chiqadi.",
+     "s": 160.14,
+     "e": 160.42
+    }
+   ]
+  },
+  {
+   "start": 160.58,
+   "end": 165.353,
+   "words": [
+    {
+     "w": "O‘sha",
+     "s": 160.58,
+     "e": 161.22
+    },
+    {
+     "w": "yerda",
+     "s": 161.22,
+     "e": 161.62
+    },
+    {
+     "w": "o‘tirgan",
+     "s": 161.62,
+     "e": 161.94
+    },
+    {
+     "w": "mashhur",
+     "s": 161.94,
+     "e": 162.5
+    },
+    {
+     "w": "raqqosa",
+     "s": 162.5,
+     "e": 162.92
+    },
+    {
+     "w": "Tamaraxonimning",
+     "s": 163.06,
+     "e": 164.163
+    },
+    {
+     "w": "singlisi",
+     "s": 164.163,
+     "e": 164.682
+    },
+    {
+     "w": "Gavhar",
+     "s": 164.682,
+     "e": 165.373
+    }
+   ]
+  },
+  {
+   "start": 165.373,
+   "end": 169.22,
+   "words": [
+    {
+     "w": "Rahimova",
+     "s": 165.373,
+     "e": 165.86
+    },
+    {
+     "w": "yosh",
+     "s": 165.98,
+     "e": 166.5
+    },
+    {
+     "w": "qizaloqning",
+     "s": 166.5,
+     "e": 167.02
+    },
+    {
+     "w": "kuchli,",
+     "s": 167.02,
+     "e": 167.54
+    },
+    {
+     "w": "betakror",
+     "s": 167.54,
+     "e": 168.18
+    },
+    {
+     "w": "ovozini",
+     "s": 168.18,
+     "e": 168.7
+    },
+    {
+     "w": "eshitib",
+     "s": 168.7,
+     "e": 169.0
+    },
+    {
+     "w": "qolib",
+     "s": 169.0,
+     "e": 169.24
+    }
+   ]
+  },
+  {
+   "start": 169.24,
+   "end": 173.72,
+   "words": [
+    {
+     "w": "hayratda",
+     "s": 169.24,
+     "e": 170.02
+    },
+    {
+     "w": "qoladi.",
+     "s": 170.02,
+     "e": 170.3
+    },
+    {
+     "w": "Gavhar",
+     "s": 170.58,
+     "e": 171.3
+    },
+    {
+     "w": "Rahimova",
+     "s": 171.3,
+     "e": 171.752
+    },
+    {
+     "w": "uning",
+     "s": 171.752,
+     "e": 172.18
+    },
+    {
+     "w": "shunchaki",
+     "s": 172.18,
+     "e": 172.74
+    },
+    {
+     "w": "havaskor",
+     "s": 172.74,
+     "e": 173.3
+    },
+    {
+     "w": "emas,",
+     "s": 173.3,
+     "e": 173.6
+    }
+   ]
+  },
+  {
+   "start": 173.74,
+   "end": 178.46,
+   "words": [
+    {
+     "w": "balki",
+     "s": 173.74,
+     "e": 174.17
+    },
+    {
+     "w": "ulkan",
+     "s": 174.17,
+     "e": 174.637
+    },
+    {
+     "w": "iste’dod",
+     "s": 174.637,
+     "e": 175.346
+    },
+    {
+     "w": "egasi",
+     "s": 175.346,
+     "e": 175.623
+    },
+    {
+     "w": "ekanini",
+     "s": 175.623,
+     "e": 176.01
+    },
+    {
+     "w": "darhol",
+     "s": 176.01,
+     "e": 176.649
+    },
+    {
+     "w": "sezadi",
+     "s": 176.649,
+     "e": 177.02
+    },
+    {
+     "w": "va",
+     "s": 177.02,
+     "e": 177.42
+    },
+    {
+     "w": "Yulduzni",
+     "s": 177.42,
+     "e": 177.86
+    },
+    {
+     "w": "Toshkentga",
+     "s": 177.86,
+     "e": 178.48
+    }
+   ]
+  },
+  {
+   "start": 178.48,
+   "end": 182.24,
+   "words": [
+    {
+     "w": "olib",
+     "s": 178.48,
+     "e": 178.72
+    },
+    {
+     "w": "keladi.",
+     "s": 178.72,
+     "e": 178.98
+    },
+    {
+     "w": "Poytaxtda",
+     "s": 179.4,
+     "e": 180.2
+    },
+    {
+     "w": "u",
+     "s": 180.2,
+     "e": 180.32
+    },
+    {
+     "w": "bilan",
+     "s": 180.32,
+     "e": 180.54
+    },
+    {
+     "w": "shaxsan",
+     "s": 180.54,
+     "e": 181.1
+    },
+    {
+     "w": "vokal",
+     "s": 181.1,
+     "e": 181.5
+    },
+    {
+     "w": "mashg‘ulotlarini",
+     "s": 181.5,
+     "e": 182.06
+    },
+    {
+     "w": "olib",
+     "s": 182.06,
+     "e": 182.26
+    }
+   ]
+  },
+  {
+   "start": 182.26,
+   "end": 187.2,
+   "words": [
+    {
+     "w": "boradi,",
+     "s": 182.26,
+     "e": 182.56
+    },
+    {
+     "w": "keyinroq",
+     "s": 182.62,
+     "e": 183.308
+    },
+    {
+     "w": "esa",
+     "s": 183.308,
+     "e": 183.511
+    },
+    {
+     "w": "uni",
+     "s": 183.511,
+     "e": 183.82
+    },
+    {
+     "w": "atoqli",
+     "s": 183.82,
+     "e": 184.302
+    },
+    {
+     "w": "ustoz",
+     "s": 184.302,
+     "e": 184.782
+    },
+    {
+     "w": "Saodat",
+     "s": 184.782,
+     "e": 185.424
+    },
+    {
+     "w": "Qobulova",
+     "s": 185.424,
+     "e": 186.036
+    },
+    {
+     "w": "bilan",
+     "s": 186.036,
+     "e": 186.288
+    },
+    {
+     "w": "tanishtiradi.",
+     "s": 186.288,
+     "e": 186.74
+    }
+   ]
+  },
+  {
+   "start": 187.22,
+   "end": 191.4,
+   "words": [
+    {
+     "w": "Aynan",
+     "s": 187.22,
+     "e": 187.9
+    },
+    {
+     "w": "shu",
+     "s": 187.9,
+     "e": 188.18
+    },
+    {
+     "w": "tasodifiy",
+     "s": 188.18,
+     "e": 188.66
+    },
+    {
+     "w": "uchrashuv",
+     "s": 188.66,
+     "e": 189.12
+    },
+    {
+     "w": "va",
+     "s": 189.12,
+     "e": 189.32
+    },
+    {
+     "w": "qattiq",
+     "s": 189.32,
+     "e": 189.82
+    },
+    {
+     "w": "tayyorgarlik",
+     "s": 189.82,
+     "e": 190.46
+    },
+    {
+     "w": "tufayli",
+     "s": 190.46,
+     "e": 190.78
+    },
+    {
+     "w": "Yulduz",
+     "s": 190.78,
+     "e": 191.42
+    }
+   ]
+  },
+  {
+   "start": 191.42,
+   "end": 193.8,
+   "words": [
+    {
+     "w": "Toshkent",
+     "s": 191.42,
+     "e": 191.94
+    },
+    {
+     "w": "davlat",
+     "s": 191.94,
+     "e": 192.24
+    },
+    {
+     "w": "konservatoriyasiga",
+     "s": 192.24,
+     "e": 193.1
+    },
+    {
+     "w": "o‘qishga",
+     "s": 193.1,
+     "e": 193.5
+    },
+    {
+     "w": "kirib,",
+     "s": 193.5,
+     "e": 193.8
+    }
+   ]
+  },
+  {
+   "start": 193.82,
+   "end": 197.74,
+   "words": [
+    {
+     "w": "1988-yilda",
+     "s": 193.82,
+     "e": 195.691
+    },
+    {
+     "w": "uni",
+     "s": 195.691,
+     "e": 195.871
+    },
+    {
+     "w": "muvaffaqiyatli",
+     "s": 195.871,
+     "e": 196.995
+    },
+    {
+     "w": "tamomlaydi.",
+     "s": 196.995,
+     "e": 197.54
+    }
+   ]
+  },
+  {
+   "start": 197.76,
+   "end": 202.06,
+   "words": [
+    {
+     "w": "Uchinchi",
+     "s": 197.76,
+     "e": 198.56
+    },
+    {
+     "w": "fakt:",
+     "s": 198.56,
+     "e": 198.78
+    },
+    {
+     "w": "uning",
+     "s": 198.96,
+     "e": 199.3
+    },
+    {
+     "w": "aql",
+     "s": 199.3,
+     "e": 199.74
+    },
+    {
+     "w": "bovar",
+     "s": 199.74,
+     "e": 200.12
+    },
+    {
+     "w": "qilmas",
+     "s": 200.12,
+     "e": 200.44
+    },
+    {
+     "w": "ijodiy",
+     "s": 200.44,
+     "e": 201.04
+    },
+    {
+     "w": "mahsuldorligi",
+     "s": 201.04,
+     "e": 201.82
+    },
+    {
+     "w": "haqida.",
+     "s": 201.82,
+     "e": 202.08
+    }
+   ]
+  },
+  {
+   "start": 202.08,
+   "end": 206.673,
+   "words": [
+    {
+     "w": "Bugungi",
+     "s": 202.08,
+     "e": 203.56
+    },
+    {
+     "w": "kunda",
+     "s": 203.56,
+     "e": 203.74
+    },
+    {
+     "w": "ko‘plab",
+     "s": 203.74,
+     "e": 204.28
+    },
+    {
+     "w": "zamonaviy",
+     "s": 204.28,
+     "e": 204.74
+    },
+    {
+     "w": "xonandalar",
+     "s": 204.74,
+     "e": 205.24
+    },
+    {
+     "w": "bir",
+     "s": 205.38,
+     "e": 205.592
+    },
+    {
+     "w": "yilda",
+     "s": 205.592,
+     "e": 205.965
+    },
+    {
+     "w": "ikki-uchta",
+     "s": 205.965,
+     "e": 206.693
+    }
+   ]
+  },
+  {
+   "start": 206.693,
+   "end": 209.98,
+   "words": [
+    {
+     "w": "qo‘shiq",
+     "s": 206.693,
+     "e": 207.047
+    },
+    {
+     "w": "chiqarib,",
+     "s": 207.047,
+     "e": 207.4
+    },
+    {
+     "w": "shuning",
+     "s": 207.4,
+     "e": 207.837
+    },
+    {
+     "w": "o‘zini",
+     "s": 207.837,
+     "e": 208.422
+    },
+    {
+     "w": "katta",
+     "s": 208.422,
+     "e": 208.823
+    },
+    {
+     "w": "natija",
+     "s": 208.823,
+     "e": 209.092
+    },
+    {
+     "w": "deb",
+     "s": 209.092,
+     "e": 209.226
+    },
+    {
+     "w": "hisoblashadi.",
+     "s": 209.226,
+     "e": 209.74
+    }
+   ]
+  },
+  {
+   "start": 210.0,
+   "end": 214.92,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 210.0,
+     "e": 210.8
+    },
+    {
+     "w": "Usmonova",
+     "s": 210.8,
+     "e": 211.22
+    },
+    {
+     "w": "esa",
+     "s": 211.22,
+     "e": 211.42
+    },
+    {
+     "w": "o‘z",
+     "s": 211.48,
+     "e": 211.7
+    },
+    {
+     "w": "faoliyati",
+     "s": 211.7,
+     "e": 212.2
+    },
+    {
+     "w": "davomida",
+     "s": 212.2,
+     "e": 212.6
+    },
+    {
+     "w": "1800",
+     "s": 212.6,
+     "e": 213.26
+    },
+    {
+     "w": "dan",
+     "s": 213.26,
+     "e": 214.18
+    },
+    {
+     "w": "ziyod",
+     "s": 214.18,
+     "e": 214.48
+    },
+    {
+     "w": "qo‘shiq",
+     "s": 214.48,
+     "e": 214.94
+    }
+   ]
+  },
+  {
+   "start": 214.94,
+   "end": 217.66,
+   "words": [
+    {
+     "w": "kuylagan",
+     "s": 214.94,
+     "e": 215.3
+    },
+    {
+     "w": "va",
+     "s": 215.48,
+     "e": 215.84
+    },
+    {
+     "w": "70",
+     "s": 215.84,
+     "e": 216.18
+    },
+    {
+     "w": "ga",
+     "s": 216.18,
+     "e": 216.58
+    },
+    {
+     "w": "yaqin",
+     "s": 216.58,
+     "e": 216.84
+    },
+    {
+     "w": "albom",
+     "s": 216.84,
+     "e": 217.12
+    },
+    {
+     "w": "chiqargan.",
+     "s": 217.12,
+     "e": 217.54
+    }
+   ]
+  },
+  {
+   "start": 217.68,
+   "end": 220.34,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 217.68,
+     "e": 218.14
+    },
+    {
+     "w": "raqamni",
+     "s": 218.14,
+     "e": 218.56
+    },
+    {
+     "w": "tasavvur",
+     "s": 218.56,
+     "e": 218.92
+    },
+    {
+     "w": "qilishning",
+     "s": 218.92,
+     "e": 219.28
+    },
+    {
+     "w": "o‘zi",
+     "s": 219.28,
+     "e": 219.76
+    },
+    {
+     "w": "qiyin.",
+     "s": 219.76,
+     "e": 220.12
+    }
+   ]
+  },
+  {
+   "start": 220.36,
+   "end": 224.516,
+   "words": [
+    {
+     "w": "Yanada",
+     "s": 220.36,
+     "e": 221.16
+    },
+    {
+     "w": "hayratlanarlisi",
+     "s": 221.16,
+     "e": 221.92
+    },
+    {
+     "w": "shundaki,",
+     "s": 221.92,
+     "e": 222.4
+    },
+    {
+     "w": "u",
+     "s": 222.54,
+     "e": 222.795
+    },
+    {
+     "w": "shunchaki",
+     "s": 222.795,
+     "e": 223.383
+    },
+    {
+     "w": "tayyor",
+     "s": 223.383,
+     "e": 223.779
+    },
+    {
+     "w": "qo‘shiqni",
+     "s": 223.779,
+     "e": 224.198
+    },
+    {
+     "w": "kuylab",
+     "s": 224.198,
+     "e": 224.536
+    }
+   ]
+  },
+  {
+   "start": 224.536,
+   "end": 228.3,
+   "words": [
+    {
+     "w": "beradigan",
+     "s": 224.536,
+     "e": 224.898
+    },
+    {
+     "w": "ijrochi",
+     "s": 224.898,
+     "e": 225.42
+    },
+    {
+     "w": "emas,",
+     "s": 225.42,
+     "e": 225.78
+    },
+    {
+     "w": "repertuaridagi",
+     "s": 225.86,
+     "e": 226.84
+    },
+    {
+     "w": "ko‘plab",
+     "s": 226.84,
+     "e": 227.38
+    },
+    {
+     "w": "mashhur",
+     "s": 227.38,
+     "e": 227.84
+    },
+    {
+     "w": "xitlarning",
+     "s": 227.84,
+     "e": 228.32
+    }
+   ]
+  },
+  {
+   "start": 228.32,
+   "end": 231.28,
+   "words": [
+    {
+     "w": "ham",
+     "s": 228.32,
+     "e": 228.64
+    },
+    {
+     "w": "so‘zini,",
+     "s": 228.64,
+     "e": 229.12
+    },
+    {
+     "w": "ham",
+     "s": 229.28,
+     "e": 229.7
+    },
+    {
+     "w": "musiqasini",
+     "s": 229.7,
+     "e": 230.38
+    },
+    {
+     "w": "o‘zi",
+     "s": 230.38,
+     "e": 230.92
+    },
+    {
+     "w": "yozgan.",
+     "s": 230.92,
+     "e": 231.3
+    }
+   ]
+  },
+  {
+   "start": 231.3,
+   "end": 238.22,
+   "words": [
+    {
+     "w": "U",
+     "s": 231.3,
+     "e": 231.877
+    },
+    {
+     "w": "hamkorlashib,",
+     "s": 231.877,
+     "e": 235.38
+    },
+    {
+     "w": "Muhammad",
+     "s": 235.4,
+     "e": 236.06
+    },
+    {
+     "w": "Yusuf",
+     "s": 236.06,
+     "e": 236.42
+    },
+    {
+     "w": "kabi",
+     "s": 236.42,
+     "e": 236.66
+    },
+    {
+     "w": "buyuk",
+     "s": 236.66,
+     "e": 237.02
+    },
+    {
+     "w": "shoirlarning",
+     "s": 237.02,
+     "e": 237.6
+    },
+    {
+     "w": "she’rlarini",
+     "s": 237.6,
+     "e": 238.24
+    }
+   ]
+  },
+  {
+   "start": 238.24,
+   "end": 240.1,
+   "words": [
+    {
+     "w": "abadiy",
+     "s": 238.24,
+     "e": 238.78
+    },
+    {
+     "w": "qo‘shiqlarga",
+     "s": 238.78,
+     "e": 239.54
+    },
+    {
+     "w": "aylantirgan.",
+     "s": 239.54,
+     "e": 240.04
+    }
+   ]
+  },
+  {
+   "start": 240.12,
+   "end": 242.8,
+   "words": [
+    {
+     "w": "«Hech",
+     "s": 240.12,
+     "e": 240.74
+    },
+    {
+     "w": "kimga",
+     "s": 240.74,
+     "e": 241.0
+    },
+    {
+     "w": "bermaymiz",
+     "s": 241.0,
+     "e": 241.74
+    },
+    {
+     "w": "seni,",
+     "s": 241.74,
+     "e": 241.92
+    },
+    {
+     "w": "O‘zbekiston»,",
+     "s": 241.92,
+     "e": 242.62
+    }
+   ]
+  },
+  {
+   "start": 242.82,
+   "end": 246.46,
+   "words": [
+    {
+     "w": "«O‘zingdan",
+     "s": 242.82,
+     "e": 243.62
+    },
+    {
+     "w": "qo‘ymasin,",
+     "s": 243.62,
+     "e": 244.12
+    },
+    {
+     "w": "xalqim»,",
+     "s": 244.12,
+     "e": 244.76
+    },
+    {
+     "w": "«Ona»,",
+     "s": 244.86,
+     "e": 245.24
+    },
+    {
+     "w": "«Nastarin»,",
+     "s": 245.5,
+     "e": 246.34
+    }
+   ]
+  },
+  {
+   "start": 246.48,
+   "end": 250.62,
+   "words": [
+    {
+     "w": "«Qizil",
+     "s": 246.48,
+     "e": 246.94
+    },
+    {
+     "w": "olma»",
+     "s": 246.94,
+     "e": 247.3
+    },
+    {
+     "w": "kabi",
+     "s": 247.3,
+     "e": 247.66
+    },
+    {
+     "w": "taronalari",
+     "s": 247.66,
+     "e": 248.3
+    },
+    {
+     "w": "bugun",
+     "s": 248.32,
+     "e": 248.94
+    },
+    {
+     "w": "ham",
+     "s": 248.94,
+     "e": 249.22
+    },
+    {
+     "w": "bir",
+     "s": 249.22,
+     "e": 249.38
+    },
+    {
+     "w": "necha",
+     "s": 249.38,
+     "e": 249.72
+    },
+    {
+     "w": "avlodning",
+     "s": 249.72,
+     "e": 250.2
+    },
+    {
+     "w": "yuragida",
+     "s": 250.2,
+     "e": 250.64
+    }
+   ]
+  },
+  {
+   "start": 250.64,
+   "end": 252.86,
+   "words": [
+    {
+     "w": "yashab",
+     "s": 250.64,
+     "e": 251.2
+    },
+    {
+     "w": "kelmoqda.",
+     "s": 251.2,
+     "e": 251.62
+    },
+    {
+     "w": "To‘rtinchi",
+     "s": 252.1,
+     "e": 252.5
+    },
+    {
+     "w": "fakt:",
+     "s": 252.5,
+     "e": 252.72
+    }
+   ]
+  },
+  {
+   "start": 252.88,
+   "end": 255.36,
+   "words": [
+    {
+     "w": "ko‘pchilik",
+     "s": 252.88,
+     "e": 253.36
+    },
+    {
+     "w": "yoshlar",
+     "s": 253.36,
+     "e": 253.74
+    },
+    {
+     "w": "eshitmagan",
+     "s": 253.74,
+     "e": 254.16
+    },
+    {
+     "w": "tarixiy",
+     "s": 254.16,
+     "e": 254.88
+    },
+    {
+     "w": "yutuq.",
+     "s": 254.88,
+     "e": 255.22
+    }
+   ]
+  },
+  {
+   "start": 255.38,
+   "end": 258.36,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 255.38,
+     "e": 255.823
+    },
+    {
+     "w": "Usmonovaning",
+     "s": 255.823,
+     "e": 256.363
+    },
+    {
+     "w": "Yevropani",
+     "s": 256.363,
+     "e": 256.973
+    },
+    {
+     "w": "zabt",
+     "s": 256.973,
+     "e": 257.285
+    },
+    {
+     "w": "etishi",
+     "s": 257.285,
+     "e": 257.579
+    },
+    {
+     "w": "bilan",
+     "s": 257.579,
+     "e": 257.801
+    },
+    {
+     "w": "bog‘liq.",
+     "s": 257.801,
+     "e": 258.12
+    }
+   ]
+  },
+  {
+   "start": 258.38,
+   "end": 261.78,
+   "words": [
+    {
+     "w": "Saksoninchi",
+     "s": 258.38,
+     "e": 259.18
+    },
+    {
+     "w": "yillar",
+     "s": 259.18,
+     "e": 259.42
+    },
+    {
+     "w": "oxirida",
+     "s": 259.42,
+     "e": 259.88
+    },
+    {
+     "w": "«Mayda»",
+     "s": 259.88,
+     "e": 260.28
+    },
+    {
+     "w": "nomli",
+     "s": 260.28,
+     "e": 260.66
+    },
+    {
+     "w": "ilk",
+     "s": 260.66,
+     "e": 260.88
+    },
+    {
+     "w": "albomi",
+     "s": 260.88,
+     "e": 261.28
+    },
+    {
+     "w": "bilan",
+     "s": 261.28,
+     "e": 261.5
+    },
+    {
+     "w": "Vatanda",
+     "s": 261.5,
+     "e": 261.8
+    }
+   ]
+  },
+  {
+   "start": 261.8,
+   "end": 266.56,
+   "words": [
+    {
+     "w": "tanilgan",
+     "s": 261.8,
+     "e": 262.24
+    },
+    {
+     "w": "Yulduz",
+     "s": 262.24,
+     "e": 262.62
+    },
+    {
+     "w": "1990-yilda",
+     "s": 262.72,
+     "e": 264.22
+    },
+    {
+     "w": "Olmaotada",
+     "s": 264.22,
+     "e": 264.812
+    },
+    {
+     "w": "o‘tkazilgan",
+     "s": 264.812,
+     "e": 265.48
+    },
+    {
+     "w": "birinchi",
+     "s": 265.48,
+     "e": 266.04
+    },
+    {
+     "w": "«Osiyo",
+     "s": 266.04,
+     "e": 266.58
+    }
+   ]
+  },
+  {
+   "start": 266.58,
+   "end": 269.68,
+   "words": [
+    {
+     "w": "ovozi»",
+     "s": 266.58,
+     "e": 266.9
+    },
+    {
+     "w": "xalqaro",
+     "s": 266.9,
+     "e": 267.44
+    },
+    {
+     "w": "tanlovida",
+     "s": 267.44,
+     "e": 267.82
+    },
+    {
+     "w": "ikkinchi",
+     "s": 267.82,
+     "e": 268.64
+    },
+    {
+     "w": "o‘rinni",
+     "s": 268.64,
+     "e": 268.92
+    },
+    {
+     "w": "qo‘lga",
+     "s": 268.92,
+     "e": 269.26
+    },
+    {
+     "w": "kiritadi.",
+     "s": 269.26,
+     "e": 269.54
+    }
+   ]
+  },
+  {
+   "start": 269.7,
+   "end": 272.76,
+   "words": [
+    {
+     "w": "Shundan",
+     "s": 269.7,
+     "e": 270.3
+    },
+    {
+     "w": "keyin",
+     "s": 270.3,
+     "e": 270.48
+    },
+    {
+     "w": "uning",
+     "s": 270.48,
+     "e": 270.68
+    },
+    {
+     "w": "shuhrati",
+     "s": 270.68,
+     "e": 271.16
+    },
+    {
+     "w": "chegaralardan",
+     "s": 271.16,
+     "e": 271.916
+    },
+    {
+     "w": "oshib",
+     "s": 271.916,
+     "e": 272.299
+    },
+    {
+     "w": "ketadi.",
+     "s": 272.299,
+     "e": 272.6
+    }
+   ]
+  },
+  {
+   "start": 272.78,
+   "end": 275.46,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 272.78,
+     "e": 273.303
+    },
+    {
+     "w": "«Alma-Alma»",
+     "s": 273.303,
+     "e": 274.202
+    },
+    {
+     "w": "albomi",
+     "s": 274.202,
+     "e": 274.507
+    },
+    {
+     "w": "nafaqat",
+     "s": 274.507,
+     "e": 274.883
+    },
+    {
+     "w": "yurtimizda,",
+     "s": 274.883,
+     "e": 275.42
+    }
+   ]
+  },
+  {
+   "start": 275.48,
+   "end": 278.94,
+   "words": [
+    {
+     "w": "balki",
+     "s": 275.48,
+     "e": 275.827
+    },
+    {
+     "w": "Amerika",
+     "s": 275.827,
+     "e": 276.347
+    },
+    {
+     "w": "Qo‘shma",
+     "s": 276.347,
+     "e": 276.54
+    },
+    {
+     "w": "Shtatlari",
+     "s": 276.54,
+     "e": 276.76
+    },
+    {
+     "w": "va",
+     "s": 277.22,
+     "e": 277.32
+    },
+    {
+     "w": "Germaniyadagi",
+     "s": 277.32,
+     "e": 277.96
+    },
+    {
+     "w": "nufuzli",
+     "s": 277.96,
+     "e": 278.5
+    },
+    {
+     "w": "musiqa",
+     "s": 278.5,
+     "e": 278.96
+    }
+   ]
+  },
+  {
+   "start": 278.96,
+   "end": 282.42,
+   "words": [
+    {
+     "w": "kompaniyalari",
+     "s": 278.96,
+     "e": 279.44
+    },
+    {
+     "w": "orqali",
+     "s": 279.44,
+     "e": 279.8
+    },
+    {
+     "w": "chop",
+     "s": 279.8,
+     "e": 280.02
+    },
+    {
+     "w": "etilib,",
+     "s": 280.02,
+     "e": 280.4
+    },
+    {
+     "w": "Yevropa",
+     "s": 280.52,
+     "e": 281.22
+    },
+    {
+     "w": "jahon",
+     "s": 281.22,
+     "e": 281.4
+    },
+    {
+     "w": "musiqasi",
+     "s": 281.4,
+     "e": 281.84
+    },
+    {
+     "w": "reytingida",
+     "s": 281.84,
+     "e": 282.44
+    }
+   ]
+  },
+  {
+   "start": 282.44,
+   "end": 284.22,
+   "words": [
+    {
+     "w": "kuchli",
+     "s": 282.44,
+     "e": 283.043
+    },
+    {
+     "w": "o‘ntalikka",
+     "s": 283.043,
+     "e": 283.853
+    },
+    {
+     "w": "kiradi.",
+     "s": 283.853,
+     "e": 284.1
+    }
+   ]
+  },
+  {
+   "start": 284.24,
+   "end": 287.8,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 284.24,
+     "e": 284.7
+    },
+    {
+     "w": "inglizcha",
+     "s": 284.7,
+     "e": 285.2
+    },
+    {
+     "w": "va",
+     "s": 285.2,
+     "e": 285.36
+    },
+    {
+     "w": "o‘zbekcha",
+     "s": 285.36,
+     "e": 285.74
+    },
+    {
+     "w": "uyg‘unlikda",
+     "s": 285.74,
+     "e": 286.24
+    },
+    {
+     "w": "kuylagan",
+     "s": 286.24,
+     "e": 286.68
+    },
+    {
+     "w": "qo‘shig‘i",
+     "s": 286.68,
+     "e": 287.02
+    },
+    {
+     "w": "Yevropa",
+     "s": 287.02,
+     "e": 287.82
+    }
+   ]
+  },
+  {
+   "start": 287.82,
+   "end": 291.0,
+   "words": [
+    {
+     "w": "mamlakatlari",
+     "s": 287.82,
+     "e": 288.4
+    },
+    {
+     "w": "hit-",
+     "s": 288.4,
+     "e": 288.58
+    },
+    {
+     "w": "paradlarida",
+     "s": 288.58,
+     "e": 289.16
+    },
+    {
+     "w": "bir",
+     "s": 289.16,
+     "e": 289.34
+    },
+    {
+     "w": "necha",
+     "s": 289.34,
+     "e": 289.64
+    },
+    {
+     "w": "bor",
+     "s": 289.64,
+     "e": 289.9
+    },
+    {
+     "w": "yuqori",
+     "s": 289.9,
+     "e": 290.36
+    },
+    {
+     "w": "pog‘onalarni",
+     "s": 290.36,
+     "e": 291.02
+    }
+   ]
+  },
+  {
+   "start": 291.02,
+   "end": 295.9,
+   "words": [
+    {
+     "w": "egallagan.",
+     "s": 291.02,
+     "e": 291.42
+    },
+    {
+     "w": "Eng",
+     "s": 291.56,
+     "e": 292.093
+    },
+    {
+     "w": "hayratlanarli",
+     "s": 292.093,
+     "e": 292.825
+    },
+    {
+     "w": "lahza",
+     "s": 292.825,
+     "e": 293.192
+    },
+    {
+     "w": "esa",
+     "s": 293.192,
+     "e": 293.42
+    },
+    {
+     "w": "1999-yilda",
+     "s": 293.42,
+     "e": 295.072
+    },
+    {
+     "w": "sodir",
+     "s": 295.072,
+     "e": 295.365
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 295.365,
+     "e": 295.8
+    }
+   ]
+  },
+  {
+   "start": 295.92,
+   "end": 299.24,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 295.92,
+     "e": 296.5
+    },
+    {
+     "w": "Usmonova",
+     "s": 296.5,
+     "e": 296.86
+    },
+    {
+     "w": "Niderlandiyada",
+     "s": 296.86,
+     "e": 297.54
+    },
+    {
+     "w": "qirolicha",
+     "s": 297.54,
+     "e": 298.009
+    },
+    {
+     "w": "Beatriks",
+     "s": 298.009,
+     "e": 298.636
+    },
+    {
+     "w": "ishtirok",
+     "s": 298.636,
+     "e": 299.02
+    },
+    {
+     "w": "etgan",
+     "s": 299.02,
+     "e": 299.26
+    }
+   ]
+  },
+  {
+   "start": 299.26,
+   "end": 301.98,
+   "words": [
+    {
+     "w": "yirik",
+     "s": 299.26,
+     "e": 299.729
+    },
+    {
+     "w": "musiqa",
+     "s": 299.729,
+     "e": 300.214
+    },
+    {
+     "w": "festivalida",
+     "s": 300.214,
+     "e": 300.807
+    },
+    {
+     "w": "sahnaga",
+     "s": 300.807,
+     "e": 301.188
+    },
+    {
+     "w": "chiqib",
+     "s": 301.188,
+     "e": 301.49
+    },
+    {
+     "w": "kuylagan.",
+     "s": 301.49,
+     "e": 301.78
+    }
+   ]
+  },
+  {
+   "start": 302.0,
+   "end": 306.24,
+   "words": [
+    {
+     "w": "U",
+     "s": 302.0,
+     "e": 302.5
+    },
+    {
+     "w": "Yevropa,",
+     "s": 302.5,
+     "e": 303.2
+    },
+    {
+     "w": "Osiyo,",
+     "s": 303.2,
+     "e": 303.66
+    },
+    {
+     "w": "Amerika",
+     "s": 303.76,
+     "e": 304.14
+    },
+    {
+     "w": "va",
+     "s": 304.14,
+     "e": 304.34
+    },
+    {
+     "w": "hatto",
+     "s": 304.34,
+     "e": 304.64
+    },
+    {
+     "w": "Shimoliy",
+     "s": 304.64,
+     "e": 305.28
+    },
+    {
+     "w": "Afrika",
+     "s": 305.28,
+     "e": 305.68
+    },
+    {
+     "w": "sahnalarida",
+     "s": 305.68,
+     "e": 306.26
+    }
+   ]
+  },
+  {
+   "start": 306.26,
+   "end": 309.9,
+   "words": [
+    {
+     "w": "ham",
+     "s": 306.26,
+     "e": 306.5
+    },
+    {
+     "w": "o‘zbek",
+     "s": 306.5,
+     "e": 307.08
+    },
+    {
+     "w": "qo‘shig‘ini",
+     "s": 307.08,
+     "e": 307.52
+    },
+    {
+     "w": "yangratgan",
+     "s": 307.52,
+     "e": 307.92
+    },
+    {
+     "w": "sanoqli",
+     "s": 307.92,
+     "e": 308.58
+    },
+    {
+     "w": "san’atkorlardan",
+     "s": 308.58,
+     "e": 309.26
+    },
+    {
+     "w": "biridir.",
+     "s": 309.26,
+     "e": 309.7
+    }
+   ]
+  },
+  {
+   "start": 309.92,
+   "end": 313.78,
+   "words": [
+    {
+     "w": "Beshinchi",
+     "s": 309.92,
+     "e": 310.68
+    },
+    {
+     "w": "fakt:",
+     "s": 310.68,
+     "e": 310.9
+    },
+    {
+     "w": "uning",
+     "s": 311.02,
+     "e": 311.24
+    },
+    {
+     "w": "o‘nga",
+     "s": 311.24,
+     "e": 311.74
+    },
+    {
+     "w": "yaqin",
+     "s": 311.74,
+     "e": 312.0
+    },
+    {
+     "w": "tilda",
+     "s": 312.0,
+     "e": 312.22
+    },
+    {
+     "w": "erkin",
+     "s": 312.22,
+     "e": 312.82
+    },
+    {
+     "w": "kuylay",
+     "s": 312.82,
+     "e": 313.04
+    },
+    {
+     "w": "olishi",
+     "s": 313.04,
+     "e": 313.32
+    },
+    {
+     "w": "haqida.",
+     "s": 313.32,
+     "e": 313.68
+    }
+   ]
+  },
+  {
+   "start": 313.8,
+   "end": 316.14,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 313.8,
+     "e": 314.3
+    },
+    {
+     "w": "Usmonova",
+     "s": 314.3,
+     "e": 314.72
+    },
+    {
+     "w": "faqat",
+     "s": 314.72,
+     "e": 315.06
+    },
+    {
+     "w": "o‘zbek",
+     "s": 315.06,
+     "e": 315.5
+    },
+    {
+     "w": "tilida",
+     "s": 315.5,
+     "e": 315.74
+    },
+    {
+     "w": "emas,",
+     "s": 315.74,
+     "e": 316.02
+    }
+   ]
+  },
+  {
+   "start": 316.16,
+   "end": 321.08,
+   "words": [
+    {
+     "w": "balki",
+     "s": 316.16,
+     "e": 316.48
+    },
+    {
+     "w": "turk,",
+     "s": 316.48,
+     "e": 316.76
+    },
+    {
+     "w": "rus,",
+     "s": 316.92,
+     "e": 317.18
+    },
+    {
+     "w": "tojik,",
+     "s": 317.42,
+     "e": 317.84
+    },
+    {
+     "w": "qozoq,",
+     "s": 317.96,
+     "e": 318.44
+    },
+    {
+     "w": "uyg‘ur,",
+     "s": 318.58,
+     "e": 319.02
+    },
+    {
+     "w": "arab,",
+     "s": 319.1,
+     "e": 319.46
+    },
+    {
+     "w": "hind",
+     "s": 319.68,
+     "e": 320.2
+    },
+    {
+     "w": "va",
+     "s": 320.2,
+     "e": 320.34
+    },
+    {
+     "w": "tatar",
+     "s": 320.34,
+     "e": 320.78
+    },
+    {
+     "w": "tillarida",
+     "s": 320.78,
+     "e": 321.1
+    }
+   ]
+  },
+  {
+   "start": 321.1,
+   "end": 322.36,
+   "words": [
+    {
+     "w": "ham",
+     "s": 321.1,
+     "e": 321.34
+    },
+    {
+     "w": "qo‘shiqlar",
+     "s": 321.34,
+     "e": 321.86
+    },
+    {
+     "w": "ijro",
+     "s": 321.86,
+     "e": 322.0
+    },
+    {
+     "w": "etgan.",
+     "s": 322.0,
+     "e": 322.26
+    }
+   ]
+  },
+  {
+   "start": 322.38,
+   "end": 326.446,
+   "words": [
+    {
+     "w": "Qaysi",
+     "s": 322.38,
+     "e": 323.1
+    },
+    {
+     "w": "mamlakatga",
+     "s": 323.1,
+     "e": 323.6
+    },
+    {
+     "w": "gastrolga",
+     "s": 323.6,
+     "e": 324.1
+    },
+    {
+     "w": "bormasin,",
+     "s": 324.1,
+     "e": 324.58
+    },
+    {
+     "w": "o‘sha",
+     "s": 324.6,
+     "e": 325.111
+    },
+    {
+     "w": "xalqning",
+     "s": 325.111,
+     "e": 325.513
+    },
+    {
+     "w": "tilida,",
+     "s": 325.513,
+     "e": 325.956
+    },
+    {
+     "w": "o‘sha",
+     "s": 325.956,
+     "e": 326.466
+    }
+   ]
+  },
+  {
+   "start": 326.466,
+   "end": 329.98,
+   "words": [
+    {
+     "w": "millatning",
+     "s": 326.466,
+     "e": 326.96
+    },
+    {
+     "w": "dardi",
+     "s": 326.96,
+     "e": 327.26
+    },
+    {
+     "w": "va",
+     "s": 327.26,
+     "e": 327.46
+    },
+    {
+     "w": "ohangini",
+     "s": 327.46,
+     "e": 327.94
+    },
+    {
+     "w": "his",
+     "s": 327.94,
+     "e": 328.2
+    },
+    {
+     "w": "qilgan",
+     "s": 328.2,
+     "e": 328.52
+    },
+    {
+     "w": "holda",
+     "s": 328.52,
+     "e": 328.78
+    },
+    {
+     "w": "kuylay",
+     "s": 328.78,
+     "e": 329.02
+    },
+    {
+     "w": "olishi",
+     "s": 329.02,
+     "e": 329.34
+    },
+    {
+     "w": "unga",
+     "s": 329.34,
+     "e": 330.0
+    }
+   ]
+  },
+  {
+   "start": 330.0,
+   "end": 331.62,
+   "words": [
+    {
+     "w": "ulkan",
+     "s": 330.0,
+     "e": 330.66
+    },
+    {
+     "w": "hurmat",
+     "s": 330.66,
+     "e": 331.06
+    },
+    {
+     "w": "keltirgan.",
+     "s": 331.06,
+     "e": 331.5
+    }
+   ]
+  },
+  {
+   "start": 331.64,
+   "end": 336.58,
+   "words": [
+    {
+     "w": "Aynan",
+     "s": 331.64,
+     "e": 332.28
+    },
+    {
+     "w": "shu",
+     "s": 332.28,
+     "e": 332.58
+    },
+    {
+     "w": "noyob",
+     "s": 332.58,
+     "e": 332.96
+    },
+    {
+     "w": "mahorati",
+     "s": 332.96,
+     "e": 333.46
+    },
+    {
+     "w": "uchun",
+     "s": 333.46,
+     "e": 333.7
+    },
+    {
+     "w": "u",
+     "s": 333.7,
+     "e": 333.82
+    },
+    {
+     "w": "2002-yilda",
+     "s": 333.82,
+     "e": 334.848
+    },
+    {
+     "w": "Turkiyada",
+     "s": 334.848,
+     "e": 335.38
+    },
+    {
+     "w": "«Sharq",
+     "s": 335.38,
+     "e": 336.08
+    },
+    {
+     "w": "qo‘shiqlari",
+     "s": 336.08,
+     "e": 336.6
+    }
+   ]
+  },
+  {
+   "start": 336.6,
+   "end": 341.14,
+   "words": [
+    {
+     "w": "malikasi»,",
+     "s": 336.6,
+     "e": 336.96
+    },
+    {
+     "w": "2002-yilda",
+     "s": 337.1,
+     "e": 338.081
+    },
+    {
+     "w": "esa",
+     "s": 338.081,
+     "e": 338.211
+    },
+    {
+     "w": "«O‘rta",
+     "s": 338.211,
+     "e": 338.802
+    },
+    {
+     "w": "Osiyo",
+     "s": 338.802,
+     "e": 339.242
+    },
+    {
+     "w": "san’ati",
+     "s": 339.242,
+     "e": 339.74
+    },
+    {
+     "w": "malikasi»",
+     "s": 339.74,
+     "e": 340.16
+    },
+    {
+     "w": "kabi",
+     "s": 340.16,
+     "e": 340.46
+    },
+    {
+     "w": "yuksak",
+     "s": 340.46,
+     "e": 341.16
+    }
+   ]
+  },
+  {
+   "start": 341.16,
+   "end": 342.64,
+   "words": [
+    {
+     "w": "e’tiroflarga",
+     "s": 341.16,
+     "e": 341.74
+    },
+    {
+     "w": "sazovor",
+     "s": 341.74,
+     "e": 342.2
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 342.2,
+     "e": 342.44
+    }
+   ]
+  },
+  {
+   "start": 342.66,
+   "end": 346.22,
+   "words": [
+    {
+     "w": "Oltinchi",
+     "s": 342.66,
+     "e": 343.42
+    },
+    {
+     "w": "fakt",
+     "s": 343.42,
+     "e": 343.74
+    },
+    {
+     "w": "ko‘pchilikni",
+     "s": 343.74,
+     "e": 344.48
+    },
+    {
+     "w": "chindan",
+     "s": 344.48,
+     "e": 344.82
+    },
+    {
+     "w": "ham",
+     "s": 344.82,
+     "e": 345.24
+    },
+    {
+     "w": "hayron",
+     "s": 345.24,
+     "e": 345.56
+    },
+    {
+     "w": "qoldiradi.",
+     "s": 345.56,
+     "e": 346.06
+    }
+   ]
+  },
+  {
+   "start": 346.24,
+   "end": 350.42,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 346.24,
+     "e": 346.951
+    },
+    {
+     "w": "Usmonova",
+     "s": 346.951,
+     "e": 347.453
+    },
+    {
+     "w": "bir",
+     "s": 347.453,
+     "e": 347.688
+    },
+    {
+     "w": "paytlar",
+     "s": 347.688,
+     "e": 348.212
+    },
+    {
+     "w": "mamlakat",
+     "s": 348.212,
+     "e": 348.56
+    },
+    {
+     "w": "siyosatida",
+     "s": 348.58,
+     "e": 349.2
+    },
+    {
+     "w": "ham",
+     "s": 349.2,
+     "e": 349.44
+    },
+    {
+     "w": "faol",
+     "s": 349.44,
+     "e": 349.84
+    },
+    {
+     "w": "qatnashgan.",
+     "s": 349.84,
+     "e": 350.32
+    }
+   ]
+  },
+  {
+   "start": 350.44,
+   "end": 354.112,
+   "words": [
+    {
+     "w": "Bugun",
+     "s": 350.44,
+     "e": 351.2
+    },
+    {
+     "w": "uni",
+     "s": 351.2,
+     "e": 351.44
+    },
+    {
+     "w": "faqat",
+     "s": 351.44,
+     "e": 351.7
+    },
+    {
+     "w": "sahna",
+     "s": 351.7,
+     "e": 352.12
+    },
+    {
+     "w": "va",
+     "s": 352.12,
+     "e": 352.28
+    },
+    {
+     "w": "shou-biznes",
+     "s": 352.28,
+     "e": 352.708
+    },
+    {
+     "w": "vakili",
+     "s": 352.708,
+     "e": 353.107
+    },
+    {
+     "w": "sifatida",
+     "s": 353.107,
+     "e": 353.548
+    },
+    {
+     "w": "biladiganlar",
+     "s": 353.548,
+     "e": 354.132
+    }
+   ]
+  },
+  {
+   "start": 354.132,
+   "end": 360.42,
+   "words": [
+    {
+     "w": "ko‘p.",
+     "s": 354.132,
+     "e": 354.38
+    },
+    {
+     "w": "Lekin",
+     "s": 354.54,
+     "e": 355.171
+    },
+    {
+     "w": "u",
+     "s": 355.171,
+     "e": 355.386
+    },
+    {
+     "w": "1995-yildan",
+     "s": 355.386,
+     "e": 357.48
+    },
+    {
+     "w": "2000-yilgacha",
+     "s": 357.48,
+     "e": 358.84
+    },
+    {
+     "w": "O‘zbekiston",
+     "s": 358.84,
+     "e": 359.7
+    },
+    {
+     "w": "Respublikasi",
+     "s": 359.7,
+     "e": 360.44
+    }
+   ]
+  },
+  {
+   "start": 360.44,
+   "end": 363.22,
+   "words": [
+    {
+     "w": "Oliy",
+     "s": 360.44,
+     "e": 360.78
+    },
+    {
+     "w": "Majlisi",
+     "s": 360.78,
+     "e": 361.32
+    },
+    {
+     "w": "deputati",
+     "s": 361.32,
+     "e": 361.84
+    },
+    {
+     "w": "sifatida",
+     "s": 361.84,
+     "e": 362.28
+    },
+    {
+     "w": "faoliyat",
+     "s": 362.28,
+     "e": 362.72
+    },
+    {
+     "w": "yuritgan.",
+     "s": 362.72,
+     "e": 363.08
+    }
+   ]
+  },
+  {
+   "start": 363.24,
+   "end": 367.38,
+   "words": [
+    {
+     "w": "Bir",
+     "s": 363.24,
+     "e": 364.08
+    },
+    {
+     "w": "vaqtning",
+     "s": 364.08,
+     "e": 364.48
+    },
+    {
+     "w": "o‘zida",
+     "s": 364.48,
+     "e": 364.78
+    },
+    {
+     "w": "ham",
+     "s": 364.78,
+     "e": 365.38
+    },
+    {
+     "w": "xalqning",
+     "s": 365.38,
+     "e": 365.76
+    },
+    {
+     "w": "sevimli",
+     "s": 365.76,
+     "e": 366.32
+    },
+    {
+     "w": "san’atkori",
+     "s": 366.32,
+     "e": 366.94
+    },
+    {
+     "w": "bo‘lish,",
+     "s": 366.94,
+     "e": 367.32
+    }
+   ]
+  },
+  {
+   "start": 367.4,
+   "end": 370.94,
+   "words": [
+    {
+     "w": "ham",
+     "s": 367.4,
+     "e": 367.84
+    },
+    {
+     "w": "parlament",
+     "s": 367.84,
+     "e": 368.3
+    },
+    {
+     "w": "minbarida",
+     "s": 368.3,
+     "e": 368.92
+    },
+    {
+     "w": "deputat",
+     "s": 368.92,
+     "e": 369.38
+    },
+    {
+     "w": "sifatida",
+     "s": 369.38,
+     "e": 369.82
+    },
+    {
+     "w": "mas’uliyatni",
+     "s": 369.82,
+     "e": 370.48
+    },
+    {
+     "w": "zimmasiga",
+     "s": 370.48,
+     "e": 370.96
+    }
+   ]
+  },
+  {
+   "start": 370.96,
+   "end": 375.62,
+   "words": [
+    {
+     "w": "olish",
+     "s": 370.96,
+     "e": 371.3
+    },
+    {
+     "w": "har",
+     "s": 371.38,
+     "e": 371.9
+    },
+    {
+     "w": "kimga",
+     "s": 371.9,
+     "e": 372.18
+    },
+    {
+     "w": "ham",
+     "s": 372.18,
+     "e": 372.48
+    },
+    {
+     "w": "nasib",
+     "s": 372.48,
+     "e": 372.78
+    },
+    {
+     "w": "etavermaydigan",
+     "s": 372.78,
+     "e": 373.58
+    },
+    {
+     "w": "noyob",
+     "s": 373.58,
+     "e": 374.34
+    },
+    {
+     "w": "hayot",
+     "s": 374.34,
+     "e": 374.68
+    },
+    {
+     "w": "sahifasidir.",
+     "s": 374.68,
+     "e": 375.4
+    }
+   ]
+  },
+  {
+   "start": 375.64,
+   "end": 379.6,
+   "words": [
+    {
+     "w": "Yettinchi",
+     "s": 375.64,
+     "e": 376.48
+    },
+    {
+     "w": "fakt:",
+     "s": 376.48,
+     "e": 376.84
+    },
+    {
+     "w": "uning",
+     "s": 376.84,
+     "e": 377.16
+    },
+    {
+     "w": "Turkiyadagi",
+     "s": 377.16,
+     "e": 377.82
+    },
+    {
+     "w": "ijodiy",
+     "s": 377.82,
+     "e": 378.28
+    },
+    {
+     "w": "davri",
+     "s": 378.28,
+     "e": 378.56
+    },
+    {
+     "w": "va",
+     "s": 378.58,
+     "e": 378.58
+    },
+    {
+     "w": "oilaviy",
+     "s": 378.58,
+     "e": 379.24
+    },
+    {
+     "w": "tayanchi",
+     "s": 379.24,
+     "e": 379.62
+    }
+   ]
+  },
+  {
+   "start": 379.62,
+   "end": 384.34,
+   "words": [
+    {
+     "w": "haqida.",
+     "s": 379.62,
+     "e": 379.96
+    },
+    {
+     "w": "2008-yildan",
+     "s": 380.12,
+     "e": 381.731
+    },
+    {
+     "w": "boshlab",
+     "s": 381.731,
+     "e": 382.1
+    },
+    {
+     "w": "Yulduz",
+     "s": 382.2,
+     "e": 382.745
+    },
+    {
+     "w": "Usmonova",
+     "s": 382.745,
+     "e": 383.227
+    },
+    {
+     "w": "bir",
+     "s": 383.227,
+     "e": 383.398
+    },
+    {
+     "w": "necha",
+     "s": 383.398,
+     "e": 383.68
+    },
+    {
+     "w": "yil",
+     "s": 383.68,
+     "e": 383.859
+    },
+    {
+     "w": "davomida",
+     "s": 383.859,
+     "e": 384.36
+    }
+   ]
+  },
+  {
+   "start": 384.36,
+   "end": 388.06,
+   "words": [
+    {
+     "w": "Turkiyada",
+     "s": 384.36,
+     "e": 384.84
+    },
+    {
+     "w": "yashab,",
+     "s": 384.84,
+     "e": 385.24
+    },
+    {
+     "w": "u",
+     "s": 385.28,
+     "e": 385.62
+    },
+    {
+     "w": "yerning",
+     "s": 385.62,
+     "e": 385.98
+    },
+    {
+     "w": "katta",
+     "s": 385.98,
+     "e": 386.48
+    },
+    {
+     "w": "va",
+     "s": 386.48,
+     "e": 386.68
+    },
+    {
+     "w": "raqobati",
+     "s": 386.68,
+     "e": 387.12
+    },
+    {
+     "w": "nihoyatda",
+     "s": 387.12,
+     "e": 387.8
+    },
+    {
+     "w": "kuchli",
+     "s": 387.8,
+     "e": 388.08
+    }
+   ]
+  },
+  {
+   "start": 388.08,
+   "end": 390.44,
+   "words": [
+    {
+     "w": "shou-biznesida",
+     "s": 388.08,
+     "e": 388.7
+    },
+    {
+     "w": "ham",
+     "s": 388.7,
+     "e": 389.0
+    },
+    {
+     "w": "o‘z",
+     "s": 389.0,
+     "e": 389.36
+    },
+    {
+     "w": "so‘zini",
+     "s": 389.36,
+     "e": 389.84
+    },
+    {
+     "w": "ayta",
+     "s": 389.84,
+     "e": 390.06
+    },
+    {
+     "w": "oldi.",
+     "s": 390.06,
+     "e": 390.4
+    }
+   ]
+  },
+  {
+   "start": 390.46,
+   "end": 394.82,
+   "words": [
+    {
+     "w": "U",
+     "s": 390.46,
+     "e": 391.1
+    },
+    {
+     "w": "turk",
+     "s": 391.1,
+     "e": 391.34
+    },
+    {
+     "w": "tilida",
+     "s": 391.34,
+     "e": 391.72
+    },
+    {
+     "w": "«İnadım»,",
+     "s": 391.72,
+     "e": 392.5
+    },
+    {
+     "w": "«Bir",
+     "s": 392.58,
+     "e": 392.98
+    },
+    {
+     "w": "Şans",
+     "s": 392.98,
+     "e": 393.38
+    },
+    {
+     "w": "Ver»",
+     "s": 393.38,
+     "e": 393.58
+    },
+    {
+     "w": "kabi",
+     "s": 393.58,
+     "e": 393.86
+    },
+    {
+     "w": "albomlar",
+     "s": 393.86,
+     "e": 394.36
+    },
+    {
+     "w": "chiqarib,",
+     "s": 394.36,
+     "e": 394.8
+    }
+   ]
+  },
+  {
+   "start": 394.84,
+   "end": 399.24,
+   "words": [
+    {
+     "w": "Serdar",
+     "s": 394.84,
+     "e": 395.44
+    },
+    {
+     "w": "Ortaç",
+     "s": 395.44,
+     "e": 395.92
+    },
+    {
+     "w": "va",
+     "s": 395.92,
+     "e": 396.08
+    },
+    {
+     "w": "Fatih",
+     "s": 396.08,
+     "e": 396.44
+    },
+    {
+     "w": "Erkoç",
+     "s": 396.44,
+     "e": 396.88
+    },
+    {
+     "w": "singari",
+     "s": 396.88,
+     "e": 397.24
+    },
+    {
+     "w": "Turkiyaning",
+     "s": 397.24,
+     "e": 398.02
+    },
+    {
+     "w": "eng",
+     "s": 398.02,
+     "e": 398.24
+    },
+    {
+     "w": "mashhur",
+     "s": 398.24,
+     "e": 398.78
+    },
+    {
+     "w": "yulduzlari",
+     "s": 398.78,
+     "e": 399.26
+    }
+   ]
+  },
+  {
+   "start": 399.26,
+   "end": 400.34,
+   "words": [
+    {
+     "w": "bilan",
+     "s": 399.26,
+     "e": 399.46
+    },
+    {
+     "w": "duetlar",
+     "s": 399.46,
+     "e": 399.8
+    },
+    {
+     "w": "kuyladi.",
+     "s": 399.8,
+     "e": 400.18
+    }
+   ]
+  },
+  {
+   "start": 400.36,
+   "end": 404.78,
+   "words": [
+    {
+     "w": "O‘sha",
+     "s": 400.36,
+     "e": 401.12
+    },
+    {
+     "w": "sinovli",
+     "s": 401.12,
+     "e": 401.72
+    },
+    {
+     "w": "va",
+     "s": 401.72,
+     "e": 401.84
+    },
+    {
+     "w": "mas’uliyatli",
+     "s": 401.84,
+     "e": 402.64
+    },
+    {
+     "w": "yillarda",
+     "s": 402.64,
+     "e": 403.02
+    },
+    {
+     "w": "uning",
+     "s": 403.14,
+     "e": 403.66
+    },
+    {
+     "w": "yonida",
+     "s": 403.66,
+     "e": 403.98
+    },
+    {
+     "w": "turmush",
+     "s": 403.98,
+     "e": 404.34
+    },
+    {
+     "w": "o‘rtog‘i",
+     "s": 404.34,
+     "e": 404.8
+    }
+   ]
+  },
+  {
+   "start": 404.8,
+   "end": 407.94,
+   "words": [
+    {
+     "w": "Mansur",
+     "s": 404.8,
+     "e": 405.24
+    },
+    {
+     "w": "Ag‘aliyev",
+     "s": 405.24,
+     "e": 405.76
+    },
+    {
+     "w": "eng",
+     "s": 405.76,
+     "e": 406.24
+    },
+    {
+     "w": "katta",
+     "s": 406.24,
+     "e": 406.62
+    },
+    {
+     "w": "tayanch",
+     "s": 406.62,
+     "e": 406.94
+    },
+    {
+     "w": "bo‘lib",
+     "s": 406.94,
+     "e": 407.22
+    },
+    {
+     "w": "turdi.",
+     "s": 407.22,
+     "e": 407.44
+    }
+   ]
+  },
+  {
+   "start": 408.58,
+   "end": 411.72,
+   "words": [
+    {
+     "w": "Muhandis",
+     "s": 408.58,
+     "e": 408.6
+    },
+    {
+     "w": "bo‘lgan",
+     "s": 408.6,
+     "e": 408.78
+    },
+    {
+     "w": "Mansur",
+     "s": 408.78,
+     "e": 409.18
+    },
+    {
+     "w": "Ag‘aliyev",
+     "s": 409.18,
+     "e": 409.7
+    },
+    {
+     "w": "oila",
+     "s": 409.76,
+     "e": 410.28
+    },
+    {
+     "w": "qurganidan",
+     "s": 410.28,
+     "e": 410.76
+    },
+    {
+     "w": "so‘ng",
+     "s": 410.76,
+     "e": 411.0
+    },
+    {
+     "w": "Yulduzni",
+     "s": 411.0,
+     "e": 411.74
+    }
+   ]
+  },
+  {
+   "start": 411.74,
+   "end": 414.68,
+   "words": [
+    {
+     "w": "qo‘llab-",
+     "s": 411.74,
+     "e": 412.14
+    },
+    {
+     "w": "quvvatlash",
+     "s": 412.14,
+     "e": 412.58
+    },
+    {
+     "w": "uchun",
+     "s": 412.58,
+     "e": 412.88
+    },
+    {
+     "w": "u",
+     "s": 412.88,
+     "e": 413.06
+    },
+    {
+     "w": "bilan",
+     "s": 413.06,
+     "e": 413.3
+    },
+    {
+     "w": "birga",
+     "s": 413.3,
+     "e": 413.58
+    },
+    {
+     "w": "Turkiyaga",
+     "s": 413.58,
+     "e": 414.02
+    },
+    {
+     "w": "ko‘chib",
+     "s": 414.02,
+     "e": 414.3
+    },
+    {
+     "w": "o‘tgan",
+     "s": 414.3,
+     "e": 414.6
+    }
+   ]
+  },
+  {
+   "start": 414.7,
+   "end": 418.78,
+   "words": [
+    {
+     "w": "va",
+     "s": 414.7,
+     "e": 415.025
+    },
+    {
+     "w": "bugungi",
+     "s": 415.025,
+     "e": 415.492
+    },
+    {
+     "w": "kungacha",
+     "s": 415.492,
+     "e": 415.823
+    },
+    {
+     "w": "uning",
+     "s": 415.823,
+     "e": 416.12
+    },
+    {
+     "w": "prodyuseri",
+     "s": 416.12,
+     "e": 416.76
+    },
+    {
+     "w": "sifatida",
+     "s": 416.76,
+     "e": 417.14
+    },
+    {
+     "w": "barcha",
+     "s": 417.14,
+     "e": 417.9
+    },
+    {
+     "w": "katta",
+     "s": 417.9,
+     "e": 418.24
+    },
+    {
+     "w": "loyihalarini",
+     "s": 418.24,
+     "e": 418.8
+    }
+   ]
+  },
+  {
+   "start": 418.8,
+   "end": 421.42,
+   "words": [
+    {
+     "w": "boshqarib",
+     "s": 418.8,
+     "e": 419.24
+    },
+    {
+     "w": "kelmoqda.",
+     "s": 419.24,
+     "e": 419.7
+    },
+    {
+     "w": "Sakkizinchi",
+     "s": 420.26,
+     "e": 421.02
+    },
+    {
+     "w": "fakt:",
+     "s": 421.02,
+     "e": 421.34
+    }
+   ]
+  },
+  {
+   "start": 421.44,
+   "end": 425.56,
+   "words": [
+    {
+     "w": "uning",
+     "s": 421.44,
+     "e": 421.72
+    },
+    {
+     "w": "katta",
+     "s": 421.72,
+     "e": 422.12
+    },
+    {
+     "w": "sahnaga",
+     "s": 422.12,
+     "e": 422.5
+    },
+    {
+     "w": "11",
+     "s": 422.5,
+     "e": 422.88
+    },
+    {
+     "w": "yillik",
+     "s": 422.88,
+     "e": 423.5
+    },
+    {
+     "w": "tanaffusdan",
+     "s": 423.5,
+     "e": 424.08
+    },
+    {
+     "w": "keyingi",
+     "s": 424.08,
+     "e": 424.52
+    },
+    {
+     "w": "shov-shuvli",
+     "s": 424.52,
+     "e": 425.18
+    },
+    {
+     "w": "qaytishi",
+     "s": 425.18,
+     "e": 425.58
+    }
+   ]
+  },
+  {
+   "start": 425.58,
+   "end": 430.94,
+   "words": [
+    {
+     "w": "haqida.",
+     "s": 425.58,
+     "e": 425.92
+    },
+    {
+     "w": "Yulduz",
+     "s": 426.24,
+     "e": 427.0
+    },
+    {
+     "w": "Usmonova",
+     "s": 427.0,
+     "e": 427.5
+    },
+    {
+     "w": "naq",
+     "s": 427.5,
+     "e": 428.04
+    },
+    {
+     "w": "11",
+     "s": 428.04,
+     "e": 428.28
+    },
+    {
+     "w": "yil",
+     "s": 428.28,
+     "e": 428.56
+    },
+    {
+     "w": "davomida",
+     "s": 428.56,
+     "e": 429.282
+    },
+    {
+     "w": "Toshkentdagi",
+     "s": 429.282,
+     "e": 430.14
+    },
+    {
+     "w": "bosh",
+     "s": 430.14,
+     "e": 430.52
+    },
+    {
+     "w": "konsert",
+     "s": 430.52,
+     "e": 430.96
+    }
+   ]
+  },
+  {
+   "start": 430.96,
+   "end": 434.48,
+   "words": [
+    {
+     "w": "saroyi",
+     "s": 430.96,
+     "e": 431.3
+    },
+    {
+     "w": "sahnasida",
+     "s": 431.3,
+     "e": 431.76
+    },
+    {
+     "w": "yakkaxon",
+     "s": 431.76,
+     "e": 432.462
+    },
+    {
+     "w": "konsert",
+     "s": 432.462,
+     "e": 433.046
+    },
+    {
+     "w": "dasturi",
+     "s": 433.046,
+     "e": 433.345
+    },
+    {
+     "w": "taqdim",
+     "s": 433.345,
+     "e": 433.674
+    },
+    {
+     "w": "etmagan",
+     "s": 433.674,
+     "e": 434.009
+    },
+    {
+     "w": "edi.",
+     "s": 434.009,
+     "e": 434.2
+    }
+   ]
+  },
+  {
+   "start": 434.5,
+   "end": 438.03,
+   "words": [
+    {
+     "w": "Ko‘pchilik",
+     "s": 434.5,
+     "e": 435.26
+    },
+    {
+     "w": "bu",
+     "s": 435.26,
+     "e": 435.42
+    },
+    {
+     "w": "tanaffusdan",
+     "s": 435.42,
+     "e": 436.02
+    },
+    {
+     "w": "keyin",
+     "s": 436.02,
+     "e": 436.36
+    },
+    {
+     "w": "avvalgi",
+     "s": 436.36,
+     "e": 436.963
+    },
+    {
+     "w": "shiddat",
+     "s": 436.963,
+     "e": 437.339
+    },
+    {
+     "w": "qaytarmikan",
+     "s": 437.339,
+     "e": 437.912
+    },
+    {
+     "w": "deb",
+     "s": 437.912,
+     "e": 438.05
+    }
+   ]
+  },
+  {
+   "start": 438.05,
+   "end": 443.34,
+   "words": [
+    {
+     "w": "o‘ylagan.",
+     "s": 438.05,
+     "e": 438.4
+    },
+    {
+     "w": "Ammo",
+     "s": 438.58,
+     "e": 439.103
+    },
+    {
+     "w": "2017-yilda",
+     "s": 439.103,
+     "e": 440.475
+    },
+    {
+     "w": "u",
+     "s": 440.475,
+     "e": 440.6
+    },
+    {
+     "w": "«Ey",
+     "s": 440.6,
+     "e": 441.04
+    },
+    {
+     "w": "aziz",
+     "s": 441.04,
+     "e": 441.56
+    },
+    {
+     "w": "inson»",
+     "s": 441.56,
+     "e": 442.0
+    },
+    {
+     "w": "nomli",
+     "s": 442.0,
+     "e": 442.3
+    },
+    {
+     "w": "muhtasham",
+     "s": 442.3,
+     "e": 443.0
+    },
+    {
+     "w": "konsert",
+     "s": 443.0,
+     "e": 443.36
+    }
+   ]
+  },
+  {
+   "start": 443.36,
+   "end": 445.76,
+   "words": [
+    {
+     "w": "dasturi",
+     "s": 443.36,
+     "e": 443.72
+    },
+    {
+     "w": "bilan",
+     "s": 443.72,
+     "e": 443.98
+    },
+    {
+     "w": "yana",
+     "s": 444.34,
+     "e": 444.518
+    },
+    {
+     "w": "katta",
+     "s": 444.518,
+     "e": 444.74
+    },
+    {
+     "w": "sahnaga",
+     "s": 444.74,
+     "e": 445.18
+    },
+    {
+     "w": "qaytganida,",
+     "s": 445.18,
+     "e": 445.68
+    }
+   ]
+  },
+  {
+   "start": 445.78,
+   "end": 450.2,
+   "words": [
+    {
+     "w": "zalga",
+     "s": 445.78,
+     "e": 446.396
+    },
+    {
+     "w": "yig‘ilgan",
+     "s": 446.396,
+     "e": 446.865
+    },
+    {
+     "w": "minglab",
+     "s": 446.865,
+     "e": 447.459
+    },
+    {
+     "w": "muxlislar",
+     "s": 447.459,
+     "e": 448.0
+    },
+    {
+     "w": "o‘rnidan",
+     "s": 448.32,
+     "e": 448.72
+    },
+    {
+     "w": "turgan",
+     "s": 448.72,
+     "e": 449.02
+    },
+    {
+     "w": "holda",
+     "s": 449.02,
+     "e": 449.38
+    },
+    {
+     "w": "tinimsiz",
+     "s": 449.38,
+     "e": 450.22
+    }
+   ]
+  },
+  {
+   "start": 450.22,
+   "end": 451.62,
+   "words": [
+    {
+     "w": "qarsaklar",
+     "s": 450.22,
+     "e": 450.72
+    },
+    {
+     "w": "bilan",
+     "s": 450.72,
+     "e": 450.96
+    },
+    {
+     "w": "kutib",
+     "s": 450.96,
+     "e": 451.18
+    },
+    {
+     "w": "olishgan.",
+     "s": 451.18,
+     "e": 451.52
+    }
+   ]
+  },
+  {
+   "start": 451.64,
+   "end": 456.02,
+   "words": [
+    {
+     "w": "Bu",
+     "s": 451.64,
+     "e": 452.105
+    },
+    {
+     "w": "qaytish",
+     "s": 452.105,
+     "e": 452.524
+    },
+    {
+     "w": "nafaqat",
+     "s": 452.524,
+     "e": 453.171
+    },
+    {
+     "w": "uning",
+     "s": 453.171,
+     "e": 453.438
+    },
+    {
+     "w": "karyerasida,",
+     "s": 453.438,
+     "e": 454.02
+    },
+    {
+     "w": "balki",
+     "s": 454.1,
+     "e": 454.62
+    },
+    {
+     "w": "butun",
+     "s": 454.62,
+     "e": 454.96
+    },
+    {
+     "w": "o‘zbek",
+     "s": 454.96,
+     "e": 455.38
+    },
+    {
+     "w": "estradasida",
+     "s": 455.38,
+     "e": 456.04
+    }
+   ]
+  },
+  {
+   "start": 456.04,
+   "end": 458.74,
+   "words": [
+    {
+     "w": "eng",
+     "s": 456.04,
+     "e": 456.34
+    },
+    {
+     "w": "unutilmas",
+     "s": 456.34,
+     "e": 456.98
+    },
+    {
+     "w": "voqealardan",
+     "s": 456.98,
+     "e": 457.6
+    },
+    {
+     "w": "biriga",
+     "s": 457.6,
+     "e": 457.98
+    },
+    {
+     "w": "aylangan.",
+     "s": 457.98,
+     "e": 458.24
+    }
+   ]
+  },
+  {
+   "start": 458.8,
+   "end": 463.08,
+   "words": [
+    {
+     "w": "To‘qqizinchi",
+     "s": 458.8,
+     "e": 459.6
+    },
+    {
+     "w": "fakt:",
+     "s": 459.6,
+     "e": 459.88
+    },
+    {
+     "w": "uning",
+     "s": 460.08,
+     "e": 460.4
+    },
+    {
+     "w": "to‘ylardagi",
+     "s": 460.4,
+     "e": 460.98
+    },
+    {
+     "w": "qat’iy",
+     "s": 460.98,
+     "e": 461.38
+    },
+    {
+     "w": "qoidasi",
+     "s": 461.38,
+     "e": 461.96
+    },
+    {
+     "w": "va",
+     "s": 461.96,
+     "e": 462.2
+    },
+    {
+     "w": "kino",
+     "s": 462.2,
+     "e": 462.62
+    },
+    {
+     "w": "olamidagi",
+     "s": 462.62,
+     "e": 463.1
+    }
+   ]
+  },
+  {
+   "start": 463.1,
+   "end": 464.52,
+   "words": [
+    {
+     "w": "tajribasi",
+     "s": 463.1,
+     "e": 463.78
+    },
+    {
+     "w": "bilan",
+     "s": 463.78,
+     "e": 464.02
+    },
+    {
+     "w": "bog‘liq.",
+     "s": 464.02,
+     "e": 464.34
+    }
+   ]
+  },
+  {
+   "start": 464.54,
+   "end": 468.153,
+   "words": [
+    {
+     "w": "Hozirgi",
+     "s": 464.54,
+     "e": 465.34
+    },
+    {
+     "w": "kunda",
+     "s": 465.34,
+     "e": 465.54
+    },
+    {
+     "w": "ko‘plab",
+     "s": 465.54,
+     "e": 466.0
+    },
+    {
+     "w": "mashhur",
+     "s": 466.0,
+     "e": 466.4
+    },
+    {
+     "w": "xonandalar",
+     "s": 466.4,
+     "e": 466.84
+    },
+    {
+     "w": "to‘ylarga",
+     "s": 466.84,
+     "e": 467.421
+    },
+    {
+     "w": "o‘n",
+     "s": 467.421,
+     "e": 467.64
+    },
+    {
+     "w": "daqiqalik",
+     "s": 467.64,
+     "e": 468.173
+    }
+   ]
+  },
+  {
+   "start": 468.173,
+   "end": 471.64,
+   "words": [
+    {
+     "w": "«bir",
+     "s": 468.173,
+     "e": 468.366
+    },
+    {
+     "w": "zarb»",
+     "s": 468.366,
+     "e": 468.56
+    },
+    {
+     "w": "kirib,",
+     "s": 468.58,
+     "e": 469.015
+    },
+    {
+     "w": "ikkita",
+     "s": 469.015,
+     "e": 469.715
+    },
+    {
+     "w": "qo‘shiqni",
+     "s": 469.715,
+     "e": 470.18
+    },
+    {
+     "w": "fonogrammada",
+     "s": 470.18,
+     "e": 470.8
+    },
+    {
+     "w": "aytib",
+     "s": 470.8,
+     "e": 471.12
+    },
+    {
+     "w": "chiqib",
+     "s": 471.12,
+     "e": 471.38
+    },
+    {
+     "w": "ketishga",
+     "s": 471.38,
+     "e": 471.66
+    }
+   ]
+  },
+  {
+   "start": 471.66,
+   "end": 476.08,
+   "words": [
+    {
+     "w": "odatlanishgan.",
+     "s": 471.66,
+     "e": 472.38
+    },
+    {
+     "w": "Yulduz",
+     "s": 472.52,
+     "e": 473.26
+    },
+    {
+     "w": "Usmonovaning",
+     "s": 473.26,
+     "e": 473.78
+    },
+    {
+     "w": "qoidasi",
+     "s": 473.78,
+     "e": 474.48
+    },
+    {
+     "w": "mutlaqo",
+     "s": 474.48,
+     "e": 475.26
+    },
+    {
+     "w": "boshqacha.",
+     "s": 475.26,
+     "e": 476.02
+    }
+   ]
+  },
+  {
+   "start": 476.1,
+   "end": 479.18,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 476.1,
+     "e": 476.693
+    },
+    {
+     "w": "repertuarida",
+     "s": 476.693,
+     "e": 477.22
+    },
+    {
+     "w": "«bir",
+     "s": 477.22,
+     "e": 477.43
+    },
+    {
+     "w": "zarb»",
+     "s": 477.43,
+     "e": 477.725
+    },
+    {
+     "w": "degan",
+     "s": 477.725,
+     "e": 477.929
+    },
+    {
+     "w": "tushuncha",
+     "s": 477.929,
+     "e": 478.28
+    },
+    {
+     "w": "umuman",
+     "s": 478.28,
+     "e": 478.8
+    },
+    {
+     "w": "yo‘q.",
+     "s": 478.8,
+     "e": 479.0
+    }
+   ]
+  },
+  {
+   "start": 479.2,
+   "end": 482.36,
+   "words": [
+    {
+     "w": "U",
+     "s": 479.2,
+     "e": 479.62
+    },
+    {
+     "w": "to‘yxonaga",
+     "s": 479.62,
+     "e": 480.16
+    },
+    {
+     "w": "qadam",
+     "s": 480.16,
+     "e": 480.46
+    },
+    {
+     "w": "qo‘ydimi,",
+     "s": 480.46,
+     "e": 480.82
+    },
+    {
+     "w": "kamida",
+     "s": 480.9,
+     "e": 481.48
+    },
+    {
+     "w": "yarim",
+     "s": 481.48,
+     "e": 481.96
+    },
+    {
+     "w": "soat,",
+     "s": 481.96,
+     "e": 482.2
+    }
+   ]
+  },
+  {
+   "start": 482.38,
+   "end": 486.227,
+   "words": [
+    {
+     "w": "ba’zan",
+     "s": 482.38,
+     "e": 482.909
+    },
+    {
+     "w": "40",
+     "s": 482.909,
+     "e": 483.083
+    },
+    {
+     "w": "daqiqa",
+     "s": 483.083,
+     "e": 483.485
+    },
+    {
+     "w": "davomida",
+     "s": 483.485,
+     "e": 483.932
+    },
+    {
+     "w": "olti-sakkizta",
+     "s": 483.932,
+     "e": 484.74
+    },
+    {
+     "w": "qo‘shiqni",
+     "s": 484.74,
+     "e": 485.124
+    },
+    {
+     "w": "faqat",
+     "s": 485.124,
+     "e": 485.498
+    },
+    {
+     "w": "jonli",
+     "s": 485.498,
+     "e": 485.884
+    },
+    {
+     "w": "ijroda",
+     "s": 485.884,
+     "e": 486.247
+    }
+   ]
+  },
+  {
+   "start": 486.247,
+   "end": 488.42,
+   "words": [
+    {
+     "w": "kuylab,",
+     "s": 486.247,
+     "e": 486.56
+    },
+    {
+     "w": "barchani",
+     "s": 486.56,
+     "e": 487.247
+    },
+    {
+     "w": "raqsga",
+     "s": 487.247,
+     "e": 487.813
+    },
+    {
+     "w": "tushiradi.",
+     "s": 487.813,
+     "e": 488.26
+    }
+   ]
+  },
+  {
+   "start": 488.44,
+   "end": 492.08,
+   "words": [
+    {
+     "w": "Bundan",
+     "s": 488.44,
+     "e": 489.06
+    },
+    {
+     "w": "tashqari,",
+     "s": 489.06,
+     "e": 489.42
+    },
+    {
+     "w": "u",
+     "s": 489.52,
+     "e": 489.94
+    },
+    {
+     "w": "o‘zini",
+     "s": 489.94,
+     "e": 490.24
+    },
+    {
+     "w": "kinoda",
+     "s": 490.24,
+     "e": 490.853
+    },
+    {
+     "w": "ham",
+     "s": 490.853,
+     "e": 491.008
+    },
+    {
+     "w": "sinab",
+     "s": 491.008,
+     "e": 491.266
+    },
+    {
+     "w": "ko‘rgan.",
+     "s": 491.266,
+     "e": 491.58
+    }
+   ]
+  },
+  {
+   "start": 492.5,
+   "end": 496.3,
+   "words": [
+    {
+     "w": "1991-yilda",
+     "s": 492.5,
+     "e": 493.428
+    },
+    {
+     "w": "suratga",
+     "s": 493.428,
+     "e": 493.824
+    },
+    {
+     "w": "olingan",
+     "s": 493.824,
+     "e": 494.176
+    },
+    {
+     "w": "mashhur",
+     "s": 494.176,
+     "e": 494.66
+    },
+    {
+     "w": "«Temir",
+     "s": 494.66,
+     "e": 495.08
+    },
+    {
+     "w": "erkak»",
+     "s": 495.08,
+     "e": 495.4
+    },
+    {
+     "w": "filmida",
+     "s": 495.4,
+     "e": 495.86
+    },
+    {
+     "w": "rol",
+     "s": 495.86,
+     "e": 496.06
+    },
+    {
+     "w": "ijro",
+     "s": 496.06,
+     "e": 496.32
+    }
+   ]
+  },
+  {
+   "start": 496.32,
+   "end": 498.86,
+   "words": [
+    {
+     "w": "etgan.",
+     "s": 496.32,
+     "e": 496.6
+    },
+    {
+     "w": "Keyinchalik",
+     "s": 496.82,
+     "e": 497.62
+    },
+    {
+     "w": "esa",
+     "s": 497.62,
+     "e": 497.82
+    },
+    {
+     "w": "«Tohir",
+     "s": 497.82,
+     "e": 498.32
+    },
+    {
+     "w": "va",
+     "s": 498.32,
+     "e": 498.42
+    },
+    {
+     "w": "Zuhra.",
+     "s": 498.42,
+     "e": 498.74
+    }
+   ]
+  },
+  {
+   "start": 498.88,
+   "end": 503.62,
+   "words": [
+    {
+     "w": "Yangi",
+     "s": 498.88,
+     "e": 499.36
+    },
+    {
+     "w": "talqin»,",
+     "s": 499.36,
+     "e": 499.8
+    },
+    {
+     "w": "«Muhabbat",
+     "s": 499.92,
+     "e": 500.66
+    },
+    {
+     "w": "sinovlari",
+     "s": 500.66,
+     "e": 501.2
+    },
+    {
+     "w": "2»",
+     "s": 501.2,
+     "e": 501.58
+    },
+    {
+     "w": "hamda",
+     "s": 501.58,
+     "e": 501.94
+    },
+    {
+     "w": "«Sarvinoz»",
+     "s": 501.94,
+     "e": 502.999
+    },
+    {
+     "w": "kabi",
+     "s": 502.999,
+     "e": 503.22
+    },
+    {
+     "w": "filmlarda",
+     "s": 503.22,
+     "e": 503.64
+    }
+   ]
+  },
+  {
+   "start": 503.64,
+   "end": 505.74,
+   "words": [
+    {
+     "w": "ham",
+     "s": 503.64,
+     "e": 503.825
+    },
+    {
+     "w": "tomoshabinlar",
+     "s": 503.825,
+     "e": 504.42
+    },
+    {
+     "w": "qarshisida",
+     "s": 504.42,
+     "e": 504.84
+    },
+    {
+     "w": "namoyon",
+     "s": 504.84,
+     "e": 505.26
+    },
+    {
+     "w": "bo‘lgan.",
+     "s": 505.26,
+     "e": 505.66
+    }
+   ]
+  },
+  {
+   "start": 505.76,
+   "end": 507.74,
+   "words": [
+    {
+     "w": "Va",
+     "s": 505.76,
+     "e": 506.32
+    },
+    {
+     "w": "nihoyat,",
+     "s": 506.32,
+     "e": 506.92
+    },
+    {
+     "w": "o‘ninchi",
+     "s": 506.94,
+     "e": 507.3
+    },
+    {
+     "w": "fakt:",
+     "s": 507.3,
+     "e": 507.58
+    }
+   ]
+  },
+  {
+   "start": 507.76,
+   "end": 511.1,
+   "words": [
+    {
+     "w": "uning",
+     "s": 507.76,
+     "e": 508.22
+    },
+    {
+     "w": "xalqaro",
+     "s": 508.22,
+     "e": 508.68
+    },
+    {
+     "w": "unvonlari",
+     "s": 508.68,
+     "e": 509.32
+    },
+    {
+     "w": "va",
+     "s": 509.32,
+     "e": 509.42
+    },
+    {
+     "w": "san’atdagi",
+     "s": 509.42,
+     "e": 510.1
+    },
+    {
+     "w": "davomchisi",
+     "s": 510.1,
+     "e": 510.66
+    },
+    {
+     "w": "haqida.",
+     "s": 510.66,
+     "e": 511.0
+    }
+   ]
+  },
+  {
+   "start": 511.12,
+   "end": 514.809,
+   "words": [
+    {
+     "w": "Yulduz",
+     "s": 511.12,
+     "e": 511.76
+    },
+    {
+     "w": "Usmonova",
+     "s": 511.76,
+     "e": 512.24
+    },
+    {
+     "w": "bitta",
+     "s": 512.24,
+     "e": 512.62
+    },
+    {
+     "w": "emas,",
+     "s": 512.62,
+     "e": 512.88
+    },
+    {
+     "w": "bir",
+     "s": 512.88,
+     "e": 513.1
+    },
+    {
+     "w": "nechta",
+     "s": 513.1,
+     "e": 513.52
+    },
+    {
+     "w": "qardosh",
+     "s": 513.52,
+     "e": 513.94
+    },
+    {
+     "w": "davlatlarning",
+     "s": 513.94,
+     "e": 514.46
+    },
+    {
+     "w": "eng",
+     "s": 514.46,
+     "e": 514.829
+    }
+   ]
+  },
+  {
+   "start": 514.829,
+   "end": 517.76,
+   "words": [
+    {
+     "w": "oliy",
+     "s": 514.829,
+     "e": 515.241
+    },
+    {
+     "w": "e’tirofiga",
+     "s": 515.241,
+     "e": 515.875
+    },
+    {
+     "w": "sazovor",
+     "s": 515.875,
+     "e": 516.226
+    },
+    {
+     "w": "bo‘lgan",
+     "s": 516.226,
+     "e": 516.48
+    },
+    {
+     "w": "kamyob",
+     "s": 516.48,
+     "e": 517.17
+    },
+    {
+     "w": "san’atkor.",
+     "s": 517.17,
+     "e": 517.62
+    }
+   ]
+  },
+  {
+   "start": 517.78,
+   "end": 521.38,
+   "words": [
+    {
+     "w": "U",
+     "s": 517.78,
+     "e": 518.288
+    },
+    {
+     "w": "O‘zbekiston",
+     "s": 518.288,
+     "e": 518.969
+    },
+    {
+     "w": "va",
+     "s": 518.969,
+     "e": 519.151
+    },
+    {
+     "w": "Qoraqalpog‘iston",
+     "s": 519.151,
+     "e": 519.864
+    },
+    {
+     "w": "xalq",
+     "s": 519.864,
+     "e": 520.24
+    },
+    {
+     "w": "artisti",
+     "s": 520.24,
+     "e": 520.64
+    },
+    {
+     "w": "bo‘lish",
+     "s": 520.64,
+     "e": 520.88
+    },
+    {
+     "w": "bilan",
+     "s": 520.88,
+     "e": 521.1
+    },
+    {
+     "w": "birga,",
+     "s": 521.1,
+     "e": 521.28
+    }
+   ]
+  },
+  {
+   "start": 521.4,
+   "end": 525.62,
+   "words": [
+    {
+     "w": "Qozog‘iston,",
+     "s": 521.4,
+     "e": 522.28
+    },
+    {
+     "w": "Turkmaniston",
+     "s": 522.48,
+     "e": 522.98
+    },
+    {
+     "w": "va",
+     "s": 522.98,
+     "e": 523.22
+    },
+    {
+     "w": "Tojikistonning",
+     "s": 523.22,
+     "e": 523.96
+    },
+    {
+     "w": "ham",
+     "s": 523.96,
+     "e": 524.18
+    },
+    {
+     "w": "yuksak",
+     "s": 524.18,
+     "e": 524.7
+    },
+    {
+     "w": "faxriy",
+     "s": 524.7,
+     "e": 525.1
+    },
+    {
+     "w": "unvonlariga",
+     "s": 525.1,
+     "e": 525.64
+    }
+   ]
+  },
+  {
+   "start": 525.64,
+   "end": 526.32,
+   "words": [
+    {
+     "w": "ega.",
+     "s": 525.64,
+     "e": 525.82
+    }
+   ]
+  },
+  {
+   "start": 526.56,
+   "end": 531.06,
+   "words": [
+    {
+     "w": "2024-yilda",
+     "s": 526.56,
+     "e": 527.32
+    },
+    {
+     "w": "esa",
+     "s": 527.32,
+     "e": 527.66
+    },
+    {
+     "w": "unga",
+     "s": 527.66,
+     "e": 527.92
+    },
+    {
+     "w": "«Tojikiston",
+     "s": 528.42,
+     "e": 528.76
+    },
+    {
+     "w": "xalq",
+     "s": 528.76,
+     "e": 529.12
+    },
+    {
+     "w": "hofizi»",
+     "s": 529.12,
+     "e": 529.52
+    },
+    {
+     "w": "unvoni",
+     "s": 529.52,
+     "e": 529.82
+    },
+    {
+     "w": "hamda",
+     "s": 529.82,
+     "e": 530.16
+    },
+    {
+     "w": "«Hamdo‘stlik",
+     "s": 530.16,
+     "e": 531.08
+    }
+   ]
+  },
+  {
+   "start": 531.08,
+   "end": 533.16,
+   "words": [
+    {
+     "w": "yulduzlari»",
+     "s": 531.08,
+     "e": 531.66
+    },
+    {
+     "w": "xalqaro",
+     "s": 531.66,
+     "e": 532.02
+    },
+    {
+     "w": "mukofoti",
+     "s": 532.02,
+     "e": 532.5
+    },
+    {
+     "w": "topshirildi.",
+     "s": 532.5,
+     "e": 532.94
+    }
+   ]
+  },
+  {
+   "start": 533.18,
+   "end": 537.469,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 533.18,
+     "e": 533.86
+    },
+    {
+     "w": "san’atdagi",
+     "s": 533.86,
+     "e": 534.36
+    },
+    {
+     "w": "mashaqqatli",
+     "s": 534.36,
+     "e": 535.28
+    },
+    {
+     "w": "va",
+     "s": 535.28,
+     "e": 535.36
+    },
+    {
+     "w": "sharafli",
+     "s": 535.36,
+     "e": 535.92
+    },
+    {
+     "w": "yo‘lini",
+     "s": 535.92,
+     "e": 536.18
+    },
+    {
+     "w": "bugun",
+     "s": 536.18,
+     "e": 536.46
+    },
+    {
+     "w": "yagona",
+     "s": 536.46,
+     "e": 537.184
+    },
+    {
+     "w": "qizi,",
+     "s": 537.184,
+     "e": 537.489
+    }
+   ]
+  },
+  {
+   "start": 537.489,
+   "end": 541.62,
+   "words": [
+    {
+     "w": "millionlab",
+     "s": 537.489,
+     "e": 538.28
+    },
+    {
+     "w": "muxlislarga",
+     "s": 538.28,
+     "e": 538.84
+    },
+    {
+     "w": "ega",
+     "s": 538.84,
+     "e": 538.98
+    },
+    {
+     "w": "mashhur",
+     "s": 538.98,
+     "e": 539.64
+    },
+    {
+     "w": "xonanda",
+     "s": 539.64,
+     "e": 539.98
+    },
+    {
+     "w": "Nilufar",
+     "s": 539.98,
+     "e": 540.6
+    },
+    {
+     "w": "Usmonova",
+     "s": 540.6,
+     "e": 541.08
+    },
+    {
+     "w": "munosib",
+     "s": 541.08,
+     "e": 541.64
+    }
+   ]
+  },
+  {
+   "start": 541.64,
+   "end": 542.6,
+   "words": [
+    {
+     "w": "davom",
+     "s": 541.64,
+     "e": 541.86
+    },
+    {
+     "w": "ettirib",
+     "s": 541.86,
+     "e": 542.16
+    },
+    {
+     "w": "kelmoqda.",
+     "s": 542.16,
+     "e": 542.48
+    }
+   ]
+  },
+  {
+   "start": 542.62,
+   "end": 546.32,
+   "words": [
+    {
+     "w": "Mana,",
+     "s": 542.62,
+     "e": 543.188
+    },
+    {
+     "w": "o‘zbek",
+     "s": 543.188,
+     "e": 543.944
+    },
+    {
+     "w": "estradasining",
+     "s": 543.944,
+     "e": 544.58
+    },
+    {
+     "w": "primadonnasi",
+     "s": 544.58,
+     "e": 545.319
+    },
+    {
+     "w": "Yulduz",
+     "s": 545.319,
+     "e": 545.559
+    },
+    {
+     "w": "Usmonova",
+     "s": 545.559,
+     "e": 545.96
+    },
+    {
+     "w": "haqidagi",
+     "s": 545.96,
+     "e": 546.34
+    }
+   ]
+  },
+  {
+   "start": 546.34,
+   "end": 550.3,
+   "words": [
+    {
+     "w": "eng",
+     "s": 546.34,
+     "e": 546.639
+    },
+    {
+     "w": "hayratlanarli,",
+     "s": 546.639,
+     "e": 547.507
+    },
+    {
+     "w": "ko‘pchilik",
+     "s": 547.507,
+     "e": 548.32
+    },
+    {
+     "w": "bilmaydigan",
+     "s": 548.32,
+     "e": 548.92
+    },
+    {
+     "w": "o‘nta",
+     "s": 548.92,
+     "e": 549.384
+    },
+    {
+     "w": "fakt",
+     "s": 549.384,
+     "e": 549.64
+    },
+    {
+     "w": "shulardan",
+     "s": 549.64,
+     "e": 550.32
+    }
+   ]
+  },
+  {
+   "start": 550.32,
+   "end": 554.8,
+   "words": [
+    {
+     "w": "iborat",
+     "s": 550.32,
+     "e": 550.758
+    },
+    {
+     "w": "edi.",
+     "s": 550.758,
+     "e": 550.903
+    },
+    {
+     "w": "Xo‘sh,",
+     "s": 550.903,
+     "e": 552.057
+    },
+    {
+     "w": "ushbu",
+     "s": 552.057,
+     "e": 552.34
+    },
+    {
+     "w": "faktlardan",
+     "s": 552.34,
+     "e": 552.77
+    },
+    {
+     "w": "qaysi",
+     "s": 552.77,
+     "e": 553.252
+    },
+    {
+     "w": "biri",
+     "s": 553.252,
+     "e": 553.471
+    },
+    {
+     "w": "sizni",
+     "s": 553.471,
+     "e": 553.658
+    },
+    {
+     "w": "eng",
+     "s": 553.658,
+     "e": 553.811
+    },
+    {
+     "w": "ko‘p",
+     "s": 553.811,
+     "e": 554.08
+    },
+    {
+     "w": "ajablantirdi?",
+     "s": 554.08,
+     "e": 554.68
+    }
+   ]
+  },
+  {
+   "start": 554.82,
+   "end": 558.76,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 554.82,
+     "e": 555.32
+    },
+    {
+     "w": "bir",
+     "s": 555.32,
+     "e": 555.9
+    },
+    {
+     "w": "paytlar",
+     "s": 555.9,
+     "e": 556.2
+    },
+    {
+     "w": "deputat",
+     "s": 556.2,
+     "e": 556.36
+    },
+    {
+     "w": "bo‘lganimi,",
+     "s": 556.36,
+     "e": 556.88
+    },
+    {
+     "w": "Yevropa",
+     "s": 556.96,
+     "e": 557.9
+    },
+    {
+     "w": "qirolichasi",
+     "s": 557.9,
+     "e": 558.28
+    },
+    {
+     "w": "ishtirokidagi",
+     "s": 558.28,
+     "e": 558.78
+    }
+   ]
+  },
+  {
+   "start": 558.78,
+   "end": 562.2,
+   "words": [
+    {
+     "w": "festivalda",
+     "s": 558.78,
+     "e": 559.058
+    },
+    {
+     "w": "kuylaganimi",
+     "s": 559.058,
+     "e": 559.495
+    },
+    {
+     "w": "yoki",
+     "s": 559.495,
+     "e": 559.78
+    },
+    {
+     "w": "bolaligida",
+     "s": 560.17,
+     "e": 560.6
+    },
+    {
+     "w": "«boyning",
+     "s": 560.6,
+     "e": 560.72
+    },
+    {
+     "w": "qizi»",
+     "s": 560.72,
+     "e": 561.18
+    },
+    {
+     "w": "deb",
+     "s": 561.18,
+     "e": 561.48
+    },
+    {
+     "w": "atalganimi?",
+     "s": 561.48,
+     "e": 562.12
+    }
+   ]
+  },
+  {
+   "start": 562.22,
+   "end": 564.9,
+   "words": [
+    {
+     "w": "Fikringizni",
+     "s": 562.22,
+     "e": 562.98
+    },
+    {
+     "w": "albatta",
+     "s": 562.98,
+     "e": 563.7
+    },
+    {
+     "w": "izohlarda",
+     "s": 563.7,
+     "e": 564.24
+    },
+    {
+     "w": "yozib",
+     "s": 564.24,
+     "e": 564.48
+    },
+    {
+     "w": "qoldiring.",
+     "s": 564.48,
+     "e": 564.8
+    }
+   ]
+  },
+  {
+   "start": 564.92,
+   "end": 569.32,
+   "words": [
+    {
+     "w": "Agar",
+     "s": 564.92,
+     "e": 565.7
+    },
+    {
+     "w": "shunday",
+     "s": 565.7,
+     "e": 566.1
+    },
+    {
+     "w": "o‘nta",
+     "s": 566.1,
+     "e": 566.52
+    },
+    {
+     "w": "fakt",
+     "s": 566.52,
+     "e": 566.86
+    },
+    {
+     "w": "turkumidagi",
+     "s": 566.86,
+     "e": 567.5
+    },
+    {
+     "w": "keyingi",
+     "s": 567.5,
+     "e": 568.08
+    },
+    {
+     "w": "videoni",
+     "s": 568.08,
+     "e": 568.5
+    },
+    {
+     "w": "yana",
+     "s": 568.5,
+     "e": 568.94
+    },
+    {
+     "w": "boshqa",
+     "s": 568.94,
+     "e": 569.34
+    }
+   ]
+  },
+  {
+   "start": 569.34,
+   "end": 572.98,
+   "words": [
+    {
+     "w": "bir",
+     "s": 569.34,
+     "e": 569.42
+    },
+    {
+     "w": "sevimli",
+     "s": 569.42,
+     "e": 570.0
+    },
+    {
+     "w": "o‘zbek",
+     "s": 570.0,
+     "e": 570.46
+    },
+    {
+     "w": "san’atkorimiz",
+     "s": 570.46,
+     "e": 571.1
+    },
+    {
+     "w": "haqida",
+     "s": 571.1,
+     "e": 571.42
+    },
+    {
+     "w": "tayyorlashimizni",
+     "s": 571.42,
+     "e": 572.28
+    },
+    {
+     "w": "istasangiz,",
+     "s": 572.28,
+     "e": 572.96
+    }
+   ]
+  },
+  {
+   "start": 573.0,
+   "end": 577.78,
+   "words": [
+    {
+     "w": "uning",
+     "s": 573.0,
+     "e": 573.64
+    },
+    {
+     "w": "ismini",
+     "s": 573.64,
+     "e": 574.12
+    },
+    {
+     "w": "izohda",
+     "s": 574.12,
+     "e": 574.74
+    },
+    {
+     "w": "yozing,",
+     "s": 574.74,
+     "e": 575.12
+    },
+    {
+     "w": "kanalga",
+     "s": 575.28,
+     "e": 576.02
+    },
+    {
+     "w": "obuna",
+     "s": 576.02,
+     "e": 576.44
+    },
+    {
+     "w": "bo‘ling",
+     "s": 576.44,
+     "e": 576.76
+    },
+    {
+     "w": "va",
+     "s": 576.76,
+     "e": 576.94
+    },
+    {
+     "w": "layk",
+     "s": 576.94,
+     "e": 577.26
+    },
+    {
+     "w": "bosishni",
+     "s": 577.26,
+     "e": 577.8
+    }
+   ]
+  },
+  {
+   "start": 577.8,
+   "end": 582.12,
+   "words": [
+    {
+     "w": "unutmang.",
+     "s": 577.8,
+     "e": 578.48
+    },
+    {
+     "w": "Keyingi",
+     "s": 578.56,
+     "e": 579.3
+    },
+    {
+     "w": "qiziqarli",
+     "s": 579.3,
+     "e": 579.76
+    },
+    {
+     "w": "videolarda",
+     "s": 579.76,
+     "e": 580.3
+    },
+    {
+     "w": "ko‘rishguncha,",
+     "s": 580.3,
+     "e": 580.88
+    },
+    {
+     "w": "xayr!",
+     "s": 580.88,
+     "e": 581.32
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "start": 52.6,
+   "end": 138.5,
+   "n": "1-FAKT",
+   "title": "Bolaligi"
+  },
+  {
+   "start": 138.5,
+   "end": 197.8,
+   "n": "2-FAKT",
+   "title": "Taqdirli uchrashuv"
+  },
+  {
+   "start": 197.8,
+   "end": 252.9,
+   "n": "3-FAKT",
+   "title": "Mahsuldorlik"
+  },
+  {
+   "start": 252.9,
+   "end": 309.9,
+   "n": "4-FAKT",
+   "title": "Yevropa"
+  },
+  {
+   "start": 309.9,
+   "end": 342.7,
+   "n": "5-FAKT",
+   "title": "Tillar"
+  },
+  {
+   "start": 342.7,
+   "end": 375.6,
+   "n": "6-FAKT",
+   "title": "Siyosat"
+  },
+  {
+   "start": 375.6,
+   "end": 418.8,
+   "n": "7-FAKT",
+   "title": "Turkiya"
+  },
+  {
+   "start": 418.8,
+   "end": 458.8,
+   "n": "8-FAKT",
+   "title": "Qaytish"
+  },
+  {
+   "start": 458.8,
+   "end": 505.8,
+   "n": "9-FAKT",
+   "title": "To‘y va kino"
+  },
+  {
+   "start": 505.8,
+   "end": 542.6,
+   "n": "10-FAKT",
+   "title": "E’tirof"
+  }
+ ]
+}

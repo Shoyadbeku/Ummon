@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Clip segments cut from YouTube sources (≈500 MB) — regenerate: python3 scripts/storyboard.py --cut
+public/media/
+public/audio/mix.wav
