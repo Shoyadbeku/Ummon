@@ -57,31 +57,88 @@ def _norm(t):
 
 
 def align_script(words, script):
-    """Puts the words of the user's script onto Whisper's timeline."""
+    """Puts the words of the user's script onto Whisper's timeline.
+
+    Fuzzy word alignment (Needleman-Wunsch with spelling similarity), so misheard words
+    such as "maqsuatlarini" still line up with "mahsulotlarini".
+    """
+    from rapidfuzz import fuzz
     target = script.split()
     if not target or not words:
         return words
     a = [_norm(w["w"]) for w in words]
     b = [_norm(t) for t in target]
-    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
-    times = [None] * len(target)
-    for tag, i1, i2, j1, j2 in sm.get_opcodes():
-        if tag == "equal":
-            for k in range(i2 - i1):
-                times[j1 + k] = (words[i1 + k]["s"], words[i1 + k]["e"])
-        elif i2 > i1:
-            # Spread the replaced span's time evenly over the script words.
-            s, e = words[i1]["s"], words[i2 - 1]["e"]
-            n = j2 - j1
-            for k in range(n):
-                times[j1 + k] = (s + (e - s) * k / n, s + (e - s) * (k + 1) / n)
-    # Script words that matched nothing get times between their neighbours.
-    for j in range(len(target)):
-        if times[j] is None:
-            prev = next((times[k][1] for k in range(j - 1, -1, -1) if times[k]), words[0]["s"])
-            nxt = next((times[k][0] for k in range(j + 1, len(target)) if times[k]), prev + 0.3)
-            times[j] = (prev, max(prev + 0.05, min(nxt, prev + 0.4)))
-    return [{"w": t, "s": round(s, 3), "e": round(e, 3)} for t, (s, e) in zip(target, times)]
+    n, m = len(a), len(b)
+    gap = -0.4
+    score = np.zeros((n + 1, m + 1), np.float32)
+    back = np.zeros((n + 1, m + 1), np.int8)  # 0 diag, 1 up (skip whisper), 2 left (skip script)
+    score[:, 0] = np.arange(n + 1) * gap
+    score[0, :] = np.arange(m + 1) * gap
+    back[1:, 0] = 1
+    back[0, 1:] = 2
+    for i in range(1, n + 1):
+        ai = a[i - 1]
+        for j in range(max(1, int(i * m / n) - 60), min(m, int(i * m / n) + 60) + 1):
+            sim = fuzz.ratio(ai, b[j - 1]) / 100.0 * 2 - 1  # -1..1
+            d = score[i - 1, j - 1] + sim
+            u = score[i - 1, j] + gap
+            l = score[i, j - 1] + gap
+            if d >= u and d >= l:
+                score[i, j], back[i, j] = d, 0
+            elif u >= l:
+                score[i, j], back[i, j] = u, 1
+            else:
+                score[i, j], back[i, j] = l, 2
+        lo = max(1, int(i * m / n) - 60)
+        if lo > 1:
+            score[i, 1:lo] = -1e9
+        hi = min(m, int(i * m / n) + 60)
+        if hi < m:
+            score[i, hi + 1:] = -1e9
+    times = [None] * m
+    i, j = n, m
+    while i > 0 or j > 0:
+        if i > 0 and j > 0 and back[i, j] == 0:
+            times[j - 1] = (words[i - 1]["s"], words[i - 1]["e"])
+            i, j = i - 1, j - 1
+        elif i > 0 and (j == 0 or back[i, j] == 1):
+            i -= 1  # Whisper word with no script word (noise, filler)
+        else:
+            j -= 1
+    # Script words with no Whisper partner share the gap between their neighbours.
+    k = 0
+    while k < m:
+        if times[k] is not None:
+            k += 1
+            continue
+        e = k
+        while e < m and times[e] is None:
+            e += 1
+        t0 = times[k - 1][1] if k > 0 else words[0]["s"]
+        t1 = times[e][0] if e < m else words[-1]["e"]
+        t1 = max(t1, t0 + 0.12 * (e - k))
+        for q in range(k, e):
+            times[q] = (t0 + (t1 - t0) * (q - k) / (e - k), t0 + (t1 - t0) * (q - k + 1) / (e - k))
+        k = e
+    # Merge words where one Whisper word was split over several script words.
+    out = []
+    for t, (s0, e0) in zip(target, times):
+        if out and s0 < out[-1]["s"] + 0.01:
+            s0 = out[-1]["s"]
+        out.append({"w": t, "s": round(s0, 3), "e": round(max(e0, s0 + 0.05), 3)})
+    # Duplicate times (two script words on one Whisper word): split that span.
+    i = 0
+    while i < len(out):
+        j = i
+        while j + 1 < len(out) and out[j + 1]["s"] == out[i]["s"]:
+            j += 1
+        if j > i:
+            s0, e0 = out[i]["s"], max(o["e"] for o in out[i:j + 1])
+            for q in range(i, j + 1):
+                out[q]["s"] = round(s0 + (e0 - s0) * (q - i) / (j - i + 1), 3)
+                out[q]["e"] = round(s0 + (e0 - s0) * (q - i + 1) / (j - i + 1), 3)
+        i = j + 1
+    return out
 
 
 def sentences(words, max_len=14.0):

@@ -48,7 +48,8 @@ def _fold(s):
 
 def stems(word):
     """Possible stems of an Uzbek word (case/plural/possessive suffixes removed)."""
-    w = _fold(word.split("-")[0])
+    word = re.split(r"['’‘ʼ`-](?=[a-zA-Z]{1,8}$)", word)[0]
+    w = _fold(word)
     out = [w]
     for _ in range(2):
         for suf in SUFFIXES:
@@ -89,13 +90,13 @@ def match_gazetteer(phrase):
             sc = fuzz.ratio(st, name)
             if sc > best_score or (sc == best_score and item["kind"] == "country"):
                 best, best_score = item, sc
-    need = 100 if len(_fold(phrase)) < 5 else 86
+    need = 100 if len(_fold(phrase)) < 5 else 90
     return (best, best_score) if best_score >= need else (None, best_score)
 
 
 def search(text, lang="uz"):
     def fetch():
-        r = http_get(API, {"action": "wbsearchentities", "search": text, "language": lang,
+        r = http_get(API, host_delay=0.6, params={"action": "wbsearchentities", "search": text, "language": lang,
                            "uselang": "en", "type": "item", "limit": 7, "format": "json"})
         return r.json().get("search", []) if r is not None and r.ok else None
     return cached_json(f"wbsearch:{lang}:{text}", fetch) or []
@@ -129,7 +130,7 @@ def get_entities(qids):
             todo.append(q)
     for i in range(0, len(todo), 40):
         chunk = todo[i:i + 40]
-        r = http_get(API, {"action": "wbgetentities", "ids": "|".join(chunk),
+        r = http_get(API, host_delay=0.6, params={"action": "wbgetentities", "ids": "|".join(chunk),
                            "props": "labels|descriptions|claims|sitelinks", "languages": "en|uz",
                            "format": "json"}, timeout=60)
         if r is None or not r.ok:
@@ -189,17 +190,33 @@ def summarize(ent):
 
 def resolve_name(phrase, min_sitelinks=12, lang="uz"):
     """Links a name heard in the narration to a Wikidata item, or returns None."""
+    if _fold(phrase) in STOPWORDS:
+        return None
     variants = []
     for v in ([phrase] + stems(phrase)) if " " not in phrase else [phrase]:
         if v and v not in variants and len(v) >= 2:
             variants.append(v)
     cands = {}
     for v in variants[:3]:
-        for hit in search(v, lang) + (search(v, "en") if lang != "en" else []):
-            text = hit.get("match", {}).get("text") or hit.get("label", "")
-            sc = max(fuzz.ratio(_fold(v), _fold(text)), fuzz.ratio(_fold(v), _fold(hit.get("label", ""))))
-            if sc >= 85:
-                cands[hit["id"]] = max(cands.get(hit["id"], 0), sc)
+        for lg in ([lang, "en"] if lang != "en" else ["en"]):
+            if lg != lang and cands:
+                break
+            for hit in search(v, lg):
+                fv = _fold(v)
+                best = 0
+                for text in {hit.get("match", {}).get("text", ""), hit.get("label", "")}:
+                    ft = _fold(text)
+                    sc = fuzz.ratio(fv, ft)
+                    # "Candy Crush" -> "Candy Crush Saga": a whole-word prefix of the title.
+                    if len(fv) >= 5 and (ft.startswith(fv + " ") or ft.startswith(fv + ":")):
+                        sc = max(sc, 90)
+                    best = max(best, sc)
+                if best >= 85:
+                    cands[hit["id"]] = max(cands.get(hit["id"], 0), best)
+            if any(sc >= 95 for sc in cands.values()):
+                break
+        if cands:
+            break
     if not cands:
         return None
     ents = get_entities(list(cands))
@@ -210,3 +227,57 @@ def resolve_name(phrase, min_sitelinks=12, lang="uz"):
 
 def entity(qid):
     return get_entities([qid]).get(qid) if qid else None
+
+
+def case_stems(word):
+    """Like stems(), but keeps the original letter case (for Wikipedia titles)."""
+    word = re.split(r"['’‘ʼ`-](?=[a-zA-Z]{1,8}$)", word.strip("\"“”«»()[],.;:!?"))[0]
+    out = []
+    for st in stems(word):
+        cut = word[: len(st)] if len(st) <= len(word) else word
+        for v in (cut, cut[:1].upper() + cut[1:].lower(), cut.upper() if len(cut) <= 5 else None):
+            if v and len(v) >= 2 and v not in out:
+                out.append(v)
+    return out
+
+
+def wikipedia_qids(titles, wiki="en"):
+    """Batch title -> Wikidata id lookup through Wikipedia (follows redirects)."""
+    result = {}
+    titles = [t for t in dict.fromkeys(titles) if t]
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+
+        def fetch():
+            r = http_get(f"https://{wiki}.wikipedia.org/w/api.php", host_delay=0.3, params={
+                "action": "query", "titles": "|".join(chunk), "redirects": 1, "prop": "pageprops",
+                "ppprop": "wikibase_item|disambiguation", "format": "json", "formatversion": 2})
+            return r.json() if r is not None and r.ok else None
+        data = cached_json(f"wptitles:{wiki}:" + "|".join(chunk), fetch) or {}
+        q = data.get("query", {})
+        to_final = {}
+        for n in q.get("normalized", []):
+            to_final[n["from"]] = n["to"]
+        redirects = {r["from"]: r["to"] for r in q.get("redirects", [])}
+        pages = {p["title"]: p for p in q.get("pages", [])}
+        for t in chunk:
+            cur = to_final.get(t, t)
+            for _ in range(3):
+                if cur in redirects:
+                    cur = redirects[cur]
+            p = pages.get(cur)
+            pp = (p or {}).get("pageprops", {})
+            if p and "missing" not in p and "wikibase_item" in pp and "disambiguation" not in pp:
+                result[t] = pp["wikibase_item"]
+    return result
+
+
+def resolve_many(phrases, lang="uz"):
+    """Links many names at once: {phrase: [(variant, qid), ...]} via Wikipedia titles."""
+    variants = {p: case_stems(p) if " " not in p else [p, p.title()] for p in phrases}
+    allv = [v for vs in variants.values() for v in vs]
+    found = wikipedia_qids(allv, "en")
+    rest = [v for v in allv if v not in found]
+    if lang != "en" and rest:
+        found.update(wikipedia_qids(rest, lang))
+    return {p: [(v, found[v]) for v in vs if v in found] for p, vs in variants.items()}

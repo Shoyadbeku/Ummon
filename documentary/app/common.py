@@ -22,27 +22,40 @@ SIZES = {"9:16": (1080, 1920), "16:9": (1920, 1080)}
 
 _session = requests.Session()
 _session.headers["User-Agent"] = UA
+# Optional free Wikimedia API token (api.wikimedia.org) for higher rate limits.
+WIKIMEDIA_TOKEN = os.environ.get("WIKIMEDIA_TOKEN", "")
 _lock = threading.Lock()
 _last_call = {}
 
 
-def http_get(url, params=None, host_delay=0.05, timeout=30, retries=4, **kw):
-    """GET with a polite per-host delay and retries on 429/5xx."""
+DEADLINE = {"t": None}  # optional global deadline (epoch seconds) for slow research
+
+
+def http_get(url, params=None, host_delay=0.05, timeout=30, retries=4, max_wait=30.0, **kw):
+    """GET with a polite per-host delay and retries on 429/5xx (honours Retry-After)."""
     host = url.split("/")[2]
     for attempt in range(retries):
+        if DEADLINE["t"] and time.time() > DEADLINE["t"]:
+            return None
         with _lock:
             wait = _last_call.get(host, 0) + host_delay - time.time()
             if wait > 0:
                 time.sleep(wait)
             _last_call[host] = time.time()
         try:
-            r = _session.get(url, params=params, timeout=timeout, **kw)
+            headers = kw.pop("headers", {}) or {}
+            if WIKIMEDIA_TOKEN and ("wikidata.org" in host or "wikimedia.org" in host or "wikipedia.org" in host):
+                headers["Authorization"] = "Bearer " + WIKIMEDIA_TOKEN
+            r = _session.get(url, params=params, timeout=timeout, headers=headers, **kw)
         except requests.RequestException:
             time.sleep(1.5 * (attempt + 1))
             continue
         if r.status_code in (429, 500, 502, 503, 504):
-            time.sleep(float(r.headers.get("Retry-After", 2 * (attempt + 1))) if
-                       (r.headers.get("Retry-After") or "").isdigit() else 2 * (attempt + 1))
+            ra = r.headers.get("Retry-After") or ""
+            wait = min(max_wait, float(ra)) if ra.isdigit() else 2 * (attempt + 1)
+            if DEADLINE["t"]:
+                wait = min(wait, max(0.0, DEADLINE["t"] - time.time()))
+            time.sleep(wait)
             continue
         return r
     return None
@@ -67,7 +80,7 @@ def download(url, ext=".bin"):
     path = os.path.join(CACHE_DIR, "files", hashlib.sha1(url.encode()).hexdigest() + ext)
     if os.path.exists(path):
         return path
-    r = http_get(url, timeout=60, host_delay=0.2)
+    r = http_get(url, timeout=60, host_delay=0.5, retries=5, max_wait=45)
     if r is None or r.status_code != 200:
         return None
     os.makedirs(os.path.dirname(path), exist_ok=True)

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0b0f14">
+<title>Ummon Hujjatli — AI hujjatli video muharriri</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◉</span> Ummon <b>Hujjatli</b></div>
+  <div class="tag">Ovoz yuklang → animatsion xaritali hujjatli video</div>
+</header>
+
+<main>
+  <ol class="steps" id="steps">
+    <li data-step="upload"><span>1</span>Ovoz</li>
+    <li data-step="transcribe"><span>2</span>Tahlil</li>
+    <li data-step="timeline"><span>3</span>Sahnalar</li>
+    <li data-step="research"><span>4</span>Tasvirlar</li>
+    <li data-step="render"><span>5</span>Render</li>
+    <li data-step="done"><span>6</span>MP4</li>
+  </ol>
+
+  <section class="card" id="form-card">
+    <form id="form">
+      <label class="drop" id="drop">
+        <input type="file" id="audio" name="audio" accept="audio/*,.mp3,.wav,.m4a,.mp4,.mov" required>
+        <div class="drop-icon">🎙️</div>
+        <div class="drop-text" id="drop-text">Ovoz faylini tanlang (MP3, WAV, M4A)</div>
+        <div class="muted">yoki shu yerga tashlang</div>
+      </label>
+
+      <label class="field">
+        <span>Ssenariy matni <em>(ixtiyoriy, lekin tavsiya etiladi)</em></span>
+        <textarea name="script" id="script" rows="5"
+          placeholder="Ovozda o'qilgan matnni shu yerga qo'ying. Ismlar va joy nomlari aniq yoziladi, tasvirlar to'g'ri tanlanadi."></textarea>
+      </label>
+
+      <div class="row">
+        <label class="field">
+          <span>Format</span>
+          <select name="aspect" id="aspect">
+            <option value="9:16">9:16 — Shorts / Reels (1080×1920)</option>
+            <option value="16:9">16:9 — YouTube (1920×1080)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Nutqni aniqlash</span>
+          <select name="whisper_model">
+            <option value="large-v3">Eng aniq (large-v3)</option>
+            <option value="large-v3-turbo">Tezroq (large-v3-turbo)</option>
+          </select>
+        </label>
+      </div>
+
+      <details class="more">
+        <summary>Qo'shimcha sozlamalar</summary>
+        <label class="field">
+          <span>Gemini API kaliti <em>(ixtiyoriy, bepul: aistudio.google.com/apikey)</em></span>
+          <input type="password" name="gemini_key" id="gemini_key" autocomplete="off"
+            placeholder="Ssenariysiz ham nomlarni yaxshiroq aniqlash uchun">
+          <small class="muted">Kalit faqat shu brauzerda saqlanadi va serverda faqat shu ish vaqtida xotirada turadi.</small>
+        </label>
+        <label class="field">
+          <span>O'z fon musiqangiz <em>(ixtiyoriy; bo'lmasa, mualliflik huquqisiz musiqa yaratiladi)</em></span>
+          <input type="file" name="music" accept="audio/*">
+        </label>
+      </details>
+
+      <button class="btn primary big" id="go" type="submit">YARATISH</button>
+    </form>
+  </section>
+
+  <section class="card hidden" id="status-card">
+    <div class="status-head">
+      <div>
+        <div class="status-title" id="status-title">Tayyorlanmoqda…</div>
+        <div class="muted" id="status-sub"></div>
+      </div>
+      <button class="btn ghost" id="new-btn" type="button">Yangi video</button>
+    </div>
+    <div class="bar"><div id="bar-fill"></div></div>
+    <div class="stats">
+      <div><b id="st-duration">–</b><span>davomiylik</span></div>
+      <div><b id="st-scenes">–</b><span>sahna</span></div>
+      <div><b id="st-subjects">–</b><span>topilgan nom</span></div>
+      <div><b id="st-media">–</b><span>tasvir</span></div>
+    </div>
+  </section>
+
+  <section class="card hidden" id="result-card">
+    <h2>Tayyor video</h2>
+    <div class="video-wrap"><video id="video" controls playsinline preload="metadata"></video></div>
+    <div class="actions">
+      <a class="btn primary" id="dl" download>MP4 yuklab olish</a>
+      <button class="btn" id="export-btn" type="button">16:9 versiyasini yaratish</button>
+      <a class="btn ghost" id="credits" target="_blank">Manbalar (credits)</a>
+    </div>
+    <p class="muted small">Rasmlar mualliflari va litsenziyalari «Manbalar» faylida. YouTube tavsifiga qo'shib qo'ying.</p>
+  </section>
+
+  <section class="card hidden" id="scenes-card">
+    <h2>Sahnalar</h2>
+    <p class="muted small">Biror sahna yoqmasa, «Qayta yaratish» boshqa haqiqiy rasm yoki boshqa kamera harakatini tanlaydi.</p>
+    <div class="scenes" id="scenes"></div>
+  </section>
+
+  <section class="card hidden" id="transcript-card">
+    <h2>Matn</h2>
+    <p id="transcript" class="transcript"></p>
+    <details><summary>Jarayon jurnali</summary><pre id="log"></pre></details>
+  </section>
+</main>
+
+<footer class="muted small">
+  Ma'lumotlar: Wikidata, Wikimedia Commons, Natural Earth, EOX Sentinel-2 cloudless 2016. Ochiq kodli: faster-whisper, OpenCV, FFmpeg.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
