@@ -299,3 +299,13 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Muz qatlamini 4 ta quti bilan yasama: bevel choklari dron kadrida uzun chiziq bo'lib ko'rinadi — bitta quti + BOOLEAN teshik.
 - Prorub atrofida kamerani muz ichiga qo'yib yuborma (z < 0, |y| > HY): kadr qop-qora/xira chiqadi; kamera suv ustida, teshik ichida tursin.
 - `bpy_prop_collection` qadamli kesimni (`me.vertices[::7]`) qo'llamaydi: `list(me.vertices)[::7]`.
+- Pitsa misoli: `zack_test/tools/get_pitsa.sh`, sahna `zack_test/pitsa/pitsa.py` (stol atrofida 4 qahramon, qo'l IK `Rig.hand`, bosh qarashi
+  `Rig.lookat/look_on`, pishloq iplari STRETCH_TO, ovqat xonasi). Ovoz fayli nomi yana mos kelmadi ("quyosh" -> pitsaning oxirgi bo'lagi).
+- `scene.ray_cast` ni shift ostidan boshla: z=3 dan otilgan nur shiftga (2.75) tegadi va "stol balandligi" 2.8 chiqadi.
+- Poly Haven `dining_table` ustida dasturxon bor, ustki yuza ~0.81 m: Mixamo `Seated_Idle` (qo'llar ~0.71) uchun z bo'yicha 0.852x,
+  `dining_chair_02` ni 1.12x qil (o'rindiq ~0.51, Hips 0.61). Stul suyanchig'i +Y da (o'tirgan odam -Y ga qaraydi, Mixamo root 0 bilan bir xil).
+- Bir nechta `look_on`/`infl` oralig'i ustma-ust tushsa, keyingi chaqiruvning 0 kalitlari oldingisini kesib tashlaydi: qarash ta'sirini
+  oraliqlar ro'yxatidan har kadr uchun max bilan hisobla (`Rig.look_finalize`).
+- Qarash nishonini uzoq oraliqda BEZIER bilan qoldirsang, bosh sekin "suzib" ketadi: yangi nishondan 5 kadr oldin eski qiymatni ushlab tur (`lookat(hold=True)`).
+- Mixamo yuz nuqtalarini taxmin qilma: `Head` ga CHILD_OF qilingan bo'sh ob'ekt (0, 0.09, 0.09) ni o'lchab, kameralarni shunga qur (taxmin 10–15 sm past chiqdi).
+- 40% (432x768), 8 sample: ovqat xonasi, 4 qahramon ~8 s/kadr (520 kadr ≈ 70 daqiqa).
