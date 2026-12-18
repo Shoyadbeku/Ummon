@@ -858,7 +858,7 @@ def f_three(f, t):
 shot("three", 18, f_three, fstop=5.6, seed=8)
 # 8 step1: polga yaqin past burchak, sekin dolly
 def f_step1(f, t):
-    pos = lerp(MEG + V(0.7, -0.9, 0.25), MEG + V(0.45, -0.6, 0.3), ease(t))
+    pos = lerp(MEG + V(0.62, -0.45, 0.3), MEG + V(0.52, -0.42, 0.34), ease(t))   # o'rindiqlar orasida (ray_cast bilan tekshirilgan)
     return pos, MH + V(0, 0, -0.45), MH
 shot("step1", 16, f_step1, fstop=3.2, seed=9, roll=lambda t: 6 - 4 * t)
 # 9 eyes: ko'zlar ekstremal yaqin plan
@@ -869,13 +869,15 @@ shot("eyes", 95, f_eyes, fstop=2.2, seed=10, clip=0.005)
 # 10 stare: yuzlar bo'ylab yon dolly (oxiri Brian)
 FACES = {nm: HP(FILL[nm][1], 470, (0, 0.08, 0.1)) for nm in FILL}
 BRF = HP(brian, 470, (0, 0.08, 0.1))
+KATE_P = {f: HP(FILL["kate"][1], f, (0, 0.08, 0.1)) for f in range(S["stare"][0], S["stare"][1] + 1)}
 def f_stare(f, t):
-    u = ease(t)
-    path = [FACES["kate"], FACES["joe"], BRF]
-    if u < 0.5: tg = lerp(path[0], path[1], u / 0.5)
-    else: tg = lerp(path[1], path[2], (u - 0.5) / 0.5)
-    pos = tg + V(0.35, 0.95, 0.1)                                     # Megan tomondan (orqa-yuqori)
-    return pos, tg, tg
+    # o'rtadagi yo'l o'rindiq/Megan ichidan o'tardi (qora kadrlar): Kate -> Brian jump cut
+    if t < 0.3:
+        u = t / 0.3
+        tg = KATE_P[f]
+        return tg + lerp(V(0.35, 0.95, 0.1), V(0.3, 0.9, 0.08), u), tg, tg
+    u = ease((t - 0.3) / 0.7)
+    return BRF + lerp(V(0.3, 0.9, 0.1), V(0.38, 0.88, 0.12), u), BRF, BRF
 shot("stare", 50, f_stare, fstop=2.4, seed=11)
 # 11 follow: ko'cha, oldidan orqaga yuruvchi past kamera
 def f_follow(f, t):
