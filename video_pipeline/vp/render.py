@@ -190,23 +190,31 @@ class Plan:
                 cx = sc["center"][0] + (ax - sc["center"][0]) * 0.55
                 cy = sc["center"][1] + (ay - sc["center"][1]) * 0.55
                 t0 = max(p["t"] - 0.15, cam.t)
-                cam.move(t0, t0 + 0.6, (cx, cy, sc["close"] * (1 + 0.03 * j)))
+                cam.move(t0, t0 + 0.6, (cx, cy, sc["close"] * (1 + 0.03 * min(j, 4))))
             if sc["question"]:
                 cam.hold(sc["t"] + 1.2)
+        out = self.tl.get("outro")
+        if out:
+            last = scs[-1]
+            t0 = max(out["t"] - 0.2, cam.t)
+            cam.move(t0, t0 + 1.8, (*last["center"], last["fit"] * out.get("zoom", 0.3)))
         cam.hold(self.duration + 1.0)
         self.cam = cam
 
     def _build_cards(self):
         self.cards = []
+        out = self.tl.get("outro")
         for k, sc in enumerate(self.scenes):
-            nxt = self.scenes[k + 1]["t"] - 0.5 if k + 1 < len(self.scenes) else None
+            nxt = self.scenes[k + 1]["t"] - 0.5 if k + 1 < len(self.scenes) else (out["t"] if out else None)
             ppl = sc["people"]
+            park_k = 0.5 * min(1.0, math.sqrt(4 / max(1, len(ppl))))
             for j, p in enumerate(ppl):
                 park = ppl[j + 1]["t"] if j + 1 < len(ppl) else nxt
                 self.cards.append({
                     "scene": k, "t": p["t"], "park": park, "anchor": sc["anchors"][j],
-                    "park_w": 0.5 * self.card_w / sc["close"],  # dunyo birligida
+                    "park_w": park_k * self.card_w / sc["close"],  # dunyo birligida
                     "image": p.get("image"), "name": p["name"], "rgb": sc["rgb"], "sprite": None,
+                    "bg": p.get("bg"), "fg": p.get("fg"),
                 })
 
     def _build_words(self):
@@ -258,6 +266,19 @@ class Renderer:
                 y0 = int((ih - nh) * 0.3)  # yuz odatda tepada
                 im = im.crop((0, y0, iw, y0 + nh))
             return im.resize((cw, ch), Image.LANCZOS)
+        if card.get("bg"):
+            # brend uslubidagi kartochka: o'z rangida katta nom
+            im = Image.new("RGB", (cw, ch), hex_rgb(card["bg"]))
+            d = ImageDraw.Draw(im)
+            fg = hex_rgb(card.get("fg") or "#FFFFFF")
+            if self.font_path:
+                size = int(cw * 0.3)
+                f = ImageFont.truetype(self.font_path, size)
+                while f.getlength(card["name"]) > cw * 0.84 and size > 12:
+                    size = int(size * 0.92)
+                    f = ImageFont.truetype(self.font_path, size)
+                d.text((cw / 2, ch / 2), card["name"], font=f, fill=fg, anchor="mm")
+            return im
         # rasm yo'q: bosh harflar bilan vaqtinchalik rasm
         r, g, b = card["rgb"]
         grad = np.linspace(0, 1, ch)[:, None, None]

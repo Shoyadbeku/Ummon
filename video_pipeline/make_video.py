@@ -97,9 +97,9 @@ def main():
         lang = a.lang or script.get("language")
         matn_path = os.path.join(a.input, "matn.txt")
         matn = open(matn_path, encoding="utf-8").read().split() if os.path.exists(matn_path) else None
-        prompt = " ".join(matn[:60]) if matn else None
-        asr = transcribe(voice, cache, a.model, lang, prompt)
-        words = align_text(matn, asr) if matn else asr
+        prompt = None  # matnni prompt qilib berish Whisper gaplarni tashlab ketishiga sabab bo'ladi
+        asr = transcribe(voice, cache, a.model, lang, prompt, reference=matn)
+        words = align_text(matn, asr, duration) if matn else asr
         print(f"[2/5] {len(words)} so'z vaqti aniqlandi" + (" (matn.txt bilan moslashtirildi)" if matn else ""))
         timeline = build_timeline(script, words, duration)
         timeline["duration"] = duration + 0.6

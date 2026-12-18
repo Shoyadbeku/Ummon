@@ -11,8 +11,19 @@ from rapidfuzz import fuzz
 APOS = "'ʻʼ’‘`´"
 
 
+CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳәөүұңіһ",
+               ["a", "b", "v", "g", "d", "e", "yo", "j", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t",
+                "u", "f", "x", "ts", "ch", "sh", "sh", "", "i", "", "e", "yu", "ya", "o", "q", "g", "h", "a", "o",
+                "u", "u", "ng", "i", "h"]))
+LAT = str.maketrans({"ı": "i", "ş": "sh", "ç": "ch", "ğ": "g", "ə": "a", "ö": "o", "ü": "u", "ā": "a"})
+
+
+def translit(w):
+    return "".join(CYR.get(ch, ch) for ch in w.lower()).translate(LAT)
+
+
 def norm(w):
-    w = w.lower()
+    w = translit(w)
     for a in APOS:
         w = w.replace(a, "")
     return re.sub(r"[^\w]", "", w)
@@ -34,32 +45,105 @@ def audio_duration(path):
     return float(out.strip())
 
 
-def transcribe(path, cache_dir, model="small", language=None, prompt=None):
+def latin_ratio(text):
+    letters = [c for c in text if c.isalpha()]
+    if not letters:
+        return 0.0
+    return sum(1 for c in letters if c.isascii() or c in "ʻʼ’ğışçöüə") / len(letters)
+
+
+def split_on_silence(audio, sr=16000, max_len=9.0, min_gap=0.25):
+    """Audio'ni pauzalar o'rtasidan <= max_len soniyalik bo'laklarga ajratish."""
+    hop = sr // 50  # 20 ms
+    n = len(audio) // hop
+    if n == 0:
+        return [(0, len(audio))]
+    rms = np.sqrt((audio[: n * hop].reshape(n, hop) ** 2).mean(1) + 1e-12)
+    db = 20 * np.log10(rms / (rms.max() + 1e-9))
+    quiet = db < -35
+    cuts = []
+    i = 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            if (j - i) * 0.02 >= min_gap and i > 0 and j < n:
+                cuts.append((i + j) // 2)
+            i = j
+        else:
+            i += 1
+    bounds, start, last = [], 0, None
+    for c in cuts:
+        if (c - start) * 0.02 > max_len and last is not None and last > start:
+            bounds.append((start, last))
+            start = last
+        last = c
+    bounds.append((start, n))
+    return [(a * hop, min(len(audio), b * hop)) for a, b in bounds]
+
+
+def _score(got, ref):
+    if not got:
+        return 0.0
+    if not ref:
+        return latin_ratio(" ".join(w["text"] for w in got))
+    hits = 0
+    for w in got:
+        n = norm(w["text"])
+        if n and max((fuzz.ratio(n, r) for r in ref), default=0) >= 60:
+            hits += 1
+    return hits / len(got)
+
+
+def transcribe(path, cache_dir, model="small", language=None, prompt=None, reference=None):
     h = hashlib.md5(open(path, "rb").read()).hexdigest()[:12]
-    cpath = os.path.join(cache_dir, f"words_{h}_{model}_{language or 'auto'}.json")
+    cpath = os.path.join(cache_dir, f"words_{h}_{model}_{language or 'auto'}{'_ref' if reference else ''}.json")
     if os.path.exists(cpath):
         return json.load(open(cpath, encoding="utf-8"))
     from faster_whisper import WhisperModel
 
     print(f"[speech] Whisper ({model}) ovozni matnga aylantirmoqda...")
     m = WhisperModel(model, device="cpu", compute_type="int8")
-    segs, info = m.transcribe(
-        load_audio_16k(path), word_timestamps=True, language=language,
-        initial_prompt=prompt, vad_filter=False,
-    )
+    audio = load_audio_16k(path)
     words = []
-    for s in segs:
-        for w in s.words or []:
-            t = w.word.strip()
-            if t:
-                words.append({"text": t, "start": round(w.start, 3), "end": round(w.end, 3)})
+    lang_seen = language
+    ref = sorted({norm(w) for w in reference if norm(w)}) if reference else None
+    # Gaplar orasidagi pauzalarda bo'lib, har bo'lakni alohida tanitamiz:
+    # uzun audioda Whisper gaplarni tushirib qoldirishi yoki takrorlashi kamayadi.
+    for c0, c1 in split_on_silence(audio):
+        off = c0 / 16000
+        best = None
+        # Whisper o'zbekchada ba'zan boshqa alifbo yoki tilga "sakrab" ketadi: bir necha usulda tanib,
+        # siz yozgan matnga (bo'lmasa lotin harflariga) eng yaqin natijani olamiz
+        for lng, temp in ((language, 0.0), ("tr", 0.0), (None, 0.0), (language, 0.4)):
+            segs, info = m.transcribe(
+                audio[c0:c1], word_timestamps=True, language=lng, initial_prompt=prompt, temperature=temp,
+                vad_filter=False, condition_on_previous_text=False,
+            )
+            lang_seen = lang_seen or info.language
+            got = []
+            for sg in segs:
+                if sg.compression_ratio > 2.4 or sg.no_speech_prob > 0.8:
+                    continue
+                for w in sg.words or []:
+                    t = w.word.strip()
+                    if t:
+                        got.append({"text": t, "start": round(off + w.start, 3), "end": round(off + w.end, 3)})
+            score = _score(got, ref)
+            if best is None or score > best[0]:
+                best = (score, got)
+            if got and score >= 0.8:
+                break
+        words.extend(best[1])
+    info = type("I", (), {"language": lang_seen})
     print(f"[speech] til: {info.language}, {len(words)} so'z")
     os.makedirs(cache_dir, exist_ok=True)
     json.dump(words, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     return words
 
 
-def align_text(script_words, asr):
+def align_text(script_words, asr, duration=None):
     """Siz yozgan matn so'zlariga Whisper vaqtlarini ko'chirish (Needleman-Wunsch)."""
     n, m = len(script_words), len(asr)
     a = [norm(w) for w in script_words]
@@ -102,7 +186,7 @@ def align_text(script_words, asr):
         if j is not None:
             out[i]["start"], out[i]["end"] = asr[j]["start"], asr[j]["end"]
     # bo'sh joylarni harf uzunligi bo'yicha to'ldirish
-    total_end = asr[-1]["end"] if asr else 1.0
+    total_end = duration or (asr[-1]["end"] if asr else 1.0)
     i = 0
     while i < n:
         if out[i]["start"] is not None:
@@ -215,6 +299,14 @@ def build_timeline(script, words, duration):
             "zoom": sc.get("zoom"), "bbox": sc.get("bbox"),
             "t": round(t_country, 3), "people": people,
         })
+    outro = None
+    if script.get("outro"):
+        o = script["outro"]
+        j = _find(words, idx[-1] + 1 if idx else 0, len(words), o.get("say", []))
+        if j is None:
+            warns.append("yakun (outro) so'zi ovozda topilmadi")
+        else:
+            outro = {"t": round(words[j]["start"], 3), "zoom": o.get("zoom", 0.3)}
     for w in warns:
         print("[ogohlantirish]", w)
-    return {"duration": duration, "words": words, "scenes": scenes, "warnings": warns}
+    return {"duration": duration, "words": words, "scenes": scenes, "outro": outro, "warnings": warns}
