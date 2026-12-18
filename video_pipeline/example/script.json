@@ -1,0 +1,33 @@
+{
+  "language": "uz",
+  "scenes": [
+    {"country": "Amerika", "iso": "USA", "color": "#7B2FF7", "aliases": ["AQSH"],
+     "people": [
+       {"name": "Anjelina Joli", "image": "images/joli.jpg"},
+       {"name": "Skarlett Yohansson", "image": "images/yohansson.jpg"},
+       {"name": "Merilin Monro", "image": "images/monro.jpg"},
+       {"name": "Zendaya", "image": "images/zendaya.jpg"}
+     ]},
+    {"country": "Buyuk Britaniya", "iso": "GBR", "color": "#E3121B", "aliases": ["Britaniya", "Angliya"],
+     "people": [
+       {"name": "Keyt Uinslet", "image": "images/uinslet.jpg"},
+       {"name": "Emma Uotson", "image": "images/uotson.jpg"},
+       {"name": "Emiliya Klark", "image": "images/klark.jpg"},
+       {"name": "Odri Xepbern", "image": "images/xepbern.jpg"}
+     ]},
+    {"country": "Fransiya", "iso": "FRA", "color": "#2F80ED",
+     "people": [
+       {"name": "Brijit Bardo", "image": "images/bardo.jpg"},
+       {"name": "Marion Kotiyar", "image": "images/kotiyar.jpg"},
+       {"name": "Eva Grin", "image": "images/grin.jpg"}
+     ]},
+    {"country": "Italiya", "iso": "ITA", "color": "#E3121B",
+     "people": [{"name": "Monika Bellučči", "say": ["Monika"], "image": "images/bellucci.jpg"}]},
+    {"country": "Xitoy", "iso": "CHN", "color": "#E3121B",
+     "people": [
+       {"name": "Chjan Tszi", "image": "images/chjan.jpg"},
+       {"name": "Fan Bingbing", "image": "images/fan.jpg"}
+     ]},
+    {"country": "O'zbekiston", "iso": "UZB", "label": "O'zbekiston", "question": true}
+  ]
+}

@@ -1,0 +1,6 @@
+cache/
+input/
+output/
+__pycache__/
+fonts/*.ttf
+fonts/*.otf
