@@ -14,6 +14,13 @@ Ovoz faylini (MP3, WAV, M4A) yuklaysiz. Tizim uni avtomatik ravishda animatsion 
 
 Hammasi protsessorda (GPU kerak emas), bepul va ochiq manbalar bilan ishlaydi.
 
+## Ikki uslub
+
+- **tez** (standart): qisqa "reels/shorts" uslubi. Video birinchi kadrdan hook bilan boshlanadi: sun'iy yo'ldosh xaritasida davlat yorqin rangga bo'yalgan bo'ladi va kamera tez yaqinlashadi. Har 1–2 soniyada yangi rasm yoki raqam kartasi chiqadi va oldingi karta tepaga, stekka suriladi. Kamera davlatlar va shaharlar orasida uchadi. Pastda bitta so'zli subtitr turadi. "Dunyo" so'zida kamera globusga chiqadi. Oxirida esa "Keyingi qaysi davlat?" savoli uchun boshqa davlatlar ketma-ket yonib o'chadi.
+- **klassik**: sekinroq hujjatli film uslubi: portret kartalar, galereya, nomli yorliqlar va whip o'tishlar.
+
+Namuna: `namuna/shvetsiya_tez_9x16.mp4` (tez) va `namuna/shvetsiya_9x16.mp4` (klassik).
+
 ## Qanday ishlaydi
 
 | Qadam | Nima bo'ladi | Texnologiya |

@@ -11,7 +11,7 @@ import time
 import traceback
 import uuid
 
-from . import analyze, audio, maps, render, research, transcribe
+from . import analyze, audio, fast, maps, render, research, transcribe
 from .common import DEADLINE, SIZES, WORK_DIR, load_json, save_json
 
 JOBS_DIR = os.path.join(WORK_DIR, "jobs")
@@ -98,6 +98,18 @@ class Job:
         plan = analyze.plan(self.state["words"], dur, gemini_key=self.secrets.get("gemini_key") or
                             os.environ.get("GEMINI_API_KEY"), progress=lambda p: self.set(progress=p),
                             log=self.log)
+        if opts.get("style", "tez") == "tez":
+            ents = plan["entities"]
+            mentions = [dict(ents[m["qid"]], t=m["t"]) for m in plan["mentions"] if m["qid"] in ents]
+            tl = fast.build(self.state["words"], dur, mentions, plan["topic"], ents)
+            for seg in tl["segments"]:
+                for q in (seg.get("focus"), seg.get("country")):
+                    if q and q not in ents:
+                        e = analyze.wd.entity(q)
+                        if e:
+                            ents[q] = e
+            plan.update(style="tez", timeline=tl, shots=fast.shots_for_ui(tl, ents, dur))
+            self.log(f"Tez uslub: {len(tl['segments'])} ta xarita bo'lagi, {len(tl['cards'])} ta kartochka.")
         self.set(plan=plan)
         self.log(f"{len(plan['shots'])} ta sahna rejalashtirildi.")
 
@@ -132,7 +144,15 @@ class Job:
                         found += research.archival_videos(ent)
                     cache[q] = found
                 found = cache[q]
-                if shot["type"] in ("portrait", "gallery") or (shot["type"] == "map"):
+                if shot["type"] == "card":
+                    v = shot.get("variant", 0)
+                    if v and q not in photo_ents:
+                        found = cache[q] = research.media_for_entity(ent, extras=True)
+                        photo_ents.add(q)
+                    order = ([m for m in found if m["role"] == "main"] + [m for m in found if m["role"] == "extra"] +
+                             [m for m in found if m["role"] == "logo"])
+                    picks = order[v:v + 1]
+                elif shot["type"] in ("portrait", "gallery") or (shot["type"] == "map"):
                     picks = [m for m in found if m["role"] == "main"][:1] or \
                         ([m for m in found if m["role"] in ("extra",)][:1] if ent["kind"] != "person" else [])
                 else:
@@ -157,13 +177,31 @@ class Job:
                 self.log(f"Sahna {k + 1}: {names}")
         self.set(plan=plan)
 
-    def render_video(self, aspect="9:16", only=None):
+    def render_video(self, aspect="9:16", only=None, only_range=None):
         plan = self.state["plan"]
         W, H = SIZES.get(aspect, SIZES["9:16"])
         self.set(step="render", progress=0.0)
         seg_dir = os.path.join(self.dir, "segments_" + aspect.replace(":", "x"))
         self.log(f"Video render qilinmoqda ({W}x{H}, 30 FPS)...")
         t0 = time.time()
+        if plan.get("style") == "tez":
+            dur = self.state["duration"]
+            n = render.render_fast(plan, self.state["words"], dur, W, H, seg_dir, only_range=only_range,
+                                   captions=self.state["options"].get("captions", True), log=self.log,
+                                   progress_cb=lambda p: self.set(progress=p * 0.92))
+            self.log(f"Kadrlar tayyor ({time.time() - t0:.0f} s). Ovoz, musiqa va effektlar aralashtirilmoqda...")
+            mix_path = os.path.join(self.dir, "mix.m4a")
+            if not os.path.exists(mix_path):
+                audio.mix(self.state["voice"], mix_path, plan["shots"], dur, self.dir,
+                          music_path=self.state["options"].get("music_path"), events=fast.events_for_sound(plan))
+            out = os.path.join(self.dir, f"hujjatli_{aspect.replace(':', 'x')}.mp4")
+            render.concat_chunks(seg_dir, n, mix_path, out)
+            outputs = dict(self.state.get("outputs", {}))
+            outputs[aspect] = os.path.basename(out)
+            self.set(outputs=outputs, progress=1.0)
+            self.write_sources()
+            self.log(f"Tayyor: {os.path.basename(out)} ({os.path.getsize(out) / 1e6:.1f} MB)")
+            return
         render.render_all(plan, W, H, seg_dir, only=only, log=self.log,
                           progress_cb=lambda p: self.set(progress=p * 0.92))
         self.log(f"Kadrlar tayyor ({time.time() - t0:.0f} s). Ovoz, musiqa va effektlar aralashtirilmoqda...")
@@ -209,6 +247,8 @@ class Job:
         """Picks another real photo for one scene (or a new camera move) and re-renders it."""
         plan = self.state["plan"]
         shot = plan["shots"][idx]
+        if plan.get("style") == "tez":
+            return self._regenerate_fast(idx, aspect)
         alts = shot.get("alternatives") or []
         if alts and shot["type"] in ("photo", "portrait", "map"):
             nxt = alts.pop(0)
@@ -231,6 +271,48 @@ class Job:
         except Exception as exc:
             traceback.print_exc()
             self.set(status="error", error=str(exc))
+
+
+def _regen_fast(job, idx, aspect):
+    plan = job.state["plan"]
+    shot = plan["shots"][idx]
+    rng = None
+    if shot["type"] == "card" and shot["entities"]:
+        ent = plan["entities"].get(shot["entities"][0])
+        alts = [m for m in shot.get("alternatives") or [] if m.get("role") in ("main", "extra")]
+        if not alts and ent:
+            used = {m["title"] for m in shot.get("media", [])}
+            alts = [m for m in research.media_for_entity(ent, extras=True)
+                    if m["title"] not in used and m["role"] in ("main", "extra")]
+        while alts:
+            nxt = dict(alts.pop(0))
+            nxt["path"] = research.fetch_media(nxt)
+            if nxt["path"]:
+                alts.extend(dict(m) for m in shot.get("media", []))
+                shot["media"] = [nxt]
+                break
+        shot["alternatives"] = alts
+        rng = (shot["start"] - 0.5, shot["end"] + 2.5)
+    else:
+        # Map: give that country another colour.
+        q = shot.get("focus")
+        cols = plan["timeline"]["colors"]
+        if q in cols:
+            cols[q] = fast.PALETTE[(fast.PALETTE.index(cols[q]) + 1) % len(fast.PALETTE)] \
+                if cols[q] in fast.PALETTE else fast.PALETTE[0]
+    job.set(plan=plan, status="running")
+    aspects = [aspect] if aspect else list(job.state.get("outputs", {}).keys()) or ["9:16"]
+    try:
+        with _queue_lock:
+            for a in aspects:
+                job.render_video(a, only_range=rng)
+        job.set(status="done", step="done")
+    except Exception as exc:
+        traceback.print_exc()
+        job.set(status="error", error=str(exc))
+
+
+Job._regenerate_fast = lambda self, idx, aspect=None: _regen_fast(self, idx, aspect)
 
 
 def start(job, target="run", **kw):

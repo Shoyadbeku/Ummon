@@ -219,9 +219,37 @@ def sfx_track(shots, duration):
     return out[: int(duration * SR)], events
 
 
-def mix(voice_path, out_path, shots, duration, work, music_path=None, music_db=-17.0):
+def sfx_from_events(events, duration):
+    """Effects from a (kind, time) list (used by the fast style)."""
+    n = int((duration + 2) * SR)
+    out = np.zeros((n, 2))
+    clips = {}
+
+    def put(clip, at, gain):
+        i = int(max(0, at) * SR)
+        j = min(n, i + len(clip))
+        if j > i:
+            out[i:j] += clip[: j - i] * gain
+    for k, (kind, t) in enumerate(events):
+        if kind == "impact":
+            put(impact(seed=1), t, 0.9)
+        elif kind == "riser":
+            put(whoosh(0.9, 1, seed=3), t, 0.6)
+        elif kind == "whoosh_long":
+            put(whoosh(1.1, 1 if k % 2 else -1, seed=k), t, 0.7)
+        elif kind == "whoosh":
+            put(clips.setdefault(("w", k % 4), whoosh(0.35, 1 if k % 2 else -1, seed=k % 4)), t, 0.35)
+        elif kind == "pop":
+            put(clips.setdefault("pop", pop()), t, 0.55)
+        elif kind == "ticks":
+            for q in range(6):
+                put(clips.setdefault("tick", tick()), t + q * 0.1, 0.6)
+    return out[: int(duration * SR)]
+
+
+def mix(voice_path, out_path, shots, duration, work, music_path=None, music_db=-17.0, events=None):
     """Voice + ducked music + effects -> AAC-ready WAV/M4A at -14 LUFS."""
-    sfx, _ = sfx_track(shots, duration)
+    sfx = sfx_from_events(events, duration) if events is not None else sfx_track(shots, duration)[0]
     sfx_path = work + "/sfx.wav"
     _write_wav(sfx_path, sfx * 0.6)
     if not music_path:

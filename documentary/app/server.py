@@ -91,9 +91,11 @@ def _public(state):
 
 @app.post("/api/jobs")
 def create_job(audio: UploadFile = File(...), script: str = Form(""), aspect: str = Form("9:16"),
-               whisper_model: str = Form(""), gemini_key: str = Form(""), music: UploadFile | None = File(None)):
+               whisper_model: str = Form(""), gemini_key: str = Form(""), style: str = Form("tez"),
+               captions: str = Form("1"), music: UploadFile | None = File(None)):
     path, _ = _save_upload(audio, AUDIO_EXT)
     opts = {"script": script[:20000], "aspect": aspect if aspect in ("9:16", "16:9") else "9:16",
+            "style": style if style in ("tez", "klassik") else "tez", "captions": captions not in ("0", "", "off"),
             "whisper_model": whisper_model if whisper_model in ("large-v3", "large-v3-turbo", "medium", "small") else ""}
     try:
         job = pipeline.Job.create(path, audio.filename or "voice.mp3", opts)

@@ -9,7 +9,7 @@ const STEP_TEXT = {
   render: 'Video render qilinmoqda…',
   done: 'Video tayyor!',
 };
-const TYPE_TEXT = { map: 'Xarita', portrait: 'Portret', photo: 'Foto', gallery: 'Kartochkalar', video: 'Video' };
+const TYPE_TEXT = { map: 'Xarita', portrait: 'Portret', photo: 'Foto', gallery: 'Kartochkalar', video: 'Video', card: 'Kartochka', number: 'Raqam' };
 let jobId = null;
 let timer = null;
 let lastOutputs = '';

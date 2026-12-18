@@ -387,3 +387,49 @@ def pin(frame, x, y, t, color="#e53935", size=1.0):
 
 def credits_used():
     return sorted(TILES.used)
+
+
+def fill_flat(frame, cam, W, H, qid, color, alpha=1.0, border=1.0, u=1.0):
+    """Reference style: country painted in a solid vivid colour (terrain texture shows
+    through faintly) with a thin white border. No glow, no dimming."""
+    rec = countries().get(qid)
+    if rec is None or alpha <= 0.01:
+        return
+    rings = []
+    for pp, bb in zip(rec["polys"], rec["bboxes"]):
+        if _visible(bb, cam, W, H, margin=100):
+            rings += [to_screen(r, cam, W, H) for r in pp]
+    if not rings:
+        return
+    mask = np.zeros((H, W), np.uint8)
+    pts = [_poly_int(r) for r in rings]
+    cv2.fillPoly(mask, pts, 255, cv2.LINE_AA, shift=4)
+    ys, xs = np.nonzero(mask[::4, ::4])
+    if len(xs) == 0:
+        return
+    x0, x1 = max(0, xs.min() * 4 - 4), min(W, xs.max() * 4 + 8)
+    y0, y1 = max(0, ys.min() * 4 - 4), min(H, ys.max() * 4 + 8)
+    roi = frame[y0:y1, x0:x1].astype(np.float32)
+    gray = cv2.cvtColor(frame[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY).astype(np.float32)[:, :, None] / 255
+    col = np.array(gx.hex_bgr(color), np.float32)
+    paint = np.clip(col * (0.97 + 0.32 * (gray - 0.4)), 0, 255)
+    m = (mask[y0:y1, x0:x1].astype(np.float32) / 255 * 0.95 * alpha)[:, :, None]
+    frame[y0:y1, x0:x1] = (roi * (1 - m) + paint * m).astype(np.uint8)
+    if border > 0.01:
+        th = max(2, int(round(2.6 * u)))
+        over = frame.copy() if border < 0.99 else frame
+        cv2.polylines(over, pts, True, (255, 255, 255), th, cv2.LINE_AA, shift=4)
+        if border < 0.99:
+            cv2.addWeighted(over, border, frame, 1 - border, 0, dst=frame)
+
+
+def brighten(frame):
+    """Bright, saturated satellite look (reference style)."""
+    return cv2.LUT(frame, _bright_lut())
+
+
+@functools.lru_cache(1)
+def _bright_lut():
+    x = np.arange(256, dtype=np.float32) / 255
+    y = np.clip((x - 0.5) * 1.08 + 0.53, 0, 1) ** 0.92
+    return np.repeat((y * 255).astype(np.uint8)[:, None], 3, 1).reshape(256, 1, 3)
