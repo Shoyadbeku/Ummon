@@ -299,3 +299,20 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Muz qatlamini 4 ta quti bilan yasama: bevel choklari dron kadrida uzun chiziq bo'lib ko'rinadi — bitta quti + BOOLEAN teshik.
 - Prorub atrofida kamerani muz ichiga qo'yib yuborma (z < 0, |y| > HY): kadr qop-qora/xira chiqadi; kamera suv ustida, teshik ichida tursin.
 - `bpy_prop_collection` qadamli kesimni (`me.vertices[::7]`) qo'llamaydi: `list(me.vertices)[::7]`.
+
+- Yolg'iz qarsak misoli: `zack_test/tools/get_qarsak.sh`, sahna `zack_test/qarsak/qarsak.py` (kinozal film tugagach + ko'cha/uy + oshxona + yotoqxona;
+  qarsak tovushi animatsiyadan hisoblangan kadrlarga sinxron: `EVENTS=...json` -> `qarsak/sfx.py`; zarb to'lqini `shockwave`).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_40" -> yolg'iz qarsak).
+- Mixamo qarsak harakatlari: `Clapping` (tik, ~9 kadrda bir qarsak @30fps, qo'llar orasi 0.09 m), `Standing_Clap_2` (o'rindiqdan turib, 23-kadrda tik),
+  `Sitting_Clap_3` (o'tirib). Qarsak kadrlari = qo'llar (`LeftHand`/`RightHand`) masofasining mahalliy minimumlari; slow-motion strip'da oynani
+  kengaytir (`win ≈ 4/speed`) va 4 kadrdan yaqin takrorlarni olib tashla.
+- Kinozalda o'rindiqdan turgan qahramon o'tirg'ich ichiga kirib qoladi: uning o'rindig'ini o'tirg'ichsiz nusxa qil, o'tirg'ichni sharnirda tepaga bur.
+- Tomoshabin boshini qahramonga burish (`turn_head`): Spine2/Neck/Head ga Y o'qi bo'yicha COMBINE qo'shimcha burilish, ishorasi `face()` burchagi bilan bir xil (+).
+  Pitch'ni katta berma (0.15–0.2 ×): boshlar shiftga qarab qoladi.
+- Kengayayotgan shaffof shar (Layer Weight Facing) kamera shar ichida yoki chetida bo'lganda ko'rinmaydi: gorizontal torus halqa qo'sh va
+  kengayishni sekinroq qil (`pw=1.4`, 60–80 kadr).
+- Yaqin kadrda ikki nuqta (quloq + tepadagi qo'llar) sig'ishi uchun burchakni hisobla: 22 mm vertikal FOV ~57°; 16 mm ~74°.
+  Kamera nuqta ostida (yarim FOV dan pastda) qolsa, kadrda faqat devor chiqadi (`scene.ray_cast` bilan tekshir).
+- `Laying_Sleeping` da Mixamo qahramon ko'zlari ochiq: uxlayotgan kadrlarda kamerani orqa/tepa tomondan qo'y, yuzni kadr chetida qoldir.
+- `Seated_Idle`: root z = 0 (stul o'tirg'ichi 0.45, stol 0.72) — root'ni pasaytirsang qo'llar stol ichiga kirib ketadi.
+- 40% (432x768), 8 sample: kinozal/ko'cha/oshxona/yotoqxona ~9 s/kadr (947 kadr ≈ 2.4 soat).
