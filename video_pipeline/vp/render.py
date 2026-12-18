@@ -214,7 +214,7 @@ class Plan:
                     "scene": k, "t": p["t"], "park": park, "anchor": sc["anchors"][j],
                     "park_w": park_k * self.card_w / sc["close"],  # dunyo birligida
                     "image": p.get("image"), "name": p["name"], "rgb": sc["rgb"], "sprite": None,
-                    "bg": p.get("bg"), "fg": p.get("fg"),
+                    "bg": p.get("bg"), "fg": p.get("fg"), "fit": p.get("fit", "cover"),
                 })
 
     def _build_words(self):
@@ -254,7 +254,17 @@ class Renderer:
             path = os.path.join(self.p.base_dir, path)
         cw, ch = self.p.card_w, self.p.card_h
         if path and os.path.exists(path):
-            im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+            src = ImageOps.exif_transpose(Image.open(path)).convert("RGBA")
+            if card.get("fit") == "contain":
+                # logotip: kesmasdan, fon rangida markazga
+                bg = Image.new("RGBA", (cw, ch), hex_rgb(card.get("bg") or "#FFFFFF") + (255,))
+                k = min(cw * 0.8 / src.size[0], ch * 0.6 / src.size[1])
+                lg = src.resize((max(1, int(src.size[0] * k)), max(1, int(src.size[1] * k))), Image.LANCZOS)
+                bg.alpha_composite(lg, ((cw - lg.size[0]) // 2, (ch - lg.size[1]) // 2))
+                return bg.convert("RGB")
+            im = Image.new("RGBA", src.size, (255, 255, 255, 255))
+            im.alpha_composite(src)
+            im = im.convert("RGB")
             iw, ih = im.size
             target = cw / ch
             if iw / ih > target:

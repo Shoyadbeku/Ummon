@@ -48,6 +48,8 @@ cp -r example input        # keyin input/voice.mp3 va input/images/ ni qo'shing
 - `iso` — davlatning ISO3 kodi (USA, GBR, FRA, ITA, CHN, UZB...). Xaritada shu davlat bo'yaladi.
 - `aliases` — davlatning boshqa nomlari (ixtiyoriy).
 - `color` — bo'yoq rangi. Berilmasa, rang palitradan olinadi.
+- `people[].fit: "contain"` — logotiplar uchun: rasm kesilmaydi, `bg` rangli fonda markazga qo'yiladi.
+- `people[].bg`, `fg` — rasm bo'lmasa, brend rangidagi yozuvli kartochka chiqadi.
 - `people[].say` — ism ovozda boshqacha aytilsa, qidiriladigan so'zlar. Masalan `["Monika"]`.
 - `question: true` — yakuniy savol sahnasi. Davlat bo'yalmaydi, ustida nomi katta va shaffof harflarda yoziladi.
 - `zoom` — odamlar ko'rsatilayotganda qanchalik yaqinlashish (standart 1.8).
