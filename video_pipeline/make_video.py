@@ -22,6 +22,7 @@ sys.path.insert(0, HERE)
 
 from vp.geo import CountryDB  # noqa: E402
 from vp.render import Plan, Renderer, find_font  # noqa: E402
+from vp.sfx import build_track, plan_events  # noqa: E402
 from vp.speech import align_text, audio_duration, build_timeline, transcribe  # noqa: E402
 from vp.tiles import DEFAULT_TILES, TileSource  # noqa: E402
 
@@ -52,7 +53,8 @@ def render_chunk(args):
     idx, f0, f1, path = args
     r, fps, W, H = G["renderer"], G["fps"], G["W"], G["H"]
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", str(G["crf"]),
+           "-maxrate", G["maxrate"], "-bufsize", "6M",
            "-pix_fmt", "yuv420p", path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(f0, f1):
@@ -78,6 +80,10 @@ def main():
     ap.add_argument("--font", default=None)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2)))
     ap.add_argument("--preview", action="store_true", help="faqat tekshiruv kadrlari")
+    ap.add_argument("--no-sfx", action="store_true", help="o'tish tovushlarisiz")
+    ap.add_argument("--sfx-db", type=float, default=-8, help="o'tish tovushlari balandligi (dB)")
+    ap.add_argument("--crf", type=int, default=25, help="sifat/hajm: kichik son = sifatli, katta fayl (18-28)")
+    ap.add_argument("--maxrate", default="3M", help="eng yuqori bitreyt (fayl hajmini cheklaydi)")
     ap.add_argument("--no-subs", action="store_true", help="subtitrsiz video")
     ap.add_argument("--frames", default=None, help="--preview uchun aniq soniyalar, masalan 0.5,2,4.6")
     ap.add_argument("--music-db", type=float, default=-24, help="fon musiqasi balandligi (dB)")
@@ -152,7 +158,7 @@ def main():
     os.makedirs(tmp)
     bounds = [round(i * n / workers) for i in range(workers + 1)]
     jobs = [(i, bounds[i], bounds[i + 1], os.path.join(tmp, f"p{i:02d}.mp4")) for i in range(workers)]
-    G.update(renderer=renderer, fps=a.fps, W=W, H=H)
+    G.update(renderer=renderer, fps=a.fps, W=W, H=H, crf=a.crf, maxrate=a.maxrate)
     print(f"[4/5] {n} kadr chizilmoqda ({workers} jarayon)")
     with mp.get_context("fork").Pool(workers) as pool:
         parts = pool.map(render_chunk, jobs)
@@ -166,16 +172,28 @@ def main():
     print("[5/5] Ovoz qo'shilmoqda")
     out = os.path.join(a.output, "final.mp4")
     music = find_music(a.input)
+    sfx_wav = None
+    if not a.no_sfx and script.get("sfx", True):
+        sfx_wav = os.path.join(tmp, "sfx.wav")
+        build_track(plan_events(plan), timeline["duration"], sfx_wav)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", voice]
+    fc = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,asplit[v1][v2];"
+    mix = ["[v1]"]
+    idx = 2
     if music:
         cmd += ["-stream_loop", "-1", "-i", music]
-        fc = (f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,asplit[v1][v2];"
-              f"[2:a]aresample=48000,volume={a.music_db}dB[m];"
-              f"[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
-              f"[v1][md]amix=inputs=2:duration=first:normalize=0[a]")
+        fc += (f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,volume={a.music_db}dB[m];"
+               f"[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];")
+        mix.append("[md]")
+        idx += 1
     else:
-        fc = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"
-    cmd += ["-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+        fc += "[v2]anullsink;"
+    if sfx_wav:
+        cmd += ["-i", sfx_wav]
+        fc += f"[{idx}:a]volume={a.sfx_db}dB[fx];"
+        mix.append("[fx]")
+    fc += f"{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.95[a]"
+    cmd += ["-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
             "-t", f"{timeline['duration']:.2f}", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
     shutil.rmtree(tmp, ignore_errors=True)

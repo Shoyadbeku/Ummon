@@ -93,6 +93,11 @@ Qaysi ism ovozda topilmagani konsolda `[ogohlantirish]` sifatida ko'rsatiladi.
 - Oxirgi savolni alohida gap qilib ayting ("Xo'sh, O'zbekistonda kim bor?"). Kamera shu gap boshlanganda uchadi.
 - `matn.txt`ga aynan o'qigan matningizni yozing. Shunda subtitrlarda imlo xatosi bo'lmaydi.
 
+## Tovush va hajm
+
+- O'tish tovushlari avtomatik qo'shiladi: kamera uchganda "vush", kartochka chiqqanda "pop", hook boshida zarba. Ular dasturning o'zida sintez qilinadi. Balandligi `--sfx-db -8` bilan sozlanadi, o'chirish uchun `--no-sfx` yoki script.json'da `"sfx": false`.
+- Fayl hajmi `--crf 25` (18 = eng sifatli va katta, 28 = kichik) va `--maxrate 3M` bilan boshqariladi. Standart sozlamada 1 daqiqalik video taxminan 20 MB bo'ladi.
+
 ## Boshqa sozlamalar
 
 - Shrift: `fonts/` papkasiga `Poppins-ExtraBold.ttf` yoki `Montserrat-ExtraBold.ttf` qo'ysangiz, o'sha ishlatiladi (yoki `--font yo'l`). Qo'yilmasa, Inter ExtraBold ishlatiladi.
