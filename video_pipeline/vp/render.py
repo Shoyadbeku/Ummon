@@ -264,10 +264,23 @@ class Renderer:
         cw, ch = self.p.card_w, self.p.card_h
         if path and os.path.exists(path):
             src = ImageOps.exif_transpose(Image.open(path)).convert("RGBA")
-            if card.get("fit") == "contain":
+            fit = card.get("fit") or "cover"
+            if fit == "auto":  # kartochkaga yaqin bo'yli rasm to'ldiriladi, qolganlari butunligicha
+                ar = src.size[0] / src.size[1]
+                fit = "cover" if 0.62 <= ar <= 0.95 else "contain"
+            if fit == "contain":
                 # logotip: kesmasdan, fon rangida markazga
-                bg = Image.new("RGBA", (cw, ch), hex_rgb(card.get("bg") or "#FFFFFF") + (255,))
-                k = min(cw * 0.8 / src.size[0], ch * 0.6 / src.size[1])
+                bgc = card.get("bg") or "auto"
+                if bgc == "auto":
+                    a = np.asarray(src)
+                    edge = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
+                    opaque = edge[edge[:, 3] > 200]
+                    bg_rgb = tuple(int(v) for v in np.median(opaque[:, :3], 0)) if len(opaque) > len(edge) * 0.5 \
+                        else (255, 255, 255)
+                else:
+                    bg_rgb = hex_rgb(bgc)
+                bg = Image.new("RGBA", (cw, ch), bg_rgb + (255,))
+                k = min(cw * 0.86 / src.size[0], ch * 0.7 / src.size[1])
                 lg = src.resize((max(1, int(src.size[0] * k)), max(1, int(src.size[1] * k))), Image.LANCZOS)
                 bg.alpha_composite(lg, ((cw - lg.size[0]) // 2, (ch - lg.size[1]) // 2))
                 return bg.convert("RGB")
@@ -568,9 +581,13 @@ class Renderer:
         for col in cols:
             if not (col["t"] <= t < col["end"] + 0.45):
                 continue
-            n = len(self.p.cards)
+            pool = self.p.cards
+            if col.get("count") and len(pool) > col["count"]:
+                step = len(pool) / col["count"]
+                pool = [pool[int(i * step)] for i in range(col["count"])]
+            n = len(pool)
             cw = 0.27 * W
-            for i, c in enumerate(self.p.cards):
+            for i, c in enumerate(pool):
                 t0 = col["t"] + (0 if col["t"] <= 0 else i * 0.07)  # 0-soniyada hammasi birinchi kadrdanoq
                 if t < t0:
                     continue

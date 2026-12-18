@@ -48,7 +48,7 @@ cp -r example input        # keyin input/voice.mp3 va input/images/ ni qo'shing
 - `iso` — davlatning ISO3 kodi (USA, GBR, FRA, ITA, CHN, UZB...). Xaritada shu davlat bo'yaladi.
 - `aliases` — davlatning boshqa nomlari (ixtiyoriy).
 - `color` — bo'yoq rangi. Berilmasa, rang palitradan olinadi.
-- `people[].fit: "contain"` — logotiplar uchun: rasm kesilmaydi, `bg` rangli fonda markazga qo'yiladi.
+- `people[].fit` — `cover` (standart: rasm kartochkani to'ldiradi), `contain` (logotip kesilmaydi, `bg` fonda markazga qo'yiladi) yoki `auto` (rasm bo'yiga qarab tanlanadi). `bg: "auto"` bo'lsa, fon rangi rasm chetidan olinadi.
 - `people[].bg`, `fg` — rasm bo'lmasa, brend rangidagi yozuvli kartochka chiqadi.
 - `people[].say` — ism ovozda boshqacha aytilsa, qidiriladigan so'zlar. Masalan `["Monika"]`.
 - `question: true` — yakuniy savol sahnasi. Davlat bo'yalmaydi, ustida nomi katta va shaffof harflarda yoziladi.
@@ -66,7 +66,7 @@ cp -r example input        # keyin input/voice.mp3 va input/images/ ni qo'shing
 ```
 
 - `subtitles: false` (yoki `--no-subs`) — subtitrsiz video.
-- `collages` — barcha kartochkalar ekranga portlab chiqadi. `start: 0` bo'lsa, birinchi kadrdanoq ko'rinadi. `until` so'zida yo'qoladi, `into: true` bo'lsa, davlat ichiga so'rilib kiradi. Hook bor bo'lsa, kamera kosmosdan davlatga sho'ng'ib kiradi.
+- `collages` — barcha kartochkalar ekranga portlab chiqadi. `start: 0` bo'lsa, birinchi kadrdanoq ko'rinadi. `count` — kollajda ko'rsatiladigan kartochkalar soni (ko'p bo'lsa teng oraliqda tanlanadi). `until` so'zida yo'qoladi, `into: true` bo'lsa, davlat ichiga so'rilib kiradi. Hook bor bo'lsa, kamera kosmosdan davlatga sho'ng'ib kiradi.
 - `titles` — ixtiyoriy katta sarlavhalar (`text`, `say`/`start`, `count` sanagich).
 
 ## Ishga tushirish

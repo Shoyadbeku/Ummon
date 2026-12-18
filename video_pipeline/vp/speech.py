@@ -124,7 +124,7 @@ def transcribe(path, cache_dir, model="small", language=None, prompt=None, refer
             lang_seen = lang_seen or info.language
             got = []
             for sg in segs:
-                if sg.compression_ratio > 2.4 or sg.no_speech_prob > 0.8:
+                if sg.compression_ratio > 2.4 or (sg.no_speech_prob > 0.6 and sg.avg_logprob < -1.0):
                     continue
                 for w in sg.words or []:
                     t = w.word.strip()
@@ -346,5 +346,5 @@ def _build_hook(h, words, duration, warns):
         t = _hook_time(c, words, warns, "collage")
         end = _hook_time({"say": c["until"]}, words, warns, "collage until") if c.get("until") else end_all
         if t is not None and end is not None:
-            collages.append({"t": t, "end": end, "into": c.get("into", False)})
+            collages.append({"t": t, "end": end, "into": c.get("into", False), "count": c.get("count")})
     return {"titles": titles, "collages": collages, "crash_zoom": h.get("crash_zoom", True)}
