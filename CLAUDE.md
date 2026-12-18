@@ -316,3 +316,6 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - `Laying_Sleeping` da Mixamo qahramon ko'zlari ochiq: uxlayotgan kadrlarda kamerani orqa/tepa tomondan qo'y, yuzni kadr chetida qoldir.
 - `Seated_Idle`: root z = 0 (stul o'tirg'ichi 0.45, stol 0.72) — root'ni pasaytirsang qo'llar stol ichiga kirib ketadi.
 - 40% (432x768), 8 sample: kinozal/ko'cha/oshxona/yotoqxona ~9 s/kadr (947 kadr ≈ 2.4 soat).
+- Kinozalda kamera yo'lini render oldidan `scene.ray_cast` bilan **butun shot bo'ylab** tekshir (har 3 kadrda, 6 yo'nalishda 0.12 m "ichida" testi):
+  qarsak.py da step1/stare kameralari o'rindiq va Megan ichidan o'tib 43 ta qop-qora kadr berdi. Yo'l to'silsa, jump cut qil.
+- Montajdagi `endcard.py` uchun `wvenv` da Pillow kerak (`pip install --timeout 30 pillow`).
