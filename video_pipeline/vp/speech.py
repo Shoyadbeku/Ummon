@@ -309,4 +309,42 @@ def build_timeline(script, words, duration):
             outro = {"t": round(words[j]["start"], 3), "zoom": o.get("zoom", 0.3)}
     for w in warns:
         print("[ogohlantirish]", w)
-    return {"duration": duration, "words": words, "scenes": scenes, "outro": outro, "warnings": warns}
+    hook = None
+    if script.get("hook"):
+        hook = _build_hook(script["hook"], words, duration, warns)
+    return {"duration": duration, "words": words, "scenes": scenes, "outro": outro, "hook": hook,
+            "warnings": warns}
+
+
+def _hook_time(item, words, warns, what):
+    if "start" in item:
+        return float(item["start"])
+    say = item.get("say")
+    if not say:
+        return 0.0
+    j = _find(words, 0, len(words), say)
+    if j is None:
+        warns.append(f"hook: '{what}' uchun {say} so'zi topilmadi")
+        return None
+    return round(words[j]["start"], 3)
+
+
+def _build_hook(h, words, duration, warns):
+    until = _hook_time({"say": h["until"]}, words, warns, "until") if h.get("until") else None
+    titles = []
+    for it in h.get("titles", []):
+        t = _hook_time(it, words, warns, it.get("text", ""))
+        if t is not None:
+            titles.append({"text": it.get("text", ""), "count": it.get("count"), "suffix": it.get("suffix", ""),
+                           "color": it.get("color"), "t": t})
+    titles.sort(key=lambda x: x["t"])
+    end_all = until if until is not None else (titles[-1]["t"] + 3 if titles else 0)
+    for k, ti in enumerate(titles):
+        ti["end"] = titles[k + 1]["t"] if k + 1 < len(titles) else end_all
+    collages = []
+    for c in h.get("collages", []) + ([h["collage"]] if h.get("collage") else []):
+        t = _hook_time(c, words, warns, "collage")
+        end = _hook_time({"say": c["until"]}, words, warns, "collage until") if c.get("until") else end_all
+        if t is not None and end is not None:
+            collages.append({"t": t, "end": end, "into": c.get("into", False)})
+    return {"titles": titles, "collages": collages, "crash_zoom": h.get("crash_zoom", True)}

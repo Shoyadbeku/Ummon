@@ -90,6 +90,10 @@ class Camera:
         return (cx, cy, s)
 
     def _interp(self, a, b, u, kind):
+        if kind == "crash":  # kosmosdan tez sho'ng'ish
+            e = 1 - (1 - u) ** 4
+            L0, L1 = math.log2(a[2]), math.log2(b[2])
+            return (a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, 2 ** (L0 + (L1 - L0) * e))
         if kind == "lin":
             e = u
             return (a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] * (b[2] / a[2]) ** e)
@@ -179,8 +183,13 @@ class Plan:
         cam = Camera(self.W, self.H)
         scs = self.scenes
         s0 = scs[0]
-        cam.start(0.0, (*s0["center"], s0["fit"] * 0.72))
-        cam.move(0.0, max(0.9, min(s0["t"] + 0.8, 1.6)), (*s0["center"], s0["fit"]))
+        hook = self.tl.get("hook") or {}
+        if hook.get("crash_zoom"):
+            cam.start(0.0, (*s0["center"], max(s0["fit"] * 0.08, 1.15 * self.H / 256)))
+            cam.move(0.0, 1.0, (*s0["center"], s0["fit"]), "crash")
+        else:
+            cam.start(0.0, (*s0["center"], s0["fit"] * 0.72))
+            cam.move(0.0, max(0.9, min(s0["t"] + 0.8, 1.6)), (*s0["center"], s0["fit"]))
         for k, sc in enumerate(scs):
             if k > 0:
                 fly_start = max(sc["t"] - 0.5, cam.t)
@@ -506,6 +515,104 @@ class Renderer:
                                      stroke_fill=(255, 255, 255, int(60 * a)))
             frame.alpha_composite(lay)
 
+    # --- hook: katta sarlavha, sanagich va kollaj
+    def _title_sprite(self, text, color):
+        key = ("T", text, color)
+        if key in self._word_cache:
+            return self._word_cache[key]
+        W = self.W
+        size = int(0.105 * W)
+        font = ImageFont.truetype(self.font_path, size) if self.font_path else ImageFont.load_default()
+        # 2 qatorga bo'lish
+        words = text.split()
+        lines = text.split("\n")
+        if len(lines) == 1 and self.font_path and font.getlength(text) > 0.9 * W and len(words) > 1:
+            best = None
+            for i in range(1, len(words)):
+                a, b = " ".join(words[:i]), " ".join(words[i:])
+                m = max(font.getlength(a), font.getlength(b))
+                if best is None or m < best[0]:
+                    best = (m, [a, b])
+            lines = best[1]
+        while self.font_path and max(font.getlength(x) for x in lines) > 0.92 * W and size > 20:
+            size = int(size * 0.92)
+            font = ImageFont.truetype(self.font_path, size)
+        lh = int(size * 1.12)
+        tw = int(max(font.getlength(x) for x in lines)) + size
+        th = lh * len(lines) + size
+        im = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+        sh = Image.new("L", (tw, th), 0)
+        sw = max(3, size // 9)
+        ds = ImageDraw.Draw(sh)
+        for i, ln in enumerate(lines):
+            ds.text((tw / 2, size / 2 + lh * i + lh / 2 + size * 0.08), ln, font=font, fill=255, anchor="mm",
+                    stroke_width=sw, stroke_fill=255)
+        im.paste((0, 0, 0, 255), (0, 0), sh.filter(ImageFilter.GaussianBlur(size * 0.1)))
+        d = ImageDraw.Draw(im)
+        fill = hex_rgb(color) if color else (255, 214, 0)
+        for i, ln in enumerate(lines):
+            d.text((tw / 2, size / 2 + lh * i + lh / 2), ln, font=font, fill=fill + (255,), anchor="mm",
+                   stroke_width=sw, stroke_fill=(0, 0, 0, 255))
+        self._word_cache[key] = im
+        return im
+
+    def _draw_hook(self, frame, t):
+        h = self.p.tl.get("hook")
+        if not h:
+            return
+        W, H = self.W, self.H
+        cols = list(h.get("collages", [])) + ([h["collage"]] if h.get("collage") else [])
+        cam = self.p.cam.at(t)
+        sc0 = self.p.scenes[0]
+        into = ((sc0["center"][0] - cam[0]) * cam[2] + W / 2, (sc0["center"][1] - cam[1]) * cam[2] + H / 2)
+        for col in cols:
+            if not (col["t"] <= t < col["end"] + 0.45):
+                continue
+            n = len(self.p.cards)
+            cw = 0.27 * W
+            for i, c in enumerate(self.p.cards):
+                t0 = col["t"] + (0 if col["t"] <= 0 else i * 0.07)  # 0-soniyada hammasi birinchi kadrdanoq
+                if t < t0:
+                    continue
+                ang = -math.pi / 2 + 2 * math.pi * i / n
+                x = W / 2 + 0.33 * W * math.cos(ang)
+                y = H * 0.5 + 0.22 * H * math.sin(ang)
+                k = 1.0 if col["t"] <= 0 else ease_back((t - t0) / 0.3)
+                if col["t"] <= 0:  # ozgina "nafas olish"
+                    k *= 1 + 0.04 * math.sin(t * 9 + i)
+                ex = t - (col["end"] - 0.25 + i * 0.02)
+                if ex > 0:
+                    e = ease_io(ex / 0.4)
+                    if col.get("into"):  # davlat ichiga so'rilib ketadi
+                        x, y = x + (into[0] - x) * e, y + (into[1] - y) * e
+                    k *= 1 - e
+                if k <= 0.02:
+                    continue
+                sp, _ = self._sprite(c)
+                s_ = cw / self.p.card_w * k
+                im = sp.resize((max(2, int(sp.size[0] * s_)), max(2, int(sp.size[1] * s_))), Image.BILINEAR)
+                im = im.rotate(((i * 37) % 17 - 8), resample=Image.BILINEAR, expand=True)
+                frame.alpha_composite(im, (int(x - im.size[0] / 2), int(y - im.size[1] / 2)))
+        for ti in h.get("titles", []):
+            if not (ti["t"] <= t < ti["end"]):
+                continue
+            text = ti["text"]
+            if ti.get("count"):
+                v = int(ti["count"] * ease_out((t - ti["t"]) / 0.9))
+                text = f"{v:,}".replace(",", " ")
+                if ti.get("suffix"):
+                    text += "\n" + ti["suffix"].strip()
+            im = self._title_sprite(text, ti.get("color"))
+            # 0-soniyadagi sarlavha birinchi kadrdanoq to'liq ko'rinsin (muqova uchun)
+            k = 1.0 if ti["t"] <= 0 else 0.6 + 0.4 * ease_back((t - ti["t"]) / 0.25)
+            if t > ti["end"] - 0.15:
+                k *= 1 - ease_io((t - (ti["end"] - 0.15)) / 0.15)
+            if k <= 0.02:
+                continue
+            if abs(k - 1) > 1e-3:
+                im = im.resize((max(2, int(im.size[0] * k)), max(2, int(im.size[1] * k))), Image.BILINEAR)
+            frame.alpha_composite(im, (int(W / 2 - im.size[0] / 2), int(H * 0.15 - im.size[1] / 2)))
+
     def _draw_subtitle(self, frame, t):
         for t0, t1, text in self.p.words:
             if t0 <= t < t1:
@@ -523,5 +630,7 @@ class Renderer:
         fr = base.convert("RGBA")
         self._draw_question(fr, t, cam)
         self._draw_cards(fr, t, cam)
-        self._draw_subtitle(fr, t)
+        self._draw_hook(fr, t)
+        if self.p.tl.get("subtitles", True):
+            self._draw_subtitle(fr, t)
         return fr.convert("RGB")

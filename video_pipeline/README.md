@@ -55,6 +55,20 @@ cp -r example input        # keyin input/voice.mp3 va input/images/ ni qo'shing
 - `zoom` — odamlar ko'rsatilayotganda qanchalik yaqinlashish (standart 1.8).
 - `label` — savol sahnasida yoziladigan nom.
 
+### Hook va subtitr
+
+```json
+"subtitles": false,
+"hook": {"collages": [
+  {"start": 0, "until": ["o'n"], "into": true},
+  {"say": ["butun"], "until": ["Uyingizdagi"], "into": true}
+]}
+```
+
+- `subtitles: false` (yoki `--no-subs`) — subtitrsiz video.
+- `collages` — barcha kartochkalar ekranga portlab chiqadi. `start: 0` bo'lsa, birinchi kadrdanoq ko'rinadi. `until` so'zida yo'qoladi, `into: true` bo'lsa, davlat ichiga so'rilib kiradi. Hook bor bo'lsa, kamera kosmosdan davlatga sho'ng'ib kiradi.
+- `titles` — ixtiyoriy katta sarlavhalar (`text`, `say`/`start`, `count` sanagich).
+
 ## Ishga tushirish
 
 ```bash

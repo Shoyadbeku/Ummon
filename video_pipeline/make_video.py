@@ -78,6 +78,8 @@ def main():
     ap.add_argument("--font", default=None)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2)))
     ap.add_argument("--preview", action="store_true", help="faqat tekshiruv kadrlari")
+    ap.add_argument("--no-subs", action="store_true", help="subtitrsiz video")
+    ap.add_argument("--frames", default=None, help="--preview uchun aniq soniyalar, masalan 0.5,2,4.6")
     ap.add_argument("--music-db", type=float, default=-24, help="fon musiqasi balandligi (dB)")
     a = ap.parse_args()
 
@@ -103,6 +105,7 @@ def main():
         print(f"[2/5] {len(words)} so'z vaqti aniqlandi" + (" (matn.txt bilan moslashtirildi)" if matn else ""))
         timeline = build_timeline(script, words, duration)
         timeline["duration"] = duration + 0.6
+    timeline["subtitles"] = not a.no_subs and script.get("subtitles", True)
     tl_path = os.path.join(a.output, "timeline.json")
     if os.path.abspath(a.timeline or "") != os.path.abspath(tl_path):
         json.dump(timeline, open(tl_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -125,10 +128,17 @@ def main():
         shutil.rmtree(pdir, ignore_errors=True)
         os.makedirs(pdir)
         times = [0.3]
+        hook = timeline.get("hook") or {}
+        for ti in hook.get("titles", []):
+            times.append(ti["t"] + 0.5)
+        for c in hook.get("collages", []):
+            times.append(c["t"] + 0.9)
         for sc in plan.scenes:
             times.append(sc["t"] + 0.2)
             for p in sc["people"]:
                 times.append(p["t"] + 0.45)
+        if a.frames:
+            times = [float(x) for x in a.frames.split(",")]
         for t in times:
             if t < timeline["duration"]:
                 renderer.frame(t).save(os.path.join(pdir, f"t{t:06.2f}.png"))
