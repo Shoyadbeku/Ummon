@@ -817,13 +817,13 @@ shot("listen", 85, f_listen, fstop=2.8, seed=10, clip=0.01)
 # 11 third: Joe — slow push, past burchak
 JMID = (J_H + MQF) / 2
 def f_third(f, t):
-    pos = JMID + lerp(V(1.65, -0.75, -0.3), V(1.4, -0.6, -0.25), ease(t))
+    pos = JMID + lerp(V(1.1, -1.0, -0.3), V(0.92, -0.85, -0.25), ease(t))
     return pos, JMID + V(0, -0.05, 0.08), J_H
 shot("third", 20, f_third, fstop=3.2, seed=11)
 # 12 eyes: Megan yuziga crash zoom
 def f_eyes(f, t):
     m = MF(f); u = eo(min(1, (f - e0) / 6.0), 2.5)
-    pos = m + lerp(V(0.1, -1.2, 0.0), V(0.03, -0.33, 0.01), u)
+    pos = m + lerp(V(0.6, -0.5, 0.05), V(0.03, -0.33, 0.01), u)
     return pos, m, m
 shot("eyes", 60, f_eyes, fstop=2.0, seed=12, shake=0.015, shake_frames=[e0 + 6])
 # 13 point: poldan past burchak, keng
