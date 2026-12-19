@@ -45,6 +45,7 @@ uni o'z ovozida ovozlashtirishni so'raydi. Ish tartibi:
 ```bash
 python3 -m venv /tmp/claude-0/bvenv && /tmp/claude-0/bvenv/bin/pip install -q bpy==5.2.3
 zack_test/tools/get_mixamo.sh                      # Megan (qiz), Kate (ona) + harakatlar, HF to'plami
+# (Telefonga mo'ralagan qo'shni misoli: zack_test/tools/get_telefon.sh, sahna zack_test/telefon/telefon.py — avtobus salon + harakatlanuvchi ko'cha + yotoqxona, telefon ekranlari props.py/screens.py/photos.py)
 # (Og'iz ochib uxlash -> tishlar misoli: zack_test/tools/get_tishlar.sh, sahna zack_test/tishlar/tishlar.py — Megan og'zi ochiq (jaw shape key), makro og'iz x10, bakteriyalar)
 # (Ko'zga super yelim misoli: zack_test/tools/get_yelim.sh, sahna zack_test/yelim/yelim.py — makro ko'z eye.py, ko'z kesimi (cutaway), timelapse)
 # (Ko'z qovog'i uchishi misoli: zack_test/tools/get_qovoq.sh, sahna zack_test/qovoq/qovoq.py — qovoq shape key twitch.py, rentgen nerv + halqa mushak)
@@ -354,3 +355,23 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - BlenderKit "Taiwan Bus Station" (`ea490077`): ochiq tomoni yo'lga qarashi uchun `rot_z = -90` (uzunligi Y bo'ylab, x = 10.3).
 - Bekat oldida turgan kamera bekat qutisi ichiga tushib qolmasin (kadr qop-qora): kamerani bordyur tomonga qo'y.
 - 40% (432x768), 8 sample: shahar ko'chasi (binolar + daraxtlar + avtobus) ~12.5 s/kadr (781 kadr ≈ 2.7 soat).
+
+- Telefon misoli: `zack_test/tools/get_telefon.sh`, sahna `zack_test/telefon/telefon.py` (protsedural avtobus `bus_build.py` (0,0,0) da turadi,
+  ko'cha `STREET` bo'sh ob'ekti ostida -Y ga suriladi — harakat illyuziyasi; kechki ko'cha uchun STREET to'xtatiladi; yotoqxona RB=(300,0,0)).
+  Telefon `props.build_phone`: almashinadigan ekranlar (alohida tekisliklar, `vis`), lenta UV `map` Location.y bilan aylanadi;
+  ekran rasmlari `screens.py` (PIL) va `photos.py` (Blender); oxirgi "surat" asosiy sahnadan `PHOTO=1` bilan render qilinadi.
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_47" -> telefonga mo'ralagan qo'shni).
+- `vis(bus, ...)` (recursive) avtobusning yashirin boolean kesuvchilarini (`cut*`) ham **yoqib yuboradi**: salon ichidagi kameralar oq/qora
+  quti ichida qoladi, tashqaridan avtobus derazasiz oq quti bo'lib ko'rinadi. `vis` dan keyin `cut*` ob'ektlarida `animation_data_clear()` +
+  `hide_render = True`.
+- `bus_build` o'rindiqlari yo'lovchilar **+Y** ga (oldinga) qaragan; o'tirganlarning oldidagi qator (y + 0.85) old kameralarni to'sadi —
+  keraksiz qatorlarni olib tashla (`telefon.py`). `build_bus(seat_z=0.88)`: `Sitting_Idle_4` (Hips 0.59) uchun root z = pol (0.48).
+- Qo'llarni telefonga IK bilan yopishtirish: IK nishoni (bilak, `use_tail`) telefon chetidan ~6 sm tashqarida va 5 sm orqasida, `DAMPED_TRACK`
+  (Hand, TRACK_Y) esa telefon markazining 7 sm **orqasidagi** nuqtaga — aks holda barmoqlar ekranni yopib qo'yadi. Telefonni erkin ob'ekt
+  qilib har kadr kalitla (pozasi bosh/ko'krak suyagidan hisoblanadi), qo'llar unga ergashadi.
+- `mFace`/`bFace` (Head fazosida (0, 0.07, 0.11)) yuzning **oldidagi** nuqta: "yelka ortidan" kamerani shundan -forward*0.3 ga qo'y, aks holda kamera yuz oldida qoladi.
+- Ergashish kadrida (orqada yashiringan qahramon) kamera va ikkala qahramon deyarli bir chiziqda bo'lsa, oldingisi orqadagini to'liq to'sadi:
+  orqadagini 1.4 m yonga sur, kamerani teskari tomonga.
+- `Laying_Idle_2` (chalqancha, Hips 0.11): root z = matras − 0.08, aks holda barmoqlar ko'rpadan chiqib turadi.
+- 40% (432x768), 8 sample: avtobus salon/ko'cha/yotoqxona ~15 s/kadr; 36%, 7 sample ~11 s/kadr (972 kadr ≈ 3 soat).
+

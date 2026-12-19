@@ -44,7 +44,7 @@ def _cyl(name, r, depth, loc, m, parent, rot=(0, 0, 0), verts=32):
     o.parent = parent
     return o
 
-def build_bus(name="BUS", body_col=(0.86, 0.87, 0.87), accent=(0.0, 0.32, 0.5), route="42"):
+def build_bus(name="BUS", body_col=(0.86, 0.87, 0.87), accent=(0.0, 0.32, 0.5), route="42", seat_z=0.95):
     sc = bpy.context.scene
     root = bpy.data.objects.new(name, None); sc.collection.objects.link(root)
     paint = _mat("bus_paint", body_col, 0.28, coat=0.6)
@@ -148,8 +148,8 @@ def build_bus(name="BUS", body_col=(0.86, 0.87, 0.87), accent=(0.0, 0.32, 0.5), 
     while y < 3.6:
         for sx in (-1, 1):
             if sx > 0 and DOOR_M[0] - 0.6 < y < DOOR_M[1] + 0.3: continue
-            _box("bus_seat", (0.9, 0.45, 0.12), (sx * 0.72, y, 0.95), seat_m, root, bevel=0.04)
-            _box("bus_seatback", (0.9, 0.1, 0.6), (sx * 0.72, y - 0.24, 1.28), seat_m, root, rot=(-10, 0, 0), bevel=0.04)
+            _box("bus_seat", (0.9, 0.45, 0.12), (sx * 0.72, y, seat_z), seat_m, root, bevel=0.04)
+            _box("bus_seatback", (0.9, 0.1, 0.6), (sx * 0.72, y - 0.24, seat_z + 0.33), seat_m, root, rot=(-10, 0, 0), bevel=0.04)
         y += 0.85
     for yp in (-4.2, -2.0, 0.2, 2.4):
         for sx in (-1, 1):
