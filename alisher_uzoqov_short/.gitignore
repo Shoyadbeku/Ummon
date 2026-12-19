@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/clips/
+public/audio/music.wav
+public/audio/sfx.wav
+public/audio/voice_clean.wav
