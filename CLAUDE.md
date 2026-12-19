@@ -319,3 +319,18 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Kinozalda kamera yo'lini render oldidan `scene.ray_cast` bilan **butun shot bo'ylab** tekshir (har 3 kadrda, 6 yo'nalishda 0.12 m "ichida" testi):
   qarsak.py da step1/stare kameralari o'rindiq va Megan ichidan o'tib 43 ta qop-qora kadr berdi. Yo'l to'silsa, jump cut qil.
 - Montajdagi `endcard.py` uchun `wvenv` da Pillow kerak (`pip install --timeout 30 pillow`).
+
+- Stul ovozi misoli: `zack_test/tools/get_stul.sh`, sahna `zack_test/stul/stul.py` (bitta ofis majlislar xonasi: BlenderKit stol `158471b4`,
+  ofis stuli `5d54f3aa`, eshik `68fdd19e`, laptop `e68dc9f3`; hajmli "yel" buluti `puff()` (Principled Volume + noise), havo halqasi `ring()`,
+  qo'riqchilar (Swat_Guy) Joe'ni qo'ltig'idan IK bilan ushlaydi, eshik qulfi Megan qo'li eng oldinga chiqqan kadrga qo'yiladi).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_46" -> stuldan yel ovozi).
+- `Female_Standing_Pose_*` (2 kadrli pozalar) `animation_motion/` da yo'q (15 baytli "Entry not found"): engashishni `bend()` — Spine/Spine1/Spine2
+  ga COMBINE qo'shimcha burilish bilan qil.
+- `Stand_To_Sit`: Hips 0.46 m orqaga (+Y, rot 0 da) va 0.99 -> 0.56 tushadi; stul stol yonida bo'lsa qahramon stol ichida boshlanadi —
+  stulni 0.4 m orqaga tort. `Stand_Up`: boshida Hips 0.76 (baland o'rindiq), 0.41 m oldinga: ofis stulida root z ni -0.18 -> 0 ga kalitla.
+- Ofis stuli `5d54f3aa`: suyanchiq +Y da (o'tirgan odam -Y ga qaraydi), o'rindiq markazi mahalliy y -0.09; o'tirish harakatlarida root z = 0.
+- Qo'riqchi qo'li -> boshqa qahramon yelkasi: bo'sh ob'ektga `CHILD_OF` (subtarget `LeftArm`/`RightArm`, `use_scale_*=False`, location (0, 0.13, 0)),
+  qo'riqchining `RightForeArm`/`LeftForeArm` ga IK (chain 2, use_tail) — ikkalasi bir xil tezlikda `Walking` qilsa ishonchli ko'rinadi.
+- Hajmli bulut AgX'da deyarli ko'rinmaydi: density ~16, Emission 0.9, to'yingan sarg'ish-yashil (0.55, 0.75, 0.12).
+- Mixamo kiyimlari Cycles'da lateksdek yaltiraydi: `Specular IOR Level` <= 0.3, bog'lanmagan Roughness >= 0.6 (`stul.py: matte`).
+- 35% (378x672), 6 sample: ofis xonasi (deraza + HDRI, hajmli bulutlar) ~15 s/kadr (878 kadr ≈ 3.7 soat).
