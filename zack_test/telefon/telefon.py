@@ -31,7 +31,7 @@ sc.frame_start, sc.frame_end = 1, END
 # ---------------- kadrlar (ovoz so'zlariga bog'langan: kadr = round(t*24)+1) ----------------
 SHOTS = [(1, "hook"), (29, "seat"), (68, "hide"), (117, "xato"), (143, "curious"), (193, "more"), (253, "bus3"),
          (291, "face"), (364, "nose"), (428, "slow"), (454, "give"), (516, "baby"), (556, "search"), (591, "trash"),
-         (614, "react"), (636, "follow"), (689, "clock"), (721, "corner"), (742, "wake"), (780, "show2"), (813, "pov"),
+         (604, "react"), (636, "follow"), (689, "clock"), (721, "corner"), (742, "wake"), (780, "show2"), (813, "pov"),
          (841, "shake"), (908, "yoq"), (928, "final")]
 S = {}
 for i, (f, n) in enumerate(SHOTS):

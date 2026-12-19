@@ -13,7 +13,7 @@ $PY -I "$D/sfx.py" "$SFX"
 $PY -I "$D/logo_prep.py" "$D/zuck_films_logo.png" "$LOGO"
 $PY -I "$D/endcard.py" "$FR/0972.png" "$LOGO" "$EC" 60
 T() { python3 -c "print(f'{($1-1)/24:.3f}')"; }
-XA=5.28; YQ=37.82; RE=$(T 614); FI=38.64
+XA=5.28; YQ=37.82; RE=$(T 604); FI=38.64
 ffmpeg -y -v error -framerate 24 -i "$FR/%04d.png" -framerate 24 -i "$EC/ec_%04d.png" -loop 1 -framerate 24 -i "$LOGO" \
   -i "$VO" -i "$SFX" \
   -filter_complex "[0:v]trim=end_frame=972,scale=1080:1920:flags=lanczos,setsar=1,

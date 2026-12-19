@@ -72,7 +72,7 @@ for f in (29, 68, 143, 193, 253, 291, 364, 454, 636, 689, 721, 742, 780, 841):
     add(max(0, T(f) - 0.28), whoosh(0.42, 1800), 0.32)
 # "Bu xato!" va "Yo'q!": crash zoom + zarb
 add(T(117) - 0.25, whoosh(0.4, 2500, 0.8), 0.55); add(5.28, thud(55, 1.0, 0.3), 0.9)
-add(T(614) - 0.2, whoosh(0.35, 2500, 0.8), 0.5); add(T(614) + 0.12, thud(60, 0.8, 0.25), 0.7)
+add(T(604) - 0.2, whoosh(0.35, 2500, 0.8), 0.5); add(T(604) + 0.12, thud(60, 0.8, 0.25), 0.7)
 add(T(908) - 0.25, whoosh(0.4, 2500, 0.8), 0.55); add(37.82, thud(50, 1.0, 0.3), 0.9)
 # "Birinchidan / Ikkinchidan / Uchinchidan": qo'ng'iroqcha
 for t in (12.1, 18.86, 26.46): add(t, ding(1320), 1.0)
