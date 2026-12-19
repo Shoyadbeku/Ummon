@@ -21,7 +21,7 @@ with open(out+'YouTube_Footage_Sources.csv','w',newline='',encoding='utf-8') as 
         if not vid: continue
         ss = s['ss'] if s['kind']=='video' else s['props'].get('bgss',30.0)
         ch,title=SRC[vid]
-        auth = "Hofiz aniq ko'rinadi (kadr ko'zdan kechirildi)" if s['kind']=='video' else "Grafika foni sifatida xiralashtirilgan"
+        auth = "Kadr ko'zdan kechirildi: hofizning o'zi yoki uning konserti/davrasi (sahna, tinglovchilar)" if s['kind']=='video' else "Grafika foni sifatida xiralashtirilgan"
         w.writerow([f"https://www.youtube.com/watch?v={vid}",ch,title,tc(ss),f"{tc(s['t0'])}-{tc(s['t1'])}",round(s['t1']-s['t0'],2),auth,
             "Huquq egasidan litsenziya yo'q; Fair Use da'vosi — qisqa, sharhlovchi/hujjatli foydalanish, kafolat emas (Fair_Use_Assessment.md)",
             "snapyt.app (YouTube havolasi joylanib, video-only MP4 yuklab olindi)", s['label'] or "(fon, yorliqsiz)"])
