@@ -338,3 +338,17 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   render oldidan har shot uchun `scene.ray_cast` (6 yo'nalish, 0.12 m) tekshiruvini o'tkaz.
 - Render ketayotganda sahnani ikkinchi bpy jarayonida qurma: 16 GB xotira yetmay, OOM render jarayonini o'ldiradi. Keyin `use_placeholder`
   qoldirgan bo'sh (<1 KB) PNG ni o'chirib, o'sha kadrni `RANGE=a,a` bilan qayta render qil.
+
+- Qo'l silkitish misoli: `zack_test/tools/get_silkitish.sh`, sahna `zack_test/silkitish/silkitish.py` (kunduzgi ko'cha HDRI + quyosh, chiroq ustuni
+  tepasidagi yassi "toj"ga chiqish, tungi ko'cha, uy ichi 3 ta deraza (whip pan), to'y zali: skameykalar, gul arkasi, kelin libosi rangi kalitlangan).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_49" -> qo'l silkitish va orqadagi odam).
+- **Mixamo FBX materiallarida `Metallic = 0.5` va `Specular IOR Level` ga tekstura ulangan** — kiyim va teri lateksdek yaltiraydi.
+  Faqat Specular qiymatini o'zgartirish yetmaydi: ikkala ulanishni uzib, Metallic 0, Specular 0.3, Roughness = max(tekstura, 0.55) (`silkitish.py: matte`).
+- 9:16 kadrda gorizontal FOV juda tor (28 mm da ~27°): orqadagi qahramonni "ochish" uchun orbitni ikki qahramon chizig'ida tugat
+  (kamera = old qahramon + (old − orqa) yo'nalishi, +5–10°), aks holda old qahramon kadrdan chiqib ketadi (`silkitish.py: f_behind`).
+- `Climbing_A_Rope`: arqon (ustun) qo'llar oldida ~0.1 m; Hips z 1.36 -> 1.91 (73 kadr @30). Hips location kanallarini to'liq o'chirib
+  (`full_inplace`), root z ni o'zing chiziqli ko'tar; qo'llar o'rtasini ustun o'qiga qarab root xy ni hisobla.
+- `Waving`: o'ng qo'l tepada 21–91 kadr (@30); `Waving_2` (ikki qo'l) 19–67; `Waving_Gesture` qo'lni faqat yelka balandligiga ko'taradi (sezilmaydi).
+- `Stand_Up`: Hips 0.76 -> 0.98, turish 31–61 kadr (@30), 0.41 m oldinga; keyingi inplace harakatga o'tishda root'ni 0.41 m oldinga sur.
+- Soch to'g'rilash harakati Mixamo'da yo'q: `RightForeArm` IK (chain 2, use_tail) nishoni `Head` ga CHILD_OF bo'sh ob'ekt, Head fazosida (−0.11, 0.10..0.13, −0.07..0.03) oralig'ida kalitlanadi.
+- 35% (378x672), 8 sample: ko'cha (HDRI) / uy ichi / to'y zali ~11 s/kadr; sahna qurilishi ~2 daqiqa.
