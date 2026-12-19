@@ -334,3 +334,7 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
 - Hajmli bulut AgX'da deyarli ko'rinmaydi: density ~16, Emission 0.9, to'yingan sarg'ish-yashil (0.55, 0.75, 0.12).
 - Mixamo kiyimlari Cycles'da lateksdek yaltiraydi: `Specular IOR Level` <= 0.3, bog'lanmagan Roughness >= 0.6 (`stul.py: matte`).
 - 35% (378x672), 6 sample: ofis xonasi (deraza + HDRI, hajmli bulutlar) ~15 s/kadr (878 kadr ≈ 3.7 soat).
+- Kamera ofsetini qahramonga nisbatan bersang (`JMID + V(1.65, ...)`), devor yonidagi navbatda u devor ichiga kirib ketadi (stul.py third: 26 qora kadr):
+  render oldidan har shot uchun `scene.ray_cast` (6 yo'nalish, 0.12 m) tekshiruvini o'tkaz.
+- Render ketayotganda sahnani ikkinchi bpy jarayonida qurma: 16 GB xotira yetmay, OOM render jarayonini o'ldiradi. Keyin `use_placeholder`
+  qoldirgan bo'sh (<1 KB) PNG ni o'chirib, o'sha kadrni `RANGE=a,a` bilan qayta render qil.
