@@ -338,3 +338,19 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   render oldidan har shot uchun `scene.ray_cast` (6 yo'nalish, 0.12 m) tekshiruvini o'tkaz.
 - Render ketayotganda sahnani ikkinchi bpy jarayonida qurma: 16 GB xotira yetmay, OOM render jarayonini o'ldiradi. Keyin `use_placeholder`
   qoldirgan bo'sh (<1 KB) PNG ni o'chirib, o'sha kadrni `RANGE=a,a` bilan qayta render qil.
+
+- Avtobus misoli: `zack_test/tools/get_avtobus.sh`, sahna `zack_test/avtobus/avtobus.py` (kunduzgi shahar ko'chasi: bmesh binolar —
+  derazalar, vitrinalar, soyabonlar; Poly Haven chiroq/daraxt/gidrant nusxalari; ikki bekat; protsedural shahar avtobusi
+  `avtobus/bus_build.py` — shisha derazalar, salon, haydovchi kabinasi, rul `DRIVER_HANDS`; o'ng ko'zgu aksida odam).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_42" -> avtobusga ulgurmaslik).
+- BlenderKit Neoplan Skyliner (`a30c8001`) yaqin plan uchun yaramaydi: old oyna noshaffof "baked" tekstura, ichi bo'sh, shovqinli.
+  Avtobus/salon kerak bo'lsa `bus_build.py` ni ishlat (kuzov: bevel -> boolean ichi bo'sh + deraza/eshik/g'ildirak o'yiqlari, EXACT).
+- `Driving` (inplace=False): Hips root'dan (0, 0.02, 0.61), qo'llar Hips'dan (0.03, 0.27, 0.36) oldinda-tepada — rulni shu nuqtaga qo'y.
+- Ko'zgu aksida odamni ko'rsatish: ko'zgu normali = (kamera yo'nalishi + nishon yo'nalishi) bissektrisasi; kamera ko'zguga **bitta to'g'ri
+  chiziq** bo'ylab yaqinlashsin (aks markazi o'zgarmaydi); DOF fokusi = |kamera-ko'zgu| + |ko'zgu-odam| (aks yo'li), aks holda aks xira.
+  Ko'zgu orqasidan (oldidan) qarab orqadagi narsani ko'rib bo'lmaydi: kamera ko'zguning yon-orqa tomonida (haydovchi joyida) bo'lsin.
+- Sprint 5.92 m/s, Jogging 1.9, Slow_Run 3.0, Fast_Run 5.4 (Mixamo, 30 fps asl tezlikda): root'ni shu tezlikda kalitla — oyoq sirpanmaydi.
+- `tree_small_02` 1.78M vertex: `o.copy()` nusxalar (mesh ulashiladi) bilan o'nlab daraxt muammosiz; avtobus o'tadigan trotuarga qo'yma.
+- BlenderKit "Taiwan Bus Station" (`ea490077`): ochiq tomoni yo'lga qarashi uchun `rot_z = -90` (uzunligi Y bo'ylab, x = 10.3).
+- Bekat oldida turgan kamera bekat qutisi ichiga tushib qolmasin (kadr qop-qora): kamerani bordyur tomonga qo'y.
+- 40% (432x768), 8 sample: shahar ko'chasi (binolar + daraxtlar + avtobus) ~12.5 s/kadr (781 kadr ≈ 2.7 soat).
