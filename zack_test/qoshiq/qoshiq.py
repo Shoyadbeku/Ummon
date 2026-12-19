@@ -981,7 +981,7 @@ def f_storm(f, t):
 shot("storm", 18, f_storm, seed=4)
 # 4 flood: yer sathida, past burchak, push-in (Brian ayvonda)
 def f_flood(f, t):
-    pos = lerp(V(-4.5, -23.0, 0.55), V(-1.2, -15.5, 0.7), eo(t, 2))
+    pos = lerp(V(-1.6, -23.0, 0.55), V(-0.6, -15.5, 0.7), eo(t, 2))   # butasiz yo'lak (|x-1.3|<4.5)
     return pos, PORCH + V(0, 0, 1.3), PORCH + V(0, 0, 1.3)
 shot("flood", 20, f_flood, fstop=4.0, seed=5)
 # 5 roof: kran yuqoridan pastga, keng; qoshiq tushganda silkinish
