@@ -16,4 +16,4 @@
 | 11 | 53.90–57.00 | "Kimsiz?" — "Hech kim" | O‘tgusidir — o‘tloqda yotgan odam (aerial) | «SIZ KIMSIZ?» → "HECH KIM." slam + shake; musiqa to‘xtaydi, chuqur impact |
 | 12 | 57.00–62.73 | CTA: qaysi filmi yoqadi? izoh, obuna | Film kadrlari devori | Izoh pufagi va qizil "OBUNA BO‘LING" tugmasi pulslanadi |
 
-Butun video bo‘ylab: film grain, vinyetka, rang grading, tepada 7 bo‘limli fakt progress-bar (retention uchun).
+Butun video bo‘ylab: film grain, vinyetka, rang grading.

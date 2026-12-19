@@ -459,27 +459,6 @@ const CTA: React.FC = () => {
   );
 };
 
-/* ---------------- Fact progress bar (retention) ---------------- */
-const FACT_STARTS = [SC.f1[0], SC.f2[0], SC.f3[0], SC.f4a[0], SC.f5[0], SC.f6[0], SC.f7[0]];
-const Progress: React.FC = () => {
-  const frame = useCurrentFrame();
-  if (frame < SC.f1[0] || frame >= SC.hk[0]) return null;
-  const o = interpolate(frame, [SC.f1[0], SC.f1[0] + 10, SC.hk[0] - 8, SC.hk[0]], [0, 1, 1, 0]);
-  return (
-    <div style={{position: 'absolute', top: 120, left: 60, right: 60, display: 'flex', gap: 10, opacity: o}}>
-      {FACT_STARTS.map((st, i) => {
-        const end = FACT_STARTS[i + 1] ?? SC.hk[0];
-        const p = Math.max(0, Math.min(1, (frame - st) / (end - st)));
-        return (
-          <div key={i} style={{flex: 1, height: 10, borderRadius: 5, background: 'rgba(255,255,255,0.25)', overflow: 'hidden'}}>
-            <div style={{width: `${p * 100}%`, height: '100%', background: i === 4 ? C.red : C.gold}} />
-          </div>
-        );
-      })}
-    </div>
-  );
-};
-
 export const AlisherShort: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Fonts />
@@ -496,7 +475,6 @@ export const AlisherShort: React.FC = () => (
     <Seq r={SC.f7} name="Fakt7 Gonorar"><Fact7 /></Seq>
     <Seq r={SC.hk} name="Hech kim"><HechKim /></Seq>
     <Seq r={SC.cta} name="CTA"><CTA /></Seq>
-    <Progress />
     <Grain opacity={0.12} />
     <Audio src={staticFile('audio/mix.wav')} />
   </AbsoluteFill>
