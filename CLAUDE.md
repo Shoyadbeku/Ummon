@@ -336,3 +336,4 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   `o.copy()` (mesh ulashiladi) bilan bo'sh ob'ektlarga bog'la.
 - Top-down kamera shiftdan (RH) baland bo'lsa kadr qop-qora; qandil ostida (osma qandil pastidan past) tursin.
 - Ovqat stolini (`dining_table`, 0.873 m) z bo'yicha 0.86 ga kichraytir: stol usti 0.75, Seated_Idle qo'llari tushadi (root z +0.03).
+- 40% (432x768), 8 sample: ovqat xonasi/to'yxona/janoza (yomg'ir zarralari bilan) ~15 s/kadr (799 kadr ≈ 3.3 soat).
