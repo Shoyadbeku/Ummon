@@ -338,3 +338,22 @@ Render: `OUT=/tmp/claude-0/frames/ SAMPLES=14 /tmp/claude-0/bvenv/bin/python -I 
   render oldidan har shot uchun `scene.ray_cast` (6 yo'nalish, 0.12 m) tekshiruvini o'tkaz.
 - Render ketayotganda sahnani ikkinchi bpy jarayonida qurma: 16 GB xotira yetmay, OOM render jarayonini o'ldiradi. Keyin `use_placeholder`
   qoldirgan bo'sh (<1 KB) PNG ni o'chirib, o'sha kadrni `RANGE=a,a` bilan qayta render qil.
+
+- Testdan ko'chirish misoli: `zack_test/tools/get_kochirish.sh`, sahna `zack_test/kochirish/kochirish.py` (sinfxona: Poly Haven `SchoolDesk_01`,
+  `SchoolChair_01`, `wall_clock`, `WoodenTable_01`; yashil doska + bo'r matni (Caveat shrifti); test varaqlari PIL bilan `kochirish/paper_tex.py`;
+  qo'lyozma "Jamol" varaqda UV niqob bilan chapdan o'ngga ochiladi (`REVEAL` qiymati), qalam uchi harflar bo'ylab, o'ng qo'l qalamga IK).
+- Ovoz fayli nomi yana mos kelmadi ("koinotdagi ovoz, quyosh... studio_48" -> testdan ko'chirish, "kim kimdan ko'chiryapti").
+- HF dataset anonim yuklashda tez-tez 429 beradi: `get_kochirish.sh` dagi `get()` (kutib qayta urinish, "Entry not found" ni ajratish) ni ishlat.
+  Katta CSV (metadata.csv 360 KB) ni hf_fs bilan o'qima; nomlarni boshqa `get_*.sh` lardan ol yoki to'g'ridan-to'g'ri sinab ko'r (`Writing`, `Talking` bor; `Reading` yo'q).
+- `SchoolDesk_01` usti 0.882 m (amerika partasi): z bo'yicha 0.89x -> 0.785. `SchoolChair_01` o'rindig'i 0.50, suyanchiq +Y da (o'quvchi -Y ga qaraydi, Mixamo rot 0).
+  Stul = parta + (0, 0.5). Ikkita parta yonma-yon 0.7 m qadam bilan, juftlar orasida 0.8 m yo'lak.
+- `Writing` (o'tirib yozish): Hips root'dan (0.05, -0.18, 0.61), qo'llar y −0.6, z 0.8; 0.50 lik o'rindiqda root z = 0, root y = stul y − 0.02 + 0.18.
+  `Sitting_Idle_4`: Hips (0, −0.04, 0.58), qo'llar tizzada z 0.67 — parta qutisiga tegmasligi uchun stulni 0.08 m orqaga sur.
+- `Hand_Raising` (30 fps): ko'tarish 1–25 (cho'qqi 25), ushlab turish 30–50, tushirish 50–92. O'tirgan qahramonga `upper_only` bilan. Ushlab turish strip'ining
+  `repeat` = kadrlar / (manba uzunligi × scale): faqat `/ scale` qilinsa qo'l video oxirigacha ko'tarilib qoladi (`kochirish.py: raise_lower`).
+- `mathutils.Vector` komponentlari float32: `DESKS[(v.x, v.y)]` yoki `(x, y) in ((v.x, v.y),)` python float bilan mos kelmaydi — `abs(a-b) < 1e-3` bilan sola.
+- Yozayotgan qo'l makrosi: kamera qog'ozning **o'quvchi tomonida**, chap yelka ustidan (+X, tepadan ~0.26 m) — aks holda matn teskari yoki IK qo'li yozuvni to'sadi.
+  Bilak nishoni qalam uchidan o'ngda-orqada (−0.09, 0.09, 0.05), qalamni aylantiruvchi ota-onaga bog'lama (mahalliy o'qlar chalkashadi).
+- Mixamo `Brian` Cycles'da sochsiz oqargan manekendek chiqdi (orqa fonda g'alati): o'rniga boshqa qahramon ol.
+- Google Fonts: `github.com/google/fonts/raw/...` 403 beradi, `raw.githubusercontent.com/google/fonts/main/ofl/caveat/Caveat%5Bwght%5D.ttf` ishlaydi.
+- 35% (378x672), 8 sample: sinfxona (6 qahramon, 18 parta, HDRI derazalar) ~14 s/kadr (714 kadr ≈ 2.8 soat); sahna qurilishi ~30 s.
