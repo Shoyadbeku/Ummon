@@ -1,0 +1,2370 @@
+[
+ {
+  "i": 0,
+  "s": 0.0,
+  "e": 1.05,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 300,
+  "file": "LYNb6FMsFnc_300.00_1.65.mp4",
+  "z": "in",
+  "sfx": "impact"
+ },
+ {
+  "i": 1,
+  "s": 1.05,
+  "e": 2.0,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 67.5,
+  "file": "-Zp059cOMuk_67.50_1.55.mp4",
+  "z": "out",
+  "fx": "flash",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 2,
+  "s": 2.0,
+  "e": 2.95,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 162,
+  "file": "po2F5tWIaOY_162.00_1.55.mp4",
+  "z": "in",
+  "fx": "flash",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 3,
+  "s": 2.95,
+  "e": 4.4,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 2.5,
+  "file": "EL9YHcPF6O4_2.50_2.05.mp4",
+  "z": "in",
+  "fx": "flash",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 4,
+  "s": 4.4,
+  "e": 10.5,
+  "k": "g",
+  "g": "sky",
+  "p": {
+   "night": true
+  }
+ },
+ {
+  "i": 5,
+  "s": 10.5,
+  "e": 17.9,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#1a0f12",
+   "items": [
+    {
+     "icon": "wifi",
+     "label": "Internet",
+     "at": 10.9,
+     "strike": 11.5
+    },
+    {
+     "icon": "bank",
+     "label": "Banklar",
+     "at": 12.1,
+     "strike": 12.7
+    },
+    {
+     "icon": "cart",
+     "label": "Do'konlar",
+     "at": 13.4,
+     "strike": 14.4
+    },
+    {
+     "icon": "alert",
+     "label": "Ko'chalar",
+     "at": 15.3,
+     "strike": 16.2
+    }
+   ]
+  }
+ },
+ {
+  "i": 6,
+  "s": 17.9,
+  "e": 20.4,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 436,
+  "file": "xBUe86JeRFQ_436.00_3.10.mp4",
+  "z": "in",
+  "tag": "Arxiv: 2020-yil, AQSh",
+  "sub": "Pandemiya davridagi bo'sh peshtaxtalar",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 7,
+  "s": 20.4,
+  "e": 23.1,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 458,
+  "file": "xBUe86JeRFQ_458.00_3.30.mp4",
+  "z": "l"
+ },
+ {
+  "i": 8,
+  "s": 23.1,
+  "e": 25.6,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 21,
+  "file": "po2F5tWIaOY_21.00_3.10.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh2",
+  "grade": "cold"
+ },
+ {
+  "i": 9,
+  "s": 25.6,
+  "e": 28.7,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 292,
+  "file": "LYNb6FMsFnc_292.00_3.70.mp4",
+  "z": "r"
+ },
+ {
+  "i": 10,
+  "s": 28.7,
+  "e": 30.9,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 122,
+  "file": "po2F5tWIaOY_122.00_2.80.mp4",
+  "z": "in",
+  "tag": "Elektr energiyasi",
+  "sub": "Vivos boshpanasidagi generator"
+ },
+ {
+  "i": 11,
+  "s": 30.9,
+  "e": 32.8,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 115,
+  "file": "hG1GEGi1e9U_115.00_2.50.mp4",
+  "z": "l",
+  "tag": "Oziq-ovqat zaxiralari"
+ },
+ {
+  "i": 12,
+  "s": 32.8,
+  "e": 35.2,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 102,
+  "file": "po2F5tWIaOY_102.00_3.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 13,
+  "s": 35.2,
+  "e": 38.6,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 66.5,
+  "file": "-Zp059cOMuk_66.50_4.00.mp4",
+  "z": "out"
+ },
+ {
+  "i": 14,
+  "s": 38.6,
+  "e": 41.0,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 28,
+  "file": "LYNb6FMsFnc_28.00_3.00.mp4",
+  "z": "in",
+  "tag": "Survival Condo",
+  "sub": "Kanzas, AQSh · sobiq raketa shaxtasi",
+  "fx": "fade",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 15,
+  "s": 41.0,
+  "e": 43.5,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 1036,
+  "file": "Y6doBVxZVAs_1036.00_3.10.mp4",
+  "z": "out"
+ },
+ {
+  "i": 16,
+  "s": 43.5,
+  "e": 46.5,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 727,
+  "file": "Y6doBVxZVAs_727.00_3.60.mp4",
+  "z": "in",
+  "tag": "Atlas Survival Shelters",
+  "sub": "Texas, AQSh"
+ },
+ {
+  "i": 17,
+  "s": 46.5,
+  "e": 48.5,
+  "k": "g",
+  "g": "question",
+  "p": {
+   "big": "?",
+   "text": ""
+  }
+ },
+ {
+  "i": 18,
+  "s": 48.5,
+  "e": 53.8,
+  "k": "g",
+  "g": "money",
+  "p": {
+   "label": "Hali yuz bermagan falokat uchun",
+   "to": 3000000,
+   "note": "millionlab dollar",
+   "noteAt": 51.0
+  }
+ },
+ {
+  "i": 19,
+  "s": 53.8,
+  "e": 56.2,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 18,
+  "file": "po2F5tWIaOY_18.00_3.00.mp4",
+  "z": "in",
+  "sfx": "whoosh2",
+  "grade": "dark"
+ },
+ {
+  "i": 20,
+  "s": 56.2,
+  "e": 58.7,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 102,
+  "file": "EL9YHcPF6O4_102.00_3.10.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 21,
+  "s": 58.7,
+  "e": 61.2,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 23,
+  "file": "po2F5tWIaOY_23.00_3.10.mp4",
+  "z": "out",
+  "grade": "dark"
+ },
+ {
+  "i": 22,
+  "s": 61.2,
+  "e": 63.8,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 3,
+  "file": "vOQuwOwuJwQ_3.00_3.20.mp4",
+  "z": "r",
+  "tag": "Vivos xPoint",
+  "sub": "Janubiy Dakota, AQSh",
+  "fx": "fade",
+  "sfx": "riser"
+ },
+ {
+  "i": 23,
+  "s": 63.8,
+  "e": 66.3,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 7,
+  "file": "EL9YHcPF6O4_7.00_3.10.mp4",
+  "z": "in",
+  "tag": "Vivos Europa One",
+  "sub": "Rotenshteyn, Germaniya"
+ },
+ {
+  "i": 24,
+  "s": 66.3,
+  "e": 68.0,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 586,
+  "file": "Dh1JZVjKUAo_586.00_2.30.mp4",
+  "z": "out",
+  "tag": "Yangi Zelandiya"
+ },
+ {
+  "i": 25,
+  "s": 68.0,
+  "e": 70.2,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 12.5,
+  "file": "21owHjmGEnk_12.50_2.80.mp4",
+  "z": "in",
+  "tag": "Svalbard",
+  "sub": "Norvegiya"
+ },
+ {
+  "i": 26,
+  "s": 70.2,
+  "e": 73.5,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 165,
+  "file": "xBUe86JeRFQ_165.00_3.90.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 27,
+  "s": 73.5,
+  "e": 76.8,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 150,
+  "file": "xBUe86JeRFQ_150.00_3.90.mp4",
+  "z": "r"
+ },
+ {
+  "i": 28,
+  "s": 76.8,
+  "e": 80.6,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 12,
+  "file": "LYNb6FMsFnc_12.00_4.40.mp4",
+  "z": "in"
+ },
+ {
+  "i": 29,
+  "s": 80.6,
+  "e": 83.6,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 33,
+  "file": "LYNb6FMsFnc_33.00_3.60.mp4",
+  "z": "in",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 30,
+  "s": 83.6,
+  "e": 87.1,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 39,
+  "file": "EL9YHcPF6O4_39.00_4.10.mp4",
+  "z": "out"
+ },
+ {
+  "i": 31,
+  "s": 87.1,
+  "e": 89.0,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 2.0,
+  "file": "-Zp059cOMuk_2.00_2.50.mp4",
+  "z": "in"
+ },
+ {
+  "i": 32,
+  "s": 89.0,
+  "e": 91.1,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 601,
+  "file": "Y6doBVxZVAs_601.00_2.70.mp4",
+  "z": "l"
+ },
+ {
+  "i": 33,
+  "s": 91.1,
+  "e": 92.6,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 103,
+  "file": "po2F5tWIaOY_103.00_2.10.mp4",
+  "z": "in",
+  "tag": "Yotoqxonalar"
+ },
+ {
+  "i": 34,
+  "s": 92.6,
+  "e": 94.9,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 45,
+  "file": "LYNb6FMsFnc_45.00_2.90.mp4",
+  "z": "r",
+  "tag": "Havo filtrlash tizimi"
+ },
+ {
+  "i": 35,
+  "s": 94.9,
+  "e": 96.4,
+  "k": "clip",
+  "src": "MMZ2oTl3JKc",
+  "in": 205,
+  "file": "MMZ2oTl3JKc_205.00_2.10.mp4",
+  "z": "in",
+  "tag": "Zaxira elektr manbasi"
+ },
+ {
+  "i": 36,
+  "s": 96.4,
+  "e": 97.7,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 164.5,
+  "file": "hG1GEGi1e9U_164.50_1.90.mp4",
+  "z": "out"
+ },
+ {
+  "i": 37,
+  "s": 97.7,
+  "e": 98.6,
+  "k": "clip",
+  "src": "MMZ2oTl3JKc",
+  "in": 165,
+  "file": "MMZ2oTl3JKc_165.00_1.50.mp4",
+  "z": "in",
+  "tag": "Sport zali"
+ },
+ {
+  "i": 38,
+  "s": 98.6,
+  "e": 101.0,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 113,
+  "file": "hG1GEGi1e9U_113.00_3.00.mp4",
+  "z": "r",
+  "tag": "Oziq-ovqat ombori"
+ },
+ {
+  "i": 39,
+  "s": 101.0,
+  "e": 102.9,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 84,
+  "file": "LYNb6FMsFnc_84.00_2.50.mp4",
+  "z": "in"
+ },
+ {
+  "i": 40,
+  "s": 102.9,
+  "e": 105.1,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 58.5,
+  "file": "-Zp059cOMuk_58.50_2.80.mp4",
+  "z": "out"
+ },
+ {
+  "i": 41,
+  "s": 105.1,
+  "e": 109.4,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 86,
+  "file": "hG1GEGi1e9U_86.00_4.90.mp4",
+  "z": "l"
+ },
+ {
+  "i": 42,
+  "s": 109.4,
+  "e": 117.4,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#1a1010",
+   "color": "#e5484d",
+   "items": [
+    {
+     "icon": "atom",
+     "label": "Yadro urushi",
+     "at": 109.5
+    },
+    {
+     "icon": "virus",
+     "label": "Pandemiya",
+     "at": 111.8
+    },
+    {
+     "icon": "chartDown",
+     "label": "Iqtisodiy inqiroz",
+     "at": 112.7
+    },
+    {
+     "icon": "fire",
+     "label": "Ijtimoiy tartibsizlik",
+     "at": 114.0
+    }
+   ]
+  }
+ },
+ {
+  "i": 43,
+  "s": 117.4,
+  "e": 120.0,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 31.5,
+  "file": "FAlER88vKcY_31.50_3.20.mp4",
+  "z": "in",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 44,
+  "s": 120.0,
+  "e": 122.7,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 55,
+  "file": "EL9YHcPF6O4_55.00_3.30.mp4",
+  "z": "r"
+ },
+ {
+  "i": 45,
+  "s": 122.7,
+  "e": 126.9,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 163,
+  "file": "po2F5tWIaOY_163.00_4.80.mp4",
+  "z": "in"
+ },
+ {
+  "i": 46,
+  "s": 126.9,
+  "e": 134.9,
+  "k": "g",
+  "g": "question",
+  "p": {
+   "big": "?",
+   "text": "Yer ostida qancha vaqt yashash mumkin?"
+  }
+ },
+ {
+  "i": 47,
+  "s": 134.9,
+  "e": 136.5,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 5,
+  "file": "LYNb6FMsFnc_5.00_2.20.mp4",
+  "z": "r",
+  "fx": "fade",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 48,
+  "s": 136.5,
+  "e": 139.7,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 21,
+  "file": "LYNb6FMsFnc_21.00_3.80.mp4",
+  "z": "in"
+ },
+ {
+  "i": 49,
+  "s": 139.7,
+  "e": 143.5,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 17.0,
+  "file": "-Zp059cOMuk_17.00_4.40.mp4",
+  "z": "out"
+ },
+ {
+  "i": 50,
+  "s": 143.5,
+  "e": 147.0,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 13,
+  "file": "LYNb6FMsFnc_13.00_4.10.mp4",
+  "z": "in"
+ },
+ {
+  "i": 51,
+  "s": 147.0,
+  "e": 149.2,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 125,
+  "file": "LYNb6FMsFnc_125.00_2.80.mp4",
+  "z": "in",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 52,
+  "s": 149.2,
+  "e": 151.6,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 197,
+  "file": "LYNb6FMsFnc_197.00_3.00.mp4",
+  "z": "out"
+ },
+ {
+  "i": 53,
+  "s": 151.6,
+  "e": 154.9,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 83,
+  "file": "po2F5tWIaOY_83.00_3.90.mp4",
+  "z": "l"
+ },
+ {
+  "i": 54,
+  "s": 154.9,
+  "e": 156.1,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 107,
+  "file": "po2F5tWIaOY_107.00_1.80.mp4",
+  "z": "in"
+ },
+ {
+  "i": 55,
+  "s": 156.1,
+  "e": 157.5,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 50.5,
+  "file": "LYNb6FMsFnc_50.50_2.00.mp4",
+  "z": "r"
+ },
+ {
+  "i": 56,
+  "s": 157.5,
+  "e": 158.9,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 381,
+  "file": "LYNb6FMsFnc_381.00_2.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 57,
+  "s": 158.9,
+  "e": 161.6,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 159,
+  "file": "po2F5tWIaOY_159.00_3.30.mp4",
+  "z": "out"
+ },
+ {
+  "i": 58,
+  "s": 161.6,
+  "e": 164.4,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 301,
+  "file": "LYNb6FMsFnc_301.00_3.40.mp4",
+  "z": "in"
+ },
+ {
+  "i": 59,
+  "s": 164.4,
+  "e": 165.6,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 78.5,
+  "file": "-Zp059cOMuk_78.50_1.80.mp4",
+  "z": "r"
+ },
+ {
+  "i": 60,
+  "s": 165.6,
+  "e": 167.6,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 133,
+  "file": "LYNb6FMsFnc_133.00_2.60.mp4",
+  "z": "in"
+ },
+ {
+  "i": 61,
+  "s": 167.6,
+  "e": 169.5,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 62.5,
+  "file": "FAlER88vKcY_62.50_2.50.mp4",
+  "z": "out"
+ },
+ {
+  "i": 62,
+  "s": 169.5,
+  "e": 171.0,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 135,
+  "file": "po2F5tWIaOY_135.00_2.10.mp4",
+  "z": "in",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 63,
+  "s": 171.0,
+  "e": 172.2,
+  "k": "clip",
+  "src": "MMZ2oTl3JKc",
+  "in": 36,
+  "file": "MMZ2oTl3JKc_36.00_1.80.mp4",
+  "z": "none",
+  "tag": "Robert Vicino",
+  "sub": "Vivos kompaniyasi asoschisi"
+ },
+ {
+  "i": 64,
+  "s": 172.2,
+  "e": 175.0,
+  "k": "g",
+  "g": "map",
+  "p": {
+   "to": [
+    11.6,
+    50.85
+   ],
+   "from": [
+    -40,
+    30
+   ],
+   "s0": 420,
+   "s1": 3800,
+   "highlight": [
+    "Germany"
+   ],
+   "pins": [
+    {
+     "lon": 11.6,
+     "lat": 50.85,
+     "label": "Vivos Europa One",
+     "sub": "Rotenshteyn, Turingiya",
+     "at": 173.8
+    }
+   ]
+  }
+ },
+ {
+  "i": 65,
+  "s": 175.0,
+  "e": 176.3,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 34.5,
+  "file": "FAlER88vKcY_34.50_1.90.mp4",
+  "z": "in"
+ },
+ {
+  "i": 66,
+  "s": 176.3,
+  "e": 177.9,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 11,
+  "file": "EL9YHcPF6O4_11.00_2.20.mp4",
+  "z": "r"
+ },
+ {
+  "i": 67,
+  "s": 177.9,
+  "e": 180.6,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 336,
+  "file": "xBUe86JeRFQ_336.00_3.30.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 68,
+  "s": 180.6,
+  "e": 182.3,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 316,
+  "file": "xBUe86JeRFQ_316.00_2.30.mp4",
+  "z": "r"
+ },
+ {
+  "i": 69,
+  "s": 182.3,
+  "e": 184.3,
+  "k": "clip",
+  "src": "MMZ2oTl3JKc",
+  "in": 216,
+  "file": "MMZ2oTl3JKc_216.00_2.60.mp4",
+  "z": "in"
+ },
+ {
+  "i": 70,
+  "s": 184.3,
+  "e": 186.1,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 64.5,
+  "file": "FAlER88vKcY_64.50_2.40.mp4",
+  "z": "out"
+ },
+ {
+  "i": 71,
+  "s": 186.1,
+  "e": 188.1,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 123,
+  "file": "po2F5tWIaOY_123.00_2.60.mp4",
+  "z": "in",
+  "grade": "cold"
+ },
+ {
+  "i": 72,
+  "s": 188.1,
+  "e": 192.3,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 189,
+  "file": "LYNb6FMsFnc_189.00_4.80.mp4",
+  "z": "l"
+ },
+ {
+  "i": 73,
+  "s": 192.3,
+  "e": 193.8,
+  "k": "clip",
+  "src": "MMZ2oTl3JKc",
+  "in": 206,
+  "file": "MMZ2oTl3JKc_206.00_2.10.mp4",
+  "z": "in",
+  "grade": "cold"
+ },
+ {
+  "i": 74,
+  "s": 193.8,
+  "e": 195.7,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 127,
+  "file": "po2F5tWIaOY_127.00_2.50.mp4",
+  "z": "r"
+ },
+ {
+  "i": 75,
+  "s": 195.7,
+  "e": 197.1,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 51,
+  "file": "LYNb6FMsFnc_51.00_2.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 76,
+  "s": 197.1,
+  "e": 199.3,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 152,
+  "file": "xBUe86JeRFQ_152.00_2.80.mp4",
+  "z": "out"
+ },
+ {
+  "i": 77,
+  "s": 199.3,
+  "e": 203.6,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 106,
+  "file": "hG1GEGi1e9U_106.00_4.90.mp4",
+  "z": "none",
+  "tag": "Larry Hall",
+  "sub": "Survival Condo loyihasi rahbari"
+ },
+ {
+  "i": 78,
+  "s": 203.6,
+  "e": 205.7,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 357,
+  "file": "LYNb6FMsFnc_357.00_2.70.mp4",
+  "z": "in"
+ },
+ {
+  "i": 79,
+  "s": 205.7,
+  "e": 208.3,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 39,
+  "file": "vOQuwOwuJwQ_39.00_3.20.mp4",
+  "z": "in",
+  "tag": "Vivos xPoint",
+  "sub": "Ichi hali jihozlanmagan bunker",
+  "fx": "fade",
+  "grade": "cold"
+ },
+ {
+  "i": 80,
+  "s": 208.3,
+  "e": 210.2,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 71,
+  "file": "vOQuwOwuJwQ_71.00_2.50.mp4",
+  "z": "out"
+ },
+ {
+  "i": 81,
+  "s": 210.2,
+  "e": 213.6,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 103,
+  "file": "vOQuwOwuJwQ_103.00_4.00.mp4",
+  "z": "r"
+ },
+ {
+  "i": 82,
+  "s": 213.6,
+  "e": 220.6,
+  "k": "g",
+  "g": "map",
+  "p": {
+   "to": [
+    172.5,
+    -41.5
+   ],
+   "from": [
+    60,
+    20
+   ],
+   "s0": 420,
+   "s1": 2300,
+   "highlight": [
+    "New Zealand"
+   ],
+   "pins": [
+    {
+     "lon": 172.5,
+     "lat": -41.5,
+     "label": "Yangi Zelandiya",
+     "at": 218.6
+    }
+   ],
+   "sfxx": 1
+  }
+ },
+ {
+  "i": 83,
+  "s": 220.6,
+  "e": 222.4,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 76,
+  "file": "Dh1JZVjKUAo_76.00_2.40.mp4",
+  "z": "in",
+  "tag": "Kvinstaun, Yangi Zelandiya",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 84,
+  "s": 222.4,
+  "e": 225.3,
+  "k": "clip",
+  "src": "Atf_Af1q_5w",
+  "in": 1.5,
+  "file": "Atf_Af1q_5w_1.50_3.50.mp4",
+  "z": "r"
+ },
+ {
+  "i": 85,
+  "s": 225.3,
+  "e": 227.2,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 587,
+  "file": "Dh1JZVjKUAo_587.00_2.50.mp4",
+  "z": "in"
+ },
+ {
+  "i": 86,
+  "s": 227.2,
+  "e": 229.9,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 1546,
+  "file": "Dh1JZVjKUAo_1546.00_3.30.mp4",
+  "z": "out"
+ },
+ {
+  "i": 87,
+  "s": 229.9,
+  "e": 238.3,
+  "k": "g",
+  "g": "map",
+  "p": {
+   "to": [
+    172.5,
+    -20
+   ],
+   "from": [
+    172.5,
+    -41.5
+   ],
+   "s0": 1200,
+   "s1": 330,
+   "highlight": [
+    "New Zealand"
+   ],
+   "arcsAt": 232.7,
+   "arcs": [
+    {
+     "from": [
+      172.5,
+      -41.5
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ],
+     "label": "Nyu-York"
+    },
+    {
+     "from": [
+      172.5,
+      -41.5
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ],
+     "label": "London"
+    },
+    {
+     "from": [
+      172.5,
+      -41.5
+     ],
+     "to": [
+      121.5,
+      31.2
+     ],
+     "label": "Shanxay"
+    },
+    {
+     "from": [
+      172.5,
+      -41.5
+     ],
+     "to": [
+      77.2,
+      28.6
+     ],
+     "label": "Dehli"
+    }
+   ]
+  }
+ },
+ {
+  "i": 88,
+  "s": 238.3,
+  "e": 242.2,
+  "k": "clip",
+  "src": "Atf_Af1q_5w",
+  "in": 27.5,
+  "file": "Atf_Af1q_5w_27.50_4.50.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 89,
+  "s": 242.2,
+  "e": 244.8,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 676,
+  "file": "Dh1JZVjKUAo_676.00_3.20.mp4",
+  "z": "in"
+ },
+ {
+  "i": 90,
+  "s": 244.8,
+  "e": 247.9,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 1456,
+  "file": "Dh1JZVjKUAo_1456.00_3.70.mp4",
+  "z": "out"
+ },
+ {
+  "i": 91,
+  "s": 247.9,
+  "e": 250.7,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 1666,
+  "file": "Dh1JZVjKUAo_1666.00_3.40.mp4",
+  "z": "l"
+ },
+ {
+  "i": 92,
+  "s": 250.7,
+  "e": 253.4,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 796,
+  "file": "Dh1JZVjKUAo_796.00_3.30.mp4",
+  "z": "in"
+ },
+ {
+  "i": 93,
+  "s": 253.4,
+  "e": 256.0,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 1576,
+  "file": "Dh1JZVjKUAo_1576.00_3.20.mp4",
+  "z": "r"
+ },
+ {
+  "i": 94,
+  "s": 256.0,
+  "e": 260.0,
+  "k": "g",
+  "g": "map",
+  "p": {
+   "to": [
+    150,
+    -15
+   ],
+   "from": [
+    172.5,
+    -35
+   ],
+   "s0": 900,
+   "s1": 360,
+   "highlight": [
+    "New Zealand"
+   ],
+   "arcsAt": 256.5,
+   "arcs": [
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      121.5,
+      31.2
+     ]
+    },
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      103.8,
+      1.35
+     ]
+    },
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      151.2,
+      -33.9
+     ]
+    },
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      -118.2,
+      34.0
+     ]
+    },
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    },
+    {
+     "from": [
+      174.8,
+      -36.8
+     ],
+     "to": [
+      55.3,
+      25.2
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "i": 95,
+  "s": 260.0,
+  "e": 267.1,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "items": [
+    {
+     "icon": "ship",
+     "label": "Xalqaro savdo",
+     "at": 258.8
+    },
+    {
+     "icon": "truck",
+     "label": "Transport",
+     "at": 259.3
+    },
+    {
+     "icon": "fuel",
+     "label": "Yoqilg'i",
+     "at": 260.1
+    },
+    {
+     "icon": "wrench",
+     "label": "Kundalik xizmatlar",
+     "at": 261.0
+    }
+   ]
+  }
+ },
+ {
+  "i": 96,
+  "s": 267.1,
+  "e": 274.2,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "items": [
+    {
+     "icon": "field",
+     "label": "Texnika",
+     "at": 267.3
+    },
+    {
+     "icon": "med",
+     "label": "Dori-darmon",
+     "at": 269.4
+    },
+    {
+     "icon": "wrench",
+     "label": "Ehtiyot qismlar",
+     "at": 271.8
+    }
+   ]
+  }
+ },
+ {
+  "i": 97,
+  "s": 274.2,
+  "e": 278.4,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 556,
+  "file": "Dh1JZVjKUAo_556.00_4.80.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 98,
+  "s": 278.4,
+  "e": 280.9,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 1336,
+  "file": "Dh1JZVjKUAo_1336.00_3.10.mp4",
+  "z": "out"
+ },
+ {
+  "i": 99,
+  "s": 280.9,
+  "e": 289.4,
+  "k": "g",
+  "g": "money",
+  "p": {
+   "label": "Pul har qanday vaziyatda qutqaradimi?",
+   "to": 1000000000
+  }
+ },
+ {
+  "i": 100,
+  "s": 289.4,
+  "e": 293.9,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "items": [
+    {
+     "icon": "plane",
+     "label": "Shaxsiy samolyot",
+     "at": 289.5
+    },
+    {
+     "icon": "house",
+     "label": "Hashamatli uy",
+     "at": 290.6
+    },
+    {
+     "icon": "shield",
+     "label": "Qo'riqchilar",
+     "at": 291.7
+    },
+    {
+     "icon": "bunker",
+     "label": "Yer osti boshpanasi",
+     "at": 292.6
+    }
+   ]
+  }
+ },
+ {
+  "i": 101,
+  "s": 293.9,
+  "e": 296.2,
+  "k": "clip",
+  "src": "xBUe86JeRFQ",
+  "in": 154,
+  "file": "xBUe86JeRFQ_154.00_2.90.mp4",
+  "z": "in",
+  "tag": "Arxiv: birja inqirozi",
+  "sub": "CNBC Make It lavhasi"
+ },
+ {
+  "i": 102,
+  "s": 296.2,
+  "e": 303.3,
+  "k": "g",
+  "g": "money",
+  "p": {
+   "label": "Bank hisobingizda",
+   "to": 1000000000,
+   "note": "Do'konlarda oziq-ovqat yo'q",
+   "noteAt": 301.0,
+   "fadeAt": 301.0
+  }
+ },
+ {
+  "i": 103,
+  "s": 303.3,
+  "e": 312.3,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#1a1010",
+   "items": [
+    {
+     "icon": "fuel",
+     "label": "Samolyot uchun yoqilg'i",
+     "at": 303.4,
+     "strike": 304.4
+    },
+    {
+     "icon": "shield",
+     "label": "Qo'riqchilar ovqatga muhtoj",
+     "at": 305.5,
+     "strike": 306.6
+    },
+    {
+     "icon": "people",
+     "label": "Ishchilar o'z oilasi bilan",
+     "at": 307.9,
+     "strike": 309.6
+    }
+   ]
+  }
+ },
+ {
+  "i": 104,
+  "s": 312.3,
+  "e": 315.1,
+  "k": "g",
+  "g": "value",
+  "p": {}
+ },
+ {
+  "i": 105,
+  "s": 315.1,
+  "e": 323.4,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#1a1010",
+   "items": [
+    {
+     "icon": "watch",
+     "label": "Qimmatbaho soatlar",
+     "at": 317.6,
+     "strike": 318.5
+    },
+    {
+     "icon": "car",
+     "label": "Hashamatli mashinalar",
+     "at": 320.8,
+     "strike": 321.4
+    },
+    {
+     "icon": "gold",
+     "label": "Oltin",
+     "at": 322.1,
+     "strike": 322.8
+    }
+   ]
+  }
+ },
+ {
+  "i": 106,
+  "s": 323.4,
+  "e": 330.8,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#0d1a14",
+   "color": "#4cc38a",
+   "items": [
+    {
+     "icon": "water",
+     "label": "Toza suv",
+     "at": 324.9
+    },
+    {
+     "icon": "food",
+     "label": "Oziq-ovqat",
+     "at": 325.9
+    },
+    {
+     "icon": "med",
+     "label": "Tibbiy bilim",
+     "at": 326.8
+    },
+    {
+     "icon": "bolt",
+     "label": "Energiya",
+     "at": 327.9
+    },
+    {
+     "icon": "hands",
+     "label": "Ishonch",
+     "at": 329.3
+    }
+   ]
+  }
+ },
+ {
+  "i": 107,
+  "s": 330.8,
+  "e": 332.4,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 365,
+  "file": "LYNb6FMsFnc_365.00_2.20.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 108,
+  "s": 332.4,
+  "e": 333.9,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 124,
+  "file": "po2F5tWIaOY_124.00_2.10.mp4",
+  "z": "r"
+ },
+ {
+  "i": 109,
+  "s": 333.9,
+  "e": 335.2,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 164.6,
+  "file": "hG1GEGi1e9U_164.60_1.90.mp4",
+  "z": "in"
+ },
+ {
+  "i": 110,
+  "s": 335.2,
+  "e": 338.4,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 256,
+  "file": "Y6doBVxZVAs_256.00_3.80.mp4",
+  "z": "out"
+ },
+ {
+  "i": 111,
+  "s": 338.4,
+  "e": 341.5,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 166,
+  "file": "Y6doBVxZVAs_166.00_3.70.mp4",
+  "z": "l"
+ },
+ {
+  "i": 112,
+  "s": 341.5,
+  "e": 348.1,
+  "k": "g",
+  "g": "words",
+  "p": {
+   "items": [
+    {
+     "text": "Boylik",
+     "at": 342.0
+    }
+   ],
+   "final": {
+    "text": "≠ omon qolish kafolati",
+    "at": 344.6
+   }
+  }
+ },
+ {
+  "i": 113,
+  "s": 348.1,
+  "e": 352.5,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 3.5,
+  "file": "21owHjmGEnk_3.50_5.00.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "riser",
+  "grade": "cold"
+ },
+ {
+  "i": 114,
+  "s": 352.5,
+  "e": 356.6,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 8.5,
+  "file": "21owHjmGEnk_8.50_4.70.mp4",
+  "z": "r",
+  "grade": "cold"
+ },
+ {
+  "i": 115,
+  "s": 356.6,
+  "e": 361.0,
+  "k": "g",
+  "g": "map",
+  "p": {
+   "to": [
+    15.5,
+    78.2
+   ],
+   "from": [
+    10,
+    45
+   ],
+   "s0": 500,
+   "s1": 2600,
+   "highlight": [
+    "Norway"
+   ],
+   "pins": [
+    {
+     "lon": 15.49,
+     "lat": 78.24,
+     "label": "Shpitsbergen oroli",
+     "sub": "Svalbard, Norvegiya",
+     "at": 357.9
+    }
+   ]
+  }
+ },
+ {
+  "i": 116,
+  "s": 361.0,
+  "e": 362.6,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 13.5,
+  "file": "21owHjmGEnk_13.50_2.20.mp4",
+  "z": "in"
+ },
+ {
+  "i": 117,
+  "s": 362.6,
+  "e": 365.4,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 33.5,
+  "file": "21owHjmGEnk_33.50_3.40.mp4",
+  "z": "out",
+  "tag": "Svalbard urug'lar xazinasi",
+  "sub": "Svalbard Global Seed Vault, 2008-yildan"
+ },
+ {
+  "i": 118,
+  "s": 365.4,
+  "e": 368.1,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 38.5,
+  "file": "21owHjmGEnk_38.50_3.30.mp4",
+  "z": "in"
+ },
+ {
+  "i": 119,
+  "s": 368.1,
+  "e": 370.1,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 43.5,
+  "file": "21owHjmGEnk_43.50_2.60.mp4",
+  "z": "in"
+ },
+ {
+  "i": 120,
+  "s": 370.1,
+  "e": 372.8,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 52,
+  "file": "oBgTlYR1BsE_52.00_3.30.mp4",
+  "z": "r"
+ },
+ {
+  "i": 121,
+  "s": 372.8,
+  "e": 374.3,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 53.5,
+  "file": "21owHjmGEnk_53.50_2.10.mp4",
+  "z": "in"
+ },
+ {
+  "i": 122,
+  "s": 374.3,
+  "e": 378.4,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 58.5,
+  "file": "21owHjmGEnk_58.50_4.70.mp4",
+  "z": "out"
+ },
+ {
+  "i": 123,
+  "s": 378.4,
+  "e": 383.8,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 63.5,
+  "file": "21owHjmGEnk_63.50_6.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 124,
+  "s": 383.8,
+  "e": 387.8,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 48.5,
+  "file": "21owHjmGEnk_48.50_4.60.mp4",
+  "z": "l"
+ },
+ {
+  "i": 125,
+  "s": 387.8,
+  "e": 390.2,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 18.5,
+  "file": "21owHjmGEnk_18.50_3.00.mp4",
+  "z": "in",
+  "grade": "cold"
+ },
+ {
+  "i": 126,
+  "s": 390.2,
+  "e": 393.1,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 118.5,
+  "file": "21owHjmGEnk_118.50_3.50.mp4",
+  "z": "r",
+  "grade": "cold"
+ },
+ {
+  "i": 127,
+  "s": 393.1,
+  "e": 395.3,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 19,
+  "file": "oBgTlYR1BsE_19.00_2.80.mp4",
+  "z": "in"
+ },
+ {
+  "i": 128,
+  "s": 395.3,
+  "e": 398.5,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 27.5,
+  "file": "oBgTlYR1BsE_27.50_3.80.mp4",
+  "z": "out"
+ },
+ {
+  "i": 129,
+  "s": 398.5,
+  "e": 402.3,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 301,
+  "file": "LYNb6FMsFnc_301.00_4.40.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 130,
+  "s": 402.3,
+  "e": 405.4,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 62.5,
+  "file": "FAlER88vKcY_62.50_3.70.mp4",
+  "z": "out"
+ },
+ {
+  "i": 131,
+  "s": 405.4,
+  "e": 408.0,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 34,
+  "file": "oBgTlYR1BsE_34.00_3.20.mp4",
+  "z": "in"
+ },
+ {
+  "i": 132,
+  "s": 408.0,
+  "e": 410.9,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 75.5,
+  "file": "21owHjmGEnk_75.50_3.50.mp4",
+  "z": "r"
+ },
+ {
+  "i": 133,
+  "s": 410.9,
+  "e": 413.8,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 52.5,
+  "file": "21owHjmGEnk_52.50_3.50.mp4",
+  "z": "in",
+  "tag": "Kelajakdagi oziq-ovqat xavfsizligi"
+ },
+ {
+  "i": 134,
+  "s": 413.8,
+  "e": 416.8,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 138.5,
+  "file": "21owHjmGEnk_138.50_3.60.mp4",
+  "z": "out"
+ },
+ {
+  "i": 135,
+  "s": 416.8,
+  "e": 419.2,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 39.5,
+  "file": "oBgTlYR1BsE_39.50_3.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 136,
+  "s": 419.2,
+  "e": 422.4,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 158.5,
+  "file": "21owHjmGEnk_158.50_3.80.mp4",
+  "z": "r"
+ },
+ {
+  "i": 137,
+  "s": 422.4,
+  "e": 426.1,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 19,
+  "file": "po2F5tWIaOY_19.00_4.30.mp4",
+  "z": "in",
+  "fx": "fade",
+  "sfx": "impact",
+  "grade": "dark"
+ },
+ {
+  "i": 138,
+  "s": 426.1,
+  "e": 428.5,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 2.5,
+  "file": "-Zp059cOMuk_2.50_3.00.mp4",
+  "z": "l"
+ },
+ {
+  "i": 139,
+  "s": 428.5,
+  "e": 432.8,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 119,
+  "file": "hG1GEGi1e9U_119.00_4.90.mp4",
+  "z": "in"
+ },
+ {
+  "i": 140,
+  "s": 432.8,
+  "e": 437.1,
+  "k": "g",
+  "g": "days",
+  "p": {
+   "steps": [
+    {
+     "at": 432.9,
+     "label": "1-kun"
+    },
+    {
+     "at": 434.8,
+     "label": "1-hafta"
+    },
+    {
+     "at": 435.6,
+     "label": "3-hafta"
+    }
+   ]
+  }
+ },
+ {
+  "i": 141,
+  "s": 437.1,
+  "e": 438.8,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 382,
+  "file": "LYNb6FMsFnc_382.00_2.30.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 142,
+  "s": 438.8,
+  "e": 442.4,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 165,
+  "file": "LYNb6FMsFnc_165.00_4.20.mp4",
+  "z": "none",
+  "grade": "dark"
+ },
+ {
+  "i": 143,
+  "s": 442.4,
+  "e": 445.0,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 145,
+  "file": "LYNb6FMsFnc_145.00_3.20.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 144,
+  "s": 445.0,
+  "e": 447.5,
+  "k": "clip",
+  "src": "hG1GEGi1e9U",
+  "in": 113.5,
+  "file": "hG1GEGi1e9U_113.50_3.10.mp4",
+  "z": "r",
+  "grade": "dark"
+ },
+ {
+  "i": 145,
+  "s": 447.5,
+  "e": 450.0,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 409,
+  "file": "LYNb6FMsFnc_409.00_3.10.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 146,
+  "s": 450.0,
+  "e": 455.9,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 71,
+  "file": "EL9YHcPF6O4_71.00_6.50.mp4",
+  "z": "in",
+  "sfx": "whoosh2",
+  "grade": "dark"
+ },
+ {
+  "i": 147,
+  "s": 455.9,
+  "e": 458.4,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 293,
+  "file": "LYNb6FMsFnc_293.00_3.10.mp4",
+  "z": "out"
+ },
+ {
+  "i": 148,
+  "s": 458.4,
+  "e": 462.1,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 229,
+  "file": "LYNb6FMsFnc_229.00_4.30.mp4",
+  "z": "in"
+ },
+ {
+  "i": 149,
+  "s": 462.1,
+  "e": 464.3,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 213,
+  "file": "LYNb6FMsFnc_213.00_2.80.mp4",
+  "z": "l"
+ },
+ {
+  "i": 150,
+  "s": 464.3,
+  "e": 469.7,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 706,
+  "file": "Y6doBVxZVAs_706.00_6.00.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 151,
+  "s": 469.7,
+  "e": 475.3,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 103,
+  "file": "EL9YHcPF6O4_103.00_6.20.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 152,
+  "s": 475.3,
+  "e": 481.6,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 40,
+  "file": "vOQuwOwuJwQ_40.00_6.90.mp4",
+  "z": "in",
+  "grade": "dark"
+ },
+ {
+  "i": 153,
+  "s": 481.6,
+  "e": 489.1,
+  "k": "g",
+  "g": "sky",
+  "p": {}
+ },
+ {
+  "i": 154,
+  "s": 489.1,
+  "e": 491.2,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 163.5,
+  "file": "po2F5tWIaOY_163.50_2.70.mp4",
+  "z": "in",
+  "sfx": "whoosh1"
+ },
+ {
+  "i": 155,
+  "s": 491.2,
+  "e": 493.7,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 469,
+  "file": "LYNb6FMsFnc_469.00_3.10.mp4",
+  "z": "in"
+ },
+ {
+  "i": 156,
+  "s": 493.7,
+  "e": 501.3,
+  "k": "g",
+  "g": "cards",
+  "p": {
+   "tint": "#1a1010",
+   "items": [
+    {
+     "icon": "road",
+     "label": "Yo'llar",
+     "at": 493.8,
+     "strike": 494.9
+    },
+    {
+     "icon": "hospital",
+     "label": "Shifoxonalar",
+     "at": 495.7,
+     "strike": 496.5
+    },
+    {
+     "icon": "field",
+     "label": "Dalalar",
+     "at": 497.2,
+     "strike": 498.2
+    },
+    {
+     "icon": "people",
+     "label": "Jamoalar",
+     "at": 499.0
+    }
+   ]
+  }
+ },
+ {
+  "i": 157,
+  "s": 501.3,
+  "e": 515.4,
+  "k": "g",
+  "g": "network",
+  "p": {
+   "items": [
+    {
+     "icon": "people",
+     "label": "Aloqa",
+     "at": 506.6
+    },
+    {
+     "icon": "water",
+     "label": "Resurslar",
+     "at": 509.4
+    },
+    {
+     "icon": "wrench",
+     "label": "Infratuzilma",
+     "at": 511.3
+    },
+    {
+     "icon": "hands",
+     "label": "Ishonch",
+     "at": 513.2
+    }
+   ]
+  }
+ },
+ {
+  "i": 158,
+  "s": 515.4,
+  "e": 526.6,
+  "k": "g",
+  "g": "split",
+  "p": {
+   "left": {
+    "file": "LYNb6FMsFnc_316.00_11.80_left.mp4",
+    "label": "Omon qolish",
+    "at": 519.8,
+    "src": "LYNb6FMsFnc",
+    "in": 316
+   },
+   "right": {
+    "file": "21owHjmGEnk_103.50_11.80_right.mp4",
+    "label": "Qayta tiklanish",
+    "at": 522.3,
+    "src": "21owHjmGEnk",
+    "in": 103.5
+   }
+  }
+ },
+ {
+  "i": 159,
+  "s": 526.6,
+  "e": 531.2,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 104,
+  "file": "EL9YHcPF6O4_104.00_5.20.mp4",
+  "z": "in",
+  "fx": "fade",
+  "grade": "dark"
+ },
+ {
+  "i": 160,
+  "s": 531.2,
+  "e": 536.0,
+  "k": "clip",
+  "src": "FAlER88vKcY",
+  "in": 63.5,
+  "file": "FAlER88vKcY_63.50_5.40.mp4",
+  "z": "out"
+ },
+ {
+  "i": 161,
+  "s": 536.0,
+  "e": 538.4,
+  "k": "clip",
+  "src": "vOQuwOwuJwQ",
+  "in": 23,
+  "file": "vOQuwOwuJwQ_23.00_3.00.mp4",
+  "z": "r",
+  "fx": "fade",
+  "sfx": "riser"
+ },
+ {
+  "i": 162,
+  "s": 538.4,
+  "e": 541.0,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 31,
+  "file": "EL9YHcPF6O4_31.00_3.20.mp4",
+  "z": "l"
+ },
+ {
+  "i": 163,
+  "s": 541.0,
+  "e": 543.6,
+  "k": "clip",
+  "src": "Dh1JZVjKUAo",
+  "in": 588,
+  "file": "Dh1JZVjKUAo_588.00_3.20.mp4",
+  "z": "in"
+ },
+ {
+  "i": 164,
+  "s": 543.6,
+  "e": 545.6,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 178,
+  "file": "LYNb6FMsFnc_178.00_2.60.mp4",
+  "z": "out"
+ },
+ {
+  "i": 165,
+  "s": 545.6,
+  "e": 548.0,
+  "k": "clip",
+  "src": "-Zp059cOMuk",
+  "in": 3.5,
+  "file": "-Zp059cOMuk_3.50_3.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 166,
+  "s": 548.0,
+  "e": 551.7,
+  "k": "clip",
+  "src": "Y6doBVxZVAs",
+  "in": 1051,
+  "file": "Y6doBVxZVAs_1051.00_4.30.mp4",
+  "z": "r"
+ },
+ {
+  "i": 167,
+  "s": 551.7,
+  "e": 556.0,
+  "k": "g",
+  "g": "question",
+  "p": {
+   "big": "?",
+   "text": "Kelajakni oldindan bilib bo'lmaydi"
+  }
+ },
+ {
+  "i": 168,
+  "s": 556.0,
+  "e": 559.9,
+  "k": "clip",
+  "src": "EL9YHcPF6O4",
+  "in": 43,
+  "file": "EL9YHcPF6O4_43.00_4.50.mp4",
+  "z": "in",
+  "sfx": "whoosh2"
+ },
+ {
+  "i": 169,
+  "s": 559.9,
+  "e": 561.5,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 14,
+  "file": "po2F5tWIaOY_14.00_2.20.mp4",
+  "z": "out"
+ },
+ {
+  "i": 170,
+  "s": 561.5,
+  "e": 565.9,
+  "k": "clip",
+  "src": "21owHjmGEnk",
+  "in": 14.5,
+  "file": "21owHjmGEnk_14.50_5.00.mp4",
+  "z": "in"
+ },
+ {
+  "i": 171,
+  "s": 565.9,
+  "e": 572.9,
+  "k": "g",
+  "g": "words",
+  "p": {
+   "items": [
+    {
+     "text": "Pul",
+     "at": 566.0
+    },
+    {
+     "text": "Texnologiya",
+     "at": 567.8
+    },
+    {
+     "text": "Devorlar",
+     "at": 568.6
+    }
+   ],
+   "final": {
+    "text": "Birgalikda harakat",
+    "at": 570.2
+   }
+  }
+ },
+ {
+  "i": 172,
+  "s": 572.9,
+  "e": 574.4,
+  "k": "g",
+  "g": "question",
+  "p": {
+   "big": "?",
+   "text": "Siz nima qilgan bo'lardingiz?"
+  }
+ },
+ {
+  "i": 173,
+  "s": 574.4,
+  "e": 578.9,
+  "k": "clip",
+  "src": "LYNb6FMsFnc",
+  "in": 302,
+  "file": "LYNb6FMsFnc_302.00_5.10.mp4",
+  "z": "in"
+ },
+ {
+  "i": 174,
+  "s": 578.9,
+  "e": 581.0,
+  "k": "clip",
+  "src": "po2F5tWIaOY",
+  "in": 164,
+  "file": "po2F5tWIaOY_164.00_2.70.mp4",
+  "z": "out"
+ },
+ {
+  "i": 175,
+  "s": 581.0,
+  "e": 585.3,
+  "k": "clip",
+  "src": "oBgTlYR1BsE",
+  "in": 36.5,
+  "file": "oBgTlYR1BsE_36.50_4.90.mp4",
+  "z": "in"
+ },
+ {
+  "i": 176,
+  "s": 585.3,
+  "e": 594.27,
+  "k": "g",
+  "g": "credits",
+  "p": {
+   "fx": "fade",
+   "list": [
+    "CNN — Inside a missile silo turned luxury doomsday bunker",
+    "Inside Edition — Go Inside the Luxury Underground Bunker With Its Own Movie",
+    "Vivos Shelters — Vivos Indiana Massive Underground Survival Bunker",
+    "Sachsen-Anhalt AKTUELL — Vivos Europa One baut Bunker für die Apokalypse",
+    "CNBC Make It — Why The Disaster Prep Industry Is Booming",
+    "Business Insider — Inside A $3M Doomsday Condo",
+    "Business Insider — Why Billionaires Are Burying Their Wealth In Bunkers | Big",
+    "Rapid City Journal — South Dakota bunker residents raise financial, safety conc",
+    "VICE — Hunting the One Percent’s Doomsday Bunkers in New Zealand",
+    "Crop Trust — ABC Australia - A Look at the Svalbard Global Seed Vault",
+    "Forbes — Inside The Survival Business | Forbes",
+    "Vivos Shelters — Vivos Europa One Shelter",
+    "100% Pure New Zealand — 100% Pure New Zealand:  A Welcoming Journey",
+    "Crop Trust — Securing Food for the Future: Insights from the Svalbard G",
+    "Xaritalar: Natural Earth (jamoat mulki)",
+    "Musiqa va effektlar: original sintez",
+    "Ovoz: original muallif ovozi"
+   ]
+  },
+  "fx": "fade"
+ }
+]
