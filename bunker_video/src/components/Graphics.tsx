@@ -269,10 +269,10 @@ const Split: React.FC<{scene: Scene}> = ({scene}) => {
   const panel = (side: any, i: number) => {
     const lf = ((side.at ?? scene.s) - scene.s) * fps;
     const s = spring({frame: f - lf, fps, config: {damping: 18}});
-    return <div key={i} style={{position: 'relative', width: 930, height: 1080, overflow: 'hidden', opacity: s, transform: `translateY(${(1 - s) * 60}px)`}}>
+    return <div key={i} style={{position: 'relative', width: 930, height: 1080, overflow: 'hidden', opacity: 0.4 + 0.6 * Math.min(1, s), transform: `translateY(${(1 - s) * 20}px)`}}>
       <OffthreadVideo src={staticFile(`clips/${side.file}`)} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.05 + 0.05 * f / ((scene.e - scene.s) * fps)})`}} />
       <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(0deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0) 45%)'}} />
-      <div style={{position: 'absolute', bottom: 130, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 60, fontWeight: 900, color: i ? '#9be3b8' : GOLD, textShadow: '0 4px 20px #000'}}>{side.label}</div>
+      <div style={{position: 'absolute', bottom: 130, width: '100%', textAlign: 'center', fontFamily: FONT, fontSize: 60, fontWeight: 900, color: i ? '#9be3b8' : GOLD, textShadow: '0 4px 20px #000', opacity: Math.min(1, s)}}>{side.label}</div>
       {side.src ? <div style={{position: 'absolute', left: 0, bottom: 0, width: '100%', height: 120}}><SourceLabel text={SOURCES[side.src].label} durationInFrames={9999} /></div> : null}
     </div>;
   };

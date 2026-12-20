@@ -2,7 +2,7 @@
 
 ## Method
 1. **Search** — YouTube searched (via yt-dlp *search only*, no downloading) in English, German and Russian-transliterated keyword sets for every entity in the narration: Vivos / Vivos xPoint / Vivos Indiana / Robert Vicino / Vivos Europa One / Rothenstein; luxury doomsday bunkers (Survival Condo, Larry Hall); billionaire bunkers New Zealand; Svalbard Global Seed Vault / Crop Trust / Longyearbyen; official Tourism New Zealand; disaster-prep industry news.
-2. **Authenticity check** — every candidate was downloaded and inspected as a frame contact sheet; each used shot's first frame was checked again after cutting (149 shots). Shots that turned out to show the wrong thing (an interviewee instead of shelves, a flood instead of supplies, etc.) were replaced before rendering.
+2. **Authenticity check** — every candidate was downloaded and inspected as a frame contact sheet; each used shot's first frame was checked again after cutting (147 shots). Shots that turned out to show the wrong thing (an interviewee instead of shelves, a flood instead of supplies, etc.) were replaced before rendering.
 3. **Download** — every video was downloaded **through https://www.snapyt.app** exactly as requested: a headless browser opens snapyt.app, pastes the YouTube link, picks the best H.264 MP4 (1080p when offered and < 70 MB, else 720p/480p), and clicks *Download Video*. When the in-page download stalled, the snapyt.app "force download" link from the same page was tried. The video-only stream was taken because the original sound is not used. Script: `tools/snapyt_download.js`.
 4. **Short clips** — `tools/build.py` cuts each shot with FFmpeg (frame-accurate, 1920×1080, muted) and records URL, channel, original and final timestamps.
 
@@ -21,14 +21,14 @@
 | 10 | https://www.youtube.com/watch?v=Dh1JZVjKUAo | VICE | 480p (only size < 70 MB) |
 | 11 | https://www.youtube.com/watch?v=21owHjmGEnk | Crop Trust (ABC Australia report) | 1080p |
 | 12 | https://www.youtube.com/watch?v=Atf_Af1q_5w | 100% Pure New Zealand | 1080p |
+| 13 | https://www.youtube.com/watch?v=Y6doBVxZVAs | Business Insider | 720p |
+| 14 | https://www.youtube.com/watch?v=oBgTlYR1BsE | Crop Trust | 1080p |
 
 ## Downloaded via snapyt.app but NOT used
 | URL | Channel | Reason |
 |---|---|---|
 | https://www.youtube.com/watch?v=E6bEzs0aaK0 | 100% Pure New Zealand | pillar-boxed, other NZ footage sufficient |
-| https://www.youtube.com/watch?v=Y6doBVxZVAs | Business Insider | overlaps with #7 |
-| https://www.youtube.com/watch?v=oBgTlYR1BsE | Crop Trust | #11 covered every Seed Vault line |
-| https://www.youtube.com/watch?v=B95Pem9XW7k | Motherboard | #11 covered every Seed Vault line |
+| https://www.youtube.com/watch?v=B95Pem9XW7k | Motherboard | its usable Seed Vault shots carry burned-in captions; replaced by #11/#14 |
 
 ## snapyt.app download FAILED (2 attempts each, UI + force link)
 | URL | Channel | What happened |

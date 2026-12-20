@@ -143,7 +143,7 @@ SHOTS = [
 (303.3,'g', 'cards', dict(tint='#1a1010', items=[dict(icon='fuel', label="Samolyot uchun yoqilg'i", at=303.4, strike=304.4), dict(icon='shield', label="Qo'riqchilar ovqatga muhtoj", at=305.5, strike=306.6),
     dict(icon='people', label="Ishchilar o'z oilasi bilan", at=307.9, strike=309.6)])),
 (312.3,'g', 'value', dict()),
-(315.1,'g', 'cards', dict(tint='#1a1010', items=[dict(icon='watch', label='Qimmatbaho soatlar', at=317.6, strike=318.5), dict(icon='car', label='Hashamatli mashinalar', at=320.8, strike=321.4),
+(315.1,'g', 'cards', dict(tint='#1a1010', items=[dict(icon='watch', label='Qimmatbaho soatlar', at=315.5, strike=318.5), dict(icon='car', label='Hashamatli mashinalar', at=320.8, strike=321.4),
     dict(icon='gold', label='Oltin', at=322.1, strike=322.8)])),
 (323.4,'g', 'cards', dict(tint='#0d1a14', color='#4cc38a', items=[dict(icon='water', label='Toza suv', at=324.9), dict(icon='food', label='Oziq-ovqat', at=325.9),
     dict(icon='med', label='Tibbiy bilim', at=326.8), dict(icon='bolt', label='Energiya', at=327.9), dict(icon='hands', label='Ishonch', at=329.3)])),
