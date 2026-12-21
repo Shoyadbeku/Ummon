@@ -17,12 +17,18 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
   PBR materials, `web/real/sky.hdr` environment light, photo skies `web/real/sky_{day,golden,dawn,night}.jpg`
   (picked from the light's elevation), photo grass/road textures, ACES tone mapping (`expo` per light),
   no ink/rim on the world, no cartoon clouds, cone mountains or grass tufts. Add `#toon` to the hash
-  for the old cartoon look. Still cartoon-shaped: trees and military vehicles (Poly Haven trees are
-  66–487 MB and it has no military vehicles); replace them with realistic models when available.
+  for the old cartoon look. Vehicles: use mint.gg realistic models (below). Trees are still
+  cartoon-shaped (Poly Haven trees are 66–487 MB); look for realistic trees in mint.gg's realistic style.
 - 3D assets: use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
   "mint only" rule), realistic ones first (see the rule above).
-  1. **mint.gg** (github.com/mintdotgg/free-3d-models): cartoon fallback (see the realistic rule). `engine/web/models/`
-     already has 63 (`list.txt`). Download more with curl from `cdn.mint.gg` (Python urllib gets 403).
+  1. **mint.gg** (github.com/mintdotgg/free-3d-models, CC0): has a REALISTIC style too, use it first:
+     `https://mint.gg/free-3d-models/style/realistic` (all) and `.../style/realistic/cars` (547 real cars, trucks,
+     APCs, tanks, police, taxis; about 19k triangles and 2 MB each). GLB URLs: the `glb_url` column of
+     `https://mint.gg/free-3d-models/category/cars/vehicles.csv` (match `source_page` to the slug).
+     Download with curl from `cdn.mint.gg` (Python urllib gets 403). Load them with their own PBR materials.
+     Already in `engine/web/models/`: vintage-world-war-tank, armored-personnel-carrier, military-utility-truck,
+     military-utility-4x4, realistic-modern-car, blue-pickup-truck (realistic), plus the older cartoon/low-poly
+     ones (names with low-poly/cartoon: fallback only). Avoid `low-poly-*`/`cartoon-*` when a realistic one exists.
   2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
   3. **Kenney** (kenney.nl, CC0): clean cartoon kits (city, military, furniture, tools). The site
      answered 403 to automated fetches here; if it still does, use another of the four, don't force it.

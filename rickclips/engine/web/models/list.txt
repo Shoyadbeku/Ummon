@@ -1,7 +1,9 @@
 a-frame-canvas-tent
 aircraft-hangar
+armored-personnel-carrier
 army-cargo-truck
 bell-tent
+blue-pickup-truck
 burning-campfire
 camping-binoculars
 cartoon-oak-tree
@@ -33,10 +35,13 @@ low-poly-windmill
 low-poly-wooden-supply-crate
 low-poly-wooden-watchtower
 military-cargo-truck
+military-utility-4x4
+military-utility-truck
 mossy-boulder
 one-story-small-house
 parking-boom-barrier-gate
 pine-tree
+realistic-modern-car
 rectangular-hay-bale
 red-metal-toolbox
 red-oil-drum
