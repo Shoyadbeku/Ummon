@@ -2,10 +2,13 @@ import * as THREE from './lib/three.module.js';
 import * as T from './toon.js';
 import * as P from './paint.js';
 import { GLTFLoader } from './lib/jsm/GLTFLoader.js';
+import { RGBELoader } from './lib/jsm/RGBELoader.js';
 import { SHOTS, TOTAL, shotAt, camAt, dofAt, lightFor, actorsAt, worldAt, fxAt, EXPLO, bomberAt, DECOYS, POP } from './story.js';
 
 // resolution: 4K by default (2160x3840); "#s0.5" in the URL renders a half-size preview
 const SC = (() => { const m = location.hash.match(/s([0-9.]+)/); return m ? +m[1] : 1; })();
+// REALISTIC world by default (PBR + HDRI + photo textures); "#toon" in the URL gives the old cartoon look
+const REAL = !/toon/.test(location.hash);
 const W = Math.round(2160 * SC), H = Math.round(3840 * SC), PXK = H / 1920; // pixel params are tuned at 1920 tall
 const canvas = document.getElementById('c'); canvas.width = W; canvas.height = H;
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true });
@@ -39,7 +42,7 @@ const siding = (hue, sat = 35, lig = 78) => { const [c, g] = cv(256, 256); g.fil
 
 // ---------- materials ----------
 const grad = (() => { const d = new Uint8Array([90, 90, 90, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
-const toon = (opts) => new THREE.MeshToonMaterial({ gradientMap: grad, ...opts });
+const toon = (opts) => REAL ? new THREE.MeshStandardMaterial({ roughness: 0.82, metalness: 0, ...opts }) : new THREE.MeshToonMaterial({ gradientMap: grad, ...opts });
 const texM = (c, rx_ = 1, ry_ = 1, color = '#ffffff') => toon({ map: P.tex(c, rx_, ry_), color });
 const M = {
   grass: texM(P.grass(6), 1, 1), lawn: texM(P.grass(16), 1, 1, '#e8ffd8'), asphalt: texM(asphalt(), 1, 1), concrete: texM(concrete(), 1, 1),
@@ -127,9 +130,17 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(2000, 32, 16), new THREE.Sha
       gl_FragColor = vec4(c,1.); }`,
 }));
 sky.userData.sky = true; scene.add(sky);
+// REAL: photographed skies (Poly Haven, CC0), one per lighting mood
+const REALSKY = {};
+if (REAL) { const TL = new THREE.TextureLoader();
+  await Promise.all(['day', 'golden', 'dawn', 'night'].map(async (k) => { const t = await TL.loadAsync('real/sky_' + k + '.jpg'); t.colorSpace = THREE.SRGBColorSpace;
+    REALSKY[k] = new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, depthWrite: false, fog: false }); }));
+  sky.material = REALSKY.day; }
 
 // ---------- lights ----------
 const hemi = new THREE.HemisphereLight('#ffffff', '#ffffff', 1); scene.add(hemi);
+if (REAL) { const hdr = await new RGBELoader().loadAsync('real/sky.hdr'); const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromEquirectangular(hdr).texture; hdr.dispose(); pm.dispose(); }
 const sun = new THREE.DirectionalLight('#ffffff', 2); sun.castShadow = true;
 sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03; sun.shadow.radius = 2;
 scene.add(sun); scene.add(sun.target);
@@ -143,6 +154,12 @@ const dirtT = (() => { const [c, g] = cv(256, 256), r = P.rng(8); g.fillStyle = 
   for (let i = 0; i < 900; i++) { g.fillStyle = hsl(30 + r() * 10, 30, 40 + r() * 25, 0.45); g.fillRect(r() * 256, r() * 256, 3, 2); }
   for (let i = 0; i < 10; i++) { g.fillStyle = hsl(28, 25, 34, 0.25); g.beginPath(); g.ellipse(r() * 256, r() * 256, 30 + r() * 30, 8 + r() * 10, 0, 0, 7); g.fill(); } return c; })();
 M.dirt = texM(dirtT, 1, 1); M.mound = texM(P.grass(21), 1, 1, '#d8f0c0');
+if (REAL) { const TL = new THREE.TextureLoader();
+  const ld = async (f, srgb) => { const t = await TL.loadAsync('real/' + f); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const [gd, gn, rd, rn] = await Promise.all([ld('grass_diff.jpg', 1), ld('grass_nor.jpg'), ld('road_diff.jpg', 1), ld('road_nor.jpg')]);
+  M.grass = new THREE.MeshStandardMaterial({ map: gd, normalMap: gn, roughness: 0.95 });
+  M.mound = M.grass;
+  M.dirt = new THREE.MeshStandardMaterial({ map: rd, normalMap: rn, roughness: 0.9 }); }
 // big meadow + far fields
 plane(2400, 2400, M.grass, 0, 0, 0, 6, world);
 // roads: the border road (along x) and the north road through the barrier
@@ -203,7 +220,7 @@ const jeep = put('vintage-army-4x4', { z: 4.2 }, 220, 0, 0); realArmy.push(jeep)
 const ndInst = new THREE.ShaderMaterial({
   vertexShader: `varying float vD; void main(){ vec4 mv = modelViewMatrix*instanceMatrix*vec4(position,1.); vD = -mv.z; gl_Position = projectionMatrix*mv; }`,
   fragmentShader: `varying float vD; void main(){ gl_FragColor = vec4(0.5,1.,0.5, vD); }`, side: THREE.DoubleSide });
-{ const DR = P.rng(77), dm = new THREE.Object3D();
+if (!REAL) { const DR = P.rng(77), dm = new THREE.Object3D();
   const onRoad = (x, z) => (Math.abs(z - 14) < 2.6 && Math.abs(x) < 160) || (Math.abs(x - 30) < 2.6 && z > 10 && z < 140) || Math.abs(x - 220) < 3.6;
   const spots = []; const zone = (n, x0, x1, z0, z1) => { for (let i = 0; i < n; i++) { const x = x0 + DR() * (x1 - x0), z = z0 + DR() * (z1 - z0); if (!onRoad(x, z)) spots.push([x, z]); } };
   zone(9000, -70, 70, -95, 34); zone(3500, 200, 245, -10, 70); zone(1800, 4, 36, 66, 90);
@@ -239,7 +256,7 @@ put('mossy-boulder', { x: 2.4 }, 24.5, 79, 0.5, { y: 6.2 });
 put('red-wooden-barn', { x: 12 }, -140, -160, 0.6); put('low-poly-farmhouse', { x: 12 }, -110, -175, 0.2); put('low-poly-windmill', { y: 16 }, -170, -130, 0.8);
 put('red-wooden-barn', { x: 12 }, 120, 210, 2.4); put('low-poly-farmhouse', { x: 12 }, 150, 190, 2.9);
 for (let i = 0; i < 16; i++) { const a = R() * Math.PI * 2, d = 520 + R() * 300; const h = add(new THREE.SphereGeometry(70 + R() * 60, 20, 10), i % 2 ? M.hill : M.hillFar, Math.cos(a) * d, -20, Math.sin(a) * d, world, { cast: false }); h.scale.y = 0.45 + R() * 0.3; }
-for (let i = 0; i < 12; i++) { const a = R() * Math.PI * 2, d = 1000 + R() * 300, hh = 180 + R() * 140; add(new THREE.ConeGeometry(160 + R() * 80, hh, 7), M.mount, Math.cos(a) * d, hh / 2 - 10, Math.sin(a) * d, world, { cast: false }); }
+if (!REAL) for (let i = 0; i < 12; i++) { const a = R() * Math.PI * 2, d = 1000 + R() * 300, hh = 180 + R() * 140; add(new THREE.ConeGeometry(160 + R() * 80, hh, 7), M.mount, Math.cos(a) * d, hh / 2 - 10, Math.sin(a) * d, world, { cast: false }); }
 // clouds
 const clouds = [];
 { const r = P.rng(90);
@@ -248,7 +265,7 @@ const clouds = [];
     pen.g.translate(300, 200); pen.g.scale(1.4, 1.2); pen.g.translate(-300, -200); T.fxCloud(pen, i + 1);
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 0.667), new THREE.MeshBasicMaterial({ map: P.tex(c), transparent: true, fog: false, depthWrite: false }));
     const a = r() * Math.PI * 2, d = 900 + r() * 400; m.position.set(Math.cos(a) * d, 200 + r() * 260, Math.sin(a) * d); m.scale.setScalar(260 + r() * 200);
-    m.userData.ndSkip = true; m.renderOrder = -1; scene.add(m); clouds.push(m);
+    m.userData.ndSkip = true; m.renderOrder = -1; m.visible = !REAL; scene.add(m); clouds.push(m);
   } }
 // enemy bombers (grey, clean toon paint baked from the texture)
 const greyPlane = () => { const g = new THREE.Group(); const m = mint('vintage-four-engine-bomber', { x: 26 }, { yaw: Math.PI }); g.add(m); m.position.y = -m.userData.size.y * 0.5;
@@ -308,9 +325,9 @@ const fsCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), fsGeo = new THRE
 const fs = (mat) => { const s = new THREE.Scene(); s.add(new THREE.Mesh(fsGeo, mat)); return s; };
 const inkU = { col: { value: rtColor.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, px: { value: 1.6 }, fogCol: { value: new THREE.Color() },
   sat: { value: 1.08 }, lift: { value: new THREE.Color(0, 0, 0) }, gain: { value: new THREE.Color(1, 1, 1) }, vig: { value: 0.22 }, flash: { value: 0 },
-  tanH: { value: 0.36 }, aspect: { value: W / H }, aoI: { value: 0.6 }, rimCol: { value: new THREE.Color(1, 1, 1) }, rimI: { value: 0.28 }, bloomI: { value: 0.35 }, grade: { value: 1 } };
+  real: { value: REAL ? 1 : 0 }, expo: { value: 1 }, tanH: { value: 0.36 }, aspect: { value: W / H }, aoI: { value: 0.6 }, rimCol: { value: new THREE.Color(1, 1, 1) }, rimI: { value: 0.28 }, bloomI: { value: 0.35 }, grade: { value: 1 } };
 const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }`,
-  fragmentShader: `uniform sampler2D col, nd; uniform vec2 res; uniform float px, sat, vig, flash, tanH, aspect, aoI, rimI, bloomI, grade; uniform vec3 fogCol, lift, gain, rimCol; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D col, nd; uniform vec2 res; uniform float real, expo, px, sat, vig, flash, tanH, aspect, aoI, rimI, bloomI, grade; uniform vec3 fogCol, lift, gain, rimCol; varying vec2 vUv;
   float edgeAt(vec2 uv, float r){
     vec4 c = texture2D(nd, uv); if (dot(c.rgb,c.rgb) < .01) return 0.; float d = c.a; vec3 n = c.rgb*2.-1.;
     float e = 0.; float rr = r * clamp(7./d, .62, 1.25);
@@ -354,10 +371,12 @@ const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `va
     return b/16.; }
   void main(){
     vec3 c = texture2D(col, vUv).rgb;
+    vec4 nd0 = texture2D(nd, vUv); bool wpx = dot(nd0.rgb, nd0.rgb) >= .01;
+    if (real > 0. && wpx) { vec3 x = c * expo; c = clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14), 0., 1.); } // ACES filmic
     c *= 1. - aoI * aoAt(vUv);
     c += rimCol * rimI * rimAt(vUv) * (.4 + .6*dot(c, vec3(.333)));
     c += bloomI * bloomAt(vUv) * 2.;
-    float e = edgeAt(vUv, px);
+    float e = real > 0. ? 0. : edgeAt(vUv, px);
     c = mix(c, vec3(.012,.01,.014), e);
     float l = dot(c, vec3(.299,.587,.114)); c = mix(vec3(l), c, sat);
     c = c*gain + lift;
@@ -387,7 +406,9 @@ dofScene.children[0].material.toneMapped = false;
 // ---------- per-frame state ----------
 const tmpV = new THREE.Vector3();
 function applyLight(L) {
-  hemi.color.set(L.sky); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi;
+  hemi.color.set(L.sky); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi * (REAL ? 0.35 : 1);
+  if (REAL) sky.material = REALSKY[L.night ? 'night' : L.el <= 13 ? 'dawn' : L.el <= 25 ? 'golden' : 'day'];
+  if (REAL) { const envI = L.night ? 0.08 : (L.env ?? 0.6); scene.traverse((o) => { if (o.material && o.material.isMeshStandardMaterial) o.material.envMapIntensity = envI; }); }
   sun.color.set(L.sun); sun.intensity = L.sunI;
   scene.fog.color.set(L.fog); scene.fog.near = L.fogNear; scene.fog.far = L.fogFar;
   skyU.top.value.set(L.skyTop); skyU.hor.value.set(L.skyHor); skyU.sunCol.value.set(L.sunDisc || '#000'); skyU.sunSize.value = L.sunSize || 0;
@@ -445,7 +466,7 @@ window.renderFrame = (f) => {
   swapForNd(true); renderer.setRenderTarget(rtNd); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(scene, camera); swapForNd(false);
   scene.fog = fog; renderer.shadowMap.enabled = sm; renderer.shadowMap.autoUpdate = true;
   const D = dofAt(f);
-  inkU.tanH.value = Math.tan(camera.fov * Math.PI / 360); inkU.rimCol.value.set(L.sun || '#ffffff'); inkU.aoI.value = L.ao ?? 0.4; inkU.rimI.value = L.rim ?? 0.22; inkU.bloomI.value = L.bloom ?? 0.15;
+  inkU.tanH.value = Math.tan(camera.fov * Math.PI / 360); inkU.rimCol.value.set(L.sun || '#ffffff'); inkU.aoI.value = L.ao ?? 0.4; inkU.rimI.value = REAL ? 0. : (L.rim ?? 0.22); inkU.expo.value = L.expo ?? 1.15; inkU.bloomI.value = L.bloom ?? 0.15;
   inkU.px.value = 2.5 * PXK; inkU.flash.value = C.flash || 0; inkU.vig.value = L.vig ?? 0.22;
   renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
   dofU.focus.value = D.focus; dofU.cinf.value = D.cinf * 0.4 * PXK; dofU.near.value = D.near ?? 0.12;

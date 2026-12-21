@@ -13,8 +13,12 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
   skies) and render them with PBR (MeshStandardMaterial, HDRI environment light, ACES tone mapping, soft
   shadows), without ink outlines on the world. The 2D cartoon characters stay as they are (cards) and keep
   their own outlines. The cartoon libraries (mint, Quaternius, Kenney) are only a fallback when no
-  realistic asset exists, and then get PBR materials too. NOTE: the current engine still renders toon +
-  ink; it has to be switched to this PBR mode first (check with a test frame before a full render).
+  realistic asset exists, and then get PBR materials too. The engine is in this REAL mode by default:
+  PBR materials, `web/real/sky.hdr` environment light, photo skies `web/real/sky_{day,golden,dawn,night}.jpg`
+  (picked from the light's elevation), photo grass/road textures, ACES tone mapping (`expo` per light),
+  no ink/rim on the world, no cartoon clouds, cone mountains or grass tufts. Add `#toon` to the hash
+  for the old cartoon look. Still cartoon-shaped: trees and military vehicles (Poly Haven trees are
+  66–487 MB and it has no military vehicles); replace them with realistic models when available.
 - 3D assets: use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
   "mint only" rule), realistic ones first (see the rule above).
   1. **mint.gg** (github.com/mintdotgg/free-3d-models): cartoon fallback (see the realistic rule). `engine/web/models/`
