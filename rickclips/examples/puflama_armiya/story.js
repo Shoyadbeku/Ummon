@@ -36,9 +36,9 @@ export const LIGHTS = {
     skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.1, vig: 0.2, shadowExt: 34 },
   night: { az: 60, el: 38, sky: '#4a5f95', ground: '#2a2a3a', hemi: 0.95, sun: '#a9bdff', sunI: 1.05, fog: '#1f2b4a', fogNear: 60, fogFar: 700,
     skyTop: '#0d1630', skyHor: '#2c3e6c', sunDisc: '#f4f1d8', sunSize: 0.0016, sat: 1.0, vig: 0.34, shadowExt: 30, night: 1, gain: '#dfe6ff' },
-  dawn: { az: 250, el: 12, sky: '#b6a6d0', ground: '#6a5048', hemi: 1.05, sun: '#ffc08a', sunI: 2.6, fog: '#f2cfae', fogNear: 120, fogFar: 1400,
+  dawn: { az: 250, el: 12, sky: '#b6a6d0', ground: '#6a5048', hemi: 1.2, sun: '#ffc08a', sunI: 2.6, fog: '#f2cfae', fogNear: 120, fogFar: 1400,
     skyTop: '#7d8cc4', skyHor: '#ffcf9c', sunDisc: '#fff0c8', sunSize: 0.003, sat: 1.1, gain: '#fff3e6', vig: 0.24, shadowExt: 30 },
-  golden: { az: 200, el: 16, sky: '#a99ac8', ground: '#6a4c40', hemi: 1.05, sun: '#ffbf7a', sunI: 2.8, fog: '#f0c49a', fogNear: 120, fogFar: 1300,
+  golden: { az: 40, el: 18, sky: '#b9acd4', ground: '#7a5c48', hemi: 1.25, sun: '#ffbf7a', sunI: 2.8, fog: '#f0c49a', fogNear: 120, fogFar: 1300,
     skyTop: '#6f78b8', skyHor: '#ffc88a', sunDisc: '#fff0c8', sunSize: 0.003, sat: 1.12, gain: '#fff2e2', vig: 0.26, shadowExt: 34 },
 };
 export const lightFor = (S, f) => {

@@ -199,6 +199,29 @@ for (let i = 0; i < 9; i++) { const n = i % 3 === 2 ? 'army-cargo-truck' : i % 3
   const o = put(n, { z: n === 'army-cargo-truck' ? 7.2 : 6.6 }, 220, 0, 0, { tint: n === 'vintage-world-war-tank' ? '#9fae86' : undefined }); realArmy.push(o); }
 const jeep = put('vintage-army-4x4', { z: 4.2 }, 220, 0, 0); realArmy.push(jeep);
 
+// ground detail: instanced grass tufts and little flowers (cheap, adds texture up close)
+const ndInst = new THREE.ShaderMaterial({
+  vertexShader: `varying float vD; void main(){ vec4 mv = modelViewMatrix*instanceMatrix*vec4(position,1.); vD = -mv.z; gl_Position = projectionMatrix*mv; }`,
+  fragmentShader: `varying float vD; void main(){ gl_FragColor = vec4(0.5,1.,0.5, vD); }`, side: THREE.DoubleSide });
+{ const DR = P.rng(77), dm = new THREE.Object3D();
+  const onRoad = (x, z) => (Math.abs(z - 14) < 2.6 && Math.abs(x) < 160) || (Math.abs(x - 30) < 2.6 && z > 10 && z < 140) || Math.abs(x - 220) < 3.6;
+  const spots = []; const zone = (n, x0, x1, z0, z1) => { for (let i = 0; i < n; i++) { const x = x0 + DR() * (x1 - x0), z = z0 + DR() * (z1 - z0); if (!onRoad(x, z)) spots.push([x, z]); } };
+  zone(9000, -70, 70, -95, 34); zone(3500, 200, 245, -10, 70); zone(1800, 4, 36, 66, 90);
+  const hillY = (x, z) => { const d = Math.hypot(x - 20, z - 95); return d < 30 ? Math.sqrt(30 * 30 - d * d) * 0.27 : 0; };
+  const GR = ['#5f9a2e', '#7bb63a', '#4c8526'].map((c) => toon({ color: c }));
+  const tuft = new THREE.ConeGeometry(0.05, 1, 4); tuft.translate(0, 0.5, 0);
+  for (let k = 0; k < 3; k++) {
+    const list = spots.filter((_, i) => i % 3 === k), im = new THREE.InstancedMesh(tuft, GR[k], list.length * 3);
+    list.forEach(([x, z], i) => { for (let j = 0; j < 3; j++) {
+      dm.position.set(x + (DR() - 0.5) * 0.18, hillY(x, z), z + (DR() - 0.5) * 0.18); dm.rotation.set((DR() - 0.5) * 0.6, DR() * 6, (DR() - 0.5) * 0.6);
+      const h = 0.22 + DR() * 0.3; dm.scale.set(1, h, 1); dm.updateMatrix(); im.setMatrixAt(i * 3 + j, dm.matrix); } });
+    im.userData.nd = ndInst; im.frustumCulled = false; world.add(im); }
+  const FL = ['#ffffff', '#ffd83a', '#e8505a', '#b58cf0'];
+  const fl = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.045, 1), toon({ color: '#ffffff' }), 2600);
+  for (let i = 0; i < 2600; i++) { const [x, z] = spots[Math.floor(DR() * spots.length)];
+    dm.position.set(x + 0.2, hillY(x, z) + 0.06 + DR() * 0.08, z + 0.15); dm.rotation.set(0, 0, 0); dm.scale.setScalar(0.8 + DR() * 0.6); dm.updateMatrix();
+    fl.setMatrixAt(i, dm.matrix); fl.setColorAt(i, new THREE.Color(FL[i % 4])); }
+  fl.userData.nd = ndInst; fl.frustumCulled = false; world.add(fl); }
 // nature: pines and birches around, bushes, rocks, grass clumps, enemy hill
 const R = P.rng(51);
 const TREES = ['low-poly-pine-tree', 'pine-tree', 'cartoon-pine-tree', 'low-poly-birch-tree', 'low-poly-oak-tree'];
@@ -388,7 +411,7 @@ window.renderFrame = (f) => {
   const D = dofAt(f);
   inkU.px.value = 2.5 * PXK; inkU.flash.value = C.flash || 0; inkU.vig.value = L.vig ?? 0.22;
   renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
-  dofU.focus.value = D.focus; dofU.cinf.value = D.cinf * PXK; dofU.near.value = D.near ?? 1;
+  dofU.focus.value = D.focus; dofU.cinf.value = D.cinf * 0.4 * PXK; dofU.near.value = D.near ?? 0.12;
   renderer.setRenderTarget(null); renderer.render(dofScene, fsCam);
   return true;
 };

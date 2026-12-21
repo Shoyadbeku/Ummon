@@ -27,6 +27,12 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
 - `examples/zavod/` and `examples/puflama_armiya/` hold the main.js, story.js, toon.js and audio.py
   of both finished videos. Use them as patterns.
 
+## Sharpness rules (the user complained once that a video looked blurry and plain)
+- Keep DOF weak: main.js uses `cinf * 0.4` and near 0.12, so characters and the foreground stay sharp.
+- No black, backlit objects: put the sun behind the camera (`az`) in key shots and keep `hemi` >= 1.2.
+- Fill the ground with detail: the instanced grass tufts and flowers in main.js, plus props near the actors.
+- Check a full-size crop of a 4K frame before the full render, not only half-size stills.
+
 ## Workflow
 1. Copy the voice to `work/voice_raw.wav`. Transcribe it with word timestamps:
    `pip install faster-whisper` if missing, then
@@ -44,7 +50,7 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
 6. Full 4K render in 3 parallel background jobs (about 6 s/frame each, about 50 min for 43 s):
    `RESUME=1 nohup node render.mjs out/frames "0-429" 1 0.96 &` (and the other two ranges).
 7. Encode:
-   `ffmpeg -framerate 30 -i out/frames/f%04d.jpg -i work/mix.wav -c:v libx264 -preset slow -crf 20 -profile:v high -level 5.1 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/<name>_4k.mp4`
+   `ffmpeg -framerate 30 -i out/frames/f%04d.jpg -i work/mix.wav -c:v libx264 -preset slow -crf 18 -tune animation -profile:v high -level 5.1 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/<name>_4k.mp4`
 8. Copy the mp4 to the repo root, commit, push and send it to the user.
 
 Chromium/Playwright are preinstalled (headless, swiftshader). Don't run `playwright install`.
