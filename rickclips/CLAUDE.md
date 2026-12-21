@@ -17,7 +17,7 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
   ink; it has to be switched to this PBR mode first (check with a test frame before a full render).
 - 3D assets: use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
   "mint only" rule), realistic ones first (see the rule above).
-  1. **mint.gg** (github.com/mintdotgg/free-3d-models) stays the main source. `engine/web/models/`
+  1. **mint.gg** (github.com/mintdotgg/free-3d-models): cartoon fallback (see the realistic rule). `engine/web/models/`
      already has 63 (`list.txt`). Download more with curl from `cdn.mint.gg` (Python urllib gets 403).
   2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
   3. **Kenney** (kenney.nl, CC0): clean cartoon kits (city, military, furniture, tools). The site
