@@ -32,6 +32,11 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
 - No black, backlit objects: put the sun behind the camera (`az`) in key shots and keep `hemi` >= 1.2.
 - Fill the ground with detail: the instanced grass tufts and flowers in main.js, plus props near the actors.
 - Check a full-size crop of a 4K frame before the full render, not only half-size stills.
+- Post effects in the ink pass of main.js: screen-space ambient occlusion, silhouette rim light (sun colour),
+  a small bloom on very bright pixels, and a gentle filmic grade. Per-light overrides in story.js LIGHTS:
+  `ao` (default 0.4), `rim` (0.22), `bloom` (0.15). Grass tufts are tagged in the normal buffer and skip AO.
+- Supersampling: `SS=1.5 node render.mjs ...` renders at 1.5x and downsizes to 4K in the page (cleaner
+  edges; about 2x slower). Character card textures scale up with the render size automatically.
 
 ## Workflow
 1. Copy the voice to `work/voice_raw.wav`. Transcribe it with word timestamps:
@@ -48,7 +53,7 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
    `python3 audio.py && ffmpeg -i work/mix_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -ac 2 work/mix.wav`
    Check loudness per second so the voice stays on top.
 6. Full 4K render in 3 parallel background jobs (about 6 s/frame each, about 50 min for 43 s):
-   `RESUME=1 nohup node render.mjs out/frames "0-429" 1 0.96 &` (and the other two ranges).
+   `RESUME=1 SS=1.5 nohup node render.mjs out/frames "0-429" 1 0.96 &` (and the other two ranges).
 7. Encode:
    `ffmpeg -framerate 30 -i out/frames/f%04d.jpg -i work/mix.wav -c:v libx264 -preset slow -crf 18 -tune animation -profile:v high -level 5.1 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/<name>_4k.mp4`
 8. Copy the mp4 to the repo root, commit, push and send it to the user.
