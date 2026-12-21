@@ -22,10 +22,11 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
   2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
   3. **Kenney** (kenney.nl, CC0): clean cartoon kits (city, military, furniture, tools). The site
      answered 403 to automated fetches here; if it still does, use another of the four, don't force it.
-  4. **Poly Haven** (polyhaven.com, CC0): ground/road/wood/stone TEXTURES for the terrain and roads.
-     Its API works: `https://api.polyhaven.com/assets?type=textures&categories=ground`, then
-     `https://api.polyhaven.com/files/<id>` gives URLs (use the 1k/2k Diffuse jpg). Stylize them to fit
-     the toon look (lower contrast/saturation tweaks) so they don't read as photo-real.
+  4. **Poly Haven** (polyhaven.com, CC0): the FIRST choice for realism: photo-scanned MODELS
+     (`type=models`), ground/road/wood/stone TEXTURES (`type=textures`) and HDRI skies (`type=hdris`).
+     API: `https://api.polyhaven.com/assets?type=textures&categories=ground`, then
+     `https://api.polyhaven.com/files/<id>` gives the download URLs (gltf for models; 2k Diffuse/Normal/
+     Rough jpg for textures; 2k hdr for skies). Use them as they are, photo-real.
   Pick the most realistic model available; mix sources freely as long as the world looks real. Build from primitives
   only if none of the four has the object.
 - Mixamo (HF dataset `Linzhan/Mixamo-Animations-Characters`, `animation_motion/`): take only MOTIONS
