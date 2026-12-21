@@ -2484,6 +2484,7 @@ const limbStroke = (g, pts, w0, w1, col = LINE) => { const n = pts.length; for (
 // ---------- faces (measured from his close-ups; units: head radius 100) ----------
 const FC = "#2b1f1c";
 const EYES = {
+  spiral: (g, x, y, s) => { ell(g, x, y, 23, 23, '#ffd9d2', 5); const p = []; for (let i = 0; i <= 40; i++) { const a = i * 0.42 * s + (globalThis.SPIN || 0), r = i * 0.47; p.push([x + Math.cos(a) * r, y + Math.sin(a) * r]); } line(g, p, 4.2, '#c9252b'); },
   dot: (g, x, y) => ell(g, x, y, 8, 12.5, FC, 0),
   dash: (g, x, y) => line(g, [[x - 15, y], [x + 15, y]], 8, FC),
   ring: (g, x, y) => { ell(g, x, y, 18, 18, "#fff", 6); ell(g, x, y, 5, 5, FC, 0); },
@@ -2509,6 +2510,11 @@ const FACES = {
   shock:     { eyes: ["ring", "ring"], brows: [[-10, -8, 8], [-10, -8, 8]], mouth: "o" },
   nervous:   { eyes: ["ring", "ring"], brows: [[-12, 2, 4], [-12, 2, 4]],   mouth: "squiggle", sweat: true },
   think:     { eyes: ["dot", "dot"],   brows: [[-8, 0, 6], [4, -6, 6]],     mouth: "tinyfrown" },
+  dizzy:     { eyes: ["spiral", "spiral"], brows: [[-10, 4, 4], [-10, 4, 4]], mouth: "squiggle", sweat: true },
+  hungry:    { eyes: ["ring", "ring"], brows: [[-10, -8, 8], [-10, -8, 8]], mouth: "open" },
+  chomp:     { eyes: ["dot", "dot"],   brows: [[8, -3, 2], [8, -3, 2]],     mouth: "open" },
+  chew:      { eyes: ["happy", "happy"], brows: [[-4, -2, 7], [-4, -2, 7]], mouth: "flat" },
+  sad:       { eyes: ["dot", "dot"],   brows: [[-12, 4, 2], [-12, 4, 2]],   mouth: "frown" },
   pain:      { eyes: ["chev", "chev"], brows: [[10, -4, 2], [10, -4, 2]],   mouth: "teeth", sweat: true },
   proud:     { eyes: ["happy", "happy"], brows: [[-6, -3, 9], [-6, -3, 9]], mouth: "teeth" },
   panic:     { eyes: ["ring", "ring"], brows: [[-14, -2, 6], [-14, -2, 6]], mouth: "teeth", sweat: true },
@@ -2599,6 +2605,11 @@ const OUTFIT = {
 
 // ---------- props (thin outline style) ----------
 const PROPS = {
+  roller: (g, x, y) => { line(g, [[x, y + 20], [x + 4, y - 60]], 13); line(g, [[x, y + 20], [x + 4, y - 60]], 7, "#c98a3c"); line(g, [[x + 4, y - 60], [x + 46, y - 66], [x + 46, y - 92]], 6); P(g, sup(x, y - 104, 58, 19, 5, 5)); fillLine(g, "#ef2b2b", 6); line(g, [[x - 40, y - 111], [x + 34, y - 111]], 5, "#ff9a90"); },
+  swatch: (g, x, y) => { ["#ef2b2b", "#ff8a1f", "#ffd42e", "#5fc24a", "#3f8bf0"].forEach((c, i) => { g.save(); g.translate(x, y + 10); g.rotate((-50 + i * 25) * D2R); P(g, sup(0, -58, 17, 48, 6, 6)); fillLine(g, "#fff", 4.5); P(g, sup(0, -66, 11, 34, 6, 6)); fillLine(g, c, 0); g.restore(); }); },
+  pointer: (g, x, y) => { line(g, [[x, y], [x + 110, y - 90]], 9); line(g, [[x, y], [x + 110, y - 90]], 4.5, "#e5c158"); ell(g, x + 112, y - 92, 8, 8, "#ef2b2b", 3); },
+  burger: (g, x, y) => { P(g, sup(x, y + 10, 40, 12, 3, 3)); fillLine(g, "#e79a3c", 4.5); P(g, sup(x, y, 42, 9, 4, 4)); fillLine(g, "#6e3820", 4); P(g, sup(x, y - 10, 46, 8, 3, 3)); fillLine(g, "#63b53c", 4); P(g, [[x - 40, y - 14], ...qc([x - 40, y - 14], [x - 40, y - 52], [x, y - 52]), ...qc([x, y - 52], [x + 40, y - 52], [x + 40, y - 14])]); fillLine(g, "#eda044", 5); for (const d of [-20, 0, 18]) ell(g, x + d, y - 36 + Math.abs(d) * 0.3, 3.5, 2.5, "#fff0c8", 0); },
+  cash: (g, x, y) => { for (let i = 0; i < 5; i++) { g.save(); g.translate(x, y + 6); g.rotate((-44 + i * 22) * D2R); P(g, [[-15, -76], [15, -76], [15, -8], [-15, -8]]); fillLine(g, "#54b867", 4); ell(g, 0, -44, 8, 10, "#c9f0c4", 2.5); g.restore(); } },
   pipe: (g, x, y) => { line(g, qc([x, y], [x + 22, y + 14], [x + 40, y + 14]), 9); line(g, qc([x, y], [x + 22, y + 14], [x + 40, y + 14]), 5, "#3a271c"); P(g, [[x + 34, y - 10], [x + 60, y - 10], [x + 57, y + 20], [x + 46, y + 26], [x + 37, y + 20]]); fillLine(g, "#6a3f22", 3.5); ell(g, x + 47, y - 10, 13, 4, "#ff8a3d", 3); },
   clipboard: (g, x, y) => { P(g, [[x - 28, y - 40], [x + 28, y - 40], [x + 28, y + 34], [x - 28, y + 34]]); fillLine(g, "#b07a45", 3.5); P(g, [[x - 21, y - 30], [x + 21, y - 30], [x + 21, y + 27], [x - 21, y + 27]]); fillLine(g, "#fff", 2); for (let i = 0; i < 4; i++) line(g, [[x - 14, y - 18 + i * 11], [x + 14, y - 18 + i * 11]], 2, "#8a8a9a"); },
   flask: (g, x, y) => { const f = [[x - 7, y - 40], [x + 7, y - 40], [x + 7, y - 18], [x + 26, y + 18], [x - 26, y + 18], [x - 7, y - 18]]; P(g, f); fillLine(g, "#e9f6ff", 0); clip(g, f, () => { g.fillStyle = "#55e08a"; g.fillRect(x - 30, y - 2, 60, 24); }); P(g, f); fillLine(g, null, 3.5); ell(g, x + 6, y - 54, 6, 6, "#9cf0b8", 2.5); ell(g, x - 4, y - 70, 4, 4, "#9cf0b8", 2.5); },
@@ -2689,7 +2700,7 @@ const rickBody = (g, o, opts = {}) => {
   
   if (o.glasses === "goggles") { line(g, [[hcx - 100, hcy + 6], [hcx + 100, hcy + 6]], 9, "#3b3f52"); for (const s of [-1, 1]) ell(g, hcx + s * 30, hcy + 10, 22, 20, "rgba(190,232,255,0.55)", 5); }
   else if (o.glasses === "aviator") { for (const s of [-1, 1]) { P(g, [[hcx + s * 6, hcy - 4], [hcx + s * 54, hcy - 6], [hcx + s * 50, hcy + 20], [hcx + s * 30, hcy + 28], [hcx + s * 10, hcy + 16]]); fillLine(g, "#2a2f3a", 3.5); } line(g, [[hcx - 6, hcy - 2], [hcx + 6, hcy - 2]], 3.5); }
-  else if (o.glasses === "round") { for (const s of [-1, 1]) ell(g, hcx + s * 30, hcy + 10, 20, 18, "rgba(255,255,255,0.25)", 4); line(g, [[hcx - 10, hcy + 8], [hcx + 10, hcy + 8]], 4); }
+  else if (o.glasses === "round") { const lx = look * 9.6; for (const s of [-1, 1]) ell(g, hcx + s * 32 + lx, hcy - 9, 28, 27, "rgba(200,235,255,0.22)", 5); line(g, [[hcx - 5 + lx, hcy - 11], [hcx + 5 + lx, hcy - 11]], 5); }
   const hk = o.hat ?? o.hairStyle ?? (o.hair ? "hair" : null);
   const FIT = { cap: [14, 1], fedora: [30, 0.9], hardhat: [28, 0.84], straw: [30, 0.95], pilot: [16, 0.86], beanie: [26, 0.84], tophat: [24, 0.95], hair: [10, 1], bun: [10, 1], long: [10, 1], pigtails: [10, 1], spiky: [6, 1], curly: [10, 1] };
   if (hk && HATS[hk]) { const [dy, sx] = FIT[hk] ?? [0, 1]; g.save(); g.translate(hcx, hcy - dy); g.scale(sx, 1); HATS[hk](g, 0, 0, o); g.restore(); }

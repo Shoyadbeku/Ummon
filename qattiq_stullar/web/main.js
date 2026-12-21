@@ -4,6 +4,7 @@ import * as P from './paint.js';
 import { GLTFLoader } from './lib/jsm/GLTFLoader.js';
 import { SHOTS, TOTAL, shotAt, camAt, dofAt, lightFor, actorsAt, worldAt, fxAt } from './story.js';
 import { buildRoom } from './room.js';
+import { buildSets } from './sets.js';
 
 // resolution: 4K by default (2160x3840); "#s0.5" in the URL renders a half-size preview
 const SC = (() => { const m = location.hash.match(/s([0-9.]+)/); return m ? +m[1] : 1; })();
@@ -101,7 +102,9 @@ const sun = new THREE.DirectionalLight('#ffffff', 2); sun.castShadow = true;
 sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03; sun.shadow.radius = 2;
 scene.add(sun); scene.add(sun.target);
 scene.fog = new THREE.Fog('#ffffff', 40, 600);
-const room = buildRoom({ THREE, P, scene, toon, cv });
+const hall = new THREE.Group(); scene.add(hall);
+const room = buildRoom({ THREE, P, scene: hall, toon, cv });
+const sets = buildSets({ THREE, P, scene, cv, kit: room.kit });
 const clouds = [];
 
 // ---------- cards ----------
@@ -262,7 +265,7 @@ window.renderFrame = (f) => {
   applyLight(L);
   camera.position.set(...C.pos); camera.up.set(0, 1, 0); camera.lookAt(...C.look); camera.rotateZ(rx(C.roll || 0));
   camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
-  room.update(worldAt(f), f);
+  room.update(worldAt(f), f); hall.visible = !S.set; sets.update(worldAt(f), f, S);
   placeSun(L, new THREE.Vector3(...(C.shadowAt || C.look)));
   drawActors([...actorsAt(f, T), ...fxAt(f, T)], camera);
   sky.position.copy(camera.position);

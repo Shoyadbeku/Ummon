@@ -26,7 +26,17 @@ export function buildRoom({ THREE, P, scene, toon, cv }) {
     for (let y = 0; y < 8; y++) for (let x = -1; x < 6; x++) { const L = 40 + r() * 8; g.fillStyle = `hsl(${168 + r() * 8},56%,${L}%)`; g.beginPath(); g.roundRect(x * 205 + (y % 2) * 102 + 4, y * 88 + 4, 197, 80, 10); g.fill(); g.fillStyle = 'rgba(255,255,255,.13)'; g.fillRect(x * 205 + (y % 2) * 102 + 14, y * 88 + 10, 176, 9); }
     g.fillStyle = '#7a3f1f'; g.fillRect(0, 704, 1024, 320); for (let i = 0; i < 6; i++) { g.fillStyle = lin(g, 0, 750, 0, 1000, [[0, '#b0642f'], [1, '#95501f']]); g.beginPath(); g.roundRect(i * 171 + 14, 752, 143, 232, 12); g.fill(); g.strokeStyle = '#4c2410'; g.lineWidth = 6; g.stroke(); }
     g.fillStyle = '#d08a45'; g.fillRect(0, 700, 1024, 28); g.fillStyle = '#4c2410'; g.fillRect(0, 728, 1024, 7); g.fillRect(0, 696, 1024, 6); return c; };
-  const wall = (w, x, z, ry, s) => { const m = add(new THREE.PlaneGeometry(w, HT), toon({ map: tex(wallC(s), w / 3.7, 1) }), x, HT / 2, z, scene, false); m.rotation.y = ry; return m; };
+  const paintC = (() => { const [c, g] = cv(1024, 1024), r = P.rng(31); g.fillStyle = '#8f1218'; g.fillRect(0, 0, 1024, 1024); g.fillStyle = '#b5700a'; g.fillRect(0, 440, 1024, 264);
+    for (let y = 0; y < 8; y++) for (let x = -1; x < 6; x++) { g.fillStyle = y < 5 ? `hsl(${356 + r() * 6},84%,${49 + r() * 6}%)` : `hsl(${43 + r() * 5},100%,${53 + r() * 7}%)`; g.beginPath(); g.roundRect(x * 205 + (y % 2) * 102 + 4, y * 88 + 4, 197, 80, 10); g.fill(); g.fillStyle = 'rgba(255,255,255,.14)'; g.fillRect(x * 205 + (y % 2) * 102 + 14, y * 88 + 10, 176, 9); }
+    g.fillStyle = '#e09a08'; g.fillRect(0, 704, 1024, 320); for (let i = 0; i < 6; i++) { g.fillStyle = lin(g, 0, 750, 0, 1000, [[0, '#ffd42e'], [1, '#ffbf14']]); g.beginPath(); g.roundRect(i * 171 + 14, 752, 143, 232, 12); g.fill(); g.strokeStyle = '#a5650a'; g.lineWidth = 6; g.stroke(); }
+    g.fillStyle = '#ffe574'; g.fillRect(0, 700, 1024, 28); g.fillStyle = '#7a3a08'; g.fillRect(0, 728, 1024, 7); g.fillRect(0, 696, 1024, 6); return c; })();
+  const paintU = { r: { value: 0 }, y: { value: 0 }, pr: { value: 0 }, py: { value: 0 } };
+  const paintable = (mat, rep, k) => { const m2 = tex(paintC, rep, 1); mat.onBeforeCompile = (s) => { Object.assign(s.uniforms, { map2: { value: m2 }, uR: paintU.r, uY: paintU.y, uPR: paintU.pr, uPY: paintU.py, uRep: { value: rep }, uK: { value: k } });
+    s.fragmentShader = 'uniform sampler2D map2; uniform float uR, uY, uPR, uPY, uRep, uK;\n' + s.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
+      { float u = vMapUv.x / uRep, v = vMapUv.y, up = step(.5703, v); float lane = floor(v * 10.); float h = fract(sin(lane * 12.98 + uK) * 43758.5);
+        float amt = mix(uY, uR, up) * 1.35 - h * .3 + .012 * sin(v * 190.) + .006 * sin(v * 520.); vec4 q = texture2D(map2, vMapUv); q.rgb *= 1. + mix(uPY, uPR, up);
+        diffuseColor.rgb = mix(diffuseColor.rgb, q.rgb, step(u, amt)); }`); }; return mat; };
+  const wall = (w, x, z, ry, s) => { const m = add(new THREE.PlaneGeometry(w, HT), paintable(toon({ map: tex(wallC(s), w / 3.7, 1) }), w / 3.7, s), x, HT / 2, z, scene, false); m.rotation.y = ry; return m; };
   wall(RX * 2, 0, ZB, 0, 3); wall(ZF - ZB, -RX, (ZF + ZB) / 2, Math.PI / 2, 5); wall(ZF - ZB, RX, (ZF + ZB) / 2, -Math.PI / 2, 7); wall(RX * 2, 0, ZF, Math.PI, 9);
   for (const [x, z] of [[-3, 0], [0, 0], [3, 0], [-3, 4], [3, 4], [0, 4]]) add(box(1.3, 0.05, 0.62), glow('#fffdf2'), x, HT - 0.02, z, scene, false);
   // windows on the left wall and the right wall with a sunny city
@@ -50,7 +60,7 @@ export function buildRoom({ THREE, P, scene, toon, cv }) {
   const cupIcon = (g, x, y, s) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineWidth = 6; g.strokeStyle = '#3a1d12'; g.beginPath(); g.moveTo(8, -40); g.lineTo(18, -78); g.stroke(); g.fillStyle = '#4fb4ff'; g.beginPath(); g.moveTo(-34, -36); g.lineTo(34, -36); g.lineTo(24, 54); g.lineTo(-24, 54); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.roundRect(-40, -46, 80, 14, 6); g.fill(); g.stroke(); g.restore(); };
   const menuC = (k) => { const [c, g] = cv(512, 256); g.fillStyle = lin(g, 0, 0, 0, 256, [[0, '#fff4cf'], [1, '#ffcf6b']]); g.fillRect(0, 0, 512, 256); const I = [burgerIcon, fryIcon, cupIcon];
     for (let i = 0; i < 3; i++) { I[(i + k) % 3](g, 90 + i * 166, 104, 0.95); g.fillStyle = '#b5532a'; g.beginPath(); g.roundRect(50 + i * 166, 190, 80, 11, 5); g.roundRect(62 + i * 166, 212, 56, 11, 5); g.fill(); } return c; };
-  for (let i = -2; i <= 2; i++) { const g = G(i * 2.3, 2.75, -4.7); g.rotation.x = 0.16; add(box(2.2, 1.12, 0.12), col('#3a2430'), 0, 0, 0, g, false); add(new THREE.PlaneGeometry(2.04, 0.96), new THREE.MeshBasicMaterial({ map: tex(menuC(((i % 3) + 3) % 3)) }), 0, 0, 0.075, g, false); }
+  const boards = []; for (let i = -2; i <= 2; i++) { const g = G(i * 2.3, 2.75, -4.7); boards.push(g); g.rotation.x = 0.16; add(box(2.2, 1.12, 0.12), col('#3a2430'), 0, 0, 0, g, false); add(new THREE.PlaneGeometry(2.04, 0.96), new THREE.MeshBasicMaterial({ map: tex(menuC(((i % 3) + 3) % 3)) }), 0, 0, 0.075, g, false); }
   // back shelf with fryers, cups
   add(box(11, 1.15, 0.6), col('#aeb9cc'), 0, 0.57, -4.85); add(box(11, 0.06, 0.66), col('#dfe7f2'), 0, 1.18, -4.85);
   for (let i = 0; i < 7; i++) { const x = -4.6 + i * 1.5; if (i % 2) { add(box(0.8, 0.62, 0.5), col('#7d8aa6'), x, 1.5, -4.85); add(box(0.5, 0.2, 0.02), glow('#ff9a3d'), x, 1.56, -4.59, scene, false); for (const q of [-0.2, 0, 0.2]) add(new THREE.SphereGeometry(0.035, 10, 8), col('#e2362c'), x + q, 1.32, -4.58, scene, false); } else for (let k = 0; k < 3; k++) for (let j = 0; j < 3 - k; j++) add(cyl(0.085, 0.065, 0.2, 16), col(['#ff6a4d', '#ffd23f', '#4fb4ff'][(j + k) % 3]), x - 0.2 + j * 0.2 + k * 0.1, 1.31 + k * 0.2, -4.8); }
@@ -89,8 +99,20 @@ export function buildRoom({ THREE, P, scene, toon, cv }) {
   // pendant lamps
   const lamps = []; for (const [x, z] of [[-1.6, 0.4], [1.6, 0.4], [-4, 1.5], [4, 1.5], [-1.2, -2.4], [1.2, -2.4]]) { const g = G(x, HT, z); add(cyl(0.012, 0.012, 0.8, 8), col('#2b2330'), 0, -0.4, 0, g, false); add(cyl(0.07, 0.3, 0.26, 28), col('#ffc53a'), 0, -0.9, 0, g, false); add(new THREE.SphereGeometry(0.11, 16, 12), glow('#fffbe0'), 0, -1.04, 0, g, false); lamps.push(g); }
 
+  // the eating table + the money
+  const T3 = table(0, 1.5, 0.6), eat = [burger(T3, -0.3, 0.75, 0.05, 0.3), burger(T3, 0.3, 0.75, 0.05, 0.3)]; const eatX = [fries(T3, 0, 0.75, -0.1, 0.34), cup(T3, 0.02, 0.75, 0.26, 0.3)];
+  const billC = (() => { const [c, g] = cv(256, 128); g.fillStyle = '#54b867'; g.fillRect(0, 0, 256, 128); g.strokeStyle = '#1f6b35'; g.lineWidth = 9; g.strokeRect(9, 9, 238, 110); g.fillStyle = '#c9f0c4'; g.beginPath(); g.ellipse(128, 64, 38, 38, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#1f6b35'; g.beginPath(); g.arc(128, 64, 15, 0, 7); g.fill(); return c; })();
+  const billM = toon({ map: tex(billC), side: THREE.DoubleSide, emissive: '#16381c' }), bandM = col('#fff0c0'), sideM = col('#8fd49a');
+  const piles = [2, 4, 7].map((n, k) => { const g = G([-0.52, 0.02, 0.56][k], 1.1, -2.35); for (let i = 0; i < n; i++) { const b = add(box(0.44, 0.1, 0.22), [sideM, sideM, billM, billM, sideM, sideM], 0, 0.05 + i * 0.103, 0, g); b.rotation.y = Math.sin(i * 2.3 + k) * 0.12; const w = add(box(0.08, 0.104, 0.226), bandM, 0, 0, 0, b, false); } return g; });
+  const bills = []; { const r = P.rng(63); for (let i = 0; i < 90; i++) { const m = add(new THREE.PlaneGeometry(0.3, 0.15), billM, 0, -9, 0, scene, false); m.userData.p = [(r() - 0.5) * 3.4, r(), -3.3 + r() * 2.9, r() * 6, 0.8 + r() * 0.6]; { const q = m.userData.p; if (Math.abs(q[0]) < 0.6) q[2] = -4.3 + r() * 0.5; } bills.push(m); } }
+
   const out3 = (t) => 1 - Math.pow(1 - Math.max(0, Math.min(1, t)), 3);
-  return { update(W, f) {
+  return { kit: { add, box, cyl, col, glow, G, rbox, tex, lin, burger, fries, cup, chair, table, plant, steel, redM, burgerIcon, fryIcon, cupIcon, cityC }, update(W, f) {
+    boards.forEach((b) => { b.visible = f < 190 || f > 238; }); paintU.r.value = W.red; paintU.y.value = W.yel; paintU.pr.value = W.pr; paintU.py.value = W.py;
+    T3.visible = W.eat != null; if (W.eat) { eat.forEach((b, i) => { const s = 0.3 * W.eat[i]; b.visible = s > 0.02; b.scale.setScalar(Math.max(0.001, s)); }); eatX.forEach((o) => { o.visible = W.eat[2] > 0.02; }); eatX[0].scale.setScalar(0.34 * Math.max(0.01, W.eat[2])); eatX[1].scale.setScalar(0.3 * Math.max(0.01, W.eat[2])); }
+    tray.visible = !W.money; piles.forEach((g, k) => { const t = W.money ? (f - W.money[k]) / 6 : -9; g.visible = t > -1; g.position.y = 1.1 + (t < 0 ? 2.4 * t * t : 0); const q = t >= 0 && t < 1 ? 0.16 * (1 - t) : 0; g.scale.set(1 + q, 1 - q, 1 + q); });
+    bills.forEach((m) => { m.visible = !!W.money && f > 1222; if (!m.visible) return; const [x, y0, z, a, v] = m.userData.p, t = (f - 1222) * 0.045 * v, y = 3.6 - ((t + y0 * 2.7) % 3.6) + Math.max(0, 1 - (f - 1222) / 14) * 2.5; m.position.set(x + 0.16 * Math.sin(f * 0.12 + a), y, z); m.rotation.set(a + f * 0.11 * v, a * 2 + f * 0.05, Math.sin(f * 0.13 + a)); });
+
     lamps.forEach((g, i) => { g.rotation.z = 0.035 * Math.sin(f * 0.09 + i * 1.7) + (W.shake || 0) * 0.16 * Math.sin(f * 0.9 + i); });
     heroB.scale.set(0.44 * (1 + W.sq), 0.44 * (1 - W.sq), 0.44 * (1 + W.sq));
     S.forEach((o, i) => { o.visible = W.sofas; const b = o.userData.body;
