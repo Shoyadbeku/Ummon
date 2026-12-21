@@ -71,3 +71,8 @@ Chromium/Playwright are preinstalled (headless, swiftshader). Don't run `playwri
 - The ink pass clamps colour to 1 before the grade; without it a bright sun disc turns cyan.
 - `mocap.json` now also has Running, Great_Sword_Slash/Idle, Falling_Back_Death, Fall_Flat, Angry, Angry_Gesture, Annoyed_Head_Shake, Bored, Charge, Draw_Sword_1, Nervously_Look_Around, Sitting_Laughing.
 - Debug camera: add `cam=x,y,z,lx,ly,lz,fov` to HASH (eshkak story.js) to look at the set from anywhere. `python3 tools/sheet.py stills/a sheet.jpg 10` makes a contact sheet.
+- Walking across the screen: never use front-view Mixamo legs while the card slides sideways (the user called it poor). In
+  `examples/eshkak/story.js`, `mo(clip, t, { side })` draws the legs from the side (z -> screen x), and `walker()` moves the card
+  exactly as far as the clip's feet push (root motion or stance-foot speed), so feet stay planted. Use Standard_Walk to walk and Run to run.
+- Boats must visibly travel: speed >= 2 m/s toward or past a near-fixed camera, a V wake and bow foam (`wake`/`bowFoam` in main.js),
+  pitch/heave with speed, and show the arrival (ease out, bow lifts as it grounds, then the jump down with Forward_Jump).

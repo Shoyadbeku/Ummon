@@ -218,6 +218,19 @@ const clouds = [];
   } }
 // the hero's boat (with its own scull) and a boatman card rides in it
 const boat = put('wooden-sampan-boat', { z: 6.2 }, 0, 40, 0);
+// boat wake (V of foam trailing from the stern) and bow foam: painted canvases, a few variants that boil frame to frame
+const wakeTex = [0, 1, 2, 3].map((k) => { const [c, g] = cv(256, 1024), r = P.rng(31 + k * 7); g.clearRect(0, 0, 256, 1024);
+  for (let y = 0; y < 1024; y += 2) { const a = Math.pow(1 - y / 1024, 1.6), w = 18 + y * 0.105;
+    for (const sd of [-1, 1]) for (let j = 0; j < 2; j++) { if (r() > 0.75) continue; g.fillStyle = `rgba(255,255,255,${a * (0.55 + r() * 0.45)})`; g.beginPath(); g.ellipse(128 + sd * (w + (r() - 0.5) * 10), y, 3 + r() * 6 * (1 + y / 600), 2 + r() * 3, 0, 0, 7); g.fill(); }
+    if (r() < 0.6) { const cw = 10 + y * 0.03; g.fillStyle = `rgba(235,250,255,${a * 0.5 * r()})`; g.beginPath(); g.ellipse(128 + (r() - 0.5) * cw * 2, y, 3 + r() * 8, 2 + r() * 4, 0, 0, 7); g.fill(); } }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; });
+const bowTex = [0, 1, 2, 3].map((k) => { const [c, g] = cv(256, 256), r = P.rng(71 + k * 5); g.clearRect(0, 0, 256, 256);
+  for (let i = 0; i < 320; i++) { const a = r() * Math.PI, rr = 70 + r() * 40 + (r() < 0.3 ? r() * 30 : 0), x = 128 + Math.cos(a) * rr, y = 150 - Math.sin(a) * rr * 0.9;
+    g.fillStyle = `rgba(255,255,255,${0.5 + r() * 0.5})`; g.beginPath(); g.ellipse(x, y, 3 + r() * 7, 2 + r() * 4, 0, 0, 7); g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; });
+const foamMesh = (w, l, tex) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, l), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, fog: true }));
+  m.rotation.x = -Math.PI / 2; m.userData.ndSkip = true; m.renderOrder = 1; scene.add(m); return m; };
+const wake = foamMesh(9, 26, wakeTex[0]), bowFoam = foamMesh(3.2, 3.2, bowTex[0]);
 // weapons and props that live in the world or in the characters' hands (mint models re-oriented along +Y, handle at 0)
 const longAxis = (g, flip) => { g.updateMatrixWorld(true); const pts = []; const inv = g.matrixWorld.clone().invert();
   g.traverse((o) => { if (!o.isMesh) return; const pa = o.geometry.attributes.position, mw = new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld), v = new THREE.Vector3(); for (let i = 0; i < pa.count; i += 7) { v.fromBufferAttribute(pa, i).applyMatrix4(mw); pts.push(v.clone()); } });
@@ -241,7 +254,14 @@ function worldState(W_, f) {
   const W = W_;
   waterTex.offset.set(f * 0.0009, -f * 0.0016);
   foams.forEach((m, k) => { const t = Math.sin(f * 0.045 + k * 2.1); m.position.z = SHORE - 0.6 + t * 0.9 + k * 0.5; m.material.opacity = 0.75 - 0.25 * k + 0.2 * t; m.material.map.offset.x = f * 0.0004 * (k ? -1 : 1); });
-  boat.visible = !!W.boat; if (W.boat) { boat.position.set(W.boat.pos[0], 0.02 + 0.06 * Math.sin(f * 0.11), W.boat.pos[2]); boat.rotation.set(0.025 * Math.sin(f * 0.09), W.boat.yaw, 0.03 * Math.sin(f * 0.07 + 1)); }
+  boat.visible = !!W.boat;
+  if (W.boat) { const B = W.boat, sp = B.speed || 0, wav = 1 + sp * 10;
+    boat.position.set(B.pos[0], 0.02 + 0.06 * wav * Math.sin(f * 0.13) + (B.lift || 0), B.pos[2]);
+    boat.rotation.set(0.03 * wav * Math.sin(f * 0.11) - sp * 0.6 - (B.pitch || 0), B.yaw, 0.03 * wav * Math.sin(f * 0.07 + 1));
+    const k = Math.min(1, sp * 14); wake.visible = bowFoam.visible = k > 0.02;
+    if (k > 0.02) { wake.material.map = wakeTex[Math.floor(f / 2) % 4]; wake.material.opacity = k; wake.position.set(B.pos[0], 0.075, B.pos[2] + 2.6 + 13); wake.scale.set(0.7 + 0.3 * k, 1, 1);
+      bowFoam.material.map = bowTex[Math.floor(f / 2) % 4]; bowFoam.material.opacity = Math.min(1, k * 1.2); bowFoam.position.set(B.pos[0], 0.08, B.pos[2] - 2.75); bowFoam.scale.set(0.9 + 0.2 * Math.sin(f * 0.5), 1, 0.9 + 0.2 * Math.sin(f * 0.6)); } }
+  else wake.visible = bowFoam.visible = false;
   for (const [p, d] of [[groundPaddle, W.gPaddle], [groundKatana, W.gKatana]]) { p.visible = !!d; if (d) { p.position.set(...d.pos); p.quaternion.setFromEuler(new THREE.Euler(...d.rot, 'YXZ')); } }
 }
 

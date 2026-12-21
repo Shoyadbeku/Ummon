@@ -264,6 +264,7 @@ place(sfx, amb, 0, 1.0)
 for tt in (0.8, 4.5, 9.0, 13.0, 19.5, 26.5, 36.6, 39.0): place(sfx, gull(), tt, 0.7)
 for f in (94, 194, 322, 409, 529, 599, 644, 749, 800, 848, 983, 1054): place(sfx, whoosh(0.5), F(f) - 0.2, 0.5)
 place(sfx, splash(0.8), 0.1, 0.4)
+for tt in (0.0, 1.4, 2.6, 3.9, 5.1, 6.0): place(sfx, splash(0.9) * 0.5, tt, 0.35)   # bow slapping the waves
 place(sfx, whoosh(0.4), F(165), 0.4)                       # oar swung onto the shoulder
 place(sfx, scrape(0.8), F(200), 0.6)                       # katana drawn
 place(sfx, ting(), F(263), 0.45); place(sfx, ting(), F(281), 0.3)
@@ -271,11 +272,12 @@ for f in (352, 372, 392): place(sfx, hiss(), F(f), 0.6)    # steam of rage
 place(sfx, thunk(200, 0.2), F(468), 0.5)                   # hourglass flipped
 place(sfx, laugh(1.4, 240), F(505), 0.4); place(sfx, laugh(1.2, 300), F(510), 0.3); place(sfx, laugh(1.2, 200), F(516), 0.28)
 place(sfx, snore(1.1), F(540), 0.3)
-for f in range(650, 700, 14): place(sfx, thunk(150, 0.12), F(f), 0.25)     # pacing steps
+for f in range(648, 704, 18): place(sfx, thunk(150, 0.12), F(f), 0.25)     # pacing steps
 for f in (660, 690, 720): place(sfx, hiss(), F(f), 0.4)
-place(sfx, splash(1.0), F(870), 0.8)
-for f in range(880, 930, 13): place(sfx, thunk(140, 0.12), F(f), 0.22)
-for f in range(1064, 1136, 9): place(sfx, thunk(130, 0.1), F(f), 0.25)    # running steps
+place(sfx, splash(1.0), F(906), 0.8); place(sfx, scrape(0.9) * 0.6, F(874), 0.5); place(sfx, thunk(60, 0.5), F(882), 0.5)
+for f in range(922, 972, 18): place(sfx, thunk(140, 0.12), F(f), 0.22)
+place(sfx, water(1.6) * np.linspace(0, 1, int(1.6 * SR)).astype(np.float32)[::-1], F(848), 0.5)
+for f in range(1096, 1140, 11): place(sfx, thunk(130, 0.1), F(f), 0.3)    # running steps
 place(sfx, slash(), F(1134), 0.9)
 place(sfx, bang(0.8), F(1142), 0.4); place(sfx, thunk(90, 0.4), F(1142), 0.6)
 place(sfx, ting(), F(1158), 0.4)                           # katana spinning off
