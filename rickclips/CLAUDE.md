@@ -8,8 +8,15 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
 
 ## Hard rules from the user
 - No subtitles and no on-screen text. A strong visual hook from frame 0.
-- 3D assets: ALWAYS use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
-  "mint only" rule). Keep one look: flat low-poly cartoon, everything converted to toon materials.
+- The WORLD must look REAL (user's rule, 2026-12-21): objects, cars, roads, buildings, ground should look
+  like real life, not toy/low-poly. Prefer realistic CC0 assets (Poly Haven models, photo textures and HDRI
+  skies) and render them with PBR (MeshStandardMaterial, HDRI environment light, ACES tone mapping, soft
+  shadows), without ink outlines on the world. The 2D cartoon characters stay as they are (cards) and keep
+  their own outlines. The cartoon libraries (mint, Quaternius, Kenney) are only a fallback when no
+  realistic asset exists, and then get PBR materials too. NOTE: the current engine still renders toon +
+  ink; it has to be switched to this PBR mode first (check with a test frame before a full render).
+- 3D assets: use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
+  "mint only" rule), realistic ones first (see the rule above).
   1. **mint.gg** (github.com/mintdotgg/free-3d-models) stays the main source. `engine/web/models/`
      already has 63 (`list.txt`). Download more with curl from `cdn.mint.gg` (Python urllib gets 403).
   2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
@@ -19,7 +26,7 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
      Its API works: `https://api.polyhaven.com/assets?type=textures&categories=ground`, then
      `https://api.polyhaven.com/files/<id>` gives URLs (use the 1k/2k Diffuse jpg). Stylize them to fit
      the toon look (lower contrast/saturation tweaks) so they don't read as photo-real.
-  Pick models that match the cartoon style; leave out realistic ones that clash. Build from primitives
+  Pick the most realistic model available; mix sources freely as long as the world looks real. Build from primitives
   only if none of the four has the object.
 - Mixamo (HF dataset `Linzhan/Mixamo-Animations-Characters`, `animation_motion/`): take only MOTIONS
   (walk, talk, fall, laugh, cheer...), never its characters. `web/mocap.json` already holds 25 sampled
