@@ -12,33 +12,31 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
   like real life, not toy/low-poly. Prefer realistic CC0 assets (Poly Haven models, photo textures and HDRI
   skies) and render them with PBR (MeshStandardMaterial, HDRI environment light, ACES tone mapping, soft
   shadows), without ink outlines on the world. The 2D cartoon characters stay as they are (cards) and keep
-  their own outlines. The cartoon libraries (mint, Quaternius, Kenney) are only a fallback when no
-  realistic asset exists, and then get PBR materials too. The engine is in this REAL mode by default:
+  their own outlines. Cartoon/low-poly models are only a fallback when no realistic asset exists, and then get PBR materials too. The engine is in this REAL mode by default:
   PBR materials, `web/real/sky.hdr` environment light, photo skies `web/real/sky_{day,golden,dawn,night}.jpg`
   (picked from the light's elevation), photo grass/road textures, ACES tone mapping (`expo` per light),
   no ink/rim on the world, no cartoon clouds, cone mountains or grass tufts. Add `#toon` to the hash
-  for the old cartoon look. Vehicles: use mint.gg realistic models (below). Trees are still
-  cartoon-shaped (Poly Haven trees are 66–487 MB); look for realistic trees in mint.gg's realistic style.
-- 3D assets: use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
-  "mint only" rule), realistic ones first (see the rule above).
-  1. **mint.gg** (github.com/mintdotgg/free-3d-models, CC0): has a REALISTIC style too, use it first:
-     `https://mint.gg/free-3d-models/style/realistic` (all) and `.../style/realistic/cars` (547 real cars, trucks,
-     APCs, tanks, police, taxis; about 19k triangles and 2 MB each). GLB URLs: the `glb_url` column of
-     `https://mint.gg/free-3d-models/category/cars/vehicles.csv` (match `source_page` to the slug).
-     Download with curl from `cdn.mint.gg` (Python urllib gets 403). Load them with their own PBR materials.
-     Already in `engine/web/models/`: vintage-world-war-tank, armored-personnel-carrier, military-utility-truck,
-     military-utility-4x4, realistic-modern-car, blue-pickup-truck (realistic), plus the older cartoon/low-poly
-     ones (names with low-poly/cartoon: fallback only). Avoid `low-poly-*`/`cartoon-*` when a realistic one exists.
-  2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
-  3. **Kenney** (kenney.nl, CC0): clean cartoon kits (city, military, furniture, tools). The site
-     answered 403 to automated fetches here; if it still does, use another of the four, don't force it.
-  4. **Poly Haven** (polyhaven.com, CC0): the FIRST choice for realism: photo-scanned MODELS
-     (`type=models`), ground/road/wood/stone TEXTURES (`type=textures`) and HDRI skies (`type=hdris`).
-     API: `https://api.polyhaven.com/assets?type=textures&categories=ground`, then
-     `https://api.polyhaven.com/files/<id>` gives the download URLs (gltf for models; 2k Diffuse/Normal/
-     Rough jpg for textures; 2k hdr for skies). Use them as they are, photo-real.
-  Pick the most realistic model available; mix sources freely as long as the world looks real. Build from primitives
-  only if none of the four has the object.
+  for the old cartoon look. All objects (vehicles, trees, buildings, props) come
+  from mint.gg's realistic style (see below); `world` in main.js still builds the old cartoon trees, so swap
+  them for realistic mint trees in the next video.
+- 3D assets: take EVERYTHING from **mint.gg's realistic style** (user's rule, 2026-12-21; it replaces the
+  earlier "use all four libraries" rule). github.com/mintdotgg/free-3d-models, CC0, no attribution needed.
+  Its catalog has 7,103 realistic models in every category: buildings (853), cars and military vehicles
+  (543: tanks, APCs, trucks, police, taxis), trees (128), plants (209), rocks-nature, street-props,
+  construction, furniture, tools, farm and wild animals, aircraft, boats, trains, food, electronics...
+  About 19k triangles and ~2 MB each, PBR textures included: load them with their own materials.
+  - Search and download with `engine/tools/mint_find.py`:
+    `python3 tools/mint_find.py tank` (realistic only), `python3 tools/mint_find.py oak --cat trees`,
+    `python3 tools/mint_find.py --get alder-tree military-cargo-truck` (saves web/models/<slug>.glb and
+    updates list.txt). It caches catalog.json; downloads use curl (cdn.mint.gg gives Python urllib 403).
+  - Browse with previews: `https://mint.gg/free-3d-models/style/realistic/<category>`.
+  - Never use mint's `stylized`/`low-poly` models or the older `low-poly-*`/`cartoon-*` files in
+    `engine/web/models/` when a realistic one exists.
+  - Only the things mint does not have come from elsewhere: ground/road photo textures and HDRI skies from
+    **Poly Haven** (polyhaven.com, CC0; already in `web/real/`; API
+    `https://api.polyhaven.com/assets?type=textures&categories=ground`, then `https://api.polyhaven.com/files/<id>`).
+    If mint has no realistic version of an object, try Poly Haven models, then Quaternius/Kenney (CC0, with PBR
+    materials), and build from primitives last.
 - Mixamo (HF dataset `Linzhan/Mixamo-Animations-Characters`, `animation_motion/`): take only MOTIONS
   (walk, talk, fall, laugh, cheer...), never its characters. `web/mocap.json` already holds 25 sampled
   clips. Add more with `node tools/mocap_extract.mjs <fbx-dir> Name1,Name2`.
