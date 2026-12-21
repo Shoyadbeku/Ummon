@@ -2622,6 +2622,10 @@ const rickBody = (g, o, opts = {}) => {
   g.save(); if (MO) { g.translate(MO.root[0], MO.root[1]); if (MO.lean) { g.translate(0, bodyBot); g.rotate(MO.lean * D2R); g.translate(0, -bodyBot); } }
   // legs
   if (pose === "sit") {
+    if (opts.chair) { // on a chair: thighs come forward over the seat edge, knees bend, shins hang in front
+      const kick = opts.kick || 0;
+      for (const s of [-1, 1]) { const hx = s * 26, kx = s * 50, ky = bodyBot + 20, fy = bodyBot + LL * 0.66, fx = kx - s * 4 + kick * 14; limbStroke(g, qc([hx, bodyBot - 16], [kx - s * 4, bodyBot - 18], [kx, ky], 10), limb * 2.1, limb * 1.5, legCol); limbStroke(g, qc([kx, ky], [kx + s * 2, (ky + fy) / 2], [fx, fy - s * kick * 8], 10), limb * 1.3, limb * 0.95, legCol); ell(g, fx + s * 12, fy + 2 - Math.max(0, s * kick) * 10, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0); }
+    } else
     for (const s of [-1, 1]) { const hx = s * 22, kx = s * 30, ky = bodyBot + 8, fy = bodyBot + LL * 0.66; limbStroke(g, qc([hx, bodyBot - 10], [kx + s * 2, ky - 4], [kx, ky + 6], 6), limb, limb, legCol); limbStroke(g, qc([kx, ky + 6], [kx + s * 4, (ky + fy) / 2], [kx + s * 2, fy], 10), limb, limb * 0.92, legCol); ell(g, kx + s * 12, fy + 2, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0); }
   } else if (MO && MO.legs) {
     for (const s of [-1, 1]) { const [dk, df] = MO.legs[s < 0 ? 0 : 1], hp = [s * 24, bodyBot - 10], kn = [hp[0] + dk[0], hp[1] + dk[1]], ft = [kn[0] + df[0], kn[1] + df[1]];

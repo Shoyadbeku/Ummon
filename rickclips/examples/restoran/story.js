@@ -184,7 +184,7 @@ const mo = (clip, t, o = {}) => {
 };
 
 const tilt = (f, k, a) => r1(a * Math.sin(f * k));
-const SIT = { pose: 'sit' };
+const SIT = { pose: 'sit' }, CHAIR = { pose: 'sit', chair: 1 };
 export const actorsAt = (f, T) => {
   const S = shotAt(f), out = [], tint = S.light === 'dark' ? '#f4e4d2' : S.light === 'cosy' ? '#fff4e4' : '#ffffff';
   const seed = { boss: 3, c1: 5, c2: 8, c3: 11, c4: 14, c5: 17, c6: 2 };
@@ -229,7 +229,7 @@ export const actorsAt = (f, T) => {
     }
     case 'squirm': {
       const w = ramp(f, 370, 390), up = f > 432;
-      A('c4', { ...SIT, expr: f < 374 ? 'smile' : f < 410 ? 'nervous' : 'angry', L: w && Math.floor(f / 8) % 2 ? 'hip' : 'hang', R: f > 410 ? { a: 'wave', b: 'up', t: q(0.5 + 0.5 * Math.sin(f * 0.7), 1) } : Math.floor(f / 8) % 2 ? 'hang' : 'hip', headTilt: tilt(f, 0.55, 9 * w), look: 0.5 * Math.sin(f * 0.2), talk: talk(f, 412, 448) }, [0.09 * w * Math.sin(f * 0.55), 0.05 * w * Math.abs(Math.sin(f * 0.55)), 2.42], { roll: -0.09 * w * Math.sin(f * 0.55), ground: 0, order: 4 });
+      A('c4', { ...CHAIR, kick: r1(w * Math.sin(f * 0.55)), expr: f < 374 ? 'smile' : f < 410 ? 'nervous' : 'angry', L: w && Math.floor(f / 8) % 2 ? 'hip' : 'hang', R: f > 410 ? { a: 'wave', b: 'up', t: q(0.5 + 0.5 * Math.sin(f * 0.7), 1) } : Math.floor(f / 8) % 2 ? 'hang' : 'hip', headTilt: tilt(f, 0.55, 9 * w), look: 0.5 * Math.sin(f * 0.2), talk: talk(f, 412, 448) }, [0.09 * w * Math.sin(f * 0.55), 0.05 + 0.05 * w * Math.abs(Math.sin(f * 0.55)), 2.55], { roll: -0.09 * w * Math.sin(f * 0.55), ground: 0, order: 4 });
       A('man1', { expr: 'sly', ...mo('Talking', f - 361), look: 0.5, talk: talk(f, 361, 400) }, [-0.78, 0, 0.7]); A('man3', { expr: f < 410 ? 'smirk' : 'laugh', ...mo(f < 410 ? 'Shrugging' : 'Laughing', f - 361), look: -0.5 }, [0.8, 0, 0.6]);
       break;
     }
@@ -262,7 +262,7 @@ export const actorsAt = (f, T) => {
     }
     case 'swapsofa': {
       const on = f < PASTE, d = f - PASTE, y = on ? 0.03 : Math.max(0, d < 5 ? 0.35 * (d / 5) : d < 9 ? 0.35 * (1 - (d - 5) / 4) : d < 15 ? 0.12 * Math.sin((d - 9) / 6 * Math.PI) : 0);
-      A('c3', { ...SIT, expr: on ? 'smugsmile' : f < 744 ? 'shock' : 'nervous', L: on ? 'hang' : 'up', R: on ? 'hold' : 'up', propR: on ? 'coffee' : null, headTilt: on ? 10 + tilt(f, 0.08, 3) : tilt(f, 0.8, 7) }, [0, y, 2.52], { order: 4, ground: 0 });
+      A('c3', { ...CHAIR, expr: on ? 'smugsmile' : f < 744 ? 'shock' : 'nervous', L: on ? 'hang' : 'up', R: on ? 'hold' : 'up', propR: on ? 'coffee' : null, headTilt: on ? 10 + tilt(f, 0.08, 3) : tilt(f, 0.8, 7) }, [0, y + 0.03, on ? 2.68 : 2.57], { order: 4, ground: 0 });
       A('boss', { expr: on ? 'sly' : 'laugh', ...(f < PASTE - 4 ? mo('Walking', f - 694, { arms: false }) : mo('Laughing', f - PASTE + 4, { arms: false })), L: f > PASTE - 6 && f < PASTE + 12 ? 'point' : 'hip', R: 'hip', look: -0.6, talk: talk(f, 698, 722) }, [lerp(2.1, 1.05, smooth(ramp(f, 694, 716))), 0, 1.55]);
       break;
     }
@@ -273,22 +273,22 @@ export const actorsAt = (f, T) => {
     }
     case 'hard': {
       const w = ramp(f, 930, 975), out1 = f >= 985;
-      if (!out1) A('c6', { ...SIT, expr: f < 930 ? 'smile' : f < 955 ? 'bored' : f < 970 ? 'nervous' : 'angry', L: Math.floor(f / (w > 0.5 ? 5 : 9)) % 2 && w > 0.1 ? 'hip' : 'hold', R: Math.floor(f / (w > 0.5 ? 5 : 9)) % 2 || w <= 0.1 ? 'hold' : 'hip', headTilt: tilt(f, 0.7, 9 * w), look: 0.5 * Math.sin(f * 0.15) }, [0.08 * w * Math.sin(f * 0.7), 0.06 * w * Math.abs(Math.sin(f * 0.7)), 2.42], { roll: -0.08 * w * Math.sin(f * 0.7), ground: 0, order: 4 });
+      if (!out1) A('c6', { ...CHAIR, kick: r1(w * Math.sin(f * 0.7)), expr: f < 930 ? 'smile' : f < 955 ? 'bored' : f < 970 ? 'nervous' : 'angry', L: Math.floor(f / (w > 0.5 ? 5 : 9)) % 2 && w > 0.1 ? 'hip' : 'hold', R: Math.floor(f / (w > 0.5 ? 5 : 9)) % 2 || w <= 0.1 ? 'hold' : 'hip', headTilt: tilt(f, 0.7, 9 * w), look: 0.5 * Math.sin(f * 0.15) }, [0.08 * w * Math.sin(f * 0.7), 0.05 + 0.06 * w * Math.abs(Math.sin(f * 0.7)), 2.55], { roll: -0.08 * w * Math.sin(f * 0.7), ground: 0, order: 4 });
       else { const t = ramp(f, 985, 1000); A('c6', { expr: 'shock', ...mo('Fast_Run', f * 1.2, { arms: false }), L: 'hip', R: 'hip', headTilt: tilt(f, 0.9, 8) }, [0.7 * smooth(ramp(f, 996, 1013)) * 1.6, 0.85 * 4 * t * (1 - t), 2.6], { ground: 0, order: 4 }); }
       break;
     }
     case 'eat': {
       const who = [['c2', 0, 0], ['c5', 1, 1], ['c4', 2, 2], ['c1', 3, 3], ['c6', 8, 4], ['c3', 9, 1], ['c4', 10, 3], ['c2', 11, 2]];
-      who.forEach(([w, slot, ph], i) => { const ti = Math.floor(slot / 2), sd = slot % 2 ? 1 : -1; const [tx, tz] = TABLES[ti]; const go = 1070 + ((i * 5) % 8) * 3, x = tx + sd * 0.5, z = tz - 0.4;
-        if (f < go) A(w, { ...SIT, expr: ['grin', 'beam', 'nervous', 'grin'][i % 4], ...mouthful(f, ph * 2, f < 1048 ? 5 : 3), headTilt: tilt(f + ph * 9, 0.6, 5) }, [x, 0.03, z], { ground: 0 });
+      who.forEach(([w, slot, ph], i) => { const ti = Math.floor(slot / 2), sd = slot % 2 ? 1 : -1; const [tx, tz] = TABLES[ti]; const go = 1070 + ((i * 5) % 8) * 3, x = tx + sd * 0.5, z = tz - 0.21;
+        if (f < go) A(w, { ...CHAIR, expr: ['grin', 'beam', 'nervous', 'grin'][i % 4], ...mouthful(f, ph * 2, f < 1048 ? 5 : 3), headTilt: tilt(f + ph * 9, 0.6, 5) }, [x, 0.05, z], { ground: 0 });
         else { const d = f - go, xx = x + (tx < 0 ? -1 : 1) * d * 0.10; if (Math.abs(xx) < 5) A(w, { expr: 'beam', ...mo('Fast_Run', f * 1.3 + i * 5), look: tx < 0 ? -0.5 : 0.5 }, [xx, 0, z + Math.min(0.0, d * 0.0)]); } });
       break;
     }
     case 'next': {
       SW.forEach(([a, k, b], i) => { const w = { A: 'c1', B: 'c2', C: 'c3', D: 'c5', E: 'c4' }[k]; const first = i === 0;
         if (f < a - 11 && !first) return; if (f > b + 14) return;
-        if (f < a && !first) { const t = ramp(f, a - 11, a); A(w, { expr: 'grin', ...mo('Fast_Run', f * 1.4 + i * 6), look: -0.6 }, [lerp(2.4, 0.1, easeOut(t)), 0.25 * Math.sin(t * Math.PI), 2.55], { ground: 0, order: 5 }); }
-        else if (f < b) A(w, { ...SIT, expr: f - a < 6 ? 'grin' : 'beam', ...mouthful(f, i, 3), headTilt: tilt(f, 0.7, 5) }, [0, f - a < 5 ? 0.1 * Math.sin((f - a) / 5 * Math.PI) : 0, 2.42], { ground: 0, order: 4 });
+        if (f < a && !first) { const t = ramp(f, a - 11, a); A(w, { expr: 'grin', ...mo('Fast_Run', f * 1.4 + i * 6), look: -0.6 }, [lerp(2.4, 0.1, easeOut(t)), 0.25 * Math.sin(t * Math.PI), 2.7], { ground: 0, order: 5 }); }
+        else if (f < b) A(w, { ...CHAIR, expr: f - a < 6 ? 'grin' : 'beam', ...mouthful(f, i, 3), headTilt: tilt(f, 0.7, 5) }, [0, 0.05 + (f - a < 5 ? 0.1 * Math.sin((f - a) / 5 * Math.PI) : 0), 2.55], { ground: 0, order: 4 });
         else { const t = ramp(f, b, b + 14); A(w, { expr: 'beam', ...mo('Fast_Run', f * 1.4 + i * 6), look: -0.6 }, [lerp(0, -2.7, t), 0.2 * Math.sin(Math.min(1, t * 2) * Math.PI), 2.35], { ground: 0, order: 4 }); } });
       A('boss', { expr: 'smugsmile', ...mo('Pointing', (f - 1103) * 1.5), look: -0.2 }, [0.85, 0, 0.55]);
       break;
