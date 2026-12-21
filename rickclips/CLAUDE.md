@@ -8,9 +8,19 @@ edges), with music and SFX under the voice. Finished examples in the repo root: 
 
 ## Hard rules from the user
 - No subtitles and no on-screen text. A strong visual hook from frame 0.
-- 3D objects only from github.com/mintdotgg/free-3d-models (CC0). `engine/web/models/` already has 63
-  of them (`list.txt`). Download more with curl from the mint CDN (`cdn.mint.gg`; Python urllib gets 403).
-  Build something from primitives only if mint has nothing like it (e.g. loudspeaker horns).
+- 3D assets: ALWAYS use all four CC0 libraries below (user's rule, 2026-12-21; it replaces the earlier
+  "mint only" rule). Keep one look: flat low-poly cartoon, everything converted to toon materials.
+  1. **mint.gg** (github.com/mintdotgg/free-3d-models) stays the main source. `engine/web/models/`
+     already has 63 (`list.txt`). Download more with curl from `cdn.mint.gg` (Python urllib gets 403).
+  2. **Quaternius** (quaternius.com, CC0 low-poly packs): props, nature, vehicles, buildings that mint lacks.
+  3. **Kenney** (kenney.nl, CC0): clean cartoon kits (city, military, furniture, tools). The site
+     answered 403 to automated fetches here; if it still does, use another of the four, don't force it.
+  4. **Poly Haven** (polyhaven.com, CC0): ground/road/wood/stone TEXTURES for the terrain and roads.
+     Its API works: `https://api.polyhaven.com/assets?type=textures&categories=ground`, then
+     `https://api.polyhaven.com/files/<id>` gives URLs (use the 1k/2k Diffuse jpg). Stylize them to fit
+     the toon look (lower contrast/saturation tweaks) so they don't read as photo-real.
+  Pick models that match the cartoon style; leave out realistic ones that clash. Build from primitives
+  only if none of the four has the object.
 - Mixamo (HF dataset `Linzhan/Mixamo-Animations-Characters`, `animation_motion/`): take only MOTIONS
   (walk, talk, fall, laugh, cheer...), never its characters. `web/mocap.json` already holds 25 sampled
   clips. Add more with `node tools/mocap_extract.mjs <fbx-dir> Name1,Name2`.
