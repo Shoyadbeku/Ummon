@@ -1,0 +1,9 @@
+node_modules/
+out/
+*.mp4
+*.zip
+# Litsenziyasiz suratlar va muallif ovozi ochiq repozitoriyga qo'yilmaydi (manbalar: Media_Sources.md)
+Remotion_Project/public/i/
+Remotion_Project/public/a/
+# Pexels lavhalari Media_Sources.md dagi havolalardan olinadi
+Remotion_Project/public/v/
