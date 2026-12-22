@@ -24,7 +24,7 @@ def photo(key, dur, move="in", crop=None, focus=None):
 def vclip(t, d, zt=None):
     a, sp = snap(t, d+0.2)
     if sp < 0.6: warn.append(f"short shot v{t}: speed {sp:.2f}")
-    f = f"v_{a:.2f}_{d:.2f}.mp4"; jobs.append(("v", f, a, d, sp, zt)); return f, a, sp
+    f = f"v_{a:.2f}_{d:.2f}{'_z' if zt else ''}.mp4"; jobs.append(("v", f, a, d, sp, zt)); return f, a, sp
 for i, (t, k, x, o) in enumerate(SHOTS):
     e = SHOTS[i+1][0] if i+1 < len(SHOTS) else END; d = e-t; assert d > 0, (i, t)
     s = dict(i=i, s=t, e=e, k=k, **{q: o[q] for q in ("fx", "sfx", "tag", "sub", "grade", "stamp", "stampAt", "overlay", "why") if q in o})

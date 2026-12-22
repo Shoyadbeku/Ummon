@@ -558,16 +558,21 @@
   ]
  },
  {
-  "file": "p_msf_in_full.mp4",
+  "file": "p_msf_in_0_0_78_78.mp4",
   "src": "yf/bQnWtGdmofI_2.jpg",
-  "key": "msf",
+  "key": "msf_0_0_78_78",
   "move": "in",
   "dur": 3.31,
   "focus": [
    0.5,
    0.5
   ],
-  "crop": null
+  "crop": [
+   0,
+   0,
+   0.78,
+   0.78
+  ]
  },
  {
   "file": "p_sarg2_in_full.mp4",
@@ -606,16 +611,21 @@
   "crop": null
  },
  {
-  "file": "p_cliff_l_full.mp4",
-  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845897812_.jpg",
-  "key": "cliff",
+  "file": "p_tm1_l_12_0_100_90.mp4",
+  "src": "yf/x45zMXspVSg_1.jpg",
+  "key": "tm1_12_0_100_90",
   "move": "l",
   "dur": 3.05,
   "focus": [
    0.5,
    0.5
   ],
-  "crop": null
+  "crop": [
+   0.12,
+   0.0,
+   1,
+   0.9
+  ]
  },
  {
   "file": "p_aerial_l_5_5_85_85.mp4",
@@ -693,10 +703,10 @@
   ]
  },
  {
-  "file": "p_cliff_out_full.mp4",
-  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845897812_.jpg",
-  "key": "cliff",
-  "move": "out",
+  "file": "p_rs2_r_full.mp4",
+  "src": "yf/Tv_bKIIpuaw_2.jpg",
+  "key": "rs2",
+  "move": "r",
   "dur": 3.73,
   "focus": [
    0.5,

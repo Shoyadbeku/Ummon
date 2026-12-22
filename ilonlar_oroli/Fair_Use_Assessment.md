@@ -4,7 +4,7 @@
 
 ## Hajm
 - VICE filmidan 62 ta parcha, jami **115 soniya** (28 daqiqalik filmning ≈7%), bitta parcha 3.4 s dan oshmaydi, asl ovozi ishlatilmagan.
-- Boshqa kanallardan faqat harakatsiz kadrlar, jami 35 soniya.
+- Boshqa kanallardan faqat harakatsiz kadrlar, jami 41 soniya.
 
 ## Har bir manba
 | Manba | Maqsad | Asar turi | Hajm | Bozorga ta’sir | Xavf |
@@ -12,10 +12,10 @@
 | [VICE](https://www.youtube.com/watch?v=kjaz0mynQvk) | Orolning ichki qismi va u yerdagi tadqiqotchilarning boshqa ochiq litsenziyali videosi topilmadi | hujjatli/faktik | 62 ta, 115.4 s | asl asarni almashtirmaydi | **Yuqoriroq** |
 | [National Geographic Brasil](https://www.youtube.com/watch?v=_jMTmnQjQbA) | Turning yaqin plandagi kadri | hujjatli/faktik | 2 ta, 10.3 s | asl asarni almashtirmaydi | **O‘rta** |
 | [National Geographic Latinoamérica](https://www.youtube.com/watch?v=tqtplLSdmTM) | Orolning umumiy ko‘rinishi | hujjatli/faktik | 2 ta, 3.7 s | asl asarni almashtirmaydi | **O‘rta** |
-| [Terra Mater](https://www.youtube.com/watch?v=x45zMXspVSg) | Orol va oltin nayzaboshning kadrlari | hujjatli/faktik | 3 ta, 5.7 s | asl asarni almashtirmaydi | **O‘rta** |
+| [Terra Mater](https://www.youtube.com/watch?v=x45zMXspVSg) | Orol va oltin nayzaboshning kadrlari | hujjatli/faktik | 4 ta, 8.4 s | asl asarni almashtirmaydi | **O‘rta** |
 | [Terra Mater](https://www.youtube.com/watch?v=nNQ4MAxQ4YU) | Shoxdagi ilon | hujjatli/faktik | 1 ta, 2.1 s | asl asarni almashtirmaydi | **O‘rta** |
 | [ABC News](https://www.youtube.com/watch?v=PVA6hU-wDZ0) | Yangilik reportaji kadri | hujjatli/faktik | 1 ta, 2.0 s | asl asarni almashtirmaydi | **O‘rta** |
-| [Rui Seabra Ferreira Jr](https://www.youtube.com/watch?v=Tv_bKIIpuaw) | Orolning dron manzarasi | hujjatli/faktik | 4 ta, 6.1 s | asl asarni almashtirmaydi | **Past–o‘rta** |
+| [Rui Seabra Ferreira Jr](https://www.youtube.com/watch?v=Tv_bKIIpuaw) | Orolning dron manzarasi | hujjatli/faktik | 5 ta, 9.5 s | asl asarni almashtirmaydi | **Past–o‘rta** |
 | [Agência FAPESP](https://www.youtube.com/watch?v=2LF-q69oABw) | Ilmiy manbadagi ilon tasviri | hujjatli/faktik | 1 ta, 1.5 s | asl asarni almashtirmaydi | **Past–o‘rta** |
 | [Mar Sem Fim](https://www.youtube.com/watch?v=bQnWtGdmofI) | Orolni muhofaza qiluvchi idora vakili | hujjatli/faktik | 1 ta, 3.0 s | asl asarni almashtirmaydi | **O‘rta** |
 
