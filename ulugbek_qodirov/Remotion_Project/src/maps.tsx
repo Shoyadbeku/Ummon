@@ -14,8 +14,8 @@ const cities:[number,number][]=[[69.24,41.3],[66.97,39.65],[64.42,39.77],[59.6,4
 const tiles=['suit','khan','kazbek','young','kt7','singer','desert','jasur','kt3','lion','borilar','baron','today','car','oyin','kt6','af1','winter','sarvinoz','baxt'];
 export const UzMap:React.FC<{a:number}>=({a})=>{
   const t=useT();const [tx,ty]=pr(TASH)!;
-  const draw=ip(t,[a,a+.75],[1,0],io);const fill=ip(t,[a+.45,a+1.0],[0,1]);
-  const tilt=ip(t,[a,a+1.4],[58,24]);const sc=ip(t,[a,a+1.2],[2.7,1.1]);const drift=lin(t,[a+1.2,a+2.6],[0,.07]);
+  const draw=ip(t,[a-.12,a+.42],[1,0],io);const fill=ip(t,[a+.1,a+.6],[0,1]);
+  const tilt=ip(t,[a,a+1.4],[58,24]);const sc=ip(t,[a,a+1.2],[1.9,.98]);const drift=lin(t,[a+.9,a+2.3],[0,.2]);
   return <AbsoluteFill style={{perspective:1500}}><AbsoluteFill style={{transform:`rotateX(${tilt}deg) rotateZ(${lin(t,[a,a+2.4],[-5,1])}deg) scale(${sc+drift})`,transformOrigin:`${tx*.8}px ${ty}px`}}>
     <svg width={1080} height={1920} style={{overflow:'visible'}}>
       <defs><clipPath id="uz"><path d={uzD}/></clipPath><filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter></defs>
@@ -23,7 +23,7 @@ export const UzMap:React.FC<{a:number}>=({a})=>{
       <path d={uzD} fill="none" stroke={C.hot} strokeWidth={16} opacity={fill*.8} filter="url(#gl)"/>
       <g clipPath="url(#uz)">
         <rect x={0} y={500} width={1080} height={800} fill="#1b1410"/>
-        {tiles.map((n,i)=>{const c=i%5,r=Math.floor(i/5);const x=30+c*205,y=545+r*182;const d=Math.hypot(x+100-tx,y+90-ty)/1000;const p=sp(t,a+.35+d*.75,14,150);
+        {tiles.map((n,i)=>{const c=i%5,r=Math.floor(i/5);const x=30+c*205,y=545+r*182;const d=Math.hypot(x+100-tx,y+90-ty)/1000;const p=sp(t,a+.12+d*.7,14,150);
           return <g key={n} transform={`translate(${x+102} ${y+90}) scale(${p})`} opacity={p}><foreignObject x={-102} y={-90} width={204} height={181}><Img src={staticFile(`i/${n}.jpg`)} style={{width:204,height:181,objectFit:'cover',objectPosition:n==='desert'?'50% 8%':n==='sarvinoz'?'70% 50%':'50% 25%',filter:'sepia(.35) contrast(1.1) saturate(.9)'}}/></foreignObject></g>})}
       </g>
       <path d={uzD} fill="none" stroke={C.ivory} strokeWidth={5} strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={draw}/>

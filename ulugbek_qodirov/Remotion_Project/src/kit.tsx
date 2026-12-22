@@ -52,7 +52,7 @@ export const Rise:React.FC<{s:string;at:number;size:number;color?:string;font?:s
   const t=useT();
   return <div style={{display:'flex',justifyContent:'center',overflow:'hidden',lineHeight:1.12,fontFamily:font,fontSize:size,color,letterSpacing:ls,whiteSpace:'pre',padding:'0 .08em',...style}}>
     {[...s].map((c,i)=>{const p=sp(t,at+i*gap,15,190,.6);const e=o?ip(t,[o+i*.012,o+.22+i*.012],[0,1],inn):0;const v=Math.abs(1-p)*10;
-      return <span key={i} style={{display:'inline-block',transform:`translateY(${(1-p)*115-e*120}%) rotate(${(1-p)*9}deg)`,filter:v>.6&&v<10?`blur(${v*.5}px)`:undefined}}>{c}</span>})}
+      return <span key={i} style={{display:'inline-block',opacity:Math.min(1,p*2.2),transform:`translateY(${(1-p)*115-e*120}%) rotate(${(1-p)*9}deg)`,filter:v>.6&&v<10?`blur(${v*.5}px)`:undefined}}>{c}</span>})}
   </div>;
 };
 /** One word slammed towards camera. */
@@ -68,4 +68,4 @@ export const Leak:React.FC<{at:number;c?:string;d?:number}>=({at,c='255,120,40',
 export const Flash:React.FC<{at:number;o?:number}>=({at,o=.75})=>{const t=useT();const k=t<at||t>at+.16?0:1-(t-at)/.16;return k?<AbsoluteFill style={{background:'#fff3e0',opacity:k*o}}/>:null};
 export const Finish:React.FC=()=>{const f=useCurrentFrame();const i=Math.floor(f/2);
   return <><AbsoluteFill style={{background:'radial-gradient(75% 62% at 50% 46%,transparent 55%,rgba(0,0,0,.5) 100%)'}}/>
-  <AbsoluteFill style={{mixBlendMode:'overlay',opacity:.2,transform:`scale(${i%2?1:-1},${i%3?1:-1})`}}><Pic n={`grain${i%6}.png`}/></AbsoluteFill></>};
+  <AbsoluteFill style={{mixBlendMode:'overlay',opacity:.1,transform:`scale(${i%2?1:-1},${i%3?1:-1})`}}><Pic n={`grain${i%6}.png`}/></AbsoluteFill></>};
