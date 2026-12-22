@@ -41,5 +41,8 @@ Style: D,Inter,50,&H00FFFFFF,&H00FFFFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-open('subs.ass','w').write(H+''.join("Dialogue: 0,%s,%s,D,,0,0,0,,{\\fad(110,70)\\fscx94\\fscy94\\t(0,130,\\fscx100\\fscy100)}%s\n"%(g(a),g(b),wrap(c).replace('\n','\\N')) for a,b,c in C))
+# lift cues that would cover a caption burned into the source clip
+CAP=[(37.4,39.4),(47.1,50.7),(90.1,92.4)]
+up=lambda a,b:230 if any(min(b,y)-max(a,x)>.8 for x,y in CAP) else 0
+open('subs.ass','w').write(H+''.join("Dialogue: 0,%s,%s,D,,0,0,%d,,{\\fad(110,70)\\fscx94\\fscy94\\t(0,130,\\fscx100\\fscy100)}%s\n"%(g(a),g(b),up(a,b),wrap(c).replace('\n','\\N')) for a,b,c in C))
 print(len(C),"cues; min",min((round(b-a,2),c) for a,b,c in C)[:2],"cps max",max((round(len(c)/(b-a),1),c) for a,b,c in C)); assert all(x[1]<=y[0]+.01 for x,y in zip(C,C[1:]))
