@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ummon Studiya</title>
+<meta name="claude:search" content="O‘zbekcha ovoz studiyasi: diktor ovozini tozalash, montaj qilish va mastering, brauzerda. Audio yuklanadi yoki yoziladi, uslub tanlanadi (diktor, treyler, radio), to‘lqinda kesiladi, asl va studiya ovozi solishtiriladi, MP3 yoki WAV olinadi. To‘q binafsha fon, sariq to‘lqin. Audio editor, voice enhancer, Adobe Audition va Adobe Podcast turidagi vosita.">
+<meta name="description" content="Ovozni shovqindan tozalash, diktorday jarangdor va baland qilish, montaj va mastering — hammasi brauzerda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studiya.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="index.html#bosh" aria-label="Ummon bosh sahifa">
+      <span class="logo-mark">U</span><span class="logo-word">Ummon<b>Studiya</b></span>
+    </a>
+    <nav class="nav" aria-label="Asosiy menyu">
+      <a href="index.html#bosh">Bosh sahifa</a>
+      <a href="index.html#muharrir">Muharrir</a>
+      <a href="studiya.html" class="active">Studiya</a>
+      <a href="ovoz.html">Ovoz klon</a>
+      <a href="matn.html">Matn → Ovoz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap st">
+  <section class="st-head">
+    <div>
+      <h1>Ovoz studiyasi</h1>
+      <p class="muted">Ovozni yuklang, uslubni tanlang, tayyor faylni oling. Fayl qurilmangizdan chiqmaydi.</p>
+    </div>
+    <div class="st-src">
+      <button class="btn btn-primary" id="openBtn" type="button">Ovoz yuklash</button>
+      <button class="btn btn-ghost" id="recBtn" type="button">Mikrofonga yozish</button>
+      <input type="file" id="audioFile" accept="audio/*,video/*,.mp3,.wav,.m4a,.ogg,.opus,.flac,.aac" hidden>
+    </div>
+  </section>
+  <p class="st-msg" id="msg" role="status" hidden></p>
+
+  <section aria-label="Uslublar">
+    <div class="st-presets" id="presets"></div>
+  </section>
+
+  <section class="st-stage" id="stage" aria-label="Montaj oynasi">
+    <div class="st-bar">
+      <b class="st-name" id="fileName">Namuna</b>
+      <div class="seg-switch" role="group" aria-label="Ko‘rinish"><button type="button" data-view="wave" class="active">To‘lqin</button><button type="button" data-view="spec">Spektr</button></div>
+      <div class="st-opts"><label class="st-match sm"><input type="checkbox" id="match"> Bir xil balandlikda</label><label class="st-match sm"><input type="checkbox" id="loop"> Takror</label></div>
+      <div class="st-zoom"><button type="button" class="icon-btn" id="zoomOut" aria-label="Uzoqlashtirish">−</button><button type="button" class="icon-btn" id="zoomIn" aria-label="Yaqinlashtirish">+</button><button type="button" class="btn btn-ghost btn-sm" id="zoomSel">Belgilangan joy</button><button type="button" class="btn btn-ghost btn-sm" id="zoomAll">Hammasi</button></div>
+    </div>
+    <canvas id="mini" aria-hidden="true"></canvas>
+    <div class="st-wave"><canvas id="wave" tabindex="0" role="img" aria-label="Asl va studiya to‘lqini. Sudrab belgilang."></canvas>
+      <div class="st-prog" id="prog" hidden><i id="progBar"></i><span id="progTxt"></span></div>
+    </div>
+    <div class="st-tools" id="tools" role="toolbar" aria-label="Montaj asboblari">
+      <button type="button" data-ed="undo">Orqaga</button><button type="button" data-ed="redo">Oldinga</button><i></i>
+      <button type="button" data-ed="cut" data-sel>Kesib tashlash</button><button type="button" data-ed="keep" data-sel>Faqat shuni qoldirish</button><button type="button" data-ed="copy" data-sel>Nusxa</button><button type="button" data-ed="paste">Qo‘yish</button><i></i>
+      <button type="button" data-ed="mute" data-sel>Jimlik</button><button type="button" data-ed="up" data-sel>+3 dB</button><button type="button" data-ed="down" data-sel>−3 dB</button><button type="button" data-ed="fin" data-sel>Asta kirish</button><button type="button" data-ed="fout" data-sel>Asta chiqish</button><i></i>
+      <span class="st-pause"><button type="button" data-ed="pauses">Pauzalarni qisqartirish</button><select id="pauseSec" aria-label="Pauza uzunligi"><option value="0.25">0.25 s</option><option value="0.4" selected>0.4 s</option><option value="0.7">0.7 s</option><option value="1">1 s</option></select></span>
+    </div>
+  </section>
+
+  <section class="st-stats" id="stats" aria-label="Natija"></section>
+
+  <section class="st-rack" aria-label="Ishlov berish">
+    <article data-mod="clean"><header><h2>Tozalash</h2></header><div id="m-clean" class="st-ctl"></div><p class="muted sm" id="n-clean"></p></article>
+    <article data-mod="tone" class="wide"><header><h2>Ohang</h2></header>
+      <canvas id="eq" role="img" aria-label="Ekvalayzer egri chizig‘i. Nuqtalarni sudrang yoki pastdagi surgichlardan foydalaning."></canvas>
+      <div id="m-eq" class="st-ctl five"></div><div id="m-tone" class="st-ctl three"></div></article>
+    <article data-mod="dyn"><header><h2>Kuch va jarang</h2></header><div id="m-dyn" class="st-ctl"></div><p class="muted sm" id="n-dyn"></p></article>
+    <article data-mod="space"><header><h2>Makon va musiqa</h2></header>
+      <div class="field"><label for="p-room">Xona turi</label><select id="p-room"><option value="studiya">Studiya</option><option value="xona">Yog‘och xona</option><option value="zal">Kino zali</option><option value="stadion">Stadion</option></select></div>
+      <div id="m-space" class="st-ctl"></div>
+      <div class="st-music"><button type="button" class="btn btn-ghost btn-sm" id="musicBtn">Fon musiqasi qo‘shish</button><button type="button" class="btn btn-ghost btn-sm" id="musicDel" hidden>Olib tashlash</button><input type="file" id="musicFile" accept="audio/*" hidden></div>
+      <p class="muted sm" id="musicName">Diktor gapirganda musiqa o‘zi pasayadi.</p>
+      <div id="m-music" class="st-ctl" hidden></div></article>
+    <article data-mod="master"><header><h2>Mastering</h2></header>
+      <div class="field"><label for="lufsPick">Qayer uchun</label><select id="lufsPick"><option value="">Boshqa</option><option value="-9">Reklama, eng baland (−9 LUFS)</option><option value="-12">Diktor, baland (−12 LUFS)</option><option value="-14">YouTube, Spotify (−14 LUFS)</option><option value="-16">Podkast (−16 LUFS)</option><option value="-19">Audiokitob (−19 LUFS)</option><option value="-23">Televideniye (−23 LUFS)</option></select></div>
+      <div id="m-master" class="st-ctl"></div><p class="muted sm" id="n-master"></p>
+      <form class="st-save" id="saveForm"><input type="text" id="saveName" maxlength="24" placeholder="Uslub nomi" aria-label="Uslub nomi"><button class="btn btn-ghost btn-sm">Uslubni saqlash</button></form></article>
+  </section>
+  <p class="muted sm st-keys">Tugmalar: Space ijro, B asl/studiya, Delete kesish, Ctrl+Z orqaga, Ctrl+C/X/V nusxa, kesish, qo‘yish, Ctrl+A hammasini belgilash. Surgichni ikki marta bossangiz, uslubdagi qiymat qaytadi. Shovqin tozalash: RNNoise. MP3: LAME (lamejs).</p>
+</main>
+
+<div class="st-dock">
+  <div class="wrap">
+    <button class="st-play" id="play" type="button" aria-label="Ijro"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path id="playIcon" d="M7 4v16l13-8z" fill="currentColor"/></svg></button>
+    <span class="time" id="time">0:00.0</span>
+    <div class="seg-switch st-ab" role="group" aria-label="Solishtirish"><button type="button" data-ab="dry">Asl</button><button type="button" data-ab="wet" class="active">Studiya</button></div>
+    <canvas id="meter" aria-hidden="true"></canvas>
+    <div class="st-exp"><select id="fmt" aria-label="Fayl turi"><option value="mp3-320">MP3 320</option><option value="mp3-192">MP3 192</option><option value="wav-24">WAV 24 bit</option><option value="wav-16">WAV 16 bit</option></select><button class="btn btn-primary" id="export" type="button" disabled>Yuklab olish</button></div>
+  </div>
+</div>
+<script type="module" src="js/studiya/app.js"></script>
+</body>
+</html>

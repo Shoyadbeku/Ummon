@@ -12,6 +12,7 @@ O‘zbek tilidagi AI subtitrlar, shablonlar va qisqa videolar uchun veb-muharrir
 - **8 ta video shabloni**: Reels hook, YouTube Shorts, Podkast klip, Instagram post, Dars, Mahsulot reklamasi, Kino iqtibos, Vlog.
 - **Format**: 9:16, 1:1, 4:5, 16:9; to‘ldirish yoki xira fon bilan sig‘dirish; sarlavha (hook).
 - **Lotin ⇄ Kirill** transliteratsiyasi.
+- **Ovoz studiyasi** (`studiya.html`): ovozni shovqin, g‘uvillash va aks-sadodan tozalaydi (RNNoise), diktor uslubiga keltiradi (avto-EQ, kompressor, de-esser, garmonikalar, LUFS mastering), to‘lqinda montaj, fon musiqasi, MP3/WAV eksport. 30 daqiqagacha.
 - **Ovoz klon** (`ovoz.html`): Gemini 3.8 Flash TTS bilan ovozni 10–30 soniyalik namunadan klonlash va o‘zbekcha matnni shu ovozda o‘qitish. O‘z Gemini API kalitingiz kerak; so‘rovlar brauzerdan to‘g‘ridan-to‘g‘ri Google'ga boradi.
 - **Matn → Ovoz** (`matn.html`): o‘zbekcha matnni egasining RVC v2 modeli bilan klonlangan ovozda o‘qitadi. Server qismi `space/` papkasida (Hugging Face Space, Gradio).
 - **Eksport**: subtitrlar kuydirilgan video (MP4 yoki WEBM, 720p/1080p), SRT, VTT, TXT. SRT import ham bor.
@@ -41,6 +42,14 @@ js/render.js          kadrni canvasga chizish (ko‘rish va eksport uchun bir xi
 js/templates.js       subtitr uslublari, video shablonlari, fonlar
 js/translit.js        lotin ⇄ kirill
 js/whisper-worker.js  Whisper (transformers.js) Web Worker'da
+studiya.html          ovoz studiyasi sahifasi
+css/studiya.css       studiya dizayni
+js/studiya/dsp.js     ovozga ishlov berish yadrosi (DOM'siz)
+js/studiya/worker.js  bosqichlar keshi, MP3/WAV eksport
+js/studiya/app.js     montaj, ijro, chizish
+js/studiya/presets.js ovoz uslublari
+js/studiya/vendor/    RNNoise (Apache-2.0), lamejs (LGPL-3.0)
+media/                studiya namunasi (sun’iy ovoz)
 ovoz.html             ovoz klonlash sahifasi
 matn.html             matn → klonlangan ovoz sahifasi
 js/matn.js            Hugging Face Space API chaqiruvi
