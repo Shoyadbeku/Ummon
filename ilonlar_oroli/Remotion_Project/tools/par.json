@@ -1,0 +1,977 @@
+[
+ {
+  "file": "p_bow_in_full.mp4",
+  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845896352_.jpg",
+  "key": "bow",
+  "move": "in",
+  "dur": 3.15,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_ng2_l_full.mp4",
+  "src": "yf/tqtplLSdmTM_3.jpg",
+  "key": "ng2",
+  "move": "l",
+  "dur": 1.86,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_aerial_u_full.mp4",
+  "src": "img/Rogerio_Cassimiro_Itanhaem_ilha_queimada_grande_Itanhaem_SP_41547083432_.jpg",
+  "key": "aerial",
+  "move": "u",
+  "dur": 1.94,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_farol2_in_full.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390743590_.jpg",
+  "key": "farol2",
+  "move": "in",
+  "dur": 3.73,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_olm3_in_full.mp4",
+  "src": "inat/bothrops_261759337_0.jpg",
+  "key": "olm3",
+  "move": "in",
+  "dur": 2.85,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_ng1_in_full.mp4",
+  "src": "yf/_jMTmnQjQbA_0.jpg",
+  "key": "ng1",
+  "move": "in",
+  "dur": 9.23,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_birds_in_full.mp4",
+  "src": "img/Rogerio_Cassimiro_Itanhaem_ilha_queimada_grande_Itanhaem_SP_39779744450_.jpg",
+  "key": "birds",
+  "move": "in",
+  "dur": 4.15,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_mitsuo_l_full.mp4",
+  "src": "img/Jararaca_ilhoa_ARIE_Ilhas_Queimada_Grande_e_Queimada_Pequena_Rafael_Mitsuo_003_.jpg",
+  "key": "mitsuo",
+  "move": "l",
+  "dur": 2.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_tw1_r_full.mp4",
+  "src": "yf/nNQ4MAxQ4YU_1.jpg",
+  "key": "tw1",
+  "move": "r",
+  "dur": 2.45,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_rs2_in_full.mp4",
+  "src": "yf/Tv_bKIIpuaw_2.jpg",
+  "key": "rs2",
+  "move": "in",
+  "dur": 1.5,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om5_out_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM_1995.jpg",
+  "key": "om5",
+  "move": "out",
+  "dur": 4.15,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_farol2_r_full.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390743590_.jpg",
+  "key": "farol2",
+  "move": "r",
+  "dur": 4.25,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_rs1_in_full.mp4",
+  "src": "yf/Tv_bKIIpuaw_1.jpg",
+  "key": "rs1",
+  "move": "in",
+  "dur": 2.08,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_rs0_in_full.mp4",
+  "src": "yf/Tv_bKIIpuaw_0.jpg",
+  "key": "rs0",
+  "move": "in",
+  "dur": 1.84,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_cliff_in_full.mp4",
+  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845897812_.jpg",
+  "key": "cliff",
+  "move": "in",
+  "dur": 8.45,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_yellow_in_full.mp4",
+  "src": "img/Bothrops_insularis.jpg",
+  "key": "yellow",
+  "move": "in",
+  "dur": 2.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_gov_l_full.mp4",
+  "src": "img/Instituto_Butantan_47495502971_.jpg",
+  "key": "gov",
+  "move": "l",
+  "dur": 1.85,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_tm3_in_full.mp4",
+  "src": "yf/x45zMXspVSg_3.jpg",
+  "key": "tm3",
+  "move": "in",
+  "dur": 1.95,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_olm2_l_full.mp4",
+  "src": "inat/bothrops_261759328_1.jpg",
+  "key": "olm2",
+  "move": "l",
+  "dur": 3.29,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_navio_in_full.mp4",
+  "src": "img/Navio_Balizador_Faroleiro_Mario_Seixas_H26_na_Ilha_da_Queimada_Grande_52695024263_.jpg",
+  "key": "navio",
+  "move": "in",
+  "dur": 2.85,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_abc_in_full.mp4",
+  "src": "yf/PVA6hU-wDZ0_3.jpg",
+  "key": "abc",
+  "move": "in",
+  "dur": 2.4,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om2_in_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande2_SP_OAVM_03_1995.jpg",
+  "key": "om2",
+  "move": "in",
+  "dur": 3.1,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om3_in_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM.jpg",
+  "key": "om3",
+  "move": "in",
+  "dur": 2.35,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om6_out_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM_95.jpg",
+  "key": "om6",
+  "move": "out",
+  "dur": 2.2,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_ny2_in_full.mp4",
+  "src": "img/Bothrops_insularis_Instituto_Butant_2_.jpg",
+  "key": "ny2",
+  "move": "in",
+  "dur": 2.28,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om4_l_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM_11_04_1996.jpg",
+  "key": "om4",
+  "move": "l",
+  "dur": 2.47,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_tm2_in_full.mp4",
+  "src": "yf/x45zMXspVSg_2.jpg",
+  "key": "tm2",
+  "move": "in",
+  "dur": 2.67,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_endo3_in_full.mp4",
+  "src": "inat/bothrops_124182523_0.jpg",
+  "key": "endo3",
+  "move": "in",
+  "dur": 5.37,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_turdus_in_full.mp4",
+  "src": "inat/turdus_159957694_0.jpg",
+  "key": "turdus",
+  "move": "in",
+  "dur": 2.49,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_bird1_in_full.mp4",
+  "src": "img/Bothrops_insularis_regurgitando1_Queimada_Grande_SP_OAVM.jpg",
+  "key": "bird1",
+  "move": "in",
+  "dur": 2.85,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_turdus2_r_full.mp4",
+  "src": "inat/turdus_406144107_0.jpg",
+  "key": "turdus2",
+  "move": "r",
+  "dur": 2.1,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_bird2_in_full.mp4",
+  "src": "img/Bothrops_insularis_regurgitando2_Queimada_Grande_SP_OAVM2.jpg",
+  "key": "bird2",
+  "move": "in",
+  "dur": 3.16,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_fap_l_full.mp4",
+  "src": "yf/2LF-q69oABw_0.jpg",
+  "key": "fap",
+  "move": "l",
+  "dur": 1.89,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_endo1_in_full.mp4",
+  "src": "inat/bothrops_370808796_0.jpg",
+  "key": "endo1",
+  "move": "in",
+  "dur": 2.41,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_olm3_r_45_5_100_60.mp4",
+  "src": "inat/bothrops_261759337_0.jpg",
+  "key": "olm3_45_5_100_60",
+  "move": "r",
+  "dur": 2.9,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.45,
+   0.05,
+   1.0,
+   0.6
+  ]
+ },
+ {
+  "file": "p_mitsuo2_in_full.mp4",
+  "src": "img/Jararaca_ilhoa_ARIE_Ilhas_Queimada_Grande_e_Queimada_Pequena_Rafael_Mitsuo_002_.jpg",
+  "key": "mitsuo2",
+  "move": "in",
+  "dur": 2.3,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_olm1_in_full.mp4",
+  "src": "inat/bothrops_261759328_0.jpg",
+  "key": "olm1",
+  "move": "in",
+  "dur": 3.41,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_gov_in_30_20_100_98.mp4",
+  "src": "img/Instituto_Butantan_47495502971_.jpg",
+  "key": "gov_30_20_100_98",
+  "move": "in",
+  "dur": 2.84,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.3,
+   0.2,
+   1,
+   0.98
+  ]
+ },
+ {
+  "file": "p_yellow_r_35_20_100_95.mp4",
+  "src": "img/Bothrops_insularis.jpg",
+  "key": "yellow_35_20_100_95",
+  "move": "r",
+  "dur": 3.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.35,
+   0.2,
+   1.0,
+   0.95
+  ]
+ },
+ {
+  "file": "p_bird1_out_25_30_95_95.mp4",
+  "src": "img/Bothrops_insularis_regurgitando1_Queimada_Grande_SP_OAVM.jpg",
+  "key": "bird1_25_30_95_95",
+  "move": "out",
+  "dur": 2.65,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.25,
+   0.3,
+   0.95,
+   0.95
+  ]
+ },
+ {
+  "file": "p_aerial_in_full.mp4",
+  "src": "img/Rogerio_Cassimiro_Itanhaem_ilha_queimada_grande_Itanhaem_SP_41547083432_.jpg",
+  "key": "aerial",
+  "move": "in",
+  "dur": 3.97,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om1_l_full.mp4",
+  "src": "img/Bothrops_insularis_Ilha_Queimada_Grande_SP_OAVM.jpg",
+  "key": "om1",
+  "move": "l",
+  "dur": 2.4,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_farol2_l_0_10_75_85.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390743590_.jpg",
+  "key": "farol2_0_10_75_85",
+  "move": "l",
+  "dur": 2.61,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.0,
+   0.1,
+   0.75,
+   0.85
+  ]
+ },
+ {
+  "file": "p_bow_out_0_0_100_66.mp4",
+  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845896352_.jpg",
+  "key": "bow_0_0_100_66",
+  "move": "out",
+  "dur": 2.2,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0,
+   0,
+   1,
+   0.66
+  ]
+ },
+ {
+  "file": "p_msf_in_full.mp4",
+  "src": "yf/bQnWtGdmofI_2.jpg",
+  "key": "msf",
+  "move": "in",
+  "dur": 3.31,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_sarg2_in_full.mp4",
+  "src": "img/Sargento_Faroleiro_realiza_manuten_o_no_Farol_da_Ilha_da_Queimada_Grande_2023_52958042584_.jpg",
+  "key": "sarg2",
+  "move": "in",
+  "dur": 2.17,
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_endo2_in_full.mp4",
+  "src": "inat/bothrops_372439777_0.jpg",
+  "key": "endo2",
+  "move": "in",
+  "dur": 3.59,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om7_l_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande3_SP_OAVM_03_1995.jpg",
+  "key": "om7",
+  "move": "l",
+  "dur": 2.08,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_cliff_l_full.mp4",
+  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845897812_.jpg",
+  "key": "cliff",
+  "move": "l",
+  "dur": 3.05,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_aerial_l_5_5_85_85.mp4",
+  "src": "img/Rogerio_Cassimiro_Itanhaem_ilha_queimada_grande_Itanhaem_SP_41547083432_.jpg",
+  "key": "aerial_5_5_85_85",
+  "move": "l",
+  "dur": 2.17,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.05,
+   0.05,
+   0.85,
+   0.85
+  ]
+ },
+ {
+  "file": "p_farol_in_full.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390624264_.jpg",
+  "key": "farol",
+  "move": "in",
+  "dur": 3.03,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_farol_l_5_12_75_82.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390624264_.jpg",
+  "key": "farol_5_12_75_82",
+  "move": "l",
+  "dur": 2.95,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.05,
+   0.12,
+   0.75,
+   0.82
+  ]
+ },
+ {
+  "file": "p_sarg1_in_full.mp4",
+  "src": "img/Sargento_Faroleiro_realiza_manuten_o_no_Farol_da_Ilha_da_Queimada_Grande_2023_52957297472_.jpg",
+  "key": "sarg1",
+  "move": "in",
+  "dur": 4.51,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_farol_in_20_15_60_80.mp4",
+  "src": "img/Farol_da_Ilha_de_Queimada_Grande_S_o_Paulo_SP_52390624264_.jpg",
+  "key": "farol_20_15_60_80",
+  "move": "in",
+  "dur": 2.75,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.2,
+   0.15,
+   0.6,
+   0.8
+  ]
+ },
+ {
+  "file": "p_cliff_out_full.mp4",
+  "src": "img/ROGERIO_CASSIMIRO_SP_Itanhaem_ilha_queimada_grande_40845897812_.jpg",
+  "key": "cliff",
+  "move": "out",
+  "dur": 3.73,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_lub_in_full.mp4",
+  "src": "inat/bothrops_166156571_0.jpg",
+  "key": "lub",
+  "move": "in",
+  "dur": 2.47,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om6_l_20_20_90_90.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM_95.jpg",
+  "key": "om6_20_20_90_90",
+  "move": "l",
+  "dur": 2.65,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.2,
+   0.2,
+   0.9,
+   0.9
+  ]
+ },
+ {
+  "file": "p_om5_in_15_15_85_85.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM_1995.jpg",
+  "key": "om5_15_15_85_85",
+  "move": "in",
+  "dur": 2.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.15,
+   0.15,
+   0.85,
+   0.85
+  ]
+ },
+ {
+  "file": "p_olm2_in_full.mp4",
+  "src": "inat/bothrops_261759328_1.jpg",
+  "key": "olm2",
+  "move": "in",
+  "dur": 3.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_dips1_out_full.mp4",
+  "src": "inat/dipsas_406276454_1.jpg",
+  "key": "dips1",
+  "move": "out",
+  "dur": 3.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_dips1_in_full.mp4",
+  "src": "inat/dipsas_406276454_1.jpg",
+  "key": "dips1",
+  "move": "in",
+  "dur": 1.95,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_dips2_in_full.mp4",
+  "src": "inat/dipsas_184530789_0.jpg",
+  "key": "dips2",
+  "move": "in",
+  "dur": 1.95,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om2_r_10_10_90_90.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande2_SP_OAVM_03_1995.jpg",
+  "key": "om2_10_10_90_90",
+  "move": "r",
+  "dur": 2.1,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.1,
+   0.1,
+   0.9,
+   0.9
+  ]
+ },
+ {
+  "file": "p_bird1_l_full.mp4",
+  "src": "img/Bothrops_insularis_regurgitando1_Queimada_Grande_SP_OAVM.jpg",
+  "key": "bird1",
+  "move": "l",
+  "dur": 2.39,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_ny3_in_full.mp4",
+  "src": "img/Bothrops_insularis_Instituto_Butant_3_.jpg",
+  "key": "ny3",
+  "move": "in",
+  "dur": 2.35,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_rs3_in_full.mp4",
+  "src": "yf/Tv_bKIIpuaw_3.jpg",
+  "key": "rs3",
+  "move": "in",
+  "dur": 2.1,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_mitsuo_in_25_5_100_80.mp4",
+  "src": "img/Jararaca_ilhoa_ARIE_Ilhas_Queimada_Grande_e_Queimada_Pequena_Rafael_Mitsuo_003_.jpg",
+  "key": "mitsuo_25_5_100_80",
+  "move": "in",
+  "dur": 2.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.25,
+   0.05,
+   1,
+   0.8
+  ]
+ },
+ {
+  "file": "p_olm2_r_full.mp4",
+  "src": "inat/bothrops_261759328_1.jpg",
+  "key": "olm2",
+  "move": "r",
+  "dur": 5.35,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_navio_l_full.mp4",
+  "src": "img/Navio_Balizador_Faroleiro_Mario_Seixas_H26_na_Ilha_da_Queimada_Grande_52695024263_.jpg",
+  "key": "navio",
+  "move": "l",
+  "dur": 2.25,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_tm1_in_12_0_100_90.mp4",
+  "src": "yf/x45zMXspVSg_1.jpg",
+  "key": "tm1_12_0_100_90",
+  "move": "in",
+  "dur": 2.15,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.12,
+   0.0,
+   1,
+   0.9
+  ]
+ },
+ {
+  "file": "p_birds_l_10_10_100_100.mp4",
+  "src": "img/Rogerio_Cassimiro_Itanhaem_ilha_queimada_grande_Itanhaem_SP_39779744450_.jpg",
+  "key": "birds_10_10_100_100",
+  "move": "l",
+  "dur": 2.59,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": [
+   0.1,
+   0.1,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "p_ng2_in_full.mp4",
+  "src": "yf/tqtplLSdmTM_3.jpg",
+  "key": "ng2",
+  "move": "in",
+  "dur": 2.55,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_mitsuo_r_full.mp4",
+  "src": "img/Jararaca_ilhoa_ARIE_Ilhas_Queimada_Grande_e_Queimada_Pequena_Rafael_Mitsuo_003_.jpg",
+  "key": "mitsuo",
+  "move": "r",
+  "dur": 2.65,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om1_in_full.mp4",
+  "src": "img/Bothrops_insularis_Ilha_Queimada_Grande_SP_OAVM.jpg",
+  "key": "om1",
+  "move": "in",
+  "dur": 2.65,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ },
+ {
+  "file": "p_om3_l_full.mp4",
+  "src": "img/Bothrops_insularis_Queimada_Grande_SP_OAVM.jpg",
+  "key": "om3",
+  "move": "l",
+  "dur": 3.15,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "crop": null
+ }
+]

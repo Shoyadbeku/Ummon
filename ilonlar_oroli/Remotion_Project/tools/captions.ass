@@ -1,0 +1,878 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Inter,54,&H00FFFFFF,&H00FFFFFF,&H00100A04,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,2,120,120,84,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Tasavvur{\c&HFFFFFF&} qiling, siz qayiqda,
+Dialogue: 0,0:00:00.48,0:00:00.99,C,,0,0,0,,Tasavvur {\c&H4AC4FF&}qiling,{\c&HFFFFFF&} siz qayiqda,
+Dialogue: 0,0:00:00.99,0:00:01.21,C,,0,0,0,,Tasavvur qiling, {\c&H4AC4FF&}siz{\c&HFFFFFF&} qayiqda,
+Dialogue: 0,0:00:01.21,0:00:01.78,C,,0,0,0,,Tasavvur qiling, siz {\c&H4AC4FF&}qayiqda,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.80,0:00:02.11,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}okean{\c&HFFFFFF&} o‘rtasidagi kichik\Nbir orolga yaqinlashyapsiz.
+Dialogue: 0,0:00:02.11,0:00:02.72,C,,0,0,0,,okean {\c&H4AC4FF&}o‘rtasidagi{\c&HFFFFFF&} kichik\Nbir orolga yaqinlashyapsiz.
+Dialogue: 0,0:00:02.72,0:00:03.08,C,,0,0,0,,okean o‘rtasidagi {\c&H4AC4FF&}kichik{\c&HFFFFFF&}\Nbir orolga yaqinlashyapsiz.
+Dialogue: 0,0:00:03.08,0:00:03.29,C,,0,0,0,,okean o‘rtasidagi kichik\N{\c&H4AC4FF&}bir{\c&HFFFFFF&} orolga yaqinlashyapsiz.
+Dialogue: 0,0:00:03.29,0:00:03.65,C,,0,0,0,,okean o‘rtasidagi kichik\Nbir {\c&H4AC4FF&}orolga{\c&HFFFFFF&} yaqinlashyapsiz.
+Dialogue: 0,0:00:03.65,0:00:04.60,C,,0,0,0,,okean o‘rtasidagi kichik\Nbir orolga {\c&H4AC4FF&}yaqinlashyapsiz.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.90,0:00:05.35,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Uzoqdan{\c&HFFFFFF&} qaraganda bu joy\Nhaqiqiy jannatga o‘xshaydi.
+Dialogue: 0,0:00:05.35,0:00:05.91,C,,0,0,0,,Uzoqdan {\c&H4AC4FF&}qaraganda{\c&HFFFFFF&} bu joy\Nhaqiqiy jannatga o‘xshaydi.
+Dialogue: 0,0:00:05.91,0:00:06.08,C,,0,0,0,,Uzoqdan qaraganda {\c&H4AC4FF&}bu{\c&HFFFFFF&} joy\Nhaqiqiy jannatga o‘xshaydi.
+Dialogue: 0,0:00:06.08,0:00:06.31,C,,0,0,0,,Uzoqdan qaraganda bu {\c&H4AC4FF&}joy{\c&HFFFFFF&}\Nhaqiqiy jannatga o‘xshaydi.
+Dialogue: 0,0:00:06.31,0:00:06.76,C,,0,0,0,,Uzoqdan qaraganda bu joy\N{\c&H4AC4FF&}haqiqiy{\c&HFFFFFF&} jannatga o‘xshaydi.
+Dialogue: 0,0:00:06.76,0:00:07.27,C,,0,0,0,,Uzoqdan qaraganda bu joy\Nhaqiqiy {\c&H4AC4FF&}jannatga{\c&HFFFFFF&} o‘xshaydi.
+Dialogue: 0,0:00:07.27,0:00:07.98,C,,0,0,0,,Uzoqdan qaraganda bu joy\Nhaqiqiy jannatga {\c&H4AC4FF&}o‘xshaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.06,0:00:08.55,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Yashil{\c&HFFFFFF&} daraxtlar, moviy suv va go‘zal tabiat.
+Dialogue: 0,0:00:08.55,0:00:09.43,C,,0,0,0,,Yashil {\c&H4AC4FF&}daraxtlar,{\c&HFFFFFF&} moviy suv va go‘zal tabiat.
+Dialogue: 0,0:00:09.43,0:00:09.85,C,,0,0,0,,Yashil daraxtlar, {\c&H4AC4FF&}moviy{\c&HFFFFFF&} suv va go‘zal tabiat.
+Dialogue: 0,0:00:09.85,0:00:10.14,C,,0,0,0,,Yashil daraxtlar, moviy {\c&H4AC4FF&}suv{\c&HFFFFFF&} va go‘zal tabiat.
+Dialogue: 0,0:00:10.14,0:00:10.35,C,,0,0,0,,Yashil daraxtlar, moviy suv {\c&H4AC4FF&}va{\c&HFFFFFF&} go‘zal tabiat.
+Dialogue: 0,0:00:10.35,0:00:10.84,C,,0,0,0,,Yashil daraxtlar, moviy suv va {\c&H4AC4FF&}go‘zal{\c&HFFFFFF&} tabiat.
+Dialogue: 0,0:00:10.84,0:00:11.52,C,,0,0,0,,Yashil daraxtlar, moviy suv va go‘zal {\c&H4AC4FF&}tabiat.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.66,0:00:11.91,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ammo{\c&HFFFFFF&} bu orolga qadam qo‘yishdan oldin
+Dialogue: 0,0:00:11.91,0:00:12.07,C,,0,0,0,,Ammo {\c&H4AC4FF&}bu{\c&HFFFFFF&} orolga qadam qo‘yishdan oldin
+Dialogue: 0,0:00:12.07,0:00:12.41,C,,0,0,0,,Ammo bu {\c&H4AC4FF&}orolga{\c&HFFFFFF&} qadam qo‘yishdan oldin
+Dialogue: 0,0:00:12.41,0:00:12.71,C,,0,0,0,,Ammo bu orolga {\c&H4AC4FF&}qadam{\c&HFFFFFF&} qo‘yishdan oldin
+Dialogue: 0,0:00:12.71,0:00:13.25,C,,0,0,0,,Ammo bu orolga qadam {\c&H4AC4FF&}qo‘yishdan{\c&HFFFFFF&} oldin
+Dialogue: 0,0:00:13.25,0:00:13.55,C,,0,0,0,,Ammo bu orolga qadam qo‘yishdan {\c&H4AC4FF&}oldin{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.55,0:00:13.72,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}bir{\c&HFFFFFF&} narsani bilishingiz kerak.
+Dialogue: 0,0:00:13.72,0:00:14.05,C,,0,0,0,,bir {\c&H4AC4FF&}narsani{\c&HFFFFFF&} bilishingiz kerak.
+Dialogue: 0,0:00:14.05,0:00:14.54,C,,0,0,0,,bir narsani {\c&H4AC4FF&}bilishingiz{\c&HFFFFFF&} kerak.
+Dialogue: 0,0:00:14.54,0:00:14.90,C,,0,0,0,,bir narsani bilishingiz {\c&H4AC4FF&}kerak.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.02,0:00:15.16,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} yerda sizni kutib oladigan odamlar yo‘q.
+Dialogue: 0,0:00:15.16,0:00:15.44,C,,0,0,0,,Bu {\c&H4AC4FF&}yerda{\c&HFFFFFF&} sizni kutib oladigan odamlar yo‘q.
+Dialogue: 0,0:00:15.44,0:00:15.72,C,,0,0,0,,Bu yerda {\c&H4AC4FF&}sizni{\c&HFFFFFF&} kutib oladigan odamlar yo‘q.
+Dialogue: 0,0:00:15.72,0:00:16.00,C,,0,0,0,,Bu yerda sizni {\c&H4AC4FF&}kutib{\c&HFFFFFF&} oladigan odamlar yo‘q.
+Dialogue: 0,0:00:16.00,0:00:16.41,C,,0,0,0,,Bu yerda sizni kutib {\c&H4AC4FF&}oladigan{\c&HFFFFFF&} odamlar yo‘q.
+Dialogue: 0,0:00:16.41,0:00:16.78,C,,0,0,0,,Bu yerda sizni kutib oladigan {\c&H4AC4FF&}odamlar{\c&HFFFFFF&} yo‘q.
+Dialogue: 0,0:00:16.78,0:00:17.14,C,,0,0,0,,Bu yerda sizni kutib oladigan odamlar {\c&H4AC4FF&}yo‘q.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.28,0:00:17.49,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} yerda mehmonxona ham, restoran ham yo‘q.
+Dialogue: 0,0:00:17.49,0:00:17.89,C,,0,0,0,,Bu {\c&H4AC4FF&}yerda{\c&HFFFFFF&} mehmonxona ham, restoran ham yo‘q.
+Dialogue: 0,0:00:17.89,0:00:18.63,C,,0,0,0,,Bu yerda {\c&H4AC4FF&}mehmonxona{\c&HFFFFFF&} ham, restoran ham yo‘q.
+Dialogue: 0,0:00:18.63,0:00:19.08,C,,0,0,0,,Bu yerda mehmonxona {\c&H4AC4FF&}ham,{\c&HFFFFFF&} restoran ham yo‘q.
+Dialogue: 0,0:00:19.08,0:00:19.68,C,,0,0,0,,Bu yerda mehmonxona ham, {\c&H4AC4FF&}restoran{\c&HFFFFFF&} ham yo‘q.
+Dialogue: 0,0:00:19.68,0:00:19.96,C,,0,0,0,,Bu yerda mehmonxona ham, restoran {\c&H4AC4FF&}ham{\c&HFFFFFF&} yo‘q.
+Dialogue: 0,0:00:19.96,0:00:20.48,C,,0,0,0,,Bu yerda mehmonxona ham, restoran ham {\c&H4AC4FF&}yo‘q.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.66,0:00:21.13,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Buning{\c&HFFFFFF&} o‘rniga daraxtlar orasida
+Dialogue: 0,0:00:21.13,0:00:21.66,C,,0,0,0,,Buning {\c&H4AC4FF&}o‘rniga{\c&HFFFFFF&} daraxtlar orasida
+Dialogue: 0,0:00:21.66,0:00:22.32,C,,0,0,0,,Buning o‘rniga {\c&H4AC4FF&}daraxtlar{\c&HFFFFFF&} orasida
+Dialogue: 0,0:00:22.32,0:00:22.85,C,,0,0,0,,Buning o‘rniga daraxtlar {\c&H4AC4FF&}orasida{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.85,0:00:23.32,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}minglab{\c&HFFFFFF&} zaharli ilonlar yashaydi.
+Dialogue: 0,0:00:23.32,0:00:23.79,C,,0,0,0,,minglab {\c&H4AC4FF&}zaharli{\c&HFFFFFF&} ilonlar yashaydi.
+Dialogue: 0,0:00:23.79,0:00:24.26,C,,0,0,0,,minglab zaharli {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} yashaydi.
+Dialogue: 0,0:00:24.26,0:00:24.95,C,,0,0,0,,minglab zaharli ilonlar {\c&H4AC4FF&}yashaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.20,0:00:25.41,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} joy — Braziliyadagi mashhur Ilonlar oroli.
+Dialogue: 0,0:00:25.41,0:00:25.70,C,,0,0,0,,Bu {\c&H4AC4FF&}joy{\c&HFFFFFF&} — Braziliyadagi mashhur Ilonlar oroli.
+Dialogue: 0,0:00:25.70,0:00:25.84,C,,0,0,0,,Bu joy {\c&H4AC4FF&}—{\c&HFFFFFF&} Braziliyadagi mashhur Ilonlar oroli.
+Dialogue: 0,0:00:25.84,0:00:26.80,C,,0,0,0,,Bu joy — {\c&H4AC4FF&}Braziliyadagi{\c&HFFFFFF&} mashhur Ilonlar oroli.
+Dialogue: 0,0:00:26.80,0:00:27.35,C,,0,0,0,,Bu joy — Braziliyadagi {\c&H4AC4FF&}mashhur{\c&HFFFFFF&} Ilonlar oroli.
+Dialogue: 0,0:00:27.35,0:00:27.90,C,,0,0,0,,Bu joy — Braziliyadagi mashhur {\c&H4AC4FF&}Ilonlar{\c&HFFFFFF&} oroli.
+Dialogue: 0,0:00:27.90,0:00:28.50,C,,0,0,0,,Bu joy — Braziliyadagi mashhur Ilonlar {\c&H4AC4FF&}oroli.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.00,0:00:29.21,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Eng{\c&HFFFFFF&} dahshatlisi esa shundaki, bu ilonlar
+Dialogue: 0,0:00:29.21,0:00:29.82,C,,0,0,0,,Eng {\c&H4AC4FF&}dahshatlisi{\c&HFFFFFF&} esa shundaki, bu ilonlar
+Dialogue: 0,0:00:29.82,0:00:30.03,C,,0,0,0,,Eng dahshatlisi {\c&H4AC4FF&}esa{\c&HFFFFFF&} shundaki, bu ilonlar
+Dialogue: 0,0:00:30.03,0:00:30.63,C,,0,0,0,,Eng dahshatlisi esa {\c&H4AC4FF&}shundaki,{\c&HFFFFFF&} bu ilonlar
+Dialogue: 0,0:00:30.63,0:00:30.79,C,,0,0,0,,Eng dahshatlisi esa shundaki, {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilonlar
+Dialogue: 0,0:00:30.79,0:00:31.20,C,,0,0,0,,Eng dahshatlisi esa shundaki, bu {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.20,0:00:31.63,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}boshqa{\c&HFFFFFF&} joylarda uchramaydigan\Nnoyob turga mansub.
+Dialogue: 0,0:00:31.63,0:00:32.19,C,,0,0,0,,boshqa {\c&H4AC4FF&}joylarda{\c&HFFFFFF&} uchramaydigan\Nnoyob turga mansub.
+Dialogue: 0,0:00:32.19,0:00:33.05,C,,0,0,0,,boshqa joylarda {\c&H4AC4FF&}uchramaydigan{\c&HFFFFFF&}\Nnoyob turga mansub.
+Dialogue: 0,0:00:33.05,0:00:33.42,C,,0,0,0,,boshqa joylarda uchramaydigan\N{\c&H4AC4FF&}noyob{\c&HFFFFFF&} turga mansub.
+Dialogue: 0,0:00:33.42,0:00:33.80,C,,0,0,0,,boshqa joylarda uchramaydigan\Nnoyob {\c&H4AC4FF&}turga{\c&HFFFFFF&} mansub.
+Dialogue: 0,0:00:33.80,0:00:34.40,C,,0,0,0,,boshqa joylarda uchramaydigan\Nnoyob turga {\c&H4AC4FF&}mansub.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.95,0:00:35.17,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Nega{\c&HFFFFFF&} butun bir orol ilonlar\Nbilan to‘lib ketgan?
+Dialogue: 0,0:00:35.17,0:00:35.44,C,,0,0,0,,Nega {\c&H4AC4FF&}butun{\c&HFFFFFF&} bir orol ilonlar\Nbilan to‘lib ketgan?
+Dialogue: 0,0:00:35.44,0:00:35.61,C,,0,0,0,,Nega butun {\c&H4AC4FF&}bir{\c&HFFFFFF&} orol ilonlar\Nbilan to‘lib ketgan?
+Dialogue: 0,0:00:35.61,0:00:35.84,C,,0,0,0,,Nega butun bir {\c&H4AC4FF&}orol{\c&HFFFFFF&} ilonlar\Nbilan to‘lib ketgan?
+Dialogue: 0,0:00:35.84,0:00:36.18,C,,0,0,0,,Nega butun bir orol {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&}\Nbilan to‘lib ketgan?
+Dialogue: 0,0:00:36.18,0:00:36.45,C,,0,0,0,,Nega butun bir orol ilonlar\N{\c&H4AC4FF&}bilan{\c&HFFFFFF&} to‘lib ketgan?
+Dialogue: 0,0:00:36.45,0:00:36.75,C,,0,0,0,,Nega butun bir orol ilonlar\Nbilan {\c&H4AC4FF&}to‘lib{\c&HFFFFFF&} ketgan?
+Dialogue: 0,0:00:36.75,0:00:37.18,C,,0,0,0,,Nega butun bir orol ilonlar\Nbilan to‘lib {\c&H4AC4FF&}ketgan?{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.28,0:00:37.45,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Va{\c&HFFFFFF&} nega insonlarga bu yerga borish cheklangan?
+Dialogue: 0,0:00:37.45,0:00:37.72,C,,0,0,0,,Va {\c&H4AC4FF&}nega{\c&HFFFFFF&} insonlarga bu yerga borish cheklangan?
+Dialogue: 0,0:00:37.72,0:00:38.30,C,,0,0,0,,Va nega {\c&H4AC4FF&}insonlarga{\c&HFFFFFF&} bu yerga borish cheklangan?
+Dialogue: 0,0:00:38.30,0:00:38.47,C,,0,0,0,,Va nega insonlarga {\c&H4AC4FF&}bu{\c&HFFFFFF&} yerga borish cheklangan?
+Dialogue: 0,0:00:38.47,0:00:38.79,C,,0,0,0,,Va nega insonlarga bu {\c&H4AC4FF&}yerga{\c&HFFFFFF&} borish cheklangan?
+Dialogue: 0,0:00:38.79,0:00:39.17,C,,0,0,0,,Va nega insonlarga bu yerga {\c&H4AC4FF&}borish{\c&HFFFFFF&} cheklangan?
+Dialogue: 0,0:00:39.17,0:00:39.90,C,,0,0,0,,Va nega insonlarga bu yerga borish {\c&H4AC4FF&}cheklangan?{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.10,0:00:40.48,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bugun{\c&HFFFFFF&} biz shu sirli orol\Ntarixiga sayohat qilamiz.
+Dialogue: 0,0:00:40.48,0:00:40.73,C,,0,0,0,,Bugun {\c&H4AC4FF&}biz{\c&HFFFFFF&} shu sirli orol\Ntarixiga sayohat qilamiz.
+Dialogue: 0,0:00:40.73,0:00:40.99,C,,0,0,0,,Bugun biz {\c&H4AC4FF&}shu{\c&HFFFFFF&} sirli orol\Ntarixiga sayohat qilamiz.
+Dialogue: 0,0:00:40.99,0:00:41.36,C,,0,0,0,,Bugun biz shu {\c&H4AC4FF&}sirli{\c&HFFFFFF&} orol\Ntarixiga sayohat qilamiz.
+Dialogue: 0,0:00:41.36,0:00:41.68,C,,0,0,0,,Bugun biz shu sirli {\c&H4AC4FF&}orol{\c&HFFFFFF&}\Ntarixiga sayohat qilamiz.
+Dialogue: 0,0:00:41.68,0:00:42.24,C,,0,0,0,,Bugun biz shu sirli orol\N{\c&H4AC4FF&}tarixiga{\c&HFFFFFF&} sayohat qilamiz.
+Dialogue: 0,0:00:42.24,0:00:42.73,C,,0,0,0,,Bugun biz shu sirli orol\Ntarixiga {\c&H4AC4FF&}sayohat{\c&HFFFFFF&} qilamiz.
+Dialogue: 0,0:00:42.73,0:00:43.40,C,,0,0,0,,Bugun biz shu sirli orol\Ntarixiga sayohat {\c&H4AC4FF&}qilamiz.{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.70,0:00:44.24,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilonlar{\c&HFFFFFF&} orolining asl nomi\N— Ilha da Queimada Grande.
+Dialogue: 0,0:00:44.24,0:00:44.92,C,,0,0,0,,Ilonlar {\c&H4AC4FF&}orolining{\c&HFFFFFF&} asl nomi\N— Ilha da Queimada Grande.
+Dialogue: 0,0:00:44.92,0:00:45.20,C,,0,0,0,,Ilonlar orolining {\c&H4AC4FF&}asl{\c&HFFFFFF&} nomi\N— Ilha da Queimada Grande.
+Dialogue: 0,0:00:45.20,0:00:45.54,C,,0,0,0,,Ilonlar orolining asl {\c&H4AC4FF&}nomi{\c&HFFFFFF&}\N— Ilha da Queimada Grande.
+Dialogue: 0,0:00:45.54,0:00:45.69,C,,0,0,0,,Ilonlar orolining asl nomi\N{\c&H4AC4FF&}—{\c&HFFFFFF&} Ilha da Queimada Grande.
+Dialogue: 0,0:00:45.69,0:00:46.03,C,,0,0,0,,Ilonlar orolining asl nomi\N— {\c&H4AC4FF&}Ilha{\c&HFFFFFF&} da Queimada Grande.
+Dialogue: 0,0:00:46.03,0:00:46.25,C,,0,0,0,,Ilonlar orolining asl nomi\N— Ilha {\c&H4AC4FF&}da{\c&HFFFFFF&} Queimada Grande.
+Dialogue: 0,0:00:46.25,0:00:46.86,C,,0,0,0,,Ilonlar orolining asl nomi\N— Ilha da {\c&H4AC4FF&}Queimada{\c&HFFFFFF&} Grande.
+Dialogue: 0,0:00:46.86,0:00:47.52,C,,0,0,0,,Ilonlar orolining asl nomi\N— Ilha da Queimada {\c&H4AC4FF&}Grande.{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.60,0:00:47.73,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}U{\c&HFFFFFF&} Braziliyaning San-Paulu shtati sohillaridan
+Dialogue: 0,0:00:47.73,0:00:48.59,C,,0,0,0,,U {\c&H4AC4FF&}Braziliyaning{\c&HFFFFFF&} San-Paulu shtati sohillaridan
+Dialogue: 0,0:00:48.59,0:00:49.21,C,,0,0,0,,U Braziliyaning {\c&H4AC4FF&}San-Paulu{\c&HFFFFFF&} shtati sohillaridan
+Dialogue: 0,0:00:49.21,0:00:49.65,C,,0,0,0,,U Braziliyaning San-Paulu {\c&H4AC4FF&}shtati{\c&HFFFFFF&} sohillaridan
+Dialogue: 0,0:00:49.65,0:00:50.45,C,,0,0,0,,U Braziliyaning San-Paulu shtati {\c&H4AC4FF&}sohillaridan{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.45,0:00:51.04,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}taxminan{\c&HFFFFFF&} 35 kilometr uzoqlikda joylashgan.
+Dialogue: 0,0:00:51.04,0:00:51.25,C,,0,0,0,,taxminan {\c&H4AC4FF&}35{\c&HFFFFFF&} kilometr uzoqlikda joylashgan.
+Dialogue: 0,0:00:51.25,0:00:51.84,C,,0,0,0,,taxminan 35 {\c&H4AC4FF&}kilometr{\c&HFFFFFF&} uzoqlikda joylashgan.
+Dialogue: 0,0:00:51.84,0:00:52.50,C,,0,0,0,,taxminan 35 kilometr {\c&H4AC4FF&}uzoqlikda{\c&HFFFFFF&} joylashgan.
+Dialogue: 0,0:00:52.50,0:00:53.40,C,,0,0,0,,taxminan 35 kilometr uzoqlikda {\c&H4AC4FF&}joylashgan.{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.68,0:00:54.23,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Orolning{\c&HFFFFFF&} maydoni atigi 43 gektar.
+Dialogue: 0,0:00:54.23,0:00:54.72,C,,0,0,0,,Orolning {\c&H4AC4FF&}maydoni{\c&HFFFFFF&} atigi 43 gektar.
+Dialogue: 0,0:00:54.72,0:00:55.09,C,,0,0,0,,Orolning maydoni {\c&H4AC4FF&}atigi{\c&HFFFFFF&} 43 gektar.
+Dialogue: 0,0:00:55.09,0:00:55.28,C,,0,0,0,,Orolning maydoni atigi {\c&H4AC4FF&}43{\c&HFFFFFF&} gektar.
+Dialogue: 0,0:00:55.28,0:00:55.88,C,,0,0,0,,Orolning maydoni atigi 43 {\c&H4AC4FF&}gektar.{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.90,0:00:56.20,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ya’ni{\c&HFFFFFF&} uni katta shahar\Nbilan solishtirib bo‘lmaydi.
+Dialogue: 0,0:00:56.20,0:00:56.40,C,,0,0,0,,Ya’ni {\c&H4AC4FF&}uni{\c&HFFFFFF&} katta shahar\Nbilan solishtirib bo‘lmaydi.
+Dialogue: 0,0:00:56.40,0:00:56.69,C,,0,0,0,,Ya’ni uni {\c&H4AC4FF&}katta{\c&HFFFFFF&} shahar\Nbilan solishtirib bo‘lmaydi.
+Dialogue: 0,0:00:56.69,0:00:57.04,C,,0,0,0,,Ya’ni uni katta {\c&H4AC4FF&}shahar{\c&HFFFFFF&}\Nbilan solishtirib bo‘lmaydi.
+Dialogue: 0,0:00:57.04,0:00:57.33,C,,0,0,0,,Ya’ni uni katta shahar\N{\c&H4AC4FF&}bilan{\c&HFFFFFF&} solishtirib bo‘lmaydi.
+Dialogue: 0,0:00:57.33,0:00:57.92,C,,0,0,0,,Ya’ni uni katta shahar\Nbilan {\c&H4AC4FF&}solishtirib{\c&HFFFFFF&} bo‘lmaydi.
+Dialogue: 0,0:00:57.92,0:00:58.54,C,,0,0,0,,Ya’ni uni katta shahar\Nbilan solishtirib {\c&H4AC4FF&}bo‘lmaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.62,0:00:58.81,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} kichik hudud, ammo unda\Njuda noyob tabiat mavjud.
+Dialogue: 0,0:00:58.81,0:00:59.23,C,,0,0,0,,Bu {\c&H4AC4FF&}kichik{\c&HFFFFFF&} hudud, ammo unda\Njuda noyob tabiat mavjud.
+Dialogue: 0,0:00:59.23,0:00:59.76,C,,0,0,0,,Bu kichik {\c&H4AC4FF&}hudud,{\c&HFFFFFF&} ammo unda\Njuda noyob tabiat mavjud.
+Dialogue: 0,0:00:59.76,0:01:00.07,C,,0,0,0,,Bu kichik hudud, {\c&H4AC4FF&}ammo{\c&HFFFFFF&} unda\Njuda noyob tabiat mavjud.
+Dialogue: 0,0:01:00.07,0:01:00.38,C,,0,0,0,,Bu kichik hudud, ammo {\c&H4AC4FF&}unda{\c&HFFFFFF&}\Njuda noyob tabiat mavjud.
+Dialogue: 0,0:01:00.38,0:01:00.68,C,,0,0,0,,Bu kichik hudud, ammo unda\N{\c&H4AC4FF&}juda{\c&HFFFFFF&} noyob tabiat mavjud.
+Dialogue: 0,0:01:00.68,0:01:01.05,C,,0,0,0,,Bu kichik hudud, ammo unda\Njuda {\c&H4AC4FF&}noyob{\c&HFFFFFF&} tabiat mavjud.
+Dialogue: 0,0:01:01.05,0:01:01.47,C,,0,0,0,,Bu kichik hudud, ammo unda\Njuda noyob {\c&H4AC4FF&}tabiat{\c&HFFFFFF&} mavjud.
+Dialogue: 0,0:01:01.47,0:01:02.06,C,,0,0,0,,Bu kichik hudud, ammo unda\Njuda noyob tabiat {\c&H4AC4FF&}mavjud.{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.26,0:01:02.71,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Orolning{\c&HFFFFFF&} katta qismi zich\No‘rmon bilan qoplangan.
+Dialogue: 0,0:01:02.71,0:01:03.02,C,,0,0,0,,Orolning {\c&H4AC4FF&}katta{\c&HFFFFFF&} qismi zich\No‘rmon bilan qoplangan.
+Dialogue: 0,0:01:03.02,0:01:03.32,C,,0,0,0,,Orolning katta {\c&H4AC4FF&}qismi{\c&HFFFFFF&} zich\No‘rmon bilan qoplangan.
+Dialogue: 0,0:01:03.32,0:01:03.58,C,,0,0,0,,Orolning katta qismi {\c&H4AC4FF&}zich{\c&HFFFFFF&}\No‘rmon bilan qoplangan.
+Dialogue: 0,0:01:03.58,0:01:03.93,C,,0,0,0,,Orolning katta qismi zich\N{\c&H4AC4FF&}o‘rmon{\c&HFFFFFF&} bilan qoplangan.
+Dialogue: 0,0:01:03.93,0:01:04.24,C,,0,0,0,,Orolning katta qismi zich\No‘rmon {\c&H4AC4FF&}bilan{\c&HFFFFFF&} qoplangan.
+Dialogue: 0,0:01:04.24,0:01:04.88,C,,0,0,0,,Orolning katta qismi zich\No‘rmon bilan {\c&H4AC4FF&}qoplangan.{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.24,0:01:06.21,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Daraxtlar,{\c&HFFFFFF&} butalar, qoyalar va nam tuproq
+Dialogue: 0,0:01:06.21,0:01:07.04,C,,0,0,0,,Daraxtlar, {\c&H4AC4FF&}butalar,{\c&HFFFFFF&} qoyalar va nam tuproq
+Dialogue: 0,0:01:07.04,0:01:07.65,C,,0,0,0,,Daraxtlar, butalar, {\c&H4AC4FF&}qoyalar{\c&HFFFFFF&} va nam tuproq
+Dialogue: 0,0:01:07.65,0:01:07.89,C,,0,0,0,,Daraxtlar, butalar, qoyalar {\c&H4AC4FF&}va{\c&HFFFFFF&} nam tuproq
+Dialogue: 0,0:01:07.89,0:01:08.21,C,,0,0,0,,Daraxtlar, butalar, qoyalar va {\c&H4AC4FF&}nam{\c&HFFFFFF&} tuproq
+Dialogue: 0,0:01:08.21,0:01:08.75,C,,0,0,0,,Daraxtlar, butalar, qoyalar va nam {\c&H4AC4FF&}tuproq{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.75,0:01:09.28,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} yashashi uchun qulay muhit.
+Dialogue: 0,0:01:09.28,0:01:09.87,C,,0,0,0,,ilonlar {\c&H4AC4FF&}yashashi{\c&HFFFFFF&} uchun qulay muhit.
+Dialogue: 0,0:01:09.87,0:01:10.27,C,,0,0,0,,ilonlar yashashi {\c&H4AC4FF&}uchun{\c&HFFFFFF&} qulay muhit.
+Dialogue: 0,0:01:10.27,0:01:10.67,C,,0,0,0,,ilonlar yashashi uchun {\c&H4AC4FF&}qulay{\c&HFFFFFF&} muhit.
+Dialogue: 0,0:01:10.67,0:01:11.25,C,,0,0,0,,ilonlar yashashi uchun qulay {\c&H4AC4FF&}muhit.{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.42,0:01:11.77,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Lekin{\c&HFFFFFF&} bu orolni mashhur qilgan\Nnarsa uning go‘zalligi emas.
+Dialogue: 0,0:01:11.77,0:01:11.95,C,,0,0,0,,Lekin {\c&H4AC4FF&}bu{\c&HFFFFFF&} orolni mashhur qilgan\Nnarsa uning go‘zalligi emas.
+Dialogue: 0,0:01:11.95,0:01:12.35,C,,0,0,0,,Lekin bu {\c&H4AC4FF&}orolni{\c&HFFFFFF&} mashhur qilgan\Nnarsa uning go‘zalligi emas.
+Dialogue: 0,0:01:12.35,0:01:12.81,C,,0,0,0,,Lekin bu orolni {\c&H4AC4FF&}mashhur{\c&HFFFFFF&} qilgan\Nnarsa uning go‘zalligi emas.
+Dialogue: 0,0:01:12.81,0:01:13.21,C,,0,0,0,,Lekin bu orolni mashhur {\c&H4AC4FF&}qilgan{\c&HFFFFFF&}\Nnarsa uning go‘zalligi emas.
+Dialogue: 0,0:01:13.21,0:01:13.56,C,,0,0,0,,Lekin bu orolni mashhur qilgan\N{\c&H4AC4FF&}narsa{\c&HFFFFFF&} uning go‘zalligi emas.
+Dialogue: 0,0:01:13.56,0:01:13.91,C,,0,0,0,,Lekin bu orolni mashhur qilgan\Nnarsa {\c&H4AC4FF&}uning{\c&HFFFFFF&} go‘zalligi emas.
+Dialogue: 0,0:01:13.91,0:01:14.53,C,,0,0,0,,Lekin bu orolni mashhur qilgan\Nnarsa uning {\c&H4AC4FF&}go‘zalligi{\c&HFFFFFF&} emas.
+Dialogue: 0,0:01:14.53,0:01:14.98,C,,0,0,0,,Lekin bu orolni mashhur qilgan\Nnarsa uning go‘zalligi {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.90,0:01:16.19,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Uni{\c&HFFFFFF&} mashhur qilgan narsa — oltin nayzabosh
+Dialogue: 0,0:01:16.19,0:01:16.75,C,,0,0,0,,Uni {\c&H4AC4FF&}mashhur{\c&HFFFFFF&} qilgan narsa — oltin nayzabosh
+Dialogue: 0,0:01:16.75,0:01:17.25,C,,0,0,0,,Uni mashhur {\c&H4AC4FF&}qilgan{\c&HFFFFFF&} narsa — oltin nayzabosh
+Dialogue: 0,0:01:17.25,0:01:17.67,C,,0,0,0,,Uni mashhur qilgan {\c&H4AC4FF&}narsa{\c&HFFFFFF&} — oltin nayzabosh
+Dialogue: 0,0:01:17.67,0:01:17.82,C,,0,0,0,,Uni mashhur qilgan narsa {\c&H4AC4FF&}—{\c&HFFFFFF&} oltin nayzabosh
+Dialogue: 0,0:01:17.82,0:01:18.25,C,,0,0,0,,Uni mashhur qilgan narsa — {\c&H4AC4FF&}oltin{\c&HFFFFFF&} nayzabosh
+Dialogue: 0,0:01:18.25,0:01:18.95,C,,0,0,0,,Uni mashhur qilgan narsa — oltin {\c&H4AC4FF&}nayzabosh{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.95,0:01:19.20,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}deb{\c&HFFFFFF&} ataladigan zaharli ilon.
+Dialogue: 0,0:01:19.20,0:01:19.85,C,,0,0,0,,deb {\c&H4AC4FF&}ataladigan{\c&HFFFFFF&} zaharli ilon.
+Dialogue: 0,0:01:19.85,0:01:20.33,C,,0,0,0,,deb ataladigan {\c&H4AC4FF&}zaharli{\c&HFFFFFF&} ilon.
+Dialogue: 0,0:01:20.33,0:01:20.80,C,,0,0,0,,deb ataladigan zaharli {\c&H4AC4FF&}ilon.{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.20,0:01:21.63,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Uning{\c&HFFFFFF&} ilmiy nomi — Bothrops insularis.
+Dialogue: 0,0:01:21.63,0:01:22.06,C,,0,0,0,,Uning {\c&H4AC4FF&}ilmiy{\c&HFFFFFF&} nomi — Bothrops insularis.
+Dialogue: 0,0:01:22.06,0:01:22.42,C,,0,0,0,,Uning ilmiy {\c&H4AC4FF&}nomi{\c&HFFFFFF&} — Bothrops insularis.
+Dialogue: 0,0:01:22.42,0:01:22.57,C,,0,0,0,,Uning ilmiy nomi {\c&H4AC4FF&}—{\c&HFFFFFF&} Bothrops insularis.
+Dialogue: 0,0:01:22.57,0:01:23.20,C,,0,0,0,,Uning ilmiy nomi — {\c&H4AC4FF&}Bothrops{\c&HFFFFFF&} insularis.
+Dialogue: 0,0:01:23.20,0:01:24.10,C,,0,0,0,,Uning ilmiy nomi — Bothrops {\c&H4AC4FF&}insularis.{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.14,0:01:24.33,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} tur dunyoning boshqa joylarida\Ntabiiy holda yashamaydi.
+Dialogue: 0,0:01:24.33,0:01:24.58,C,,0,0,0,,Bu {\c&H4AC4FF&}tur{\c&HFFFFFF&} dunyoning boshqa joylarida\Ntabiiy holda yashamaydi.
+Dialogue: 0,0:01:24.58,0:01:25.19,C,,0,0,0,,Bu tur {\c&H4AC4FF&}dunyoning{\c&HFFFFFF&} boshqa joylarida\Ntabiiy holda yashamaydi.
+Dialogue: 0,0:01:25.19,0:01:25.61,C,,0,0,0,,Bu tur dunyoning {\c&H4AC4FF&}boshqa{\c&HFFFFFF&} joylarida\Ntabiiy holda yashamaydi.
+Dialogue: 0,0:01:25.61,0:01:26.22,C,,0,0,0,,Bu tur dunyoning boshqa {\c&H4AC4FF&}joylarida{\c&HFFFFFF&}\Ntabiiy holda yashamaydi.
+Dialogue: 0,0:01:26.22,0:01:26.65,C,,0,0,0,,Bu tur dunyoning boshqa joylarida\N{\c&H4AC4FF&}tabiiy{\c&HFFFFFF&} holda yashamaydi.
+Dialogue: 0,0:01:26.65,0:01:27.02,C,,0,0,0,,Bu tur dunyoning boshqa joylarida\Ntabiiy {\c&H4AC4FF&}holda{\c&HFFFFFF&} yashamaydi.
+Dialogue: 0,0:01:27.02,0:01:27.85,C,,0,0,0,,Bu tur dunyoning boshqa joylarida\Ntabiiy holda {\c&H4AC4FF&}yashamaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.90,0:01:28.04,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}U{\c&HFFFFFF&} faqat shu orolda uchraydi.
+Dialogue: 0,0:01:28.04,0:01:28.43,C,,0,0,0,,U {\c&H4AC4FF&}faqat{\c&HFFFFFF&} shu orolda uchraydi.
+Dialogue: 0,0:01:28.43,0:01:28.69,C,,0,0,0,,U faqat {\c&H4AC4FF&}shu{\c&HFFFFFF&} orolda uchraydi.
+Dialogue: 0,0:01:28.69,0:01:29.15,C,,0,0,0,,U faqat shu {\c&H4AC4FF&}orolda{\c&HFFFFFF&} uchraydi.
+Dialogue: 0,0:01:29.15,0:01:29.90,C,,0,0,0,,U faqat shu orolda {\c&H4AC4FF&}uchraydi.{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.40,0:01:30.65,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Eng{\c&HFFFFFF&} qiziq savol: nega aynan shu\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:30.65,0:01:31.02,C,,0,0,0,,Eng {\c&H4AC4FF&}qiziq{\c&HFFFFFF&} savol: nega aynan shu\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:31.02,0:01:31.44,C,,0,0,0,,Eng qiziq {\c&H4AC4FF&}savol:{\c&HFFFFFF&} nega aynan shu\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:31.44,0:01:31.75,C,,0,0,0,,Eng qiziq savol: {\c&H4AC4FF&}nega{\c&HFFFFFF&} aynan shu\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:31.75,0:01:32.12,C,,0,0,0,,Eng qiziq savol: nega {\c&H4AC4FF&}aynan{\c&HFFFFFF&} shu\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:32.12,0:01:32.37,C,,0,0,0,,Eng qiziq savol: nega aynan {\c&H4AC4FF&}shu{\c&HFFFFFF&}\Nkichik orolda ilonlar yashaydi?
+Dialogue: 0,0:01:32.37,0:01:32.80,C,,0,0,0,,Eng qiziq savol: nega aynan shu\N{\c&H4AC4FF&}kichik{\c&HFFFFFF&} orolda ilonlar yashaydi?
+Dialogue: 0,0:01:32.80,0:01:33.22,C,,0,0,0,,Eng qiziq savol: nega aynan shu\Nkichik {\c&H4AC4FF&}orolda{\c&HFFFFFF&} ilonlar yashaydi?
+Dialogue: 0,0:01:33.22,0:01:33.71,C,,0,0,0,,Eng qiziq savol: nega aynan shu\Nkichik orolda {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} yashaydi?
+Dialogue: 0,0:01:33.71,0:01:34.42,C,,0,0,0,,Eng qiziq savol: nega aynan shu\Nkichik orolda ilonlar {\c&H4AC4FF&}yashaydi?{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.20,0:01:35.52,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Buning{\c&HFFFFFF&} javobi ming yillar oldin boshlangan.
+Dialogue: 0,0:01:35.52,0:01:35.84,C,,0,0,0,,Buning {\c&H4AC4FF&}javobi{\c&HFFFFFF&} ming yillar oldin boshlangan.
+Dialogue: 0,0:01:35.84,0:01:36.08,C,,0,0,0,,Buning javobi {\c&H4AC4FF&}ming{\c&HFFFFFF&} yillar oldin boshlangan.
+Dialogue: 0,0:01:36.08,0:01:36.40,C,,0,0,0,,Buning javobi ming {\c&H4AC4FF&}yillar{\c&HFFFFFF&} oldin boshlangan.
+Dialogue: 0,0:01:36.40,0:01:36.67,C,,0,0,0,,Buning javobi ming yillar {\c&H4AC4FF&}oldin{\c&HFFFFFF&} boshlangan.
+Dialogue: 0,0:01:36.67,0:01:37.30,C,,0,0,0,,Buning javobi ming yillar oldin {\c&H4AC4FF&}boshlangan.{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.66,0:01:38.06,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilgari{\c&HFFFFFF&} bu orol Braziliya materigi bilan
+Dialogue: 0,0:01:38.06,0:01:38.24,C,,0,0,0,,Ilgari {\c&H4AC4FF&}bu{\c&HFFFFFF&} orol Braziliya materigi bilan
+Dialogue: 0,0:01:38.24,0:01:38.53,C,,0,0,0,,Ilgari bu {\c&H4AC4FF&}orol{\c&HFFFFFF&} Braziliya materigi bilan
+Dialogue: 0,0:01:38.53,0:01:39.09,C,,0,0,0,,Ilgari bu orol {\c&H4AC4FF&}Braziliya{\c&HFFFFFF&} materigi bilan
+Dialogue: 0,0:01:39.09,0:01:39.61,C,,0,0,0,,Ilgari bu orol Braziliya {\c&H4AC4FF&}materigi{\c&HFFFFFF&} bilan
+Dialogue: 0,0:01:39.61,0:01:39.95,C,,0,0,0,,Ilgari bu orol Braziliya materigi {\c&H4AC4FF&}bilan{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.95,0:01:40.34,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}quruqlik{\c&HFFFFFF&} orqali bog‘langan bo‘lishi mumkin.
+Dialogue: 0,0:01:40.34,0:01:40.65,C,,0,0,0,,quruqlik {\c&H4AC4FF&}orqali{\c&HFFFFFF&} bog‘langan bo‘lishi mumkin.
+Dialogue: 0,0:01:40.65,0:01:41.13,C,,0,0,0,,quruqlik orqali {\c&H4AC4FF&}bog‘langan{\c&HFFFFFF&} bo‘lishi mumkin.
+Dialogue: 0,0:01:41.13,0:01:41.52,C,,0,0,0,,quruqlik orqali bog‘langan {\c&H4AC4FF&}bo‘lishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:01:41.52,0:01:41.95,C,,0,0,0,,quruqlik orqali bog‘langan bo‘lishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.26,0:01:42.87,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Keyinchalik{\c&HFFFFFF&} dengiz sathi ko‘tarilib,\Norol materikdan ajralib qolgan.
+Dialogue: 0,0:01:42.87,0:01:43.23,C,,0,0,0,,Keyinchalik {\c&H4AC4FF&}dengiz{\c&HFFFFFF&} sathi ko‘tarilib,\Norol materikdan ajralib qolgan.
+Dialogue: 0,0:01:43.23,0:01:43.54,C,,0,0,0,,Keyinchalik dengiz {\c&H4AC4FF&}sathi{\c&HFFFFFF&} ko‘tarilib,\Norol materikdan ajralib qolgan.
+Dialogue: 0,0:01:43.54,0:01:44.25,C,,0,0,0,,Keyinchalik dengiz sathi {\c&H4AC4FF&}ko‘tarilib,{\c&HFFFFFF&}\Norol materikdan ajralib qolgan.
+Dialogue: 0,0:01:44.25,0:01:44.51,C,,0,0,0,,Keyinchalik dengiz sathi ko‘tarilib,\N{\c&H4AC4FF&}orol{\c&HFFFFFF&} materikdan ajralib qolgan.
+Dialogue: 0,0:01:44.51,0:01:45.07,C,,0,0,0,,Keyinchalik dengiz sathi ko‘tarilib,\Norol {\c&H4AC4FF&}materikdan{\c&HFFFFFF&} ajralib qolgan.
+Dialogue: 0,0:01:45.07,0:01:45.48,C,,0,0,0,,Keyinchalik dengiz sathi ko‘tarilib,\Norol materikdan {\c&H4AC4FF&}ajralib{\c&HFFFFFF&} qolgan.
+Dialogue: 0,0:01:45.48,0:01:45.98,C,,0,0,0,,Keyinchalik dengiz sathi ko‘tarilib,\Norol materikdan ajralib {\c&H4AC4FF&}qolgan.{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.50,0:01:47.07,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Natijada{\c&HFFFFFF&} u yerdagi ayrim ilonlar\Nboshqa ilonlardan uzilib,
+Dialogue: 0,0:01:47.07,0:01:47.20,C,,0,0,0,,Natijada {\c&H4AC4FF&}u{\c&HFFFFFF&} yerdagi ayrim ilonlar\Nboshqa ilonlardan uzilib,
+Dialogue: 0,0:01:47.20,0:01:47.71,C,,0,0,0,,Natijada u {\c&H4AC4FF&}yerdagi{\c&HFFFFFF&} ayrim ilonlar\Nboshqa ilonlardan uzilib,
+Dialogue: 0,0:01:47.71,0:01:48.09,C,,0,0,0,,Natijada u yerdagi {\c&H4AC4FF&}ayrim{\c&HFFFFFF&} ilonlar\Nboshqa ilonlardan uzilib,
+Dialogue: 0,0:01:48.09,0:01:48.60,C,,0,0,0,,Natijada u yerdagi ayrim {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&}\Nboshqa ilonlardan uzilib,
+Dialogue: 0,0:01:48.60,0:01:49.04,C,,0,0,0,,Natijada u yerdagi ayrim ilonlar\N{\c&H4AC4FF&}boshqa{\c&HFFFFFF&} ilonlardan uzilib,
+Dialogue: 0,0:01:49.04,0:01:49.73,C,,0,0,0,,Natijada u yerdagi ayrim ilonlar\Nboshqa {\c&H4AC4FF&}ilonlardan{\c&HFFFFFF&} uzilib,
+Dialogue: 0,0:01:49.73,0:01:50.35,C,,0,0,0,,Natijada u yerdagi ayrim ilonlar\Nboshqa ilonlardan {\c&H4AC4FF&}uzilib,{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.35,0:01:50.75,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}alohida{\c&HFFFFFF&} muhitda rivojlana boshlagan.
+Dialogue: 0,0:01:50.75,0:01:51.15,C,,0,0,0,,alohida {\c&H4AC4FF&}muhitda{\c&HFFFFFF&} rivojlana boshlagan.
+Dialogue: 0,0:01:51.15,0:01:51.65,C,,0,0,0,,alohida muhitda {\c&H4AC4FF&}rivojlana{\c&HFFFFFF&} boshlagan.
+Dialogue: 0,0:01:51.65,0:01:52.28,C,,0,0,0,,alohida muhitda rivojlana {\c&H4AC4FF&}boshlagan.{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.28,0:01:52.58,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Vaqt{\c&HFFFFFF&} o‘tishi bilan ular o‘ziga\Nxos xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:52.58,0:01:53.05,C,,0,0,0,,Vaqt {\c&H4AC4FF&}o‘tishi{\c&HFFFFFF&} bilan ular o‘ziga\Nxos xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:53.05,0:01:53.41,C,,0,0,0,,Vaqt o‘tishi {\c&H4AC4FF&}bilan{\c&HFFFFFF&} ular o‘ziga\Nxos xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:53.41,0:01:53.71,C,,0,0,0,,Vaqt o‘tishi bilan {\c&H4AC4FF&}ular{\c&HFFFFFF&} o‘ziga\Nxos xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:53.71,0:01:54.13,C,,0,0,0,,Vaqt o‘tishi bilan ular {\c&H4AC4FF&}o‘ziga{\c&HFFFFFF&}\Nxos xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:54.13,0:01:54.37,C,,0,0,0,,Vaqt o‘tishi bilan ular o‘ziga\N{\c&H4AC4FF&}xos{\c&HFFFFFF&} xususiyatlarga ega bo‘lgan.
+Dialogue: 0,0:01:54.37,0:01:55.24,C,,0,0,0,,Vaqt o‘tishi bilan ular o‘ziga\Nxos {\c&H4AC4FF&}xususiyatlarga{\c&HFFFFFF&} ega bo‘lgan.
+Dialogue: 0,0:01:55.24,0:01:55.49,C,,0,0,0,,Vaqt o‘tishi bilan ular o‘ziga\Nxos xususiyatlarga {\c&H4AC4FF&}ega{\c&HFFFFFF&} bo‘lgan.
+Dialogue: 0,0:01:55.49,0:01:56.12,C,,0,0,0,,Vaqt o‘tishi bilan ular o‘ziga\Nxos xususiyatlarga ega {\c&H4AC4FF&}bo‘lgan.{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.72,0:01:57.02,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Eng{\c&HFFFFFF&} katta muammo esa oziq-ovqat edi.
+Dialogue: 0,0:01:57.02,0:01:57.46,C,,0,0,0,,Eng {\c&H4AC4FF&}katta{\c&HFFFFFF&} muammo esa oziq-ovqat edi.
+Dialogue: 0,0:01:57.46,0:01:57.97,C,,0,0,0,,Eng katta {\c&H4AC4FF&}muammo{\c&HFFFFFF&} esa oziq-ovqat edi.
+Dialogue: 0,0:01:57.97,0:01:58.26,C,,0,0,0,,Eng katta muammo {\c&H4AC4FF&}esa{\c&HFFFFFF&} oziq-ovqat edi.
+Dialogue: 0,0:01:58.26,0:01:59.05,C,,0,0,0,,Eng katta muammo esa {\c&H4AC4FF&}oziq-ovqat{\c&HFFFFFF&} edi.
+Dialogue: 0,0:01:59.05,0:01:59.55,C,,0,0,0,,Eng katta muammo esa oziq-ovqat {\c&H4AC4FF&}edi.{\c&HFFFFFF&}
+Dialogue: 0,0:01:59.84,0:02:00.23,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Orolda{\c&HFFFFFF&} ilonlar uchun odatiy o‘lja bo‘ladigan
+Dialogue: 0,0:02:00.23,0:02:00.68,C,,0,0,0,,Orolda {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} uchun odatiy o‘lja bo‘ladigan
+Dialogue: 0,0:02:00.68,0:02:01.01,C,,0,0,0,,Orolda ilonlar {\c&H4AC4FF&}uchun{\c&HFFFFFF&} odatiy o‘lja bo‘ladigan
+Dialogue: 0,0:02:01.01,0:02:01.40,C,,0,0,0,,Orolda ilonlar uchun {\c&H4AC4FF&}odatiy{\c&HFFFFFF&} o‘lja bo‘ladigan
+Dialogue: 0,0:02:01.40,0:02:01.74,C,,0,0,0,,Orolda ilonlar uchun odatiy {\c&H4AC4FF&}o‘lja{\c&HFFFFFF&} bo‘ladigan
+Dialogue: 0,0:02:01.74,0:02:02.35,C,,0,0,0,,Orolda ilonlar uchun odatiy o‘lja {\c&H4AC4FF&}bo‘ladigan{\c&HFFFFFF&}
+Dialogue: 0,0:02:02.35,0:02:02.68,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}mayda{\c&HFFFFFF&} sutemizuvchilar juda kam.
+Dialogue: 0,0:02:02.68,0:02:03.55,C,,0,0,0,,mayda {\c&H4AC4FF&}sutemizuvchilar{\c&HFFFFFF&} juda kam.
+Dialogue: 0,0:02:03.55,0:02:03.83,C,,0,0,0,,mayda sutemizuvchilar {\c&H4AC4FF&}juda{\c&HFFFFFF&} kam.
+Dialogue: 0,0:02:03.83,0:02:04.20,C,,0,0,0,,mayda sutemizuvchilar juda {\c&H4AC4FF&}kam.{\c&HFFFFFF&}
+Dialogue: 0,0:02:04.86,0:02:05.34,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Shuning{\c&HFFFFFF&} uchun oltin nayzaboshlar\Nqushlarni ovlashga moslashgan.
+Dialogue: 0,0:02:05.34,0:02:05.70,C,,0,0,0,,Shuning {\c&H4AC4FF&}uchun{\c&HFFFFFF&} oltin nayzaboshlar\Nqushlarni ovlashga moslashgan.
+Dialogue: 0,0:02:05.70,0:02:06.07,C,,0,0,0,,Shuning uchun {\c&H4AC4FF&}oltin{\c&HFFFFFF&} nayzaboshlar\Nqushlarni ovlashga moslashgan.
+Dialogue: 0,0:02:06.07,0:02:06.84,C,,0,0,0,,Shuning uchun oltin {\c&H4AC4FF&}nayzaboshlar{\c&HFFFFFF&}\Nqushlarni ovlashga moslashgan.
+Dialogue: 0,0:02:06.84,0:02:07.44,C,,0,0,0,,Shuning uchun oltin nayzaboshlar\N{\c&H4AC4FF&}qushlarni{\c&HFFFFFF&} ovlashga moslashgan.
+Dialogue: 0,0:02:07.44,0:02:07.98,C,,0,0,0,,Shuning uchun oltin nayzaboshlar\Nqushlarni {\c&H4AC4FF&}ovlashga{\c&HFFFFFF&} moslashgan.
+Dialogue: 0,0:02:07.98,0:02:08.80,C,,0,0,0,,Shuning uchun oltin nayzaboshlar\Nqushlarni ovlashga {\c&H4AC4FF&}moslashgan.{\c&HFFFFFF&}
+Dialogue: 0,0:02:09.50,0:02:09.76,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ular{\c&HFFFFFF&} daraxtlarga ham chiqadi.
+Dialogue: 0,0:02:09.76,0:02:10.36,C,,0,0,0,,Ular {\c&H4AC4FF&}daraxtlarga{\c&HFFFFFF&} ham chiqadi.
+Dialogue: 0,0:02:10.36,0:02:10.57,C,,0,0,0,,Ular daraxtlarga {\c&H4AC4FF&}ham{\c&HFFFFFF&} chiqadi.
+Dialogue: 0,0:02:10.57,0:02:11.12,C,,0,0,0,,Ular daraxtlarga ham {\c&H4AC4FF&}chiqadi.{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.24,0:02:11.71,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Chunki{\c&HFFFFFF&} ko‘chib yuruvchi\Nqushlar orolga qo‘nganida,
+Dialogue: 0,0:02:11.71,0:02:12.24,C,,0,0,0,,Chunki {\c&H4AC4FF&}ko‘chib{\c&HFFFFFF&} yuruvchi\Nqushlar orolga qo‘nganida,
+Dialogue: 0,0:02:12.24,0:02:12.84,C,,0,0,0,,Chunki ko‘chib {\c&H4AC4FF&}yuruvchi{\c&HFFFFFF&}\Nqushlar orolga qo‘nganida,
+Dialogue: 0,0:02:12.84,0:02:13.37,C,,0,0,0,,Chunki ko‘chib yuruvchi\N{\c&H4AC4FF&}qushlar{\c&HFFFFFF&} orolga qo‘nganida,
+Dialogue: 0,0:02:13.37,0:02:13.84,C,,0,0,0,,Chunki ko‘chib yuruvchi\Nqushlar {\c&H4AC4FF&}orolga{\c&HFFFFFF&} qo‘nganida,
+Dialogue: 0,0:02:13.84,0:02:14.75,C,,0,0,0,,Chunki ko‘chib yuruvchi\Nqushlar orolga {\c&H4AC4FF&}qo‘nganida,{\c&HFFFFFF&}
+Dialogue: 0,0:02:14.75,0:02:15.18,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} uchun oziq-ovqat\Nmanbayi paydo bo‘ladi.
+Dialogue: 0,0:02:15.18,0:02:15.50,C,,0,0,0,,ilonlar {\c&H4AC4FF&}uchun{\c&HFFFFFF&} oziq-ovqat\Nmanbayi paydo bo‘ladi.
+Dialogue: 0,0:02:15.50,0:02:16.09,C,,0,0,0,,ilonlar uchun {\c&H4AC4FF&}oziq-ovqat{\c&HFFFFFF&}\Nmanbayi paydo bo‘ladi.
+Dialogue: 0,0:02:16.09,0:02:16.52,C,,0,0,0,,ilonlar uchun oziq-ovqat\N{\c&H4AC4FF&}manbayi{\c&HFFFFFF&} paydo bo‘ladi.
+Dialogue: 0,0:02:16.52,0:02:16.84,C,,0,0,0,,ilonlar uchun oziq-ovqat\Nmanbayi {\c&H4AC4FF&}paydo{\c&HFFFFFF&} bo‘ladi.
+Dialogue: 0,0:02:16.84,0:02:17.42,C,,0,0,0,,ilonlar uchun oziq-ovqat\Nmanbayi paydo {\c&H4AC4FF&}bo‘ladi.{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.56,0:02:18.08,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Demak,{\c&HFFFFFF&} bu ilonlarning daraxtlarda\Nuchrashi tasodif emas.
+Dialogue: 0,0:02:18.08,0:02:18.26,C,,0,0,0,,Demak, {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilonlarning daraxtlarda\Nuchrashi tasodif emas.
+Dialogue: 0,0:02:18.26,0:02:18.96,C,,0,0,0,,Demak, bu {\c&H4AC4FF&}ilonlarning{\c&HFFFFFF&} daraxtlarda\Nuchrashi tasodif emas.
+Dialogue: 0,0:02:18.96,0:02:19.66,C,,0,0,0,,Demak, bu ilonlarning {\c&H4AC4FF&}daraxtlarda{\c&HFFFFFF&}\Nuchrashi tasodif emas.
+Dialogue: 0,0:02:19.66,0:02:20.19,C,,0,0,0,,Demak, bu ilonlarning daraxtlarda\N{\c&H4AC4FF&}uchrashi{\c&HFFFFFF&} tasodif emas.
+Dialogue: 0,0:02:20.19,0:02:20.66,C,,0,0,0,,Demak, bu ilonlarning daraxtlarda\Nuchrashi {\c&H4AC4FF&}tasodif{\c&HFFFFFF&} emas.
+Dialogue: 0,0:02:20.66,0:02:21.12,C,,0,0,0,,Demak, bu ilonlarning daraxtlarda\Nuchrashi tasodif {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.14,0:02:21.40,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} yashab qolish uchun shakllangan moslashuv.
+Dialogue: 0,0:02:21.40,0:02:22.00,C,,0,0,0,,Bu {\c&H4AC4FF&}yashab{\c&HFFFFFF&} qolish uchun shakllangan moslashuv.
+Dialogue: 0,0:02:22.00,0:02:22.59,C,,0,0,0,,Bu yashab {\c&H4AC4FF&}qolish{\c&HFFFFFF&} uchun shakllangan moslashuv.
+Dialogue: 0,0:02:22.59,0:02:23.10,C,,0,0,0,,Bu yashab qolish {\c&H4AC4FF&}uchun{\c&HFFFFFF&} shakllangan moslashuv.
+Dialogue: 0,0:02:23.10,0:02:24.11,C,,0,0,0,,Bu yashab qolish uchun {\c&H4AC4FF&}shakllangan{\c&HFFFFFF&} moslashuv.
+Dialogue: 0,0:02:24.11,0:02:25.18,C,,0,0,0,,Bu yashab qolish uchun shakllangan {\c&H4AC4FF&}moslashuv.{\c&HFFFFFF&}
+Dialogue: 0,0:02:25.75,0:02:26.04,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Endi{\c&HFFFFFF&} orolning eng mashhur\Naholisi bilan tanishamiz.
+Dialogue: 0,0:02:26.04,0:02:26.56,C,,0,0,0,,Endi {\c&H4AC4FF&}orolning{\c&HFFFFFF&} eng mashhur\Naholisi bilan tanishamiz.
+Dialogue: 0,0:02:26.56,0:02:26.79,C,,0,0,0,,Endi orolning {\c&H4AC4FF&}eng{\c&HFFFFFF&} mashhur\Naholisi bilan tanishamiz.
+Dialogue: 0,0:02:26.79,0:02:27.26,C,,0,0,0,,Endi orolning eng {\c&H4AC4FF&}mashhur{\c&HFFFFFF&}\Naholisi bilan tanishamiz.
+Dialogue: 0,0:02:27.26,0:02:27.72,C,,0,0,0,,Endi orolning eng mashhur\N{\c&H4AC4FF&}aholisi{\c&HFFFFFF&} bilan tanishamiz.
+Dialogue: 0,0:02:27.72,0:02:28.06,C,,0,0,0,,Endi orolning eng mashhur\Naholisi {\c&H4AC4FF&}bilan{\c&HFFFFFF&} tanishamiz.
+Dialogue: 0,0:02:28.06,0:02:28.85,C,,0,0,0,,Endi orolning eng mashhur\Naholisi bilan {\c&H4AC4FF&}tanishamiz.{\c&HFFFFFF&}
+Dialogue: 0,0:02:29.00,0:02:29.53,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Oltin{\c&HFFFFFF&} nayzabosh.
+Dialogue: 0,0:02:29.53,0:02:30.65,C,,0,0,0,,Oltin {\c&H4AC4FF&}nayzabosh.{\c&HFFFFFF&}
+Dialogue: 0,0:02:30.76,0:02:31.18,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Tanasi{\c&HFFFFFF&} sarg‘ish yoki oltin tusga kirishi
+Dialogue: 0,0:02:31.18,0:02:31.73,C,,0,0,0,,Tanasi {\c&H4AC4FF&}sarg‘ish{\c&HFFFFFF&} yoki oltin tusga kirishi
+Dialogue: 0,0:02:31.73,0:02:32.03,C,,0,0,0,,Tanasi sarg‘ish {\c&H4AC4FF&}yoki{\c&HFFFFFF&} oltin tusga kirishi
+Dialogue: 0,0:02:32.03,0:02:32.40,C,,0,0,0,,Tanasi sarg‘ish yoki {\c&H4AC4FF&}oltin{\c&HFFFFFF&} tusga kirishi
+Dialogue: 0,0:02:32.40,0:02:32.77,C,,0,0,0,,Tanasi sarg‘ish yoki oltin {\c&H4AC4FF&}tusga{\c&HFFFFFF&} kirishi
+Dialogue: 0,0:02:32.77,0:02:33.25,C,,0,0,0,,Tanasi sarg‘ish yoki oltin tusga {\c&H4AC4FF&}kirishi{\c&HFFFFFF&}
+Dialogue: 0,0:02:33.25,0:02:33.76,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}mumkin{\c&HFFFFFF&} bo‘lgan zaharli ilon.
+Dialogue: 0,0:02:33.76,0:02:34.35,C,,0,0,0,,mumkin {\c&H4AC4FF&}bo‘lgan{\c&HFFFFFF&} zaharli ilon.
+Dialogue: 0,0:02:34.35,0:02:34.93,C,,0,0,0,,mumkin bo‘lgan {\c&H4AC4FF&}zaharli{\c&HFFFFFF&} ilon.
+Dialogue: 0,0:02:34.93,0:02:35.50,C,,0,0,0,,mumkin bo‘lgan zaharli {\c&H4AC4FF&}ilon.{\c&HFFFFFF&}
+Dialogue: 0,0:02:35.90,0:02:36.25,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Uning{\c&HFFFFFF&} zahari o‘ljasining organizmiga\Njiddiy zarar yetkazishi mumkin.
+Dialogue: 0,0:02:36.25,0:02:36.66,C,,0,0,0,,Uning {\c&H4AC4FF&}zahari{\c&HFFFFFF&} o‘ljasining organizmiga\Njiddiy zarar yetkazishi mumkin.
+Dialogue: 0,0:02:36.66,0:02:37.35,C,,0,0,0,,Uning zahari {\c&H4AC4FF&}o‘ljasining{\c&HFFFFFF&} organizmiga\Njiddiy zarar yetkazishi mumkin.
+Dialogue: 0,0:02:37.35,0:02:38.04,C,,0,0,0,,Uning zahari o‘ljasining {\c&H4AC4FF&}organizmiga{\c&HFFFFFF&}\Njiddiy zarar yetkazishi mumkin.
+Dialogue: 0,0:02:38.04,0:02:38.45,C,,0,0,0,,Uning zahari o‘ljasining organizmiga\N{\c&H4AC4FF&}jiddiy{\c&HFFFFFF&} zarar yetkazishi mumkin.
+Dialogue: 0,0:02:38.45,0:02:38.80,C,,0,0,0,,Uning zahari o‘ljasining organizmiga\Njiddiy {\c&H4AC4FF&}zarar{\c&HFFFFFF&} yetkazishi mumkin.
+Dialogue: 0,0:02:38.80,0:02:39.43,C,,0,0,0,,Uning zahari o‘ljasining organizmiga\Njiddiy zarar {\c&H4AC4FF&}yetkazishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:02:39.43,0:02:40.00,C,,0,0,0,,Uning zahari o‘ljasining organizmiga\Njiddiy zarar yetkazishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:02:40.40,0:02:40.81,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Odamni{\c&HFFFFFF&} chaqishi esa favqulodda\Nxavfli holat hisoblanadi.
+Dialogue: 0,0:02:40.81,0:02:41.34,C,,0,0,0,,Odamni {\c&H4AC4FF&}chaqishi{\c&HFFFFFF&} esa favqulodda\Nxavfli holat hisoblanadi.
+Dialogue: 0,0:02:41.34,0:02:41.58,C,,0,0,0,,Odamni chaqishi {\c&H4AC4FF&}esa{\c&HFFFFFF&} favqulodda\Nxavfli holat hisoblanadi.
+Dialogue: 0,0:02:41.58,0:02:42.22,C,,0,0,0,,Odamni chaqishi esa {\c&H4AC4FF&}favqulodda{\c&HFFFFFF&}\Nxavfli holat hisoblanadi.
+Dialogue: 0,0:02:42.22,0:02:42.64,C,,0,0,0,,Odamni chaqishi esa favqulodda\N{\c&H4AC4FF&}xavfli{\c&HFFFFFF&} holat hisoblanadi.
+Dialogue: 0,0:02:42.64,0:02:42.99,C,,0,0,0,,Odamni chaqishi esa favqulodda\Nxavfli {\c&H4AC4FF&}holat{\c&HFFFFFF&} hisoblanadi.
+Dialogue: 0,0:02:42.99,0:02:43.85,C,,0,0,0,,Odamni chaqishi esa favqulodda\Nxavfli holat {\c&H4AC4FF&}hisoblanadi.{\c&HFFFFFF&}
+Dialogue: 0,0:02:44.50,0:02:44.84,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Zahar{\c&HFFFFFF&} to‘qimalarni shikastlashi,\Nqon ivish jarayoniga ta’sir qilishi
+Dialogue: 0,0:02:44.84,0:02:45.57,C,,0,0,0,,Zahar {\c&H4AC4FF&}to‘qimalarni{\c&HFFFFFF&} shikastlashi,\Nqon ivish jarayoniga ta’sir qilishi
+Dialogue: 0,0:02:45.57,0:02:46.46,C,,0,0,0,,Zahar to‘qimalarni {\c&H4AC4FF&}shikastlashi,{\c&HFFFFFF&}\Nqon ivish jarayoniga ta’sir qilishi
+Dialogue: 0,0:02:46.46,0:02:46.69,C,,0,0,0,,Zahar to‘qimalarni shikastlashi,\N{\c&H4AC4FF&}qon{\c&HFFFFFF&} ivish jarayoniga ta’sir qilishi
+Dialogue: 0,0:02:46.69,0:02:47.03,C,,0,0,0,,Zahar to‘qimalarni shikastlashi,\Nqon {\c&H4AC4FF&}ivish{\c&HFFFFFF&} jarayoniga ta’sir qilishi
+Dialogue: 0,0:02:47.03,0:02:47.65,C,,0,0,0,,Zahar to‘qimalarni shikastlashi,\Nqon ivish {\c&H4AC4FF&}jarayoniga{\c&HFFFFFF&} ta’sir qilishi
+Dialogue: 0,0:02:47.65,0:02:48.05,C,,0,0,0,,Zahar to‘qimalarni shikastlashi,\Nqon ivish jarayoniga {\c&H4AC4FF&}ta’sir{\c&HFFFFFF&} qilishi
+Dialogue: 0,0:02:48.05,0:02:48.50,C,,0,0,0,,Zahar to‘qimalarni shikastlashi,\Nqon ivish jarayoniga ta’sir {\c&H4AC4FF&}qilishi{\c&HFFFFFF&}
+Dialogue: 0,0:02:48.54,0:02:48.72,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}va{\c&HFFFFFF&} ichki qon ketishi kabi og‘ir\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:48.72,0:02:49.07,C,,0,0,0,,va {\c&H4AC4FF&}ichki{\c&HFFFFFF&} qon ketishi kabi og‘ir\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:49.07,0:02:49.31,C,,0,0,0,,va ichki {\c&H4AC4FF&}qon{\c&HFFFFFF&} ketishi kabi og‘ir\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:49.31,0:02:49.78,C,,0,0,0,,va ichki qon {\c&H4AC4FF&}ketishi{\c&HFFFFFF&} kabi og‘ir\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:49.78,0:02:50.08,C,,0,0,0,,va ichki qon ketishi {\c&H4AC4FF&}kabi{\c&HFFFFFF&} og‘ir\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:50.08,0:02:50.43,C,,0,0,0,,va ichki qon ketishi kabi {\c&H4AC4FF&}og‘ir{\c&HFFFFFF&}\Nasoratlarni keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:50.43,0:02:51.12,C,,0,0,0,,va ichki qon ketishi kabi og‘ir\N{\c&H4AC4FF&}asoratlarni{\c&HFFFFFF&} keltirib chiqarishi mumkin.
+Dialogue: 0,0:02:51.12,0:02:51.64,C,,0,0,0,,va ichki qon ketishi kabi og‘ir\Nasoratlarni {\c&H4AC4FF&}keltirib{\c&HFFFFFF&} chiqarishi mumkin.
+Dialogue: 0,0:02:51.64,0:02:52.28,C,,0,0,0,,va ichki qon ketishi kabi og‘ir\Nasoratlarni keltirib {\c&H4AC4FF&}chiqarishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:02:52.28,0:02:52.85,C,,0,0,0,,va ichki qon ketishi kabi og‘ir\Nasoratlarni keltirib chiqarishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:02:53.18,0:02:53.57,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ammo{\c&HFFFFFF&} internetda bu ilon haqida
+Dialogue: 0,0:02:53.57,0:02:54.42,C,,0,0,0,,Ammo {\c&H4AC4FF&}internetda{\c&HFFFFFF&} bu ilon haqida
+Dialogue: 0,0:02:54.42,0:02:54.66,C,,0,0,0,,Ammo internetda {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilon haqida
+Dialogue: 0,0:02:54.66,0:02:55.06,C,,0,0,0,,Ammo internetda bu {\c&H4AC4FF&}ilon{\c&HFFFFFF&} haqida
+Dialogue: 0,0:02:55.06,0:02:55.60,C,,0,0,0,,Ammo internetda bu ilon {\c&H4AC4FF&}haqida{\c&HFFFFFF&}
+Dialogue: 0,0:02:55.75,0:02:55.99,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}juda{\c&HFFFFFF&} ko‘p bo‘rttirilgan gaplar ham tarqalgan.
+Dialogue: 0,0:02:55.99,0:02:56.24,C,,0,0,0,,juda {\c&H4AC4FF&}ko‘p{\c&HFFFFFF&} bo‘rttirilgan gaplar ham tarqalgan.
+Dialogue: 0,0:02:56.24,0:02:56.90,C,,0,0,0,,juda ko‘p {\c&H4AC4FF&}bo‘rttirilgan{\c&HFFFFFF&} gaplar ham tarqalgan.
+Dialogue: 0,0:02:56.90,0:02:57.24,C,,0,0,0,,juda ko‘p bo‘rttirilgan {\c&H4AC4FF&}gaplar{\c&HFFFFFF&} ham tarqalgan.
+Dialogue: 0,0:02:57.24,0:02:57.44,C,,0,0,0,,juda ko‘p bo‘rttirilgan gaplar {\c&H4AC4FF&}ham{\c&HFFFFFF&} tarqalgan.
+Dialogue: 0,0:02:57.44,0:02:58.05,C,,0,0,0,,juda ko‘p bo‘rttirilgan gaplar ham {\c&H4AC4FF&}tarqalgan.{\c&HFFFFFF&}
+Dialogue: 0,0:02:58.16,0:02:58.78,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Masalan,{\c&HFFFFFF&} ba’zi videolarda\Norolning har bir kvadrat metrida
+Dialogue: 0,0:02:58.78,0:02:59.12,C,,0,0,0,,Masalan, {\c&H4AC4FF&}ba’zi{\c&HFFFFFF&} videolarda\Norolning har bir kvadrat metrida
+Dialogue: 0,0:02:59.12,0:02:59.75,C,,0,0,0,,Masalan, ba’zi {\c&H4AC4FF&}videolarda{\c&HFFFFFF&}\Norolning har bir kvadrat metrida
+Dialogue: 0,0:02:59.75,0:03:00.26,C,,0,0,0,,Masalan, ba’zi videolarda\N{\c&H4AC4FF&}orolning{\c&HFFFFFF&} har bir kvadrat metrida
+Dialogue: 0,0:03:00.26,0:03:00.50,C,,0,0,0,,Masalan, ba’zi videolarda\Norolning {\c&H4AC4FF&}har{\c&HFFFFFF&} bir kvadrat metrida
+Dialogue: 0,0:03:00.50,0:03:00.73,C,,0,0,0,,Masalan, ba’zi videolarda\Norolning har {\c&H4AC4FF&}bir{\c&HFFFFFF&} kvadrat metrida
+Dialogue: 0,0:03:00.73,0:03:01.19,C,,0,0,0,,Masalan, ba’zi videolarda\Norolning har bir {\c&H4AC4FF&}kvadrat{\c&HFFFFFF&} metrida
+Dialogue: 0,0:03:01.19,0:03:01.65,C,,0,0,0,,Masalan, ba’zi videolarda\Norolning har bir kvadrat {\c&H4AC4FF&}metrida{\c&HFFFFFF&}
+Dialogue: 0,0:03:01.66,0:03:02.16,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}bittadan{\c&HFFFFFF&} ilon borligi aytiladi.
+Dialogue: 0,0:03:02.16,0:03:02.45,C,,0,0,0,,bittadan {\c&H4AC4FF&}ilon{\c&HFFFFFF&} borligi aytiladi.
+Dialogue: 0,0:03:02.45,0:03:02.89,C,,0,0,0,,bittadan ilon {\c&H4AC4FF&}borligi{\c&HFFFFFF&} aytiladi.
+Dialogue: 0,0:03:02.89,0:03:03.55,C,,0,0,0,,bittadan ilon borligi {\c&H4AC4FF&}aytiladi.{\c&HFFFFFF&}
+Dialogue: 0,0:03:03.66,0:03:03.85,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} esa butun orol bo‘yicha\Ntasdiqlangan aniq raqam emas.
+Dialogue: 0,0:03:03.85,0:03:04.09,C,,0,0,0,,Bu {\c&H4AC4FF&}esa{\c&HFFFFFF&} butun orol bo‘yicha\Ntasdiqlangan aniq raqam emas.
+Dialogue: 0,0:03:04.09,0:03:04.45,C,,0,0,0,,Bu esa {\c&H4AC4FF&}butun{\c&HFFFFFF&} orol bo‘yicha\Ntasdiqlangan aniq raqam emas.
+Dialogue: 0,0:03:04.45,0:03:04.76,C,,0,0,0,,Bu esa butun {\c&H4AC4FF&}orol{\c&HFFFFFF&} bo‘yicha\Ntasdiqlangan aniq raqam emas.
+Dialogue: 0,0:03:04.76,0:03:05.30,C,,0,0,0,,Bu esa butun orol {\c&H4AC4FF&}bo‘yicha{\c&HFFFFFF&}\Ntasdiqlangan aniq raqam emas.
+Dialogue: 0,0:03:05.30,0:03:06.07,C,,0,0,0,,Bu esa butun orol bo‘yicha\N{\c&H4AC4FF&}tasdiqlangan{\c&HFFFFFF&} aniq raqam emas.
+Dialogue: 0,0:03:06.07,0:03:06.37,C,,0,0,0,,Bu esa butun orol bo‘yicha\Ntasdiqlangan {\c&H4AC4FF&}aniq{\c&HFFFFFF&} raqam emas.
+Dialogue: 0,0:03:06.37,0:03:06.73,C,,0,0,0,,Bu esa butun orol bo‘yicha\Ntasdiqlangan aniq {\c&H4AC4FF&}raqam{\c&HFFFFFF&} emas.
+Dialogue: 0,0:03:06.73,0:03:07.20,C,,0,0,0,,Bu esa butun orol bo‘yicha\Ntasdiqlangan aniq raqam {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:03:07.38,0:03:07.73,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilmiy{\c&HFFFFFF&} tadqiqotlarda ilonlar soni bo‘yicha
+Dialogue: 0,0:03:07.73,0:03:08.53,C,,0,0,0,,Ilmiy {\c&H4AC4FF&}tadqiqotlarda{\c&HFFFFFF&} ilonlar soni bo‘yicha
+Dialogue: 0,0:03:08.53,0:03:08.99,C,,0,0,0,,Ilmiy tadqiqotlarda {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} soni bo‘yicha
+Dialogue: 0,0:03:08.99,0:03:09.28,C,,0,0,0,,Ilmiy tadqiqotlarda ilonlar {\c&H4AC4FF&}soni{\c&HFFFFFF&} bo‘yicha
+Dialogue: 0,0:03:09.28,0:03:09.80,C,,0,0,0,,Ilmiy tadqiqotlarda ilonlar soni {\c&H4AC4FF&}bo‘yicha{\c&HFFFFFF&}
+Dialogue: 0,0:03:09.80,0:03:10.09,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}turli{\c&HFFFFFF&} hisob-kitoblar mavjud.
+Dialogue: 0,0:03:10.09,0:03:10.79,C,,0,0,0,,turli {\c&H4AC4FF&}hisob-kitoblar{\c&HFFFFFF&} mavjud.
+Dialogue: 0,0:03:10.79,0:03:11.25,C,,0,0,0,,turli hisob-kitoblar {\c&H4AC4FF&}mavjud.{\c&HFFFFFF&}
+Dialogue: 0,0:03:11.30,0:03:11.69,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Shuning{\c&HFFFFFF&} uchun ularning aniq\Nsonini aytish oson emas.
+Dialogue: 0,0:03:11.69,0:03:11.99,C,,0,0,0,,Shuning {\c&H4AC4FF&}uchun{\c&HFFFFFF&} ularning aniq\Nsonini aytish oson emas.
+Dialogue: 0,0:03:11.99,0:03:12.43,C,,0,0,0,,Shuning uchun {\c&H4AC4FF&}ularning{\c&HFFFFFF&} aniq\Nsonini aytish oson emas.
+Dialogue: 0,0:03:12.43,0:03:12.68,C,,0,0,0,,Shuning uchun ularning {\c&H4AC4FF&}aniq{\c&HFFFFFF&}\Nsonini aytish oson emas.
+Dialogue: 0,0:03:12.68,0:03:13.02,C,,0,0,0,,Shuning uchun ularning aniq\N{\c&H4AC4FF&}sonini{\c&HFFFFFF&} aytish oson emas.
+Dialogue: 0,0:03:13.02,0:03:13.37,C,,0,0,0,,Shuning uchun ularning aniq\Nsonini {\c&H4AC4FF&}aytish{\c&HFFFFFF&} oson emas.
+Dialogue: 0,0:03:13.37,0:03:13.62,C,,0,0,0,,Shuning uchun ularning aniq\Nsonini aytish {\c&H4AC4FF&}oson{\c&HFFFFFF&} emas.
+Dialogue: 0,0:03:13.62,0:03:14.00,C,,0,0,0,,Shuning uchun ularning aniq\Nsonini aytish oson {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:03:14.02,0:03:14.54,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Biroq{\c&HFFFFFF&} bir narsa aniq:
+Dialogue: 0,0:03:14.54,0:03:14.90,C,,0,0,0,,Biroq {\c&H4AC4FF&}bir{\c&HFFFFFF&} narsa aniq:
+Dialogue: 0,0:03:14.90,0:03:15.43,C,,0,0,0,,Biroq bir {\c&H4AC4FF&}narsa{\c&HFFFFFF&} aniq:
+Dialogue: 0,0:03:15.43,0:03:15.95,C,,0,0,0,,Biroq bir narsa {\c&H4AC4FF&}aniq:{\c&HFFFFFF&}
+Dialogue: 0,0:03:15.95,0:03:16.14,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}bu{\c&HFFFFFF&} kichik orol noyob va zaharli\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:16.14,0:03:16.56,C,,0,0,0,,bu {\c&H4AC4FF&}kichik{\c&HFFFFFF&} orol noyob va zaharli\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:16.56,0:03:16.87,C,,0,0,0,,bu kichik {\c&H4AC4FF&}orol{\c&HFFFFFF&} noyob va zaharli\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:16.87,0:03:17.23,C,,0,0,0,,bu kichik orol {\c&H4AC4FF&}noyob{\c&HFFFFFF&} va zaharli\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:17.23,0:03:17.42,C,,0,0,0,,bu kichik orol noyob {\c&H4AC4FF&}va{\c&HFFFFFF&} zaharli\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:17.42,0:03:17.91,C,,0,0,0,,bu kichik orol noyob va {\c&H4AC4FF&}zaharli{\c&HFFFFFF&}\Nilonlarning muhim yashash joyidir.
+Dialogue: 0,0:03:17.91,0:03:18.62,C,,0,0,0,,bu kichik orol noyob va zaharli\N{\c&H4AC4FF&}ilonlarning{\c&HFFFFFF&} muhim yashash joyidir.
+Dialogue: 0,0:03:18.62,0:03:18.99,C,,0,0,0,,bu kichik orol noyob va zaharli\Nilonlarning {\c&H4AC4FF&}muhim{\c&HFFFFFF&} yashash joyidir.
+Dialogue: 0,0:03:18.99,0:03:19.47,C,,0,0,0,,bu kichik orol noyob va zaharli\Nilonlarning muhim {\c&H4AC4FF&}yashash{\c&HFFFFFF&} joyidir.
+Dialogue: 0,0:03:19.47,0:03:20.12,C,,0,0,0,,bu kichik orol noyob va zaharli\Nilonlarning muhim yashash {\c&H4AC4FF&}joyidir.{\c&HFFFFFF&}
+Dialogue: 0,0:03:20.26,0:03:20.48,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Siz{\c&HFFFFFF&} hozir shunday savol berishingiz mumkin:
+Dialogue: 0,0:03:20.48,0:03:20.80,C,,0,0,0,,Siz {\c&H4AC4FF&}hozir{\c&HFFFFFF&} shunday savol berishingiz mumkin:
+Dialogue: 0,0:03:20.80,0:03:21.22,C,,0,0,0,,Siz hozir {\c&H4AC4FF&}shunday{\c&HFFFFFF&} savol berishingiz mumkin:
+Dialogue: 0,0:03:21.22,0:03:21.54,C,,0,0,0,,Siz hozir shunday {\c&H4AC4FF&}savol{\c&HFFFFFF&} berishingiz mumkin:
+Dialogue: 0,0:03:21.54,0:03:22.18,C,,0,0,0,,Siz hozir shunday savol {\c&H4AC4FF&}berishingiz{\c&HFFFFFF&} mumkin:
+Dialogue: 0,0:03:22.18,0:03:22.60,C,,0,0,0,,Siz hozir shunday savol berishingiz {\c&H4AC4FF&}mumkin:{\c&HFFFFFF&}
+Dialogue: 0,0:03:22.86,0:03:23.12,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}agar{\c&HFFFFFF&} bu joy shunchalik qiziqarli bo‘lsa,
+Dialogue: 0,0:03:23.12,0:03:23.28,C,,0,0,0,,agar {\c&H4AC4FF&}bu{\c&HFFFFFF&} joy shunchalik qiziqarli bo‘lsa,
+Dialogue: 0,0:03:23.28,0:03:23.49,C,,0,0,0,,agar bu {\c&H4AC4FF&}joy{\c&HFFFFFF&} shunchalik qiziqarli bo‘lsa,
+Dialogue: 0,0:03:23.49,0:03:24.04,C,,0,0,0,,agar bu joy {\c&H4AC4FF&}shunchalik{\c&HFFFFFF&} qiziqarli bo‘lsa,
+Dialogue: 0,0:03:24.04,0:03:24.55,C,,0,0,0,,agar bu joy shunchalik {\c&H4AC4FF&}qiziqarli{\c&HFFFFFF&} bo‘lsa,
+Dialogue: 0,0:03:24.55,0:03:25.05,C,,0,0,0,,agar bu joy shunchalik qiziqarli {\c&H4AC4FF&}bo‘lsa,{\c&HFFFFFF&}
+Dialogue: 0,0:03:25.05,0:03:25.28,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}nega{\c&HFFFFFF&} sayyohlar u yerga borib,\Nhammasini o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:25.28,0:03:25.73,C,,0,0,0,,nega {\c&H4AC4FF&}sayyohlar{\c&HFFFFFF&} u yerga borib,\Nhammasini o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:25.73,0:03:25.83,C,,0,0,0,,nega sayyohlar {\c&H4AC4FF&}u{\c&HFFFFFF&} yerga borib,\Nhammasini o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:25.83,0:03:26.10,C,,0,0,0,,nega sayyohlar u {\c&H4AC4FF&}yerga{\c&HFFFFFF&} borib,\Nhammasini o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:26.10,0:03:26.50,C,,0,0,0,,nega sayyohlar u yerga {\c&H4AC4FF&}borib,{\c&HFFFFFF&}\Nhammasini o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:26.50,0:03:26.95,C,,0,0,0,,nega sayyohlar u yerga borib,\N{\c&H4AC4FF&}hammasini{\c&HFFFFFF&} o‘z ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:26.95,0:03:27.13,C,,0,0,0,,nega sayyohlar u yerga borib,\Nhammasini {\c&H4AC4FF&}o‘z{\c&HFFFFFF&} ko‘zi bilan ko‘rmaydi?
+Dialogue: 0,0:03:27.13,0:03:27.40,C,,0,0,0,,nega sayyohlar u yerga borib,\Nhammasini o‘z {\c&H4AC4FF&}ko‘zi{\c&HFFFFFF&} bilan ko‘rmaydi?
+Dialogue: 0,0:03:27.40,0:03:27.68,C,,0,0,0,,nega sayyohlar u yerga borib,\Nhammasini o‘z ko‘zi {\c&H4AC4FF&}bilan{\c&HFFFFFF&} ko‘rmaydi?
+Dialogue: 0,0:03:27.68,0:03:28.25,C,,0,0,0,,nega sayyohlar u yerga borib,\Nhammasini o‘z ko‘zi bilan {\c&H4AC4FF&}ko‘rmaydi?{\c&HFFFFFF&}
+Dialogue: 0,0:03:28.60,0:03:28.99,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Sababi{\c&HFFFFFF&} — xavfsizlik va\Ntabiatni muhofaza qilish.
+Dialogue: 0,0:03:28.99,0:03:29.12,C,,0,0,0,,Sababi {\c&H4AC4FF&}—{\c&HFFFFFF&} xavfsizlik va\Ntabiatni muhofaza qilish.
+Dialogue: 0,0:03:29.12,0:03:29.73,C,,0,0,0,,Sababi — {\c&H4AC4FF&}xavfsizlik{\c&HFFFFFF&} va\Ntabiatni muhofaza qilish.
+Dialogue: 0,0:03:29.73,0:03:29.90,C,,0,0,0,,Sababi — xavfsizlik {\c&H4AC4FF&}va{\c&HFFFFFF&}\Ntabiatni muhofaza qilish.
+Dialogue: 0,0:03:29.90,0:03:30.41,C,,0,0,0,,Sababi — xavfsizlik va\N{\c&H4AC4FF&}tabiatni{\c&HFFFFFF&} muhofaza qilish.
+Dialogue: 0,0:03:30.41,0:03:30.91,C,,0,0,0,,Sababi — xavfsizlik va\Ntabiatni {\c&H4AC4FF&}muhofaza{\c&HFFFFFF&} qilish.
+Dialogue: 0,0:03:30.91,0:03:31.46,C,,0,0,0,,Sababi — xavfsizlik va\Ntabiatni muhofaza {\c&H4AC4FF&}qilish.{\c&HFFFFFF&}
+Dialogue: 0,0:03:31.56,0:03:31.89,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Orolga{\c&HFFFFFF&} oddiy sayyohlarning\Ntushishi taqiqlangan.
+Dialogue: 0,0:03:31.89,0:03:32.18,C,,0,0,0,,Orolga {\c&H4AC4FF&}oddiy{\c&HFFFFFF&} sayyohlarning\Ntushishi taqiqlangan.
+Dialogue: 0,0:03:32.18,0:03:32.83,C,,0,0,0,,Orolga oddiy {\c&H4AC4FF&}sayyohlarning{\c&HFFFFFF&}\Ntushishi taqiqlangan.
+Dialogue: 0,0:03:32.83,0:03:33.26,C,,0,0,0,,Orolga oddiy sayyohlarning\N{\c&H4AC4FF&}tushishi{\c&HFFFFFF&} taqiqlangan.
+Dialogue: 0,0:03:33.26,0:03:33.95,C,,0,0,0,,Orolga oddiy sayyohlarning\Ntushishi {\c&H4AC4FF&}taqiqlangan.{\c&HFFFFFF&}
+Dialogue: 0,0:03:34.18,0:03:34.29,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}U{\c&HFFFFFF&} yerga faqat tegishli ruxsat\Nbilan ilmiy tadqiqotchilar
+Dialogue: 0,0:03:34.29,0:03:34.62,C,,0,0,0,,U {\c&H4AC4FF&}yerga{\c&HFFFFFF&} faqat tegishli ruxsat\Nbilan ilmiy tadqiqotchilar
+Dialogue: 0,0:03:34.62,0:03:34.94,C,,0,0,0,,U yerga {\c&H4AC4FF&}faqat{\c&HFFFFFF&} tegishli ruxsat\Nbilan ilmiy tadqiqotchilar
+Dialogue: 0,0:03:34.94,0:03:35.42,C,,0,0,0,,U yerga faqat {\c&H4AC4FF&}tegishli{\c&HFFFFFF&} ruxsat\Nbilan ilmiy tadqiqotchilar
+Dialogue: 0,0:03:35.42,0:03:35.80,C,,0,0,0,,U yerga faqat tegishli {\c&H4AC4FF&}ruxsat{\c&HFFFFFF&}\Nbilan ilmiy tadqiqotchilar
+Dialogue: 0,0:03:35.80,0:03:36.12,C,,0,0,0,,U yerga faqat tegishli ruxsat\N{\c&H4AC4FF&}bilan{\c&HFFFFFF&} ilmiy tadqiqotchilar
+Dialogue: 0,0:03:36.12,0:03:36.45,C,,0,0,0,,U yerga faqat tegishli ruxsat\Nbilan {\c&H4AC4FF&}ilmiy{\c&HFFFFFF&} tadqiqotchilar
+Dialogue: 0,0:03:36.45,0:03:37.24,C,,0,0,0,,U yerga faqat tegishli ruxsat\Nbilan ilmiy {\c&H4AC4FF&}tadqiqotchilar{\c&HFFFFFF&}
+Dialogue: 0,0:03:37.26,0:03:37.51,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}yoki{\c&HFFFFFF&} xizmat vazifasini bajaruvchi\Nmutaxassislar borishi mumkin.
+Dialogue: 0,0:03:37.51,0:03:37.85,C,,0,0,0,,yoki {\c&H4AC4FF&}xizmat{\c&HFFFFFF&} vazifasini bajaruvchi\Nmutaxassislar borishi mumkin.
+Dialogue: 0,0:03:37.85,0:03:38.38,C,,0,0,0,,yoki xizmat {\c&H4AC4FF&}vazifasini{\c&HFFFFFF&} bajaruvchi\Nmutaxassislar borishi mumkin.
+Dialogue: 0,0:03:38.38,0:03:38.91,C,,0,0,0,,yoki xizmat vazifasini {\c&H4AC4FF&}bajaruvchi{\c&HFFFFFF&}\Nmutaxassislar borishi mumkin.
+Dialogue: 0,0:03:38.91,0:03:39.58,C,,0,0,0,,yoki xizmat vazifasini bajaruvchi\N{\c&H4AC4FF&}mutaxassislar{\c&HFFFFFF&} borishi mumkin.
+Dialogue: 0,0:03:39.58,0:03:39.97,C,,0,0,0,,yoki xizmat vazifasini bajaruvchi\Nmutaxassislar {\c&H4AC4FF&}borishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:03:39.97,0:03:40.44,C,,0,0,0,,yoki xizmat vazifasini bajaruvchi\Nmutaxassislar borishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:03:40.52,0:03:40.88,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bundan{\c&HFFFFFF&} tashqari, orolda\Nyashaydigan ilonlar juda noyob.
+Dialogue: 0,0:03:40.88,0:03:41.49,C,,0,0,0,,Bundan {\c&H4AC4FF&}tashqari,{\c&HFFFFFF&} orolda\Nyashaydigan ilonlar juda noyob.
+Dialogue: 0,0:03:41.49,0:03:41.85,C,,0,0,0,,Bundan tashqari, {\c&H4AC4FF&}orolda{\c&HFFFFFF&}\Nyashaydigan ilonlar juda noyob.
+Dialogue: 0,0:03:41.85,0:03:42.47,C,,0,0,0,,Bundan tashqari, orolda\N{\c&H4AC4FF&}yashaydigan{\c&HFFFFFF&} ilonlar juda noyob.
+Dialogue: 0,0:03:42.47,0:03:42.88,C,,0,0,0,,Bundan tashqari, orolda\Nyashaydigan {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} juda noyob.
+Dialogue: 0,0:03:42.88,0:03:43.15,C,,0,0,0,,Bundan tashqari, orolda\Nyashaydigan ilonlar {\c&H4AC4FF&}juda{\c&HFFFFFF&} noyob.
+Dialogue: 0,0:03:43.15,0:03:43.60,C,,0,0,0,,Bundan tashqari, orolda\Nyashaydigan ilonlar juda {\c&H4AC4FF&}noyob.{\c&HFFFFFF&}
+Dialogue: 0,0:03:43.76,0:03:44.15,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ularni{\c&HFFFFFF&} tutish, olib ketish yoki\Nyashash muhitiga zarar yetkazish
+Dialogue: 0,0:03:44.15,0:03:44.69,C,,0,0,0,,Ularni {\c&H4AC4FF&}tutish,{\c&HFFFFFF&} olib ketish yoki\Nyashash muhitiga zarar yetkazish
+Dialogue: 0,0:03:44.69,0:03:44.96,C,,0,0,0,,Ularni tutish, {\c&H4AC4FF&}olib{\c&HFFFFFF&} ketish yoki\Nyashash muhitiga zarar yetkazish
+Dialogue: 0,0:03:44.96,0:03:45.35,C,,0,0,0,,Ularni tutish, olib {\c&H4AC4FF&}ketish{\c&HFFFFFF&} yoki\Nyashash muhitiga zarar yetkazish
+Dialogue: 0,0:03:45.35,0:03:45.63,C,,0,0,0,,Ularni tutish, olib ketish {\c&H4AC4FF&}yoki{\c&HFFFFFF&}\Nyashash muhitiga zarar yetkazish
+Dialogue: 0,0:03:45.63,0:03:46.07,C,,0,0,0,,Ularni tutish, olib ketish yoki\N{\c&H4AC4FF&}yashash{\c&HFFFFFF&} muhitiga zarar yetkazish
+Dialogue: 0,0:03:46.07,0:03:46.57,C,,0,0,0,,Ularni tutish, olib ketish yoki\Nyashash {\c&H4AC4FF&}muhitiga{\c&HFFFFFF&} zarar yetkazish
+Dialogue: 0,0:03:46.57,0:03:46.90,C,,0,0,0,,Ularni tutish, olib ketish yoki\Nyashash muhitiga {\c&H4AC4FF&}zarar{\c&HFFFFFF&} yetkazish
+Dialogue: 0,0:03:46.90,0:03:47.45,C,,0,0,0,,Ularni tutish, olib ketish yoki\Nyashash muhitiga zarar {\c&H4AC4FF&}yetkazish{\c&HFFFFFF&}
+Dialogue: 0,0:03:47.48,0:03:47.84,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}tabiat{\c&HFFFFFF&} uchun katta xavf tug‘diradi.
+Dialogue: 0,0:03:47.84,0:03:48.16,C,,0,0,0,,tabiat {\c&H4AC4FF&}uchun{\c&HFFFFFF&} katta xavf tug‘diradi.
+Dialogue: 0,0:03:48.16,0:03:48.47,C,,0,0,0,,tabiat uchun {\c&H4AC4FF&}katta{\c&HFFFFFF&} xavf tug‘diradi.
+Dialogue: 0,0:03:48.47,0:03:48.73,C,,0,0,0,,tabiat uchun katta {\c&H4AC4FF&}xavf{\c&HFFFFFF&} tug‘diradi.
+Dialogue: 0,0:03:48.73,0:03:49.44,C,,0,0,0,,tabiat uchun katta xavf {\c&H4AC4FF&}tug‘diradi.{\c&HFFFFFF&}
+Dialogue: 0,0:03:49.58,0:03:49.81,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Shu{\c&HFFFFFF&} sababli orol shunchaki xavfli joy emas.
+Dialogue: 0,0:03:49.81,0:03:50.26,C,,0,0,0,,Shu {\c&H4AC4FF&}sababli{\c&HFFFFFF&} orol shunchaki xavfli joy emas.
+Dialogue: 0,0:03:50.26,0:03:50.54,C,,0,0,0,,Shu sababli {\c&H4AC4FF&}orol{\c&HFFFFFF&} shunchaki xavfli joy emas.
+Dialogue: 0,0:03:50.54,0:03:51.09,C,,0,0,0,,Shu sababli orol {\c&H4AC4FF&}shunchaki{\c&HFFFFFF&} xavfli joy emas.
+Dialogue: 0,0:03:51.09,0:03:51.49,C,,0,0,0,,Shu sababli orol shunchaki {\c&H4AC4FF&}xavfli{\c&HFFFFFF&} joy emas.
+Dialogue: 0,0:03:51.49,0:03:51.71,C,,0,0,0,,Shu sababli orol shunchaki xavfli {\c&H4AC4FF&}joy{\c&HFFFFFF&} emas.
+Dialogue: 0,0:03:51.71,0:03:52.15,C,,0,0,0,,Shu sababli orol shunchaki xavfli joy {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:03:52.28,0:03:52.41,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}U{\c&HFFFFFF&} muhofaza qilinishi kerak\Nbo‘lgan noyob ekotizimdir.
+Dialogue: 0,0:03:52.41,0:03:52.95,C,,0,0,0,,U {\c&H4AC4FF&}muhofaza{\c&HFFFFFF&} qilinishi kerak\Nbo‘lgan noyob ekotizimdir.
+Dialogue: 0,0:03:52.95,0:03:53.55,C,,0,0,0,,U muhofaza {\c&H4AC4FF&}qilinishi{\c&HFFFFFF&} kerak\Nbo‘lgan noyob ekotizimdir.
+Dialogue: 0,0:03:53.55,0:03:53.92,C,,0,0,0,,U muhofaza qilinishi {\c&H4AC4FF&}kerak{\c&HFFFFFF&}\Nbo‘lgan noyob ekotizimdir.
+Dialogue: 0,0:03:53.92,0:03:54.40,C,,0,0,0,,U muhofaza qilinishi kerak\N{\c&H4AC4FF&}bo‘lgan{\c&HFFFFFF&} noyob ekotizimdir.
+Dialogue: 0,0:03:54.40,0:03:54.77,C,,0,0,0,,U muhofaza qilinishi kerak\Nbo‘lgan {\c&H4AC4FF&}noyob{\c&HFFFFFF&} ekotizimdir.
+Dialogue: 0,0:03:54.77,0:03:55.65,C,,0,0,0,,U muhofaza qilinishi kerak\Nbo‘lgan noyob {\c&H4AC4FF&}ekotizimdir.{\c&HFFFFFF&}
+Dialogue: 0,0:03:55.68,0:03:56.02,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Sizni{\c&HFFFFFF&} yana bir fakt hayratga solishi mumkin.
+Dialogue: 0,0:03:56.02,0:03:56.30,C,,0,0,0,,Sizni {\c&H4AC4FF&}yana{\c&HFFFFFF&} bir fakt hayratga solishi mumkin.
+Dialogue: 0,0:03:56.30,0:03:56.53,C,,0,0,0,,Sizni yana {\c&H4AC4FF&}bir{\c&HFFFFFF&} fakt hayratga solishi mumkin.
+Dialogue: 0,0:03:56.53,0:03:56.81,C,,0,0,0,,Sizni yana bir {\c&H4AC4FF&}fakt{\c&HFFFFFF&} hayratga solishi mumkin.
+Dialogue: 0,0:03:56.81,0:03:57.31,C,,0,0,0,,Sizni yana bir fakt {\c&H4AC4FF&}hayratga{\c&HFFFFFF&} solishi mumkin.
+Dialogue: 0,0:03:57.31,0:03:57.76,C,,0,0,0,,Sizni yana bir fakt hayratga {\c&H4AC4FF&}solishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:03:57.76,0:03:58.30,C,,0,0,0,,Sizni yana bir fakt hayratga solishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:03:58.36,0:03:58.85,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilonlar{\c&HFFFFFF&} oroli doimo odamlardan xoli bo‘lmagan.
+Dialogue: 0,0:03:58.85,0:03:59.22,C,,0,0,0,,Ilonlar {\c&H4AC4FF&}oroli{\c&HFFFFFF&} doimo odamlardan xoli bo‘lmagan.
+Dialogue: 0,0:03:59.22,0:03:59.59,C,,0,0,0,,Ilonlar oroli {\c&H4AC4FF&}doimo{\c&HFFFFFF&} odamlardan xoli bo‘lmagan.
+Dialogue: 0,0:03:59.59,0:04:00.26,C,,0,0,0,,Ilonlar oroli doimo {\c&H4AC4FF&}odamlardan{\c&HFFFFFF&} xoli bo‘lmagan.
+Dialogue: 0,0:04:00.26,0:04:00.57,C,,0,0,0,,Ilonlar oroli doimo odamlardan {\c&H4AC4FF&}xoli{\c&HFFFFFF&} bo‘lmagan.
+Dialogue: 0,0:04:00.57,0:04:01.34,C,,0,0,0,,Ilonlar oroli doimo odamlardan xoli {\c&H4AC4FF&}bo‘lmagan.{\c&HFFFFFF&}
+Dialogue: 0,0:04:01.40,0:04:01.73,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}O‘tgan{\c&HFFFFFF&} asrning boshlarida\Nbu yerda mayoq ishlagan.
+Dialogue: 0,0:04:01.73,0:04:02.11,C,,0,0,0,,O‘tgan {\c&H4AC4FF&}asrning{\c&HFFFFFF&} boshlarida\Nbu yerda mayoq ishlagan.
+Dialogue: 0,0:04:02.11,0:04:02.63,C,,0,0,0,,O‘tgan asrning {\c&H4AC4FF&}boshlarida{\c&HFFFFFF&}\Nbu yerda mayoq ishlagan.
+Dialogue: 0,0:04:02.63,0:04:02.77,C,,0,0,0,,O‘tgan asrning boshlarida\N{\c&H4AC4FF&}bu{\c&HFFFFFF&} yerda mayoq ishlagan.
+Dialogue: 0,0:04:02.77,0:04:03.06,C,,0,0,0,,O‘tgan asrning boshlarida\Nbu {\c&H4AC4FF&}yerda{\c&HFFFFFF&} mayoq ishlagan.
+Dialogue: 0,0:04:03.06,0:04:03.35,C,,0,0,0,,O‘tgan asrning boshlarida\Nbu yerda {\c&H4AC4FF&}mayoq{\c&HFFFFFF&} ishlagan.
+Dialogue: 0,0:04:03.35,0:04:03.90,C,,0,0,0,,O‘tgan asrning boshlarida\Nbu yerda mayoq {\c&H4AC4FF&}ishlagan.{\c&HFFFFFF&}
+Dialogue: 0,0:04:04.00,0:04:04.20,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Uni{\c&HFFFFFF&} nazorat qilish uchun mayoqchi\Nva uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:04.20,0:04:04.59,C,,0,0,0,,Uni {\c&H4AC4FF&}nazorat{\c&HFFFFFF&} qilish uchun mayoqchi\Nva uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:04.59,0:04:04.93,C,,0,0,0,,Uni nazorat {\c&H4AC4FF&}qilish{\c&HFFFFFF&} uchun mayoqchi\Nva uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:04.93,0:04:05.22,C,,0,0,0,,Uni nazorat qilish {\c&H4AC4FF&}uchun{\c&HFFFFFF&} mayoqchi\Nva uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:05.22,0:04:05.66,C,,0,0,0,,Uni nazorat qilish uchun {\c&H4AC4FF&}mayoqchi{\c&HFFFFFF&}\Nva uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:05.66,0:04:05.81,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\N{\c&H4AC4FF&}va{\c&HFFFFFF&} uning oilasi ham orolda yashagan.
+Dialogue: 0,0:04:05.81,0:04:06.11,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\Nva {\c&H4AC4FF&}uning{\c&HFFFFFF&} oilasi ham orolda yashagan.
+Dialogue: 0,0:04:06.11,0:04:06.45,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\Nva uning {\c&H4AC4FF&}oilasi{\c&HFFFFFF&} ham orolda yashagan.
+Dialogue: 0,0:04:06.45,0:04:06.65,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\Nva uning oilasi {\c&H4AC4FF&}ham{\c&HFFFFFF&} orolda yashagan.
+Dialogue: 0,0:04:06.65,0:04:06.99,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\Nva uning oilasi ham {\c&H4AC4FF&}orolda{\c&HFFFFFF&} yashagan.
+Dialogue: 0,0:04:06.99,0:04:07.56,C,,0,0,0,,Uni nazorat qilish uchun mayoqchi\Nva uning oilasi ham orolda {\c&H4AC4FF&}yashagan.{\c&HFFFFFF&}
+Dialogue: 0,0:04:07.90,0:04:08.52,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Keyinchalik{\c&HFFFFFF&} mayoq avtomatlashtirilgan
+Dialogue: 0,0:04:08.52,0:04:08.83,C,,0,0,0,,Keyinchalik {\c&H4AC4FF&}mayoq{\c&HFFFFFF&} avtomatlashtirilgan
+Dialogue: 0,0:04:08.83,0:04:09.85,C,,0,0,0,,Keyinchalik mayoq {\c&H4AC4FF&}avtomatlashtirilgan{\c&HFFFFFF&}
+Dialogue: 0,0:04:09.90,0:04:10.05,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}va{\c&HFFFFFF&} odamlar doimiy yashashni to‘xtatgan.
+Dialogue: 0,0:04:10.05,0:04:10.44,C,,0,0,0,,va {\c&H4AC4FF&}odamlar{\c&HFFFFFF&} doimiy yashashni to‘xtatgan.
+Dialogue: 0,0:04:10.44,0:04:10.78,C,,0,0,0,,va odamlar {\c&H4AC4FF&}doimiy{\c&HFFFFFF&} yashashni to‘xtatgan.
+Dialogue: 0,0:04:10.78,0:04:11.26,C,,0,0,0,,va odamlar doimiy {\c&H4AC4FF&}yashashni{\c&HFFFFFF&} to‘xtatgan.
+Dialogue: 0,0:04:11.26,0:04:11.92,C,,0,0,0,,va odamlar doimiy yashashni {\c&H4AC4FF&}to‘xtatgan.{\c&HFFFFFF&}
+Dialogue: 0,0:04:12.06,0:04:12.70,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Internetda{\c&HFFFFFF&} mayoqchi va\Nuning oilasi ilonlar hujumi
+Dialogue: 0,0:04:12.70,0:04:13.22,C,,0,0,0,,Internetda {\c&H4AC4FF&}mayoqchi{\c&HFFFFFF&} va\Nuning oilasi ilonlar hujumi
+Dialogue: 0,0:04:13.22,0:04:13.41,C,,0,0,0,,Internetda mayoqchi {\c&H4AC4FF&}va{\c&HFFFFFF&}\Nuning oilasi ilonlar hujumi
+Dialogue: 0,0:04:13.41,0:04:13.76,C,,0,0,0,,Internetda mayoqchi va\N{\c&H4AC4FF&}uning{\c&HFFFFFF&} oilasi ilonlar hujumi
+Dialogue: 0,0:04:13.76,0:04:14.17,C,,0,0,0,,Internetda mayoqchi va\Nuning {\c&H4AC4FF&}oilasi{\c&HFFFFFF&} ilonlar hujumi
+Dialogue: 0,0:04:14.17,0:04:14.64,C,,0,0,0,,Internetda mayoqchi va\Nuning oilasi {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} hujumi
+Dialogue: 0,0:04:14.64,0:04:15.05,C,,0,0,0,,Internetda mayoqchi va\Nuning oilasi ilonlar {\c&H4AC4FF&}hujumi{\c&HFFFFFF&}
+Dialogue: 0,0:04:15.05,0:04:15.59,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}oqibatida{\c&HFFFFFF&} halok bo‘lgani haqida\Ndahshatli hikoyalar tarqalgan.
+Dialogue: 0,0:04:15.59,0:04:15.91,C,,0,0,0,,oqibatida {\c&H4AC4FF&}halok{\c&HFFFFFF&} bo‘lgani haqida\Ndahshatli hikoyalar tarqalgan.
+Dialogue: 0,0:04:15.91,0:04:16.40,C,,0,0,0,,oqibatida halok {\c&H4AC4FF&}bo‘lgani{\c&HFFFFFF&} haqida\Ndahshatli hikoyalar tarqalgan.
+Dialogue: 0,0:04:16.40,0:04:16.78,C,,0,0,0,,oqibatida halok bo‘lgani {\c&H4AC4FF&}haqida{\c&HFFFFFF&}\Ndahshatli hikoyalar tarqalgan.
+Dialogue: 0,0:04:16.78,0:04:17.32,C,,0,0,0,,oqibatida halok bo‘lgani haqida\N{\c&H4AC4FF&}dahshatli{\c&HFFFFFF&} hikoyalar tarqalgan.
+Dialogue: 0,0:04:17.32,0:04:17.85,C,,0,0,0,,oqibatida halok bo‘lgani haqida\Ndahshatli {\c&H4AC4FF&}hikoyalar{\c&HFFFFFF&} tarqalgan.
+Dialogue: 0,0:04:17.85,0:04:18.54,C,,0,0,0,,oqibatida halok bo‘lgani haqida\Ndahshatli hikoyalar {\c&H4AC4FF&}tarqalgan.{\c&HFFFFFF&}
+Dialogue: 0,0:04:19.00,0:04:19.23,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ammo{\c&HFFFFFF&} bunday hikoyalarni tasdiqlaydigan\Nishonchli dalillar yetarli emas.
+Dialogue: 0,0:04:19.23,0:04:19.56,C,,0,0,0,,Ammo {\c&H4AC4FF&}bunday{\c&HFFFFFF&} hikoyalarni tasdiqlaydigan\Nishonchli dalillar yetarli emas.
+Dialogue: 0,0:04:19.56,0:04:20.10,C,,0,0,0,,Ammo bunday {\c&H4AC4FF&}hikoyalarni{\c&HFFFFFF&} tasdiqlaydigan\Nishonchli dalillar yetarli emas.
+Dialogue: 0,0:04:20.10,0:04:20.78,C,,0,0,0,,Ammo bunday hikoyalarni {\c&H4AC4FF&}tasdiqlaydigan{\c&HFFFFFF&}\Nishonchli dalillar yetarli emas.
+Dialogue: 0,0:04:20.78,0:04:21.24,C,,0,0,0,,Ammo bunday hikoyalarni tasdiqlaydigan\N{\c&H4AC4FF&}ishonchli{\c&HFFFFFF&} dalillar yetarli emas.
+Dialogue: 0,0:04:21.24,0:04:21.65,C,,0,0,0,,Ammo bunday hikoyalarni tasdiqlaydigan\Nishonchli {\c&H4AC4FF&}dalillar{\c&HFFFFFF&} yetarli emas.
+Dialogue: 0,0:04:21.65,0:04:22.02,C,,0,0,0,,Ammo bunday hikoyalarni tasdiqlaydigan\Nishonchli dalillar {\c&H4AC4FF&}yetarli{\c&HFFFFFF&} emas.
+Dialogue: 0,0:04:22.02,0:04:22.38,C,,0,0,0,,Ammo bunday hikoyalarni tasdiqlaydigan\Nishonchli dalillar yetarli {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:04:22.40,0:04:22.84,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Shuning{\c&HFFFFFF&} uchun ularni tarixiy\Nhaqiqat sifatida emas,
+Dialogue: 0,0:04:22.84,0:04:23.18,C,,0,0,0,,Shuning {\c&H4AC4FF&}uchun{\c&HFFFFFF&} ularni tarixiy\Nhaqiqat sifatida emas,
+Dialogue: 0,0:04:23.18,0:04:23.57,C,,0,0,0,,Shuning uchun {\c&H4AC4FF&}ularni{\c&HFFFFFF&} tarixiy\Nhaqiqat sifatida emas,
+Dialogue: 0,0:04:23.57,0:04:24.01,C,,0,0,0,,Shuning uchun ularni {\c&H4AC4FF&}tarixiy{\c&HFFFFFF&}\Nhaqiqat sifatida emas,
+Dialogue: 0,0:04:24.01,0:04:24.45,C,,0,0,0,,Shuning uchun ularni tarixiy\N{\c&H4AC4FF&}haqiqat{\c&HFFFFFF&} sifatida emas,
+Dialogue: 0,0:04:24.45,0:04:24.95,C,,0,0,0,,Shuning uchun ularni tarixiy\Nhaqiqat {\c&H4AC4FF&}sifatida{\c&HFFFFFF&} emas,
+Dialogue: 0,0:04:24.95,0:04:25.38,C,,0,0,0,,Shuning uchun ularni tarixiy\Nhaqiqat sifatida {\c&H4AC4FF&}emas,{\c&HFFFFFF&}
+Dialogue: 0,0:04:25.40,0:04:25.64,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}orol{\c&HFFFFFF&} atrofida paydo bo‘lgan afsonalar\Nsifatida qabul qilish kerak.
+Dialogue: 0,0:04:25.64,0:04:26.07,C,,0,0,0,,orol {\c&H4AC4FF&}atrofida{\c&HFFFFFF&} paydo bo‘lgan afsonalar\Nsifatida qabul qilish kerak.
+Dialogue: 0,0:04:26.07,0:04:26.36,C,,0,0,0,,orol atrofida {\c&H4AC4FF&}paydo{\c&HFFFFFF&} bo‘lgan afsonalar\Nsifatida qabul qilish kerak.
+Dialogue: 0,0:04:26.36,0:04:26.75,C,,0,0,0,,orol atrofida paydo {\c&H4AC4FF&}bo‘lgan{\c&HFFFFFF&} afsonalar\Nsifatida qabul qilish kerak.
+Dialogue: 0,0:04:26.75,0:04:27.22,C,,0,0,0,,orol atrofida paydo bo‘lgan {\c&H4AC4FF&}afsonalar{\c&HFFFFFF&}\Nsifatida qabul qilish kerak.
+Dialogue: 0,0:04:27.22,0:04:27.65,C,,0,0,0,,orol atrofida paydo bo‘lgan afsonalar\N{\c&H4AC4FF&}sifatida{\c&HFFFFFF&} qabul qilish kerak.
+Dialogue: 0,0:04:27.65,0:04:27.94,C,,0,0,0,,orol atrofida paydo bo‘lgan afsonalar\Nsifatida {\c&H4AC4FF&}qabul{\c&HFFFFFF&} qilish kerak.
+Dialogue: 0,0:04:27.94,0:04:28.28,C,,0,0,0,,orol atrofida paydo bo‘lgan afsonalar\Nsifatida qabul {\c&H4AC4FF&}qilish{\c&HFFFFFF&} kerak.
+Dialogue: 0,0:04:28.28,0:04:28.70,C,,0,0,0,,orol atrofida paydo bo‘lgan afsonalar\Nsifatida qabul qilish {\c&H4AC4FF&}kerak.{\c&HFFFFFF&}
+Dialogue: 0,0:04:28.78,0:04:28.93,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bu{\c&HFFFFFF&} orol haqida yana bir qiziq narsa bor.
+Dialogue: 0,0:04:28.93,0:04:29.18,C,,0,0,0,,Bu {\c&H4AC4FF&}orol{\c&HFFFFFF&} haqida yana bir qiziq narsa bor.
+Dialogue: 0,0:04:29.18,0:04:29.52,C,,0,0,0,,Bu orol {\c&H4AC4FF&}haqida{\c&HFFFFFF&} yana bir qiziq narsa bor.
+Dialogue: 0,0:04:29.52,0:04:29.77,C,,0,0,0,,Bu orol haqida {\c&H4AC4FF&}yana{\c&HFFFFFF&} bir qiziq narsa bor.
+Dialogue: 0,0:04:29.77,0:04:29.97,C,,0,0,0,,Bu orol haqida yana {\c&H4AC4FF&}bir{\c&HFFFFFF&} qiziq narsa bor.
+Dialogue: 0,0:04:29.97,0:04:30.27,C,,0,0,0,,Bu orol haqida yana bir {\c&H4AC4FF&}qiziq{\c&HFFFFFF&} narsa bor.
+Dialogue: 0,0:04:30.27,0:04:30.57,C,,0,0,0,,Bu orol haqida yana bir qiziq {\c&H4AC4FF&}narsa{\c&HFFFFFF&} bor.
+Dialogue: 0,0:04:30.57,0:04:30.90,C,,0,0,0,,Bu orol haqida yana bir qiziq narsa {\c&H4AC4FF&}bor.{\c&HFFFFFF&}
+Dialogue: 0,0:04:30.98,0:04:31.47,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ko‘pchilik{\c&HFFFFFF&} internetdagi videolarda u yerda\Nfaqat zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:31.47,0:04:32.04,C,,0,0,0,,Ko‘pchilik {\c&H4AC4FF&}internetdagi{\c&HFFFFFF&} videolarda u yerda\Nfaqat zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:32.04,0:04:32.53,C,,0,0,0,,Ko‘pchilik internetdagi {\c&H4AC4FF&}videolarda{\c&HFFFFFF&} u yerda\Nfaqat zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:32.53,0:04:32.62,C,,0,0,0,,Ko‘pchilik internetdagi videolarda {\c&H4AC4FF&}u{\c&HFFFFFF&} yerda\Nfaqat zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:32.62,0:04:32.89,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u {\c&H4AC4FF&}yerda{\c&HFFFFFF&}\Nfaqat zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:32.89,0:04:33.16,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\N{\c&H4AC4FF&}faqat{\c&HFFFFFF&} zaharli ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:33.16,0:04:33.52,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\Nfaqat {\c&H4AC4FF&}zaharli{\c&HFFFFFF&} ilonlar yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:33.52,0:04:33.87,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\Nfaqat zaharli {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} yashaydi, deb o‘ylaydi.
+Dialogue: 0,0:04:33.87,0:04:34.40,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\Nfaqat zaharli ilonlar {\c&H4AC4FF&}yashaydi,{\c&HFFFFFF&} deb o‘ylaydi.
+Dialogue: 0,0:04:34.40,0:04:34.58,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\Nfaqat zaharli ilonlar yashaydi, {\c&H4AC4FF&}deb{\c&HFFFFFF&} o‘ylaydi.
+Dialogue: 0,0:04:34.58,0:04:35.10,C,,0,0,0,,Ko‘pchilik internetdagi videolarda u yerda\Nfaqat zaharli ilonlar yashaydi, deb {\c&H4AC4FF&}o‘ylaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:04:35.40,0:04:35.74,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Aslida{\c&HFFFFFF&} esa ilmiy ma’lumotlarga ko‘ra,\Norolda oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:35.74,0:04:35.94,C,,0,0,0,,Aslida {\c&H4AC4FF&}esa{\c&HFFFFFF&} ilmiy ma’lumotlarga ko‘ra,\Norolda oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:35.94,0:04:36.24,C,,0,0,0,,Aslida esa {\c&H4AC4FF&}ilmiy{\c&HFFFFFF&} ma’lumotlarga ko‘ra,\Norolda oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:36.24,0:04:36.92,C,,0,0,0,,Aslida esa ilmiy {\c&H4AC4FF&}ma’lumotlarga{\c&HFFFFFF&} ko‘ra,\Norolda oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:36.92,0:04:37.34,C,,0,0,0,,Aslida esa ilmiy ma’lumotlarga {\c&H4AC4FF&}ko‘ra,{\c&HFFFFFF&}\Norolda oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:37.34,0:04:37.69,C,,0,0,0,,Aslida esa ilmiy ma’lumotlarga ko‘ra,\N{\c&H4AC4FF&}orolda{\c&HFFFFFF&} oltin nayzaboshdan tashqari
+Dialogue: 0,0:04:37.69,0:04:37.98,C,,0,0,0,,Aslida esa ilmiy ma’lumotlarga ko‘ra,\Norolda {\c&H4AC4FF&}oltin{\c&HFFFFFF&} nayzaboshdan tashqari
+Dialogue: 0,0:04:37.98,0:04:38.61,C,,0,0,0,,Aslida esa ilmiy ma’lumotlarga ko‘ra,\Norolda oltin {\c&H4AC4FF&}nayzaboshdan{\c&HFFFFFF&} tashqari
+Dialogue: 0,0:04:38.61,0:04:39.05,C,,0,0,0,,Aslida esa ilmiy ma’lumotlarga ko‘ra,\Norolda oltin nayzaboshdan {\c&H4AC4FF&}tashqari{\c&HFFFFFF&}
+Dialogue: 0,0:04:39.05,0:04:39.46,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}yana{\c&HFFFFFF&} bir ilon turi —
+Dialogue: 0,0:04:39.46,0:04:39.80,C,,0,0,0,,yana {\c&H4AC4FF&}bir{\c&HFFFFFF&} ilon turi —
+Dialogue: 0,0:04:39.80,0:04:40.21,C,,0,0,0,,yana bir {\c&H4AC4FF&}ilon{\c&HFFFFFF&} turi —
+Dialogue: 0,0:04:40.21,0:04:40.63,C,,0,0,0,,yana bir ilon {\c&H4AC4FF&}turi{\c&HFFFFFF&} —
+Dialogue: 0,0:04:40.63,0:04:40.80,C,,0,0,0,,yana bir ilon turi {\c&H4AC4FF&}—{\c&HFFFFFF&}
+Dialogue: 0,0:04:40.80,0:04:41.31,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}salyangoz{\c&HFFFFFF&} bilan oziqlanuvchi\Nkichik ilon ham uchraydi.
+Dialogue: 0,0:04:41.31,0:04:41.62,C,,0,0,0,,salyangoz {\c&H4AC4FF&}bilan{\c&HFFFFFF&} oziqlanuvchi\Nkichik ilon ham uchraydi.
+Dialogue: 0,0:04:41.62,0:04:42.27,C,,0,0,0,,salyangoz bilan {\c&H4AC4FF&}oziqlanuvchi{\c&HFFFFFF&}\Nkichik ilon ham uchraydi.
+Dialogue: 0,0:04:42.27,0:04:42.63,C,,0,0,0,,salyangoz bilan oziqlanuvchi\N{\c&H4AC4FF&}kichik{\c&HFFFFFF&} ilon ham uchraydi.
+Dialogue: 0,0:04:42.63,0:04:42.89,C,,0,0,0,,salyangoz bilan oziqlanuvchi\Nkichik {\c&H4AC4FF&}ilon{\c&HFFFFFF&} ham uchraydi.
+Dialogue: 0,0:04:42.89,0:04:43.10,C,,0,0,0,,salyangoz bilan oziqlanuvchi\Nkichik ilon {\c&H4AC4FF&}ham{\c&HFFFFFF&} uchraydi.
+Dialogue: 0,0:04:43.10,0:04:43.70,C,,0,0,0,,salyangoz bilan oziqlanuvchi\Nkichik ilon ham {\c&H4AC4FF&}uchraydi.{\c&HFFFFFF&}
+Dialogue: 0,0:04:44.00,0:04:44.31,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Yana{\c&HFFFFFF&} bir muhim jihat.
+Dialogue: 0,0:04:44.31,0:04:44.55,C,,0,0,0,,Yana {\c&H4AC4FF&}bir{\c&HFFFFFF&} muhim jihat.
+Dialogue: 0,0:04:44.55,0:04:44.92,C,,0,0,0,,Yana bir {\c&H4AC4FF&}muhim{\c&HFFFFFF&} jihat.
+Dialogue: 0,0:04:44.92,0:04:45.45,C,,0,0,0,,Yana bir muhim {\c&H4AC4FF&}jihat.{\c&HFFFFFF&}
+Dialogue: 0,0:04:45.90,0:04:46.32,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Oltin{\c&HFFFFFF&} nayzaboshlar\Nodamlarni ataylab ovlamaydi.
+Dialogue: 0,0:04:46.32,0:04:47.22,C,,0,0,0,,Oltin {\c&H4AC4FF&}nayzaboshlar{\c&HFFFFFF&}\Nodamlarni ataylab ovlamaydi.
+Dialogue: 0,0:04:47.22,0:04:47.92,C,,0,0,0,,Oltin nayzaboshlar\N{\c&H4AC4FF&}odamlarni{\c&HFFFFFF&} ataylab ovlamaydi.
+Dialogue: 0,0:04:47.92,0:04:48.47,C,,0,0,0,,Oltin nayzaboshlar\Nodamlarni {\c&H4AC4FF&}ataylab{\c&HFFFFFF&} ovlamaydi.
+Dialogue: 0,0:04:48.47,0:04:49.36,C,,0,0,0,,Oltin nayzaboshlar\Nodamlarni ataylab {\c&H4AC4FF&}ovlamaydi.{\c&HFFFFFF&}
+Dialogue: 0,0:04:49.36,0:04:49.68,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ular{\c&HFFFFFF&} yovvoyi hayvonlar va\Nqushlar bilan oziqlanadi.
+Dialogue: 0,0:04:49.68,0:04:50.18,C,,0,0,0,,Ular {\c&H4AC4FF&}yovvoyi{\c&HFFFFFF&} hayvonlar va\Nqushlar bilan oziqlanadi.
+Dialogue: 0,0:04:50.18,0:04:50.80,C,,0,0,0,,Ular yovvoyi {\c&H4AC4FF&}hayvonlar{\c&HFFFFFF&} va\Nqushlar bilan oziqlanadi.
+Dialogue: 0,0:04:50.80,0:04:50.99,C,,0,0,0,,Ular yovvoyi hayvonlar {\c&H4AC4FF&}va{\c&HFFFFFF&}\Nqushlar bilan oziqlanadi.
+Dialogue: 0,0:04:50.99,0:04:51.49,C,,0,0,0,,Ular yovvoyi hayvonlar va\N{\c&H4AC4FF&}qushlar{\c&HFFFFFF&} bilan oziqlanadi.
+Dialogue: 0,0:04:51.49,0:04:51.87,C,,0,0,0,,Ular yovvoyi hayvonlar va\Nqushlar {\c&H4AC4FF&}bilan{\c&HFFFFFF&} oziqlanadi.
+Dialogue: 0,0:04:51.87,0:04:52.72,C,,0,0,0,,Ular yovvoyi hayvonlar va\Nqushlar bilan {\c&H4AC4FF&}oziqlanadi.{\c&HFFFFFF&}
+Dialogue: 0,0:04:52.80,0:04:53.07,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Odam{\c&HFFFFFF&} bilan to‘qnashib qolsa, ular uchun\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:53.07,0:04:53.39,C,,0,0,0,,Odam {\c&H4AC4FF&}bilan{\c&HFFFFFF&} to‘qnashib qolsa, ular uchun\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:53.39,0:04:53.98,C,,0,0,0,,Odam bilan {\c&H4AC4FF&}to‘qnashib{\c&HFFFFFF&} qolsa, ular uchun\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:53.98,0:04:54.45,C,,0,0,0,,Odam bilan to‘qnashib {\c&H4AC4FF&}qolsa,{\c&HFFFFFF&} ular uchun\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:54.45,0:04:54.72,C,,0,0,0,,Odam bilan to‘qnashib qolsa, {\c&H4AC4FF&}ular{\c&HFFFFFF&} uchun\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:54.72,0:04:55.04,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular {\c&H4AC4FF&}uchun{\c&HFFFFFF&}\Nham xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:55.04,0:04:55.26,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular uchun\N{\c&H4AC4FF&}ham{\c&HFFFFFF&} xavfli vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:55.26,0:04:55.63,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular uchun\Nham {\c&H4AC4FF&}xavfli{\c&HFFFFFF&} vaziyat bo‘lishi mumkin.
+Dialogue: 0,0:04:55.63,0:04:56.06,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular uchun\Nham xavfli {\c&H4AC4FF&}vaziyat{\c&HFFFFFF&} bo‘lishi mumkin.
+Dialogue: 0,0:04:56.06,0:04:56.54,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular uchun\Nham xavfli vaziyat {\c&H4AC4FF&}bo‘lishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:04:56.54,0:04:57.06,C,,0,0,0,,Odam bilan to‘qnashib qolsa, ular uchun\Nham xavfli vaziyat bo‘lishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:04:57.60,0:04:58.50,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}2026-yilda{\c&HFFFFFF&} chop etilgan ilmiy maqolada
+Dialogue: 0,0:04:58.50,0:04:58.91,C,,0,0,0,,2026-yilda {\c&H4AC4FF&}chop{\c&HFFFFFF&} etilgan ilmiy maqolada
+Dialogue: 0,0:04:58.91,0:04:59.57,C,,0,0,0,,2026-yilda chop {\c&H4AC4FF&}etilgan{\c&HFFFFFF&} ilmiy maqolada
+Dialogue: 0,0:04:59.57,0:05:00.06,C,,0,0,0,,2026-yilda chop etilgan {\c&H4AC4FF&}ilmiy{\c&HFFFFFF&} maqolada
+Dialogue: 0,0:05:00.06,0:05:00.80,C,,0,0,0,,2026-yilda chop etilgan ilmiy {\c&H4AC4FF&}maqolada{\c&HFFFFFF&}
+Dialogue: 0,0:05:01.20,0:05:02.10,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}internetdagi{\c&HFFFFFF&} Ilonlar oroli haqidagi\N230 ta manba tahlil qilingan.
+Dialogue: 0,0:05:02.10,0:05:02.66,C,,0,0,0,,internetdagi {\c&H4AC4FF&}Ilonlar{\c&HFFFFFF&} oroli haqidagi\N230 ta manba tahlil qilingan.
+Dialogue: 0,0:05:02.66,0:05:03.08,C,,0,0,0,,internetdagi Ilonlar {\c&H4AC4FF&}oroli{\c&HFFFFFF&} haqidagi\N230 ta manba tahlil qilingan.
+Dialogue: 0,0:05:03.08,0:05:03.71,C,,0,0,0,,internetdagi Ilonlar oroli {\c&H4AC4FF&}haqidagi{\c&HFFFFFF&}\N230 ta manba tahlil qilingan.
+Dialogue: 0,0:05:03.71,0:05:04.00,C,,0,0,0,,internetdagi Ilonlar oroli haqidagi\N{\c&H4AC4FF&}230{\c&HFFFFFF&} ta manba tahlil qilingan.
+Dialogue: 0,0:05:04.00,0:05:04.22,C,,0,0,0,,internetdagi Ilonlar oroli haqidagi\N230 {\c&H4AC4FF&}ta{\c&HFFFFFF&} manba tahlil qilingan.
+Dialogue: 0,0:05:04.22,0:05:04.64,C,,0,0,0,,internetdagi Ilonlar oroli haqidagi\N230 ta {\c&H4AC4FF&}manba{\c&HFFFFFF&} tahlil qilingan.
+Dialogue: 0,0:05:04.64,0:05:05.13,C,,0,0,0,,internetdagi Ilonlar oroli haqidagi\N230 ta manba {\c&H4AC4FF&}tahlil{\c&HFFFFFF&} qilingan.
+Dialogue: 0,0:05:05.13,0:05:05.95,C,,0,0,0,,internetdagi Ilonlar oroli haqidagi\N230 ta manba tahlil {\c&H4AC4FF&}qilingan.{\c&HFFFFFF&}
+Dialogue: 0,0:05:06.10,0:05:06.96,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Natijada{\c&HFFFFFF&} ularning qariyb 94 foizida
+Dialogue: 0,0:05:06.96,0:05:07.82,C,,0,0,0,,Natijada {\c&H4AC4FF&}ularning{\c&HFFFFFF&} qariyb 94 foizida
+Dialogue: 0,0:05:07.82,0:05:08.49,C,,0,0,0,,Natijada ularning {\c&H4AC4FF&}qariyb{\c&HFFFFFF&} 94 foizida
+Dialogue: 0,0:05:08.49,0:05:08.79,C,,0,0,0,,Natijada ularning qariyb {\c&H4AC4FF&}94{\c&HFFFFFF&} foizida
+Dialogue: 0,0:05:08.79,0:05:09.55,C,,0,0,0,,Natijada ularning qariyb 94 {\c&H4AC4FF&}foizida{\c&HFFFFFF&}
+Dialogue: 0,0:05:09.55,0:05:10.10,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}noto‘g‘ri{\c&HFFFFFF&} ma’lumot borligi aniqlangan.
+Dialogue: 0,0:05:10.10,0:05:10.60,C,,0,0,0,,noto‘g‘ri {\c&H4AC4FF&}ma’lumot{\c&HFFFFFF&} borligi aniqlangan.
+Dialogue: 0,0:05:10.60,0:05:11.04,C,,0,0,0,,noto‘g‘ri ma’lumot {\c&H4AC4FF&}borligi{\c&HFFFFFF&} aniqlangan.
+Dialogue: 0,0:05:11.04,0:05:11.80,C,,0,0,0,,noto‘g‘ri ma’lumot borligi {\c&H4AC4FF&}aniqlangan.{\c&HFFFFFF&}
+Dialogue: 0,0:05:11.90,0:05:12.58,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Demak,{\c&HFFFFFF&} bu orol haqidagi eng katta\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:12.58,0:05:12.82,C,,0,0,0,,Demak, {\c&H4AC4FF&}bu{\c&HFFFFFF&} orol haqidagi eng katta\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:12.82,0:05:13.21,C,,0,0,0,,Demak, bu {\c&H4AC4FF&}orol{\c&HFFFFFF&} haqidagi eng katta\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:13.21,0:05:13.91,C,,0,0,0,,Demak, bu orol {\c&H4AC4FF&}haqidagi{\c&HFFFFFF&} eng katta\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:13.91,0:05:14.23,C,,0,0,0,,Demak, bu orol haqidagi {\c&H4AC4FF&}eng{\c&HFFFFFF&} katta\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:14.23,0:05:14.69,C,,0,0,0,,Demak, bu orol haqidagi eng {\c&H4AC4FF&}katta{\c&HFFFFFF&}\Nsir faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:14.69,0:05:15.01,C,,0,0,0,,Demak, bu orol haqidagi eng katta\N{\c&H4AC4FF&}sir{\c&HFFFFFF&} faqat ilonlarning o‘zida emas,
+Dialogue: 0,0:05:15.01,0:05:15.48,C,,0,0,0,,Demak, bu orol haqidagi eng katta\Nsir {\c&H4AC4FF&}faqat{\c&HFFFFFF&} ilonlarning o‘zida emas,
+Dialogue: 0,0:05:15.48,0:05:16.40,C,,0,0,0,,Demak, bu orol haqidagi eng katta\Nsir faqat {\c&H4AC4FF&}ilonlarning{\c&HFFFFFF&} o‘zida emas,
+Dialogue: 0,0:05:16.40,0:05:16.95,C,,0,0,0,,Demak, bu orol haqidagi eng katta\Nsir faqat ilonlarning {\c&H4AC4FF&}o‘zida{\c&HFFFFFF&} emas,
+Dialogue: 0,0:05:16.95,0:05:17.55,C,,0,0,0,,Demak, bu orol haqidagi eng katta\Nsir faqat ilonlarning o‘zida {\c&H4AC4FF&}emas,{\c&HFFFFFF&}
+Dialogue: 0,0:05:17.60,0:05:18.00,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}balki{\c&HFFFFFF&} odamlar uning haqida qanchalik ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:18.00,0:05:18.53,C,,0,0,0,,balki {\c&H4AC4FF&}odamlar{\c&HFFFFFF&} uning haqida qanchalik ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:18.53,0:05:18.93,C,,0,0,0,,balki odamlar {\c&H4AC4FF&}uning{\c&HFFFFFF&} haqida qanchalik ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:18.93,0:05:19.39,C,,0,0,0,,balki odamlar uning {\c&H4AC4FF&}haqida{\c&HFFFFFF&} qanchalik ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:19.39,0:05:20.05,C,,0,0,0,,balki odamlar uning haqida {\c&H4AC4FF&}qanchalik{\c&HFFFFFF&} ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:20.05,0:05:20.39,C,,0,0,0,,balki odamlar uning haqida qanchalik {\c&H4AC4FF&}ko‘p{\c&HFFFFFF&}\Nnoto‘g‘ri hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:20.39,0:05:21.05,C,,0,0,0,,balki odamlar uning haqida qanchalik ko‘p\N{\c&H4AC4FF&}noto‘g‘ri{\c&HFFFFFF&} hikoyalar tarqatganida hamdir.
+Dialogue: 0,0:05:21.05,0:05:21.70,C,,0,0,0,,balki odamlar uning haqida qanchalik ko‘p\Nnoto‘g‘ri {\c&H4AC4FF&}hikoyalar{\c&HFFFFFF&} tarqatganida hamdir.
+Dialogue: 0,0:05:21.70,0:05:22.55,C,,0,0,0,,balki odamlar uning haqida qanchalik ko‘p\Nnoto‘g‘ri hikoyalar {\c&H4AC4FF&}tarqatganida{\c&HFFFFFF&} hamdir.
+Dialogue: 0,0:05:22.55,0:05:23.20,C,,0,0,0,,balki odamlar uning haqida qanchalik ko‘p\Nnoto‘g‘ri hikoyalar tarqatganida {\c&H4AC4FF&}hamdir.{\c&HFFFFFF&}
+Dialogue: 0,0:05:23.70,0:05:23.99,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Endi{\c&HFFFFFF&} eng kutilmagan tomoniga e’tibor bering.
+Dialogue: 0,0:05:23.99,0:05:24.22,C,,0,0,0,,Endi {\c&H4AC4FF&}eng{\c&HFFFFFF&} kutilmagan tomoniga e’tibor bering.
+Dialogue: 0,0:05:24.22,0:05:24.84,C,,0,0,0,,Endi eng {\c&H4AC4FF&}kutilmagan{\c&HFFFFFF&} tomoniga e’tibor bering.
+Dialogue: 0,0:05:24.84,0:05:25.35,C,,0,0,0,,Endi eng kutilmagan {\c&H4AC4FF&}tomoniga{\c&HFFFFFF&} e’tibor bering.
+Dialogue: 0,0:05:25.35,0:05:25.80,C,,0,0,0,,Endi eng kutilmagan tomoniga {\c&H4AC4FF&}e’tibor{\c&HFFFFFF&} bering.
+Dialogue: 0,0:05:25.80,0:05:26.35,C,,0,0,0,,Endi eng kutilmagan tomoniga e’tibor {\c&H4AC4FF&}bering.{\c&HFFFFFF&}
+Dialogue: 0,0:05:26.80,0:05:27.00,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Biz{\c&HFFFFFF&} bu ilonlardan qo‘rqishimiz mumkin,
+Dialogue: 0,0:05:27.00,0:05:27.15,C,,0,0,0,,Biz {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilonlardan qo‘rqishimiz mumkin,
+Dialogue: 0,0:05:27.15,0:05:27.67,C,,0,0,0,,Biz bu {\c&H4AC4FF&}ilonlardan{\c&HFFFFFF&} qo‘rqishimiz mumkin,
+Dialogue: 0,0:05:27.67,0:05:28.28,C,,0,0,0,,Biz bu ilonlardan {\c&H4AC4FF&}qo‘rqishimiz{\c&HFFFFFF&} mumkin,
+Dialogue: 0,0:05:28.28,0:05:28.75,C,,0,0,0,,Biz bu ilonlardan qo‘rqishimiz {\c&H4AC4FF&}mumkin,{\c&HFFFFFF&}
+Dialogue: 0,0:05:28.80,0:05:29.26,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}lekin{\c&HFFFFFF&} ular ham tabiatning muhim bir qismi.
+Dialogue: 0,0:05:29.26,0:05:29.64,C,,0,0,0,,lekin {\c&H4AC4FF&}ular{\c&HFFFFFF&} ham tabiatning muhim bir qismi.
+Dialogue: 0,0:05:29.64,0:05:29.95,C,,0,0,0,,lekin ular {\c&H4AC4FF&}ham{\c&HFFFFFF&} tabiatning muhim bir qismi.
+Dialogue: 0,0:05:29.95,0:05:30.77,C,,0,0,0,,lekin ular ham {\c&H4AC4FF&}tabiatning{\c&HFFFFFF&} muhim bir qismi.
+Dialogue: 0,0:05:30.77,0:05:31.23,C,,0,0,0,,lekin ular ham tabiatning {\c&H4AC4FF&}muhim{\c&HFFFFFF&} bir qismi.
+Dialogue: 0,0:05:31.23,0:05:31.54,C,,0,0,0,,lekin ular ham tabiatning muhim {\c&H4AC4FF&}bir{\c&HFFFFFF&} qismi.
+Dialogue: 0,0:05:31.54,0:05:32.20,C,,0,0,0,,lekin ular ham tabiatning muhim bir {\c&H4AC4FF&}qismi.{\c&HFFFFFF&}
+Dialogue: 0,0:05:32.50,0:05:32.87,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Oltin{\c&HFFFFFF&} nayzabosh juda kam\Nuchraydigan tur bo‘lib,
+Dialogue: 0,0:05:32.87,0:05:33.49,C,,0,0,0,,Oltin {\c&H4AC4FF&}nayzabosh{\c&HFFFFFF&} juda kam\Nuchraydigan tur bo‘lib,
+Dialogue: 0,0:05:33.49,0:05:33.80,C,,0,0,0,,Oltin nayzabosh {\c&H4AC4FF&}juda{\c&HFFFFFF&} kam\Nuchraydigan tur bo‘lib,
+Dialogue: 0,0:05:33.80,0:05:34.06,C,,0,0,0,,Oltin nayzabosh juda {\c&H4AC4FF&}kam{\c&HFFFFFF&}\Nuchraydigan tur bo‘lib,
+Dialogue: 0,0:05:34.06,0:05:34.79,C,,0,0,0,,Oltin nayzabosh juda kam\N{\c&H4AC4FF&}uchraydigan{\c&HFFFFFF&} tur bo‘lib,
+Dialogue: 0,0:05:34.79,0:05:35.05,C,,0,0,0,,Oltin nayzabosh juda kam\Nuchraydigan {\c&H4AC4FF&}tur{\c&HFFFFFF&} bo‘lib,
+Dialogue: 0,0:05:35.05,0:05:35.65,C,,0,0,0,,Oltin nayzabosh juda kam\Nuchraydigan tur {\c&H4AC4FF&}bo‘lib,{\c&HFFFFFF&}
+Dialogue: 0,0:05:35.65,0:05:36.07,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}yo‘qolib{\c&HFFFFFF&} ketishi xavfi ostida.
+Dialogue: 0,0:05:36.07,0:05:36.45,C,,0,0,0,,yo‘qolib {\c&H4AC4FF&}ketishi{\c&HFFFFFF&} xavfi ostida.
+Dialogue: 0,0:05:36.45,0:05:36.74,C,,0,0,0,,yo‘qolib ketishi {\c&H4AC4FF&}xavfi{\c&HFFFFFF&} ostida.
+Dialogue: 0,0:05:36.74,0:05:37.20,C,,0,0,0,,yo‘qolib ketishi xavfi {\c&H4AC4FF&}ostida.{\c&HFFFFFF&}
+Dialogue: 0,0:05:37.50,0:05:38.04,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ularning{\c&HFFFFFF&} yashash hududi juda kichik,
+Dialogue: 0,0:05:38.04,0:05:38.53,C,,0,0,0,,Ularning {\c&H4AC4FF&}yashash{\c&HFFFFFF&} hududi juda kichik,
+Dialogue: 0,0:05:38.53,0:05:38.95,C,,0,0,0,,Ularning yashash {\c&H4AC4FF&}hududi{\c&HFFFFFF&} juda kichik,
+Dialogue: 0,0:05:38.95,0:05:39.26,C,,0,0,0,,Ularning yashash hududi {\c&H4AC4FF&}juda{\c&HFFFFFF&} kichik,
+Dialogue: 0,0:05:39.26,0:05:39.85,C,,0,0,0,,Ularning yashash hududi juda {\c&H4AC4FF&}kichik,{\c&HFFFFFF&}
+Dialogue: 0,0:05:39.90,0:05:40.37,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}deyarli{\c&HFFFFFF&} faqat shu orol bilan cheklangan.
+Dialogue: 0,0:05:40.37,0:05:40.72,C,,0,0,0,,deyarli {\c&H4AC4FF&}faqat{\c&HFFFFFF&} shu orol bilan cheklangan.
+Dialogue: 0,0:05:40.72,0:05:40.96,C,,0,0,0,,deyarli faqat {\c&H4AC4FF&}shu{\c&HFFFFFF&} orol bilan cheklangan.
+Dialogue: 0,0:05:40.96,0:05:41.25,C,,0,0,0,,deyarli faqat shu {\c&H4AC4FF&}orol{\c&HFFFFFF&} bilan cheklangan.
+Dialogue: 0,0:05:41.25,0:05:41.60,C,,0,0,0,,deyarli faqat shu orol {\c&H4AC4FF&}bilan{\c&HFFFFFF&} cheklangan.
+Dialogue: 0,0:05:41.60,0:05:42.40,C,,0,0,0,,deyarli faqat shu orol bilan {\c&H4AC4FF&}cheklangan.{\c&HFFFFFF&}
+Dialogue: 0,0:05:42.44,0:05:42.80,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Agar{\c&HFFFFFF&} o‘rmonlar yo‘q qilinsa,\Nilonlar noqonuniy ovlansa
+Dialogue: 0,0:05:42.80,0:05:43.50,C,,0,0,0,,Agar {\c&H4AC4FF&}o‘rmonlar{\c&HFFFFFF&} yo‘q qilinsa,\Nilonlar noqonuniy ovlansa
+Dialogue: 0,0:05:43.50,0:05:43.86,C,,0,0,0,,Agar o‘rmonlar {\c&H4AC4FF&}yo‘q{\c&HFFFFFF&} qilinsa,\Nilonlar noqonuniy ovlansa
+Dialogue: 0,0:05:43.86,0:05:44.62,C,,0,0,0,,Agar o‘rmonlar yo‘q {\c&H4AC4FF&}qilinsa,{\c&HFFFFFF&}\Nilonlar noqonuniy ovlansa
+Dialogue: 0,0:05:44.62,0:05:45.18,C,,0,0,0,,Agar o‘rmonlar yo‘q qilinsa,\N{\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} noqonuniy ovlansa
+Dialogue: 0,0:05:45.18,0:05:45.89,C,,0,0,0,,Agar o‘rmonlar yo‘q qilinsa,\Nilonlar {\c&H4AC4FF&}noqonuniy{\c&HFFFFFF&} ovlansa
+Dialogue: 0,0:05:45.89,0:05:46.45,C,,0,0,0,,Agar o‘rmonlar yo‘q qilinsa,\Nilonlar noqonuniy {\c&H4AC4FF&}ovlansa{\c&HFFFFFF&}
+Dialogue: 0,0:05:46.45,0:05:46.70,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}yoki{\c&HFFFFFF&} ularning tabiiy\Nmuhitiga zarar yetkazilsa,
+Dialogue: 0,0:05:46.70,0:05:47.16,C,,0,0,0,,yoki {\c&H4AC4FF&}ularning{\c&HFFFFFF&} tabiiy\Nmuhitiga zarar yetkazilsa,
+Dialogue: 0,0:05:47.16,0:05:47.51,C,,0,0,0,,yoki ularning {\c&H4AC4FF&}tabiiy{\c&HFFFFFF&}\Nmuhitiga zarar yetkazilsa,
+Dialogue: 0,0:05:47.51,0:05:47.96,C,,0,0,0,,yoki ularning tabiiy\N{\c&H4AC4FF&}muhitiga{\c&HFFFFFF&} zarar yetkazilsa,
+Dialogue: 0,0:05:47.96,0:05:48.26,C,,0,0,0,,yoki ularning tabiiy\Nmuhitiga {\c&H4AC4FF&}zarar{\c&HFFFFFF&} yetkazilsa,
+Dialogue: 0,0:05:48.26,0:05:48.95,C,,0,0,0,,yoki ularning tabiiy\Nmuhitiga zarar {\c&H4AC4FF&}yetkazilsa,{\c&HFFFFFF&}
+Dialogue: 0,0:05:49.00,0:05:49.23,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}bu{\c&HFFFFFF&} noyob turning kelajagi xavf ostida qoladi.
+Dialogue: 0,0:05:49.23,0:05:49.69,C,,0,0,0,,bu {\c&H4AC4FF&}noyob{\c&HFFFFFF&} turning kelajagi xavf ostida qoladi.
+Dialogue: 0,0:05:49.69,0:05:50.29,C,,0,0,0,,bu noyob {\c&H4AC4FF&}turning{\c&HFFFFFF&} kelajagi xavf ostida qoladi.
+Dialogue: 0,0:05:50.29,0:05:50.96,C,,0,0,0,,bu noyob turning {\c&H4AC4FF&}kelajagi{\c&HFFFFFF&} xavf ostida qoladi.
+Dialogue: 0,0:05:50.96,0:05:51.34,C,,0,0,0,,bu noyob turning kelajagi {\c&H4AC4FF&}xavf{\c&HFFFFFF&} ostida qoladi.
+Dialogue: 0,0:05:51.34,0:05:51.87,C,,0,0,0,,bu noyob turning kelajagi xavf {\c&H4AC4FF&}ostida{\c&HFFFFFF&} qoladi.
+Dialogue: 0,0:05:51.87,0:05:52.60,C,,0,0,0,,bu noyob turning kelajagi xavf ostida {\c&H4AC4FF&}qoladi.{\c&HFFFFFF&}
+Dialogue: 0,0:05:52.80,0:05:53.27,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Olimlar{\c&HFFFFFF&} esa bu ilonlarni\No‘rganishda davom etmoqda.
+Dialogue: 0,0:05:53.27,0:05:53.51,C,,0,0,0,,Olimlar {\c&H4AC4FF&}esa{\c&HFFFFFF&} bu ilonlarni\No‘rganishda davom etmoqda.
+Dialogue: 0,0:05:53.51,0:05:53.69,C,,0,0,0,,Olimlar esa {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilonlarni\No‘rganishda davom etmoqda.
+Dialogue: 0,0:05:53.69,0:05:54.27,C,,0,0,0,,Olimlar esa bu {\c&H4AC4FF&}ilonlarni{\c&HFFFFFF&}\No‘rganishda davom etmoqda.
+Dialogue: 0,0:05:54.27,0:05:54.96,C,,0,0,0,,Olimlar esa bu ilonlarni\N{\c&H4AC4FF&}o‘rganishda{\c&HFFFFFF&} davom etmoqda.
+Dialogue: 0,0:05:54.96,0:05:55.31,C,,0,0,0,,Olimlar esa bu ilonlarni\No‘rganishda {\c&H4AC4FF&}davom{\c&HFFFFFF&} etmoqda.
+Dialogue: 0,0:05:55.31,0:05:55.94,C,,0,0,0,,Olimlar esa bu ilonlarni\No‘rganishda davom {\c&H4AC4FF&}etmoqda.{\c&HFFFFFF&}
+Dialogue: 0,0:05:56.06,0:05:56.48,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Chunki{\c&HFFFFFF&} ularning zahari tarkibidagi\Nmoddalar ilm-fan uchun ham qiziqarli.
+Dialogue: 0,0:05:56.48,0:05:57.02,C,,0,0,0,,Chunki {\c&H4AC4FF&}ularning{\c&HFFFFFF&} zahari tarkibidagi\Nmoddalar ilm-fan uchun ham qiziqarli.
+Dialogue: 0,0:05:57.02,0:05:57.45,C,,0,0,0,,Chunki ularning {\c&H4AC4FF&}zahari{\c&HFFFFFF&} tarkibidagi\Nmoddalar ilm-fan uchun ham qiziqarli.
+Dialogue: 0,0:05:57.45,0:05:58.16,C,,0,0,0,,Chunki ularning zahari {\c&H4AC4FF&}tarkibidagi{\c&HFFFFFF&}\Nmoddalar ilm-fan uchun ham qiziqarli.
+Dialogue: 0,0:05:58.16,0:05:58.70,C,,0,0,0,,Chunki ularning zahari tarkibidagi\N{\c&H4AC4FF&}moddalar{\c&HFFFFFF&} ilm-fan uchun ham qiziqarli.
+Dialogue: 0,0:05:58.70,0:05:59.19,C,,0,0,0,,Chunki ularning zahari tarkibidagi\Nmoddalar {\c&H4AC4FF&}ilm-fan{\c&HFFFFFF&} uchun ham qiziqarli.
+Dialogue: 0,0:05:59.19,0:05:59.55,C,,0,0,0,,Chunki ularning zahari tarkibidagi\Nmoddalar ilm-fan {\c&H4AC4FF&}uchun{\c&HFFFFFF&} ham qiziqarli.
+Dialogue: 0,0:05:59.55,0:05:59.80,C,,0,0,0,,Chunki ularning zahari tarkibidagi\Nmoddalar ilm-fan uchun {\c&H4AC4FF&}ham{\c&HFFFFFF&} qiziqarli.
+Dialogue: 0,0:05:59.80,0:06:00.56,C,,0,0,0,,Chunki ularning zahari tarkibidagi\Nmoddalar ilm-fan uchun ham {\c&H4AC4FF&}qiziqarli.{\c&HFFFFFF&}
+Dialogue: 0,0:06:01.10,0:06:01.44,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilon{\c&HFFFFFF&} zahari faqat xavf emas,
+Dialogue: 0,0:06:01.44,0:06:01.90,C,,0,0,0,,Ilon {\c&H4AC4FF&}zahari{\c&HFFFFFF&} faqat xavf emas,
+Dialogue: 0,0:06:01.90,0:06:02.30,C,,0,0,0,,Ilon zahari {\c&H4AC4FF&}faqat{\c&HFFFFFF&} xavf emas,
+Dialogue: 0,0:06:02.30,0:06:02.63,C,,0,0,0,,Ilon zahari faqat {\c&H4AC4FF&}xavf{\c&HFFFFFF&} emas,
+Dialogue: 0,0:06:02.63,0:06:03.15,C,,0,0,0,,Ilon zahari faqat xavf {\c&H4AC4FF&}emas,{\c&HFFFFFF&}
+Dialogue: 0,0:06:03.20,0:06:03.42,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}uni{\c&HFFFFFF&} o‘rganish orqali biologiya va tibbiyot\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:03.42,0:06:03.95,C,,0,0,0,,uni {\c&H4AC4FF&}o‘rganish{\c&HFFFFFF&} orqali biologiya va tibbiyot\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:03.95,0:06:04.32,C,,0,0,0,,uni o‘rganish {\c&H4AC4FF&}orqali{\c&HFFFFFF&} biologiya va tibbiyot\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:04.32,0:06:04.85,C,,0,0,0,,uni o‘rganish orqali {\c&H4AC4FF&}biologiya{\c&HFFFFFF&} va tibbiyot\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:04.85,0:06:05.01,C,,0,0,0,,uni o‘rganish orqali biologiya {\c&H4AC4FF&}va{\c&HFFFFFF&} tibbiyot\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:05.01,0:06:05.49,C,,0,0,0,,uni o‘rganish orqali biologiya va {\c&H4AC4FF&}tibbiyot{\c&HFFFFFF&}\Nuchun muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:05.49,0:06:05.81,C,,0,0,0,,uni o‘rganish orqali biologiya va tibbiyot\N{\c&H4AC4FF&}uchun{\c&HFFFFFF&} muhim ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:05.81,0:06:06.13,C,,0,0,0,,uni o‘rganish orqali biologiya va tibbiyot\Nuchun {\c&H4AC4FF&}muhim{\c&HFFFFFF&} ma’lumotlar olish mumkin.
+Dialogue: 0,0:06:06.13,0:06:06.76,C,,0,0,0,,uni o‘rganish orqali biologiya va tibbiyot\Nuchun muhim {\c&H4AC4FF&}ma’lumotlar{\c&HFFFFFF&} olish mumkin.
+Dialogue: 0,0:06:06.76,0:06:07.08,C,,0,0,0,,uni o‘rganish orqali biologiya va tibbiyot\Nuchun muhim ma’lumotlar {\c&H4AC4FF&}olish{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:06:07.08,0:06:07.60,C,,0,0,0,,uni o‘rganish orqali biologiya va tibbiyot\Nuchun muhim ma’lumotlar olish {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:06:07.66,0:06:08.15,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Shuning{\c&HFFFFFF&} uchun bu orolni odamlar\Nuchun xavfli joy deb emas,
+Dialogue: 0,0:06:08.15,0:06:08.53,C,,0,0,0,,Shuning {\c&H4AC4FF&}uchun{\c&HFFFFFF&} bu orolni odamlar\Nuchun xavfli joy deb emas,
+Dialogue: 0,0:06:08.53,0:06:08.72,C,,0,0,0,,Shuning uchun {\c&H4AC4FF&}bu{\c&HFFFFFF&} orolni odamlar\Nuchun xavfli joy deb emas,
+Dialogue: 0,0:06:08.72,0:06:09.16,C,,0,0,0,,Shuning uchun bu {\c&H4AC4FF&}orolni{\c&HFFFFFF&} odamlar\Nuchun xavfli joy deb emas,
+Dialogue: 0,0:06:09.16,0:06:09.65,C,,0,0,0,,Shuning uchun bu orolni {\c&H4AC4FF&}odamlar{\c&HFFFFFF&}\Nuchun xavfli joy deb emas,
+Dialogue: 0,0:06:09.65,0:06:10.03,C,,0,0,0,,Shuning uchun bu orolni odamlar\N{\c&H4AC4FF&}uchun{\c&HFFFFFF&} xavfli joy deb emas,
+Dialogue: 0,0:06:10.03,0:06:10.46,C,,0,0,0,,Shuning uchun bu orolni odamlar\Nuchun {\c&H4AC4FF&}xavfli{\c&HFFFFFF&} joy deb emas,
+Dialogue: 0,0:06:10.46,0:06:10.71,C,,0,0,0,,Shuning uchun bu orolni odamlar\Nuchun xavfli {\c&H4AC4FF&}joy{\c&HFFFFFF&} deb emas,
+Dialogue: 0,0:06:10.71,0:06:10.97,C,,0,0,0,,Shuning uchun bu orolni odamlar\Nuchun xavfli joy {\c&H4AC4FF&}deb{\c&HFFFFFF&} emas,
+Dialogue: 0,0:06:10.97,0:06:11.45,C,,0,0,0,,Shuning uchun bu orolni odamlar\Nuchun xavfli joy deb {\c&H4AC4FF&}emas,{\c&HFFFFFF&}
+Dialogue: 0,0:06:11.50,0:06:12.17,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}tabiatning{\c&HFFFFFF&} noyob laboratoriyasi\Ndeb ham ko‘rish kerak.
+Dialogue: 0,0:06:12.17,0:06:12.55,C,,0,0,0,,tabiatning {\c&H4AC4FF&}noyob{\c&HFFFFFF&} laboratoriyasi\Ndeb ham ko‘rish kerak.
+Dialogue: 0,0:06:12.55,0:06:13.46,C,,0,0,0,,tabiatning noyob {\c&H4AC4FF&}laboratoriyasi{\c&HFFFFFF&}\Ndeb ham ko‘rish kerak.
+Dialogue: 0,0:06:13.46,0:06:13.71,C,,0,0,0,,tabiatning noyob laboratoriyasi\N{\c&H4AC4FF&}deb{\c&HFFFFFF&} ham ko‘rish kerak.
+Dialogue: 0,0:06:13.71,0:06:13.97,C,,0,0,0,,tabiatning noyob laboratoriyasi\Ndeb {\c&H4AC4FF&}ham{\c&HFFFFFF&} ko‘rish kerak.
+Dialogue: 0,0:06:13.97,0:06:14.46,C,,0,0,0,,tabiatning noyob laboratoriyasi\Ndeb ham {\c&H4AC4FF&}ko‘rish{\c&HFFFFFF&} kerak.
+Dialogue: 0,0:06:14.46,0:06:15.00,C,,0,0,0,,tabiatning noyob laboratoriyasi\Ndeb ham ko‘rish {\c&H4AC4FF&}kerak.{\c&HFFFFFF&}
+Dialogue: 0,0:06:15.24,0:06:15.89,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Xullas,{\c&HFFFFFF&} Braziliya sohillari\Nyaqinidagi bu kichik orol
+Dialogue: 0,0:06:15.89,0:06:16.55,C,,0,0,0,,Xullas, {\c&H4AC4FF&}Braziliya{\c&HFFFFFF&} sohillari\Nyaqinidagi bu kichik orol
+Dialogue: 0,0:06:16.55,0:06:17.21,C,,0,0,0,,Xullas, Braziliya {\c&H4AC4FF&}sohillari{\c&HFFFFFF&}\Nyaqinidagi bu kichik orol
+Dialogue: 0,0:06:17.21,0:06:17.94,C,,0,0,0,,Xullas, Braziliya sohillari\N{\c&H4AC4FF&}yaqinidagi{\c&HFFFFFF&} bu kichik orol
+Dialogue: 0,0:06:17.94,0:06:18.15,C,,0,0,0,,Xullas, Braziliya sohillari\Nyaqinidagi {\c&H4AC4FF&}bu{\c&HFFFFFF&} kichik orol
+Dialogue: 0,0:06:18.15,0:06:18.61,C,,0,0,0,,Xullas, Braziliya sohillari\Nyaqinidagi bu {\c&H4AC4FF&}kichik{\c&HFFFFFF&} orol
+Dialogue: 0,0:06:18.61,0:06:18.95,C,,0,0,0,,Xullas, Braziliya sohillari\Nyaqinidagi bu kichik {\c&H4AC4FF&}orol{\c&HFFFFFF&}
+Dialogue: 0,0:06:19.00,0:06:19.31,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}bizga{\c&HFFFFFF&} bir narsani ko‘rsatadi.
+Dialogue: 0,0:06:19.31,0:06:19.53,C,,0,0,0,,bizga {\c&H4AC4FF&}bir{\c&HFFFFFF&} narsani ko‘rsatadi.
+Dialogue: 0,0:06:19.53,0:06:19.94,C,,0,0,0,,bizga bir {\c&H4AC4FF&}narsani{\c&HFFFFFF&} ko‘rsatadi.
+Dialogue: 0,0:06:19.94,0:06:20.65,C,,0,0,0,,bizga bir narsani {\c&H4AC4FF&}ko‘rsatadi.{\c&HFFFFFF&}
+Dialogue: 0,0:06:20.76,0:06:21.23,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Tabiat{\c&HFFFFFF&} ba’zan inson tasavvuridan\Nham hayratli bo‘lishi mumkin.
+Dialogue: 0,0:06:21.23,0:06:21.70,C,,0,0,0,,Tabiat {\c&H4AC4FF&}ba’zan{\c&HFFFFFF&} inson tasavvuridan\Nham hayratli bo‘lishi mumkin.
+Dialogue: 0,0:06:21.70,0:06:22.11,C,,0,0,0,,Tabiat ba’zan {\c&H4AC4FF&}inson{\c&HFFFFFF&} tasavvuridan\Nham hayratli bo‘lishi mumkin.
+Dialogue: 0,0:06:22.11,0:06:22.97,C,,0,0,0,,Tabiat ba’zan inson {\c&H4AC4FF&}tasavvuridan{\c&HFFFFFF&}\Nham hayratli bo‘lishi mumkin.
+Dialogue: 0,0:06:22.97,0:06:23.24,C,,0,0,0,,Tabiat ba’zan inson tasavvuridan\N{\c&H4AC4FF&}ham{\c&HFFFFFF&} hayratli bo‘lishi mumkin.
+Dialogue: 0,0:06:23.24,0:06:23.85,C,,0,0,0,,Tabiat ba’zan inson tasavvuridan\Nham {\c&H4AC4FF&}hayratli{\c&HFFFFFF&} bo‘lishi mumkin.
+Dialogue: 0,0:06:23.85,0:06:24.45,C,,0,0,0,,Tabiat ba’zan inson tasavvuridan\Nham hayratli {\c&H4AC4FF&}bo‘lishi{\c&HFFFFFF&} mumkin.
+Dialogue: 0,0:06:24.45,0:06:25.10,C,,0,0,0,,Tabiat ba’zan inson tasavvuridan\Nham hayratli bo‘lishi {\c&H4AC4FF&}mumkin.{\c&HFFFFFF&}
+Dialogue: 0,0:06:25.50,0:06:25.75,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Bir{\c&HFFFFFF&} qarashda jannatga o‘xshagan joy
+Dialogue: 0,0:06:25.75,0:06:26.30,C,,0,0,0,,Bir {\c&H4AC4FF&}qarashda{\c&HFFFFFF&} jannatga o‘xshagan joy
+Dialogue: 0,0:06:26.30,0:06:26.84,C,,0,0,0,,Bir qarashda {\c&H4AC4FF&}jannatga{\c&HFFFFFF&} o‘xshagan joy
+Dialogue: 0,0:06:26.84,0:06:27.45,C,,0,0,0,,Bir qarashda jannatga {\c&H4AC4FF&}o‘xshagan{\c&HFFFFFF&} joy
+Dialogue: 0,0:06:27.45,0:06:27.70,C,,0,0,0,,Bir qarashda jannatga o‘xshagan {\c&H4AC4FF&}joy{\c&HFFFFFF&}
+Dialogue: 0,0:06:27.70,0:06:28.27,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}aslida{\c&HFFFFFF&} noyob zaharli ilonlarning uyidir.
+Dialogue: 0,0:06:28.27,0:06:28.76,C,,0,0,0,,aslida {\c&H4AC4FF&}noyob{\c&HFFFFFF&} zaharli ilonlarning uyidir.
+Dialogue: 0,0:06:28.76,0:06:29.41,C,,0,0,0,,aslida noyob {\c&H4AC4FF&}zaharli{\c&HFFFFFF&} ilonlarning uyidir.
+Dialogue: 0,0:06:29.41,0:06:30.37,C,,0,0,0,,aslida noyob zaharli {\c&H4AC4FF&}ilonlarning{\c&HFFFFFF&} uyidir.
+Dialogue: 0,0:06:30.37,0:06:31.16,C,,0,0,0,,aslida noyob zaharli ilonlarning {\c&H4AC4FF&}uyidir.{\c&HFFFFFF&}
+Dialogue: 0,0:06:31.60,0:06:31.90,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ammo{\c&HFFFFFF&} bu ilonlar yovuz maxluqlar emas.
+Dialogue: 0,0:06:31.90,0:06:32.09,C,,0,0,0,,Ammo {\c&H4AC4FF&}bu{\c&HFFFFFF&} ilonlar yovuz maxluqlar emas.
+Dialogue: 0,0:06:32.09,0:06:32.57,C,,0,0,0,,Ammo bu {\c&H4AC4FF&}ilonlar{\c&HFFFFFF&} yovuz maxluqlar emas.
+Dialogue: 0,0:06:32.57,0:06:32.93,C,,0,0,0,,Ammo bu ilonlar {\c&H4AC4FF&}yovuz{\c&HFFFFFF&} maxluqlar emas.
+Dialogue: 0,0:06:32.93,0:06:33.53,C,,0,0,0,,Ammo bu ilonlar yovuz {\c&H4AC4FF&}maxluqlar{\c&HFFFFFF&} emas.
+Dialogue: 0,0:06:33.53,0:06:34.00,C,,0,0,0,,Ammo bu ilonlar yovuz maxluqlar {\c&H4AC4FF&}emas.{\c&HFFFFFF&}
+Dialogue: 0,0:06:34.00,0:06:34.33,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ular{\c&HFFFFFF&} shunchaki o‘z yashash hududida\Nhayot kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:34.33,0:06:34.97,C,,0,0,0,,Ular {\c&H4AC4FF&}shunchaki{\c&HFFFFFF&} o‘z yashash hududida\Nhayot kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:34.97,0:06:35.24,C,,0,0,0,,Ular shunchaki {\c&H4AC4FF&}o‘z{\c&HFFFFFF&} yashash hududida\Nhayot kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:35.24,0:06:35.76,C,,0,0,0,,Ular shunchaki o‘z {\c&H4AC4FF&}yashash{\c&HFFFFFF&} hududida\Nhayot kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:35.76,0:06:36.34,C,,0,0,0,,Ular shunchaki o‘z yashash {\c&H4AC4FF&}hududida{\c&HFFFFFF&}\Nhayot kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:36.34,0:06:36.73,C,,0,0,0,,Ular shunchaki o‘z yashash hududida\N{\c&H4AC4FF&}hayot{\c&HFFFFFF&} kechirayotgan jonivorlardir.
+Dialogue: 0,0:06:36.73,0:06:37.63,C,,0,0,0,,Ular shunchaki o‘z yashash hududida\Nhayot {\c&H4AC4FF&}kechirayotgan{\c&HFFFFFF&} jonivorlardir.
+Dialogue: 0,0:06:37.63,0:06:38.70,C,,0,0,0,,Ular shunchaki o‘z yashash hududida\Nhayot kechirayotgan {\c&H4AC4FF&}jonivorlardir.{\c&HFFFFFF&}
+Dialogue: 0,0:06:39.10,0:06:39.64,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Siz-chi,{\c&HFFFFFF&} agar imkoningiz bo‘lsa,
+Dialogue: 0,0:06:39.64,0:06:39.90,C,,0,0,0,,Siz-chi, {\c&H4AC4FF&}agar{\c&HFFFFFF&} imkoningiz bo‘lsa,
+Dialogue: 0,0:06:39.90,0:06:40.46,C,,0,0,0,,Siz-chi, agar {\c&H4AC4FF&}imkoningiz{\c&HFFFFFF&} bo‘lsa,
+Dialogue: 0,0:06:40.46,0:06:40.95,C,,0,0,0,,Siz-chi, agar imkoningiz {\c&H4AC4FF&}bo‘lsa,{\c&HFFFFFF&}
+Dialogue: 0,0:06:41.00,0:06:41.43,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Ilonlar{\c&HFFFFFF&} orolini uzoqdan\Nko‘rishni xohlarmidingiz?
+Dialogue: 0,0:06:41.43,0:06:41.87,C,,0,0,0,,Ilonlar {\c&H4AC4FF&}orolini{\c&HFFFFFF&} uzoqdan\Nko‘rishni xohlarmidingiz?
+Dialogue: 0,0:06:41.87,0:06:42.30,C,,0,0,0,,Ilonlar orolini {\c&H4AC4FF&}uzoqdan{\c&HFFFFFF&}\Nko‘rishni xohlarmidingiz?
+Dialogue: 0,0:06:42.30,0:06:42.85,C,,0,0,0,,Ilonlar orolini uzoqdan\N{\c&H4AC4FF&}ko‘rishni{\c&HFFFFFF&} xohlarmidingiz?
+Dialogue: 0,0:06:42.85,0:06:43.80,C,,0,0,0,,Ilonlar orolini uzoqdan\Nko‘rishni {\c&H4AC4FF&}xohlarmidingiz?{\c&HFFFFFF&}
+Dialogue: 0,0:06:44.00,0:06:44.51,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Fikringizni{\c&HFFFFFF&} izohlarda yozib qoldiring.
+Dialogue: 0,0:06:44.51,0:06:44.94,C,,0,0,0,,Fikringizni {\c&H4AC4FF&}izohlarda{\c&HFFFFFF&} yozib qoldiring.
+Dialogue: 0,0:06:44.94,0:06:45.20,C,,0,0,0,,Fikringizni izohlarda {\c&H4AC4FF&}yozib{\c&HFFFFFF&} qoldiring.
+Dialogue: 0,0:06:45.20,0:06:45.75,C,,0,0,0,,Fikringizni izohlarda yozib {\c&H4AC4FF&}qoldiring.{\c&HFFFFFF&}
+Dialogue: 0,0:06:45.80,0:06:46.11,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}Agar{\c&HFFFFFF&} shunday sirli va\Nhayratlanarli joylar haqida
+Dialogue: 0,0:06:46.11,0:06:46.61,C,,0,0,0,,Agar {\c&H4AC4FF&}shunday{\c&HFFFFFF&} sirli va\Nhayratlanarli joylar haqida
+Dialogue: 0,0:06:46.61,0:06:46.98,C,,0,0,0,,Agar shunday {\c&H4AC4FF&}sirli{\c&HFFFFFF&} va\Nhayratlanarli joylar haqida
+Dialogue: 0,0:06:46.98,0:06:47.18,C,,0,0,0,,Agar shunday sirli {\c&H4AC4FF&}va{\c&HFFFFFF&}\Nhayratlanarli joylar haqida
+Dialogue: 0,0:06:47.18,0:06:48.03,C,,0,0,0,,Agar shunday sirli va\N{\c&H4AC4FF&}hayratlanarli{\c&HFFFFFF&} joylar haqida
+Dialogue: 0,0:06:48.03,0:06:48.47,C,,0,0,0,,Agar shunday sirli va\Nhayratlanarli {\c&H4AC4FF&}joylar{\c&HFFFFFF&} haqida
+Dialogue: 0,0:06:48.47,0:06:48.90,C,,0,0,0,,Agar shunday sirli va\Nhayratlanarli joylar {\c&H4AC4FF&}haqida{\c&HFFFFFF&}
+Dialogue: 0,0:06:48.90,0:06:49.15,C,,0,0,0,,{\fad(90,0)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\c&H4AC4FF&}yana{\c&HFFFFFF&} videolar ko‘rishni\Nistasangiz, kanalga obuna bo‘ling.
+Dialogue: 0,0:06:49.15,0:06:49.60,C,,0,0,0,,yana {\c&H4AC4FF&}videolar{\c&HFFFFFF&} ko‘rishni\Nistasangiz, kanalga obuna bo‘ling.
+Dialogue: 0,0:06:49.60,0:06:50.09,C,,0,0,0,,yana videolar {\c&H4AC4FF&}ko‘rishni{\c&HFFFFFF&}\Nistasangiz, kanalga obuna bo‘ling.
+Dialogue: 0,0:06:50.09,0:06:50.77,C,,0,0,0,,yana videolar ko‘rishni\N{\c&H4AC4FF&}istasangiz,{\c&HFFFFFF&} kanalga obuna bo‘ling.
+Dialogue: 0,0:06:50.77,0:06:51.17,C,,0,0,0,,yana videolar ko‘rishni\Nistasangiz, {\c&H4AC4FF&}kanalga{\c&HFFFFFF&} obuna bo‘ling.
+Dialogue: 0,0:06:51.17,0:06:51.47,C,,0,0,0,,yana videolar ko‘rishni\Nistasangiz, kanalga {\c&H4AC4FF&}obuna{\c&HFFFFFF&} bo‘ling.
+Dialogue: 0,0:06:51.47,0:06:52.00,C,,0,0,0,,yana videolar ko‘rishni\Nistasangiz, kanalga obuna {\c&H4AC4FF&}bo‘ling.{\c&HFFFFFF&}
