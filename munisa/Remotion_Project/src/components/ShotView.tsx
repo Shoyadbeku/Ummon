@@ -5,10 +5,13 @@ import type {Shot} from '../types';
 export const TRANS = 10; // frames
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-const Media: React.FC<{s: Shot; style: React.CSSProperties; muted?: boolean}> = ({s, style}) =>
-  s.type === 'video'
+const Media: React.FC<{s: Shot; style: React.CSSProperties; muted?: boolean}> = ({s, style}) => {
+  const f = useCurrentFrame();
+  if (s.type === 'video' && s.frames) return <Img src={staticFile(`seq/${s.id}/${Math.max(0, Math.min(s.frames - 1, f))}.jpg`)} style={style} />;
+  return s.type === 'video'
     ? <OffthreadVideo src={staticFile(s.file!)} muted style={style} />
     : <Img src={staticFile(s.file!)} style={style} />;
+};
 
 /** One shot: slow camera move + entrance transition. Never stretches: cover crops, contain keeps the aspect. */
 export const ShotView: React.FC<{s: Shot; len: number; seed: number}> = ({s, len, seed}) => {

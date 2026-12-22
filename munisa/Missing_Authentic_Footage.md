@@ -2,11 +2,10 @@
 
 | Mavzu | Holat | Videoda nima ko‘rsatilgan |
 |---|---|---|
-| Barcha epizodlar uchun harakatli YouTube parchalari | Topildi, yuklab bo‘lmadi | O‘sha videolarning haqiqiy kadrlari (still) |
 | Birinchi mashinasi (Jiguli) | Topilmadi | Matnli grafika va Munisaning o‘z kadrlari; boshqa mashina uniki deb ko‘rsatilmagan |
 | Bolaligi | Topilmadi | Matnli grafika, onasi va Malika Ahmedova bilan bog‘liq kadrlar |
 | Londondagi talabalik, yotoqxona, model agentligi | Topilmadi | Universitet binosi va London suratlari, xarita. Suratlarda Munisa yo‘q |
-| Toshkentdagi mehmonxona ishi | Topilmadi | Matnli grafika, intervyu kadrlari |
+| Toshkentdagi mehmonxona ishi | Topilmadi | Matnli grafika, intervyu parchalari |
 | Unvon topshirilgan marosim | Topilmadi | Matnli grafika |
 
 ## Mustaqil tasdiqlanmagan, faqat audioda aytilgan da’volar

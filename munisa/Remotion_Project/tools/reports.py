@@ -18,11 +18,11 @@ for s in tl['shots']:
     if tok:
         a,n=tok.split(':');url=PH[n] if a=='ph' else 'https://www.youtube.com/watch?v='+CH[a][0]
     kind={'video':'video parcha','photo':'surat' if a=='ph' else 'YouTube videosining ochiq kadri (still)','bg':'original motion graphics'}[s['type']]
-    ot=f(CL[tok]['in']) if s['type']=='video' else ''
+    ot=f(CL[s['id']]['in']) if s['type']=='video' else ''
     sb.append([s['id'],f(s['start']),f(s['end']),round(s['end']-s['start'],2),say(s['start'],s['end']),kind,WHO.get(n if a=='ph' else a,'Munisa Rizayeva') if tok else 'xarita / titr',url,ot,s.get('source',''),gfx,s.get('trans','cut'),'sekin zoom / pan, 2.5D (blur fon)' if s.get('fit')=='contain' else 'sekin zoom / pan'])
     if tok:
         k=(a,n) if a=='ph' else (a,'');ms.setdefault(k,[url,kind,[]])[2].append(f(s['start'])+'-'+f(s['end']))
-        if a!='ph': yt.append([url,CH[a][1],CH[a][2],ot or 'aniqlanmadi (YouTube avtomatik kadri)' if n!='t' else 'video muqovasi',f(s['start'])+'-'+f(s['end']),round(s['end']-s['start'],2),kind,'kanal va sarlavha bo‘yicha tekshirilgan','litsenziya olinmagan; sharhlash/hujjatlashtirish maqsadidagi qisqa iqtibos (Fair_Use_Assessment.md)','snapyt.app' if s['type']=='video' else 'YouTube ochiq kadr rasmi (i.ytimg.com)',s['source']])
+        if a!='ph': yt.append([url,CH[a][1],CH[a][2],ot or 'aniqlanmadi (YouTube avtomatik kadri)' if n!='t' else 'video muqovasi',f(s['start'])+'-'+f(s['end']),round(s['end']-s['start'],2),kind,'kanal va sarlavha bo‘yicha tekshirilgan','litsenziya olinmagan; sharhlash/hujjatlashtirish maqsadidagi qisqa iqtibos (Fair_Use_Assessment.md)','loader.to' if s['type']=='video' else 'YouTube ochiq kadr rasmi (i.ytimg.com)',s['source']])
 wr('Storyboard.csv',['Sahna','Boshlanish','Tugash','Davomiylik (s)','Original nutq','Vizual turi','Shaxs / obyekt','Manba URL','Manbadagi vaqt','Ekrandagi manba yozuvi','Grafika','O‘tish','Kamera'],sb)
 wr('YouTube_Footage_Sources.csv',['Original YouTube URL','Kanal','Video nomi','Original timestamp','Yakuniy video timestamp','Davomiylik (s)','Media turi','Autentiklik','Litsenziya / Fair Use','Olish usuli','Ekrandagi yozuv'],yt)
 wr('Authentic_Media_Sources.csv',['Shaxs / voqea','Manba URL','Media turi','Autentiklik dalili','Litsenziya','Videoda ishlatilgan vaqt'],

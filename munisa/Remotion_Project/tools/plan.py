@@ -1,7 +1,7 @@
 """Edit decisions -> src/data/timeline.json + public/img (cropped authentic frames).
 Usage: python3 tools/plan.py <research_dir>   (research_dir has fr/ = YouTube frames, ph/ = photos)
 A token is alias:n  (n = t,1,2,3 -> YouTube frame of that video) or ph:name.
-If tools/clips.json maps a token to {"in": seconds} and public/clips/<alias>_<n>.mp4 exists, the moving clip is used."""
+A shot becomes a moving clip when tools/clips.json has its id and public/clips/<shotId>.mp4 exists (find_clips.py + cut_clips.py)."""
 import json,os,sys,pathlib
 from PIL import Image,ImageEnhance,ImageFilter,ImageOps
 D=pathlib.Path(sys.argv[1]);ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -42,15 +42,11 @@ def media(tok):
         if tok in CROP:
             w,h=im.size;l,t,r,b=CROP[tok];im=im.crop((int(l*w),int(t*h),int(r*w),int(b*h)))
         src=f'Manba: {ch} / YouTube';fo=[50,35]
-    clip=ROOT/f'public/clips/{a}_{n}.mp4'
-    if tok in CLIPS and clip.exists():
-        o=dict(type='video',file=f'clips/{a}_{n}.mp4',fit=CLIPS[tok].get('fit','cover'),source=src,tok=tok,dur=CLIPS[tok]['dur'])
-    else:
-        if im.width<1920: im=im.resize((1920,round(im.height*1920/im.width)),Image.LANCZOS) if im.width/im.height>=1.3 else im.resize((round(im.width*1080/im.height),1080),Image.LANCZOS)
-        name=tok.replace(':','_')+'.jpg';im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.05);im.save(ROOT/'public/img'/name,quality=92)
-        o=dict(type='photo',file='img/'+name,fit='cover' if im.width/im.height>=1.3 else 'contain',focus=fo,source=src,tok=tok)
-        if o['fit']=='contain':
-            b=ImageOps.fit(im,(480,270)).filter(ImageFilter.GaussianBlur(10)).resize((1920,1080),Image.BICUBIC);ImageEnhance.Brightness(b).enhance(.45).save(ROOT/'public/img'/('b_'+name),quality=85);o['back']='img/b_'+name
+    if im.width<1920: im=im.resize((1920,round(im.height*1920/im.width)),Image.LANCZOS) if im.width/im.height>=1.3 else im.resize((round(im.width*1080/im.height),1080),Image.LANCZOS)
+    name=tok.replace(':','_')+'.jpg';im=ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.05);im.save(ROOT/'public/img'/name,quality=92)
+    o=dict(type='photo',file='img/'+name,fit='cover' if im.width/im.height>=1.3 else 'contain',focus=fo,source=src,tok=tok)
+    if o['fit']=='contain':
+        b=ImageOps.fit(im,(480,270)).filter(ImageFilter.GaussianBlur(10)).resize((1920,1080),Image.BICUBIC);ImageEnhance.Brightness(b).enhance(.45).save(ROOT/'public/img'/('b_'+name),quality=85);o['back']='img/b_'+name
     used[tok]=o;return o
 shots=[];overlays=[]
 def snap(t): return min((w['s'] for w in WORDS),key=lambda x:abs(x-t))
@@ -64,6 +60,14 @@ def seg(a,b,toks,trans='cut',dim=0,**k):
 def ov(type,start,end,**k): overlays.append(dict(type=type,start=round(start,3),end=round(end,3),**k))
 exec(open(ROOT/'tools/edit.py').read())
 END=529.5
+for s in shots:
+    if s['id'] in CLIPS and (ROOT/f"public/clips/{s['id']}.mp4").exists():
+        for k in ('back','focus','shift','pan','zoom'):s.pop(k,None)
+        al=CLIPS[s['id']]['alias']
+        if al!=s['tok'].split(':')[0]:s.update(tok=al+':clip',source=f'Manba: {CH[al][1]} / YouTube')
+        q=ROOT/f"public/seq/{s['id']}"
+        if (q/'.ok').exists():s['frames']=len(list(q.glob('*.jpg')))
+        s.update(type='video',file=f"clips/{s['id']}.mp4",fit='cover')
 for a,b in zip(shots,shots[1:]):
     assert abs(a['end']-b['start'])<.002,(a,b)
     assert b['end']-b['start']>.5,(b,)

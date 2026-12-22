@@ -1,0 +1,1008 @@
+{
+"s000": {
+"alias": "bev",
+"in": 227.0,
+"dur": 1.99,
+"need": 1.99,
+"pick": "manual"
+},
+"s001": {
+"alias": "car",
+"in": 576.32,
+"dur": 1.81,
+"need": 1.81,
+"pick": "manual"
+},
+"s002": {
+"alias": "boy",
+"in": 5934.77,
+"dur": 1.85,
+"need": 1.85,
+"pick": "manual"
+},
+"s003": {
+"alias": "ado",
+"in": 164.79,
+"dur": 1.68,
+"need": 2.45,
+"pick": "manual"
+},
+"s004": {
+"alias": "dar",
+"in": 891.37,
+"dur": 1.47,
+"need": 1.47,
+"pick": "manual"
+},
+"s005": {
+"alias": "uxl",
+"in": 797.52,
+"dur": 2.61,
+"need": 2.61,
+"pick": "manual"
+},
+"s006": {
+"alias": "ado",
+"in": 200.77,
+"dur": 1.73,
+"need": 1.73,
+"score": 0.46,
+"face": 0.41
+},
+"s007": {
+"alias": "ijo",
+"in": 4582.72,
+"dur": 1.85,
+"need": 2.14,
+"pick": "manual"
+},
+"s008": {
+"alias": "liv",
+"in": 86.72,
+"dur": 2.72,
+"need": 2.72,
+"pick": "manual"
+},
+"s009": {
+"alias": "oka",
+"in": 121.77,
+"dur": 3.57,
+"need": 3.57,
+"score": 0.72,
+"face": 0.43
+},
+"s011": {
+"alias": "car",
+"in": 900.85,
+"dur": 2.86,
+"need": 2.86,
+"score": 0.75,
+"face": 0.26
+},
+"s012": {
+"alias": "dar",
+"in": 936.75,
+"dur": 3.11,
+"need": 3.11,
+"pick": "manual"
+},
+"s013": {
+"alias": "uxl",
+"in": 657.09,
+"dur": 2.35,
+"need": 3.13,
+"pick": "manual"
+},
+"s014": {
+"alias": "oka",
+"dur": 3.55,
+"need": 3.55,
+"pick": "manual",
+"in": 97.4
+},
+"s016": {
+"alias": "xor",
+"in": 42.72,
+"dur": 3.55,
+"need": 3.55,
+"pick": "manual"
+},
+"s017": {
+"alias": "gap",
+"in": 4398.1,
+"dur": 4.65,
+"need": 4.65,
+"score": 1.07,
+"face": 0.28
+},
+"s018": {
+"alias": "jon",
+"in": 233.07,
+"dur": 3.25,
+"need": 3.25,
+"pick": "manual"
+},
+"s019": {
+"alias": "sch",
+"in": 2115.31,
+"dur": 3.69,
+"need": 3.69,
+"score": 1.6,
+"face": 0.49
+},
+"s020": {
+"alias": "nis",
+"in": 1577.93,
+"dur": 3.61,
+"need": 3.61,
+"score": 1.14,
+"face": 0.33
+},
+"s021": {
+"alias": "arz",
+"in": 61.1,
+"dur": 3.31,
+"need": 3.31,
+"score": 1.09,
+"face": 0.25
+},
+"s022": {
+"alias": "bev",
+"in": 6.12,
+"dur": 1.68,
+"need": 3.37,
+"pick": "manual"
+},
+"s023": {
+"alias": "yom",
+"in": 11.85,
+"dur": 3.27,
+"need": 3.27,
+"pick": "manual"
+},
+"s024": {
+"alias": "ota",
+"in": 47.55,
+"dur": 4.45,
+"need": 4.45,
+"pick": "manual"
+},
+"s025": {
+"alias": "nis",
+"in": 776.18,
+"dur": 6.85,
+"need": 6.85,
+"score": 0.98,
+"face": 0.32
+},
+"s026": {
+"alias": "ijo",
+"in": 794.32,
+"dur": 3.69,
+"need": 3.69,
+"pick": "manual"
+},
+"s027": {
+"alias": "nis",
+"in": 800.52,
+"dur": 3.41,
+"need": 3.41,
+"score": 1.13,
+"face": 0.32
+},
+"s028": {
+"alias": "ona",
+"in": 3546.09,
+"dur": 4.25,
+"need": 4.25,
+"score": 0.76,
+"face": 0.32
+},
+"s029": {
+"alias": "jay",
+"in": 109.1,
+"dur": 3.21,
+"need": 3.21,
+"score": 0.73,
+"face": 0.2
+},
+"s030": {
+"alias": "mal",
+"in": 936.77,
+"dur": 2.89,
+"need": 2.89,
+"score": 1.66,
+"face": 0.6
+},
+"s031": {
+"alias": "ota",
+"in": 26.75,
+"dur": 3.51,
+"need": 4.17,
+"pick": "manual"
+},
+"s032": {
+"alias": "ota",
+"in": 80.52,
+"dur": 3.18,
+"need": 3.63,
+"pick": "manual"
+},
+"s033": {
+"alias": "koz",
+"in": 92.44,
+"dur": 4.13,
+"need": 4.13,
+"pick": "manual"
+},
+"s034": {
+"alias": "yom",
+"in": 157.22,
+"dur": 3.59,
+"need": 3.59,
+"pick": "manual"
+},
+"s035": {
+"alias": "ayr",
+"in": 30.73,
+"dur": 4.13,
+"need": 4.13,
+"pick": "manual"
+},
+"s038": {
+"alias": "uy",
+"in": 5190.27,
+"dur": 5.15,
+"need": 5.15,
+"score": 0.86,
+"face": 0.34
+},
+"s039": {
+"alias": "say",
+"in": 705.18,
+"dur": 4.25,
+"need": 4.25,
+"score": 0.86,
+"face": 0.24
+},
+"s043": {
+"alias": "eys",
+"in": 24.22,
+"dur": 3.18,
+"need": 3.41,
+"pick": "manual"
+},
+"s044": {
+"alias": "say",
+"in": 656.85,
+"dur": 3.73,
+"need": 3.73,
+"score": 0.87,
+"face": 0.23
+},
+"s045": {
+"alias": "koz",
+"in": 116.34,
+"dur": 3.31,
+"need": 3.31,
+"pick": "manual"
+},
+"s046": {
+"alias": "koz",
+"in": 122.92,
+"dur": 3.68,
+"need": 3.99,
+"pick": "manual"
+},
+"s047": {
+"alias": "koz",
+"in": 197.45,
+"dur": 3.18,
+"need": 3.97,
+"pick": "manual"
+},
+"s048": {
+"alias": "ayr",
+"in": 41.39,
+"dur": 3.89,
+"need": 3.89,
+"pick": "manual"
+},
+"s049": {
+"alias": "say",
+"in": 695.18,
+"dur": 3.95,
+"need": 3.95,
+"score": 0.85,
+"face": 0.24
+},
+"s051": {
+"alias": "ota",
+"in": 244.03,
+"dur": 3.93,
+"need": 3.93,
+"pick": "manual"
+},
+"s053": {
+"alias": "yom",
+"in": 290.62,
+"dur": 2.18,
+"need": 3.65,
+"pick": "manual"
+},
+"s056": {
+"alias": "nis",
+"in": 1634.27,
+"dur": 3.71,
+"need": 3.71,
+"score": 1.12,
+"face": 0.32
+},
+"s057": {
+"alias": "car",
+"in": 571.6,
+"dur": 4.65,
+"need": 4.65,
+"score": 0.91,
+"face": 0.24
+},
+"s058": {
+"alias": "car",
+"in": 895.52,
+"dur": 3.15,
+"need": 3.15,
+"score": 0.74,
+"face": 0.27
+},
+"s059": {
+"alias": "car",
+"in": 926.18,
+"dur": 3.51,
+"need": 3.51,
+"score": 1.06,
+"face": 0.26
+},
+"s060": {
+"alias": "boy",
+"in": 2270.05,
+"dur": 2.89,
+"need": 2.89,
+"pick": "manual"
+},
+"s061": {
+"alias": "gap",
+"in": 2173.43,
+"dur": 4.19,
+"need": 4.19,
+"score": 1.0,
+"face": 0.26
+},
+"s062": {
+"alias": "dch",
+"in": 1427.33,
+"dur": 4.51,
+"need": 4.51,
+"score": 1.11,
+"face": 0.29
+},
+"s063": {
+"alias": "car",
+"in": 918.85,
+"dur": 3.63,
+"need": 3.63,
+"score": 0.72,
+"face": 0.25
+},
+"s064": {
+"alias": "car",
+"in": 892.18,
+"dur": 2.93,
+"need": 2.93,
+"score": 0.8,
+"face": 0.26
+},
+"s065": {
+"alias": "ado",
+"in": 117.39,
+"dur": 1.68,
+"need": 3.19,
+"pick": "manual"
+},
+"s066": {
+"alias": "nis",
+"in": 2403.68,
+"dur": 3.81,
+"need": 3.81,
+"score": 1.12,
+"face": 0.31
+},
+"s067": {
+"alias": "sch",
+"in": 2119.65,
+"dur": 4.01,
+"need": 4.01,
+"score": 1.59,
+"face": 0.47
+},
+"s068": {
+"alias": "gap",
+"in": 6565.77,
+"dur": 3.83,
+"need": 3.83,
+"score": 1.02,
+"face": 0.28
+},
+"s069": {
+"alias": "ijo",
+"in": 1895.42,
+"dur": 6.95,
+"need": 6.95,
+"pick": "manual"
+},
+"s071": {
+"alias": "say",
+"in": 689.18,
+"dur": 5.35,
+"need": 5.35,
+"score": 0.8,
+"face": 0.23
+},
+"s072": {
+"alias": "say",
+"in": 1406.6,
+"dur": 3.59,
+"need": 3.59,
+"score": 0.82,
+"face": 0.22
+},
+"s073": {
+"alias": "ayr",
+"in": 59.59,
+"dur": 3.71,
+"need": 3.71,
+"pick": "manual"
+},
+"s074": {
+"alias": "ayr",
+"in": 84.95,
+"dur": 3.35,
+"need": 3.35,
+"pick": "manual"
+},
+"s075": {
+"alias": "hol",
+"in": 70.25,
+"dur": 3.35,
+"need": 4.41,
+"pick": "manual"
+},
+"s076": {
+"alias": "koz",
+"in": 208.12,
+"dur": 1.95,
+"need": 1.95,
+"pick": "manual"
+},
+"s077": {
+"alias": "ayr",
+"in": 137.69,
+"dur": 0.85,
+"need": 1.37,
+"pick": "manual"
+},
+"s078": {
+"alias": "hol",
+"in": 232.42,
+"dur": 1.53,
+"need": 1.53,
+"pick": "manual"
+},
+"s079": {
+"alias": "sek",
+"in": 208.43,
+"dur": 1.61,
+"need": 1.61,
+"score": 1.17,
+"face": 0.39
+},
+"s080": {
+"alias": "eys",
+"in": 125.62,
+"dur": 1.37,
+"need": 1.37,
+"pick": "manual"
+},
+"s081": {
+"alias": "arm",
+"in": 2.62,
+"dur": 1.21,
+"need": 1.21,
+"pick": "manual"
+},
+"s082": {
+"alias": "yom",
+"in": 301.42,
+"dur": 3.85,
+"need": 3.85,
+"pick": "manual"
+},
+"s083": {
+"alias": "ijo",
+"in": 4218.02,
+"dur": 3.31,
+"need": 3.31,
+"pick": "manual"
+},
+"s084": {
+"alias": "ijo",
+"in": 2384.42,
+"dur": 2.79,
+"need": 2.79,
+"pick": "manual"
+},
+"s085": {
+"alias": "hay",
+"in": 2170.89,
+"dur": 4.05,
+"need": 4.05,
+"pick": "manual"
+},
+"s086": {
+"alias": "uxl",
+"in": 2946.05,
+"dur": 3.07,
+"need": 3.07,
+"pick": "manual"
+},
+"s087": {
+"alias": "sek",
+"in": 40.77,
+"dur": 3.59,
+"need": 3.59,
+"score": 0.47,
+"face": 0.14
+},
+"s088": {
+"alias": "nat",
+"in": 3357.42,
+"dur": 2.35,
+"need": 3.09,
+"pick": "manual"
+},
+"s089": {
+"alias": "hay",
+"in": 2036.53,
+"dur": 4.35,
+"need": 4.35,
+"pick": "manual"
+},
+"s090": {
+"alias": "nat",
+"in": 1743.52,
+"dur": 4.05,
+"need": 4.05,
+"pick": "manual"
+},
+"s091": {
+"alias": "nat",
+"in": 2597.74,
+"dur": 3.31,
+"need": 3.31,
+"pick": "manual"
+},
+"s092": {
+"alias": "hay",
+"in": 2302.45,
+"dur": 2.89,
+"need": 2.89,
+"pick": "manual"
+},
+"s093": {
+"alias": "nat",
+"in": 3641.22,
+"dur": 3.35,
+"need": 3.35,
+"pick": "manual"
+},
+"s094": {
+"alias": "boy",
+"in": 5200.07,
+"dur": 5.65,
+"need": 5.65,
+"pick": "manual"
+},
+"s095": {
+"alias": "zor",
+"in": 5015.55,
+"dur": 3.75,
+"need": 3.75,
+"score": 1.11,
+"face": 0.36
+},
+"s097": {
+"alias": "nis",
+"in": 815.52,
+"dur": 3.79,
+"need": 3.79,
+"score": 1.11,
+"face": 0.31
+},
+"s098": {
+"alias": "uy",
+"in": 5206.27,
+"dur": 4.01,
+"need": 4.01,
+"score": 0.81,
+"face": 0.29
+},
+"s099": {
+"alias": "uy",
+"in": 1757.93,
+"dur": 3.13,
+"need": 3.13,
+"score": 0.71,
+"face": 0.27
+},
+"s100": {
+"alias": "boy",
+"in": 4936.69,
+"dur": 2.51,
+"need": 3.71,
+"pick": "manual"
+},
+"s101": {
+"alias": "boy",
+"in": 5449.79,
+"dur": 3.17,
+"need": 3.17,
+"score": 0.58,
+"face": 0.28
+},
+"s102": {
+"alias": "sch",
+"in": 2102.31,
+"dur": 3.43,
+"need": 3.43,
+"score": 1.61,
+"face": 0.48
+},
+"s103": {
+"alias": "gap",
+"dur": 8.05,
+"need": 8.05,
+"pick": "manual",
+"in": 4408.2
+},
+"s104": {
+"alias": "liv",
+"in": 417.72,
+"dur": 3.49,
+"need": 3.49,
+"pick": "manual"
+},
+"s105": {
+"alias": "oka",
+"in": 113.77,
+"dur": 3.57,
+"need": 3.57,
+"score": 0.84,
+"face": 0.26
+},
+"s106": {
+"alias": "aka",
+"in": 272.05,
+"dur": 2.35,
+"need": 3.79,
+"pick": "manual"
+},
+"s107": {
+"alias": "liv",
+"in": 630.02,
+"dur": 3.01,
+"need": 3.95,
+"pick": "manual"
+},
+"s108": {
+"alias": "boy",
+"in": 5689.64,
+"dur": 3.51,
+"need": 3.51,
+"pick": "manual"
+},
+"s109": {
+"alias": "boy",
+"in": 5770.61,
+"dur": 3.09,
+"need": 3.09,
+"pick": "manual"
+},
+"s110": {
+"alias": "uy",
+"in": 1735.6,
+"dur": 6.05,
+"need": 6.05,
+"score": 0.69,
+"face": 0.29
+},
+"s111": {
+"alias": "gap",
+"in": 2169.43,
+"dur": 3.51,
+"need": 3.51,
+"score": 1.0,
+"face": 0.26
+},
+"s112": {
+"alias": "liv",
+"in": 164.25,
+"dur": 3.69,
+"need": 3.69,
+"pick": "manual"
+},
+"s113": {
+"alias": "sam",
+"in": 50.82,
+"dur": 4.65,
+"need": 4.65,
+"pick": "manual"
+},
+"s114": {
+"alias": "xor",
+"in": 355.42,
+"dur": 5.35,
+"need": 5.35,
+"pick": "manual"
+},
+"s115": {
+"alias": "xor",
+"in": 105.05,
+"dur": 4.33,
+"need": 4.33,
+"pick": "manual"
+},
+"s116": {
+"alias": "sam",
+"in": 9.06,
+"dur": 3.77,
+"need": 3.77,
+"pick": "manual"
+},
+"s117": {
+"alias": "far",
+"in": 161.69,
+"dur": 4.11,
+"need": 4.11,
+"pick": "manual"
+},
+"s118": {
+"alias": "sam",
+"in": 987.62,
+"dur": 4.29,
+"need": 4.29,
+"pick": "manual"
+},
+"s119": {
+"alias": "xor",
+"in": 17.62,
+"dur": 4.03,
+"need": 4.03,
+"pick": "manual"
+},
+"s120": {
+"alias": "xor",
+"in": 80.05,
+"dur": 3.37,
+"need": 3.37,
+"pick": "manual"
+},
+"s121": {
+"alias": "sam",
+"in": 792.35,
+"dur": 3.65,
+"need": 3.65,
+"pick": "manual"
+},
+"s123": {
+"alias": "hom",
+"in": 71.1,
+"dur": 3.57,
+"need": 3.57,
+"score": 0.79,
+"face": 0.23
+},
+"s124": {
+"alias": "boy",
+"in": 5454.46,
+"dur": 7.25,
+"need": 7.25,
+"score": 0.7,
+"face": 0.27
+},
+"s125": {
+"alias": "dch",
+"in": 2186.11,
+"dur": 3.49,
+"need": 3.49,
+"score": 0.81,
+"face": 0.29
+},
+"s126": {
+"alias": "uxl",
+"in": 1003.49,
+"dur": 3.83,
+"need": 3.83,
+"pick": "manual"
+},
+"s127": {
+"alias": "yom",
+"in": 185.79,
+"dur": 2.85,
+"need": 4.07,
+"pick": "manual"
+},
+"s128": {
+"alias": "sch",
+"in": 1072.04,
+"dur": 3.51,
+"need": 3.51,
+"score": 1.59,
+"face": 0.48
+},
+"s129": {
+"alias": "dar",
+"in": 242.66,
+"dur": 3.37,
+"need": 3.37,
+"pick": "manual"
+},
+"s130": {
+"alias": "kel",
+"in": 92.82,
+"dur": 3.57,
+"need": 3.57,
+"pick": "manual"
+},
+"s131": {
+"alias": "boy",
+"in": 5475.79,
+"dur": 3.51,
+"need": 3.51,
+"score": 0.69,
+"face": 0.26
+},
+"s132": {
+"alias": "sho",
+"in": 758.45,
+"dur": 3.01,
+"need": 3.27,
+"pick": "manual"
+},
+"s133": {
+"alias": "hom",
+"in": 78.69,
+"dur": 2.63,
+"need": 2.63,
+"pick": "manual"
+},
+"s135": {
+"alias": "jon",
+"in": 238.84,
+"dur": 2.73,
+"need": 2.73,
+"pick": "manual"
+},
+"s137": {
+"alias": "ijo",
+"in": 5194.92,
+"dur": 3.51,
+"need": 6.15,
+"pick": "manual"
+},
+"s138": {
+"alias": "hol",
+"in": 145.22,
+"dur": 3.55,
+"need": 3.55,
+"pick": "manual"
+},
+"s139": {
+"alias": "ijo",
+"in": 4461.52,
+"dur": 2.35,
+"need": 3.19,
+"pick": "manual"
+},
+"s140": {
+"alias": "zor",
+"in": 5030.55,
+"dur": 4.13,
+"need": 4.13,
+"score": 0.98,
+"face": 0.36
+},
+"s141": {
+"alias": "liv",
+"in": 806.92,
+"dur": 3.11,
+"need": 3.11,
+"pick": "manual"
+},
+"s142": {
+"alias": "uxl",
+"in": 2045.12,
+"dur": 3.47,
+"need": 3.47,
+"pick": "manual"
+},
+"s145": {
+"alias": "ijo",
+"in": 4340.22,
+"dur": 3.03,
+"need": 3.03,
+"pick": "manual"
+},
+"s146": {
+"alias": "liv",
+"in": 690.32,
+"dur": 3.01,
+"need": 3.09,
+"pick": "manual"
+},
+"s147": {
+"alias": "liv",
+"in": 787.52,
+"dur": 3.55,
+"need": 3.55,
+"pick": "manual"
+},
+"s149": {
+"alias": "uxl",
+"in": 3014.85,
+"dur": 4.65,
+"need": 4.65,
+"pick": "manual"
+},
+"s150": {
+"alias": "car",
+"in": 580.79,
+"dur": 2.68,
+"need": 3.63,
+"pick": "manual"
+},
+"s151": {
+"alias": "gap",
+"in": 2155.77,
+"dur": 4.19,
+"need": 4.19,
+"score": 0.97,
+"face": 0.25
+},
+"s152": {
+"alias": "uxl",
+"in": 3360.18,
+"dur": 3.65,
+"need": 3.65,
+"pick": "manual"
+},
+"s153": {
+"alias": "ijo",
+"in": 6051.62,
+"dur": 3.47,
+"need": 3.47,
+"pick": "manual"
+},
+"s154": {
+"alias": "liv",
+"in": 340.25,
+"dur": 3.69,
+"need": 3.69,
+"pick": "manual"
+},
+"s155": {
+"alias": "liv",
+"in": 940.69,
+"dur": 2.51,
+"need": 3.71,
+"pick": "manual"
+}
+}
