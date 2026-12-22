@@ -76,7 +76,7 @@ const CAST = {
   boss: { outfit: 'suit', top: '#6a2fb0', tie: '#ffc62e', shirt: '#fff3df', hairStyle: 'quiff', hair: '#e4e8f2', moustache: '#8a8fa4' },
   maid: { outfit: 'maid', hat: 'maidcap', hairStyle: 'bun', hair: '#5a2a1a' }, bell: { outfit: 'bellhop', hat: 'pillbox', hair: '#2a1f24' },
   chief: { outfit: 'apron', top: '#1fa8a0', pants: '#2a4a8a', hat: 'bandana', hatCol: '#ff8a1f', moustache: '#2b1d18' }, chiefW: { outfit: 'apron', top: '#ffb02e', pants: '#7a3fa0', hairStyle: 'curly', hair: '#c4452a', glasses: 'round' },
-  guest: { outfit: 'hawaii', top: '#ff9430', hat: 'straw' }, lady: { outfit: 'dress', top: '#19a89a', hairStyle: 'long', hair: '#f0c04a' }, robe: { outfit: 'robe', hairStyle: 'hair', hair: '#7a4a24' },
+  guest: { outfit: 'hawaii', top: '#ff9430', hat: 'straw' }, lady: { outfit: 'dress', top: '#19a89a', hairStyle: 'bun', hair: '#f0c04a' }, robe: { outfit: 'robe', hairStyle: 'hair', hair: '#7a4a24' },
   g1: { outfit: 'hoodie', top: '#3f8bf0', hairStyle: 'spiky', hair: '#e07a2a' }, g2: { outfit: 'dress', top: '#e0406a', hairStyle: 'pigtails', hair: '#2a1f24' }, g3: { outfit: 'tee', top: '#ffd23f', hairStyle: 'bald', hair: '#c9a07a', beard: '#8a5a34' } };
 const blinkAt = (f, seed) => ((f + seed * 13) % (38 + (seed * 17) % 31) < 4 ? 1 : 0);
 const CS = 1.25, SEAT = 975 - 255 * 0.6 * CS - 18;
@@ -154,5 +154,5 @@ export const fxAt = (f, T) => { const S = shotAt(f), out = [];
   if (S.id === 'hidden') { burst(390, 400.55, 1.2, 0.4, 0.8); }
   if (S.id === 'nosort') [0, 1, 2, 3].forEach((i) => { puff(930 + i * 7, 300 + [-1.05, -0.35, 0.35, 1.05][i], 2.1, 0.9); burst(930 + i * 7, 300 + [-1.05, -0.35, 0.35, 1.05][i], 0.3, 2.2, 0.8); });
   if (S.id === 'spin') { puff(1056, 300.7, -0.6, 0.8, 18, 2.9); }
-  if (S.id === 'end') { burst(1170, 800.7, 1.3, 1.1, 0.9); }
+  
   return out; };
