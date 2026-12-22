@@ -11,11 +11,12 @@ V="-c:v libx264 -preset medium -tune animation -profile:v high -refs 3 -g 60 -pi
 A="-c:a aac -b:a 192k -ar 48000 -ac 2"
 FF="ffmpeg -hide_banner -loglevel error -y"
 
+# _telefon: Instagram Reels talablari (1080x1920, yopiq GOP, B-kadrsiz, edit list yo'q, AAC 128k)
 # 4K: piksellar yotiq saqlanadi, burish belgisi pleyerda tik ko'rsatadi (telefon kamerasi kabi)
 $FF -framerate 30 -i "$FR/f%04d.jpg" -i "$MIX" \
   -filter_complex "[0:v]$CLR,split[a][b];[a]transpose=cclock[big];[b]scale=1080:1920:flags=lanczos[small]" \
   -map "[big]" -map 1:a $V -level 5.1 -crf 19 -maxrate 15M -bufsize 30M $A "$TMP/big.mp4" \
-  -map "[small]" -map 1:a $V -level 4.1 -crf 18 -maxrate 12M -bufsize 24M $A -brand mp42 -movflags +faststart "${OUT}_telefon.mp4"
+  -map "[small]" -map 1:a $V -level 4.1 -bf 0 -flags +cgop -crf 19 -maxrate 8M -bufsize 12M $A -b:a 128k -use_editlist 0 -avoid_negative_ts disabled -brand mp42 -movflags +faststart "${OUT}_telefon.mp4"
 $FF -display_rotation:v:0 -90 -i "$TMP/big.mp4" -c copy -tag:v avc1 -brand mp42 -movflags +faststart "${OUT}_4k.mp4"
 
 # Tekshiruv: daraja, o'lcham, burish, hajm

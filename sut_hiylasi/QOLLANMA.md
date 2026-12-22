@@ -21,3 +21,4 @@ Avvalgi videolar telefon galereyasiga saqlanmagan. Keyingi har bir videoda shund
 - 4K fayl telefon kamerasi formatida bo'lsin: H.264 High, daraja 5.1 dan oshmasin, yotiq 3840x2160 + burish belgisi (pleyerda tik 2160x3840 ko'rinadi), `avc1`, yuv420p, bt709, stereo AAC 48 kHz, faststart.
 - Chatga ikkala faylni ham yuboring: 4K (YouTube uchun) va `_telefon` (4K galereyaga tushmasa, shu tushadi).
 - Yuborishdan oldin `ffprobe` bilan daraja, o'lcham, burish belgisi va kadrlar sonini tekshiring, bir kadrni ochib tik turganini ko'ring.
+- Instagram Reels ga `_telefon` faylini qo'ying, 4K ni emas. U Instagram talablariga mos: 1080x1920, 8 Mbit/s gacha, yopiq GOP, B-kadr va edit list yo'q, AAC 128k. Bu sozlamalarni o'zgartirmang.
