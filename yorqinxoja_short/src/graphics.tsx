@@ -6,7 +6,7 @@ const abs: React.CSSProperties = {position: 'absolute'};
 /** 2026 -> 1998 odometr */
 export const YearRewind: React.FC<{a: number; land: number; b: number}> = ({a, land, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const v = ip(t, [a, land], [2026, 1998], (x) => 1 - Math.pow(1 - x, 2.6));
   const pop = t > land ? 1 + 0.16 * Math.exp(-(t - land) * 9) : 1, H = 400;
   const digit = (pos: number) => { const s = Math.pow(10, pos), q = v / s, fl = Math.floor(q), fr = pos === 0 ? q - fl : Math.max(0, (v % s) / s - (1 - 1 / s)) * s; return {fl: ((fl % 10) + 10) % 10, fr}; };
@@ -31,7 +31,7 @@ export const YearRewind: React.FC<{a: number; land: number; b: number}> = ({a, l
 /** Yirtma taqvim: shamol yulib ketadi */
 export const Calendar: React.FC<{a: number; tear: number; b: number}> = ({a, tear, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const s = spr(t, a, 14, 200), k = ip(t, [tear, b], [0, 1], inn), fl = ip(t, [tear - 0.55, tear], [0, 1]) * Math.sin(t * 38) * 3.2;
   const Page: React.FC<{d: string}> = ({d}) => (
     <div style={{...abs, inset: 0, background: '#fbf3df', borderRadius: '0 0 16px 16px', overflow: 'hidden', boxShadow: '0 30px 70px rgba(0,0,0,.55)'}}>
@@ -52,7 +52,7 @@ export const Calendar: React.FC<{a: number; tear: number; b: number}> = ({a, tea
 /** Tez aylanayotgan soat */
 export const Clock: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const s = spr(t, a, 15, 180), m = ip(t, [a, b], [0, 560], io), h = 40 + m / 12;
   return (
     <svg width={1080} height={1920} style={{...abs, opacity: ip(t, [b - 0.12, b], [1, 0])}}>
@@ -70,7 +70,7 @@ export const Clock: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Jiringlayotgan telefon to'lqinlari */
 export const RingWaves: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   return (
     <svg width={1080} height={1920} style={abs}>
       {[0, 1, 2, 3].map((i) => { const k = (((t - a) * 1.7 + i / 4) % 1); return <circle key={i} cx={540} cy={1290} r={90 + k * 640} fill="none" stroke={RED} strokeWidth={12 * (1 - k)} opacity={(1 - k) * 0.8} />; })}
@@ -85,7 +85,7 @@ export const RingWaves: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Tezlik chiziqlari va qarshidan kelayotgan faralar */
 export const Headlights: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const k = ip(t, [a, b], [0, 1], (x) => Math.pow(x, 3.2)), r = 8 + k * 760, d = 30 + k * 330;
   return (
     <svg width={1080} height={1920} style={{...abs, mixBlendMode: 'screen'}}>
@@ -99,7 +99,7 @@ export const Headlights: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Oyna sinishi */
 export const Cracks: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const g = ip(t, [a, a + 0.12], [0, 1], out), N = 17, cx = 560, cy = 900;
   const an = Array.from({length: N}).map((_, i) => (i / N) * 6.283 + (random('c' + i) - 0.5) * 0.28);
   const pt = (i: number, r: number, j: number) => { const w = an[i % N] + (random(`w${i % N}-${j}`) - 0.5) * 0.12; return `${cx + Math.cos(w) * r * g} ${cy + Math.sin(w) * r * g}`; };
@@ -116,7 +116,7 @@ export const Cracks: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** So'nayotgan sham */
 export const Candle: React.FC<{a: number; off: number; b: number}> = ({a, off, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const f = ip(t, [a, off - 0.12, off], [1, 0.8, 0], io), w = Math.sin(t * 31) * 8 + ip(t, [off - 0.25, off], [0, 46]);
   return (
     <div style={{...abs, inset: 0, background: `radial-gradient(circle at 50% 44%, rgba(255,150,40,${0.36 * f}) 0%, #050505 46%)`, backgroundColor: '#050505'}}>
@@ -135,7 +135,7 @@ export const Candle: React.FC<{a: number; off: number; b: number}> = ({a, off, b
 /** Bola chizgan oila rasmi: otasi o'chib ketadi */
 export const Drawing: React.FC<{a: number; erase: number; b: number}> = ({a, erase, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const P: React.FC<{d: string; c: string; at: number; w?: number}> = ({d, c, at, w = 13}) => <path d={d} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - ip(t, [at, at + 0.38], [0, 1], io)} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />;
   const man = (x: number, y: number, h: number, c: string, at: number, dress?: boolean) => {
     const r = h * 0.15, by = y - h + r * 2;
@@ -161,7 +161,7 @@ export const Drawing: React.FC<{a: number; erase: number; b: number}> = ({a, era
 /** Uy: ustun yo'q, bola tayanch bo'ladi */
 export const House: React.FC<{a: number; push: number; b: number}> = ({a, push, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const up = spr(t, push, 10, 150), tilt = 13 * (1 - up) + (t < push ? Math.sin(t * 17) * 0.9 : 0), walk = ip(t, [a + 0.75, push - 0.1], [1, 0], out);
   const drop = ip(t, [a + 0.25, a + 0.75], [0, 1], inn), y0 = 1330;
   const fig = (x: number, h: number, c: string, arms: boolean, step = 0) => { const r = h * 0.15; return <g stroke={c} strokeWidth={h * 0.085} strokeLinecap="round" fill="none" transform={`translate(${x} ${y0})`}><circle cy={-h + r} r={r} fill={c} stroke="none" /><path d={`M0 ${-h + r * 2.4} V${-h * 0.36}`} /><path d={arms ? `M0 ${-h * 0.62} L${-h * 0.2} ${-h * 1.04} M0 ${-h * 0.62} L${h * 0.2} ${-h * 1.04}` : `M${-h * 0.2} ${-h * 0.42} L0 ${-h * 0.62} L${h * 0.2} ${-h * 0.42}`} /><path d={`M${-h * 0.13 - step} 0 L0 ${-h * 0.36} L${h * 0.13 + step} 0`} /></g>; };
@@ -183,7 +183,7 @@ export const House: React.FC<{a: number; push: number; b: number}> = ({a, push, 
 /** Devorga yopishtirilayotgan e'lonlar */
 export const Posters: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const pos = [[90, 300, -5], [560, 250, 4], [300, 640, -2], [650, 760, 6], [40, 930, 3], [380, 1080, -4], [690, 1240, 2], [90, 1330, -3]];
   return (
     <div style={{...abs, inset: 0, transform: `scale(${1.12 - 0.1 * ip(t, [a, b], [0, 1], out)})`}}>
@@ -202,7 +202,7 @@ export const Posters: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Tushayotgan tangalar */
 export const Coins: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   return (
     <div style={{...abs, inset: 0, background: 'radial-gradient(circle at 50% 60%, #3a2a12, #0d0a07 75%)'}}>
       <svg width={1080} height={1920}>
@@ -217,7 +217,7 @@ export const Coins: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Xizmat guvohnomasi */
 export const Badge: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const s = spr(t, a + 0.05, 14, 170), st = spr(t, a + 0.72, 16, 300), swap = ip(t, [44.78, 45.0], [0, 1], io);
   return (
     <div style={{...abs, left: 90, right: 90, top: 1000 + swap * 60, height: 440, borderRadius: 34, background: 'linear-gradient(135deg,#17315f,#0c1a38)', boxShadow: '0 40px 90px rgba(0,0,0,.6), inset 0 0 0 4px rgba(255,255,255,.16)', transform: `translateY(${(1 - s) * 900}px) rotate(${-3 + 2 * Math.sin(t * 1.6)}deg)`, opacity: ip(t, [b - 0.15, b], [1, 0])}}>
@@ -232,7 +232,7 @@ export const Badge: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Tarozi: forma yoki sahna */
 export const Scale: React.FC<{a: number; tip: number; b: number}> = ({a, tip, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const s = spr(t, a + 0.05, 14, 160), an = Math.sin((t - a) * 5) * 5 * (1 - ip(t, [tip - 0.3, tip], [0, 1])) - 13 * spr(t, tip, 9, 120), rad = (an * Math.PI) / 180, L = 330;
   const pan = (sg: number, c: string, lb: string, ic: React.ReactNode) => <g transform={`translate(${540 + sg * L * Math.cos(rad)} ${930 + sg * L * Math.sin(rad)})`}><path d="M0 0 L-120 210 M0 0 L120 210" stroke={CREAM} strokeWidth={5} /><path d="M-150 210 H150 C140 290 -140 290 -150 210Z" fill={c} /><g transform="translate(0 118)">{ic}</g><text y={352} textAnchor="middle" fontFamily="Anton" fontSize={84} fill={CREAM} style={{filter: 'drop-shadow(0 4px 8px #000)'}}>{lb}</text></g>;
   return (
@@ -248,7 +248,7 @@ export const Scale: React.FC<{a: number; tip: number; b: number}> = ({a, tip, b}
 /** Yurak urishi -> qo'shiq to'lqini */
 export const Pulse: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const m = ip(t, [a + 0.75, a + 1.15], [0, 1], io), pr = ip(t, [a, a + 0.55], [0, 1], out);
   const ecg = (u: number) => { const q = (u * 3) % 1; return q > 0.42 && q < 0.46 ? -40 : q >= 0.46 && q < 0.5 ? 210 : q >= 0.5 && q < 0.54 ? -130 : q > 0.66 && q < 0.76 ? 34 * Math.sin(((q - 0.66) / 0.1) * 3.14) : 0; };
   const pts = Array.from({length: 181}).map((_, i) => { const u = i / 180; const w = Math.sin(u * 60 + t * 16) * Math.sin(u * 13 - t * 6) * 150 * Math.sin(u * 3.1416); return `${u * 1080},${1330 - (ecg(u) * (1 - m) + w * m)}`; });
@@ -258,7 +258,7 @@ export const Pulse: React.FC<{a: number; b: number}> = ({a, b}) => {
 /** Izoh chaqirig'i */
 export const CommentCard: React.FC<{a: number; b: number}> = ({a, b}) => {
   const t = useT();
-  if (t < a || t >= b) return null;
+  if (t < a - 1 / 60 || t >= b - 1 / 60) return null;
   const s = spr(t, a + 0.06, 13, 210), tx = 'IZOHLARDA YOZING', n = Math.floor(ip(t, [a + 0.3, a + 0.95], [0, tx.length])), hit = spr(t, a + 1.28, 10, 260);
   return (
     <div style={{...abs, inset: 0}}>
