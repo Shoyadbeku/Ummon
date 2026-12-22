@@ -8,6 +8,7 @@ Sana: 2026-12-22. **Natija: birorta YouTube videosi yuklab olinmadi.** Yakuniy v
 | savefrom.net | Berilgan sahifa ochildi | Xizmat AQShda to‘xtatilgani haqidagi e’lon; ish muhiti serveri AQShda deb aniqlangan |
 | vd6s.me | 1 havola, 2 urinish | Cloudflare Turnstile tekshiruvi o‘tmadi, fayl berilmadi |
 | snapwc.com | 4 havola: PRWPSg6UBxA, ZtAan9N3gEY, 9N3z8RlyXtU, 4whXArgQAU8 | Sifatlar ro‘yxati chiqadi, fayl ochilganda Google serveri 403 qaytaradi |
+| cobalt.tools | 1 havola | Cloudflare Turnstile tekshiruvi o‘tmadi, fayl berilmadi |
 
 Mintaqaviy cheklov, robot tekshiruvi yoki YouTube rad javobini chetlab o‘tish (proksi, boshqa yuklovchi dasturlar, ekran yozuvi) **qo‘llanmadi**.
 
