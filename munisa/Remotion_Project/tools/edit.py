@@ -1,0 +1,88 @@
+# --- HOOK 0-20
+seg(0,12.45,'bev:1 car:1 boy:1 ado:3 dar:t uxl:2 ado:1 ijo:3'.split(),'cut')
+seg(12.45,20.35,'liv:1 oka:1 ph:stage','flash'); ov('title',12.6,18.6)
+seg(20.35,28.1,'car:t dar:t uxl:1','whip')
+# --- setup
+seg(28.1,31.2,'oka:2','fade')
+seg(31.2,34.9,'ph:tvu','zoom'); seg(34.9,38.0,'xor:2','whip'); seg(38.0,42.2,'gap:1','whip'); ov('counter',38.6,42.1,to=120000,prefix='$',label='bitta Instagram posti')
+seg(42.2,45.0,'jon:3','fade'); seg(45,51.4,'sch:1 nis:3','cut'); seg(51.4,60.0,'arz:1 bev:t yom:1','cut')
+def fact(n,t,title,bg,end): seg(t,end,bg,'flash',.35); ov('fact',t,end,n=n,title=title)
+# --- 1
+fact(1,60.0,'Bolaligi va otasining qarshiligi','ota:2',64.0)
+seg(64,70.4,'nis:1','fade'); ov('big',64.6,70.2,text='21-oktabr 1986',sub='Toshkent, tadbirkor oilasi')
+seg(70.4,76.6,'ijo:1 nis:t','cut')
+seg(76.6,80.4,'ona:t','fade'); ov('lower',77.2,80.3,name='Munisaning onasi',role='“Boshpana” ko‘rsatuvi mehmoni')
+seg(80.4,85.6,'jay:2 mal:2','zoom'); ov('lower',81.2,85.5,name='Malika Ahmedova',role='O‘zbekiston xalq artisti, raqqosa')
+seg(85.6,92.5,'ota:1 ota:3','fade')
+seg(92.5,103.0,'koz:1 yom:2 ayr:3','cut')
+# --- 2
+fact(2,103.0,'Londondagi talabalik hayoti','ph:lon2',107.1)
+seg(107.1,111.9,'bg','fade'); ov('map',107.1,111.9)
+seg(111.9,116.6,'uy:1','zoom'); seg(116.6,120.4,'say:2','cut')
+seg(120.4,127.5,'ph:lon1 ph:tvu2','fade'); seg(127.5,134.2,'ph:tvu','zoom')
+seg(134.2,143.3,'eys:2 say:1 koz:3','fade'); ov('counter',140.0,143.2,to=3,label='ta birinchi qo‘shiq',dur=14)
+seg(143.3,157.3,'koz:2 eys:3 ayr:1 say:3','cut')
+seg(157.3,163.2,'ph:tvu','fade'); ov('lower',158.6,163.0,name='Temza vodiysi universiteti',role='Thames Valley University, London')
+seg(163.2,173.3,'ota:2 ph:lon2 yom:2','cut')
+seg(173.3,183.6,'ph:tvu2 ph:lon1 nis:2','fade'); ov('big',176.6,183.2,text='Ikkinchi mutaxassislik',sub='Mehmonxona biznesi va turizm')
+# --- 3
+fact(3,183.6,'Ilk mashinasi va besh til','car:2',187.8)
+seg(187.8,196.0,'car:t car:3 boy:t','cut'); ov('counter',189.6,193.0,to=120000,prefix='$',label='Gelendvagen')
+seg(196.0,203.8,'gap:3 dch:3','fade'); ov('big',199.4,203.6,text='Jiguli',sub='hayotidagi ilk mashina')
+seg(203.8,212.2,'car:1 car:2 ado:3','cut'); ov('compare',204.0,208.8,at2=34)
+seg(212.2,222.5,'nis:3 sch:2 gap:1','fade'); ov('langs',216.2,222.0)
+# --- 4
+fact(4,222.5,'25 yoshda boshlangan portlash','ijo:2',229.0)
+seg(229.0,232.6,'bg','fade'); ov('map',229.0,232.6,reverse=True,label='2010')
+seg(232.6,237.5,'say:2','cut'); ov('years',232.7,237.4,items=[dict(y='1986',t='tug‘ilgan',at=232.8),dict(y='2010',t='Toshkentga qaytish',at=233.2),dict(y='2011',t='professional sahna',at=234.4)])
+seg(237.5,246.8,'say:3 ayr:1 ayr:3','cut'); ov('lower',241.6,246.6,name='“Ayrilma yor”',role='birinchi mashhur qo‘shig‘i')
+def at(word,a,b): return next(w['s'] for w in WORDS if a<=w['s']<b and word in w['w'].lower())
+T1=[('Ko‘zlarim yana','zlarim','koz:t'),('Aha-oho','aha','ayr:3'),('Hollywood','holly','hol:3'),('Sekin-asta','sekin','sek:1'),('Ey samo','ey','eys:3'),('Armon','armon','arm:3'),('Yomg‘ir','yomg','yom:t')]
+ts=[at(k,250,261) for _,k,_ in T1]
+seg(246.8,ts[0],'hol:1','fade'); ov('big',246.9,ts[0]-.1,text='2012',sub='birinchi albom')
+for i,(n,k,m) in enumerate(T1): seg(ts[i],ts[i+1] if i<6 else 260.5,m,'whip')
+ov('songs',ts[0],260.4,items=[[n,ts[i]] for i,(n,_,_) in enumerate(T1)])
+seg(260.5,265.7,'ijo:3 ijo:1','zoom')
+# --- 5
+fact(5,265.7,'Kinodagi muvaffaqiyati','hay:t',269.3)
+seg(269.3,277.7,'uxl:3 sek:2 nat:2','fade')
+seg(277.7,281.6,'hay:2','whip'); ov('lower',278.6,281.5,name='“Hay-hay, qizaloq”',role='2012-yil')
+seg(281.6,285.2,'nat:t','whip')
+seg(285.2,293.4,'nat:2 hay:3 nat:1','cut')
+# --- 6
+fact(6,293.4,'Sahna ortidagi tadbirkor','boy:2',298.6)
+seg(298.6,308.5,'zor:2 ph:tvu nis:t','cut')
+seg(308.5,318.0,'uy:3 uy:1 boy:2','fade'); ov('ask',308.9,317.8,items=[['Shaxsiy mehmonxona',309.6],['O‘z nomidagi modellar agentligi',at('agent',311,317)-1.6],['Turizm biznesi',at('turizm',313,318)]])
+seg(318.0,323.7,'boy:3 sch:3','cut')
+# --- 7
+fact(7,323.7,'Instagram va reklama daromadi','gap:t',331.3)
+seg(331.3,340.8,'ado:1 oka:3 aka:2','cut'); ov('counter',336.6,340.6,to=7000000,suffix='+',label='Instagram obunachi',dur=46)
+seg(340.8,344.3,'liv:1','fade')
+seg(344.3,350.0,'boy:2 boy:3','whip'); ov('lower',344.8,349.8,name='Jahongir Latipov',role='bloger, ochiq intervyu')
+seg(350.0,355.6,'uy:3','fade',.25); ov('range',350.2,355.5)
+seg(355.6,361.9,'gap:1 oka:1','whip'); ov('counter',357.4,361.8,to=120000,prefix='$',label='bitta post',dur=50)
+seg(361.9,366.1,'ado:2','zoom')
+# --- 8
+fact(8,366.1,'Aql bovar qilmas ish grafigi','xor:1',371.0)
+seg(371.0,378.2,'xor:t sam:2','cut')
+seg(378.2,385.7,'far:2 tyd:3','fade',.25); ov('clock',379.4,385.5)
+seg(385.7,395.4,'xor:3 xor:2 sam:3','whip')
+seg(395.4,401.9,'ph:birth hom:1','fade'); ov('counter',398.6,401.8,to=5,label='tagacha xizmat, bir kunda',dur=18)
+# --- 9
+fact(9,401.9,'Kutilgan baxt','boy:1',408.7)
+seg(408.7,421.8,'dch:t uxl:3 yom:1 sch:1','fade')
+seg(421.8,430.9,'dar:t kel:t boy:1','flash'); ov('big',422.2,426.6,text='7-sentabr 2023',sub='Toshkent')
+ov('lower',426.9,430.8,name='Munisa Rizayeva va Arseniy Moroz',role='nikoh to‘yi')
+seg(430.9,435.9,'sho:t hom:t','cut')
+seg(435.9,442.5,'ph:birth','fade',shift=400); ov('big',436.2,442.2,text='24-noyabr 2024')
+seg(442.5,446.9,'jon:3 ph:baby','fade')
+# --- 10
+fact(10,446.9,'Eng yuksak rasmiy e’tirof','ijo:3',452.6)
+seg(452.6,467.8,'hol:t ijo:2 zor:3 liv:3 uxl:1','cut'); ov('counter',456.9,460.4,to=15,label='yillik mehnat',dur=26)
+seg(467.8,475.9,'ph:stage','fade',.45,blur=14); ov('decree',468.0,475.8)
+# --- outro
+seg(475.9,486.9,'ph:stage2 aka:3 bev:1 ybu'.replace(' ybu',' oka:1').split(),'flash')
+seg(486.9,501.8,'ph:tvu uxl:2 car:3 gap:1'.split(),'fade'); ov('ask',491.8,501.6,items=[['Londondagi yotoqxona',492.2],['Ilk mashinasi Jiguli',at('jiguli',494,500)-.8],['$120 000 lik post',at('yuz',496,501)]])
+seg(501.8,517.9,'uxl:1 ijo:1 ado:3 liv:2 ph:stage'.split(),'fade')
+seg(517.9,529.5,'bg','fade'); ov('credits',518.0,529.5)
+FLASH=[12.45,421.8,475.9]

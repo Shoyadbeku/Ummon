@@ -1,0 +1,5851 @@
+[
+{
+"start": 0.0,
+"end": 11.72,
+"text": "O‘zbek shou-biznesida undan ko‘proq muhokama qilinadigan, har bir qadami, kiyimi, mashinasi va shaxsiy hayoti millionlab odamlarning diqqat markazida turadigan yana qaysi yulduz bor?",
+"words": [
+{
+"w": "O‘zbek",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "shou-biznesida",
+"s": 0.34,
+"e": 1.1
+},
+{
+"w": "undan",
+"s": 1.1,
+"e": 1.54
+},
+{
+"w": "ko‘proq",
+"s": 1.54,
+"e": 2.42
+},
+{
+"w": "muhokama",
+"s": 2.42,
+"e": 2.9
+},
+{
+"w": "qilinadigan,",
+"s": 2.9,
+"e": 3.54
+},
+{
+"w": "har",
+"s": 3.84,
+"e": 4.16
+},
+{
+"w": "bir",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "qadami,",
+"s": 4.3,
+"e": 4.78
+},
+{
+"w": "kiyimi,",
+"s": 5.1,
+"e": 5.44
+},
+{
+"w": "mashinasi",
+"s": 5.72,
+"e": 6.3
+},
+{
+"w": "va",
+"s": 6.3,
+"e": 6.46
+},
+{
+"w": "shaxsiy",
+"s": 6.46,
+"e": 6.88
+},
+{
+"w": "hayoti",
+"s": 6.88,
+"e": 7.32
+},
+{
+"w": "millionlab",
+"s": 7.32,
+"e": 8.46
+},
+{
+"w": "odamlarning",
+"s": 8.46,
+"e": 9.08
+},
+{
+"w": "diqqat",
+"s": 9.08,
+"e": 9.48
+},
+{
+"w": "markazida",
+"s": 9.48,
+"e": 9.96
+},
+{
+"w": "turadigan",
+"s": 9.96,
+"e": 10.42
+},
+{
+"w": "yana",
+"s": 10.42,
+"e": 10.76
+},
+{
+"w": "qaysi",
+"s": 10.76,
+"e": 11.24
+},
+{
+"w": "yulduz",
+"s": 11.24,
+"e": 11.54
+},
+{
+"w": "bor?",
+"s": 11.54,
+"e": 11.72
+}
+]
+},
+{
+"start": 12.34,
+"end": 19.92,
+"text": "Munisa Rizayeva — bu bugungi o‘zbek estradasining eng shov-shuvli, eng ochiqko‘ngil va eng talabgir xonandalaridan biri.",
+"words": [
+{
+"w": "Munisa",
+"s": 12.34,
+"e": 12.82
+},
+{
+"w": "Rizayeva —",
+"s": 12.82,
+"e": 13.4
+},
+{
+"w": "bu",
+"s": 13.4,
+"e": 13.9
+},
+{
+"w": "bugungi",
+"s": 13.9,
+"e": 14.34
+},
+{
+"w": "o‘zbek",
+"s": 14.34,
+"e": 14.72
+},
+{
+"w": "estradasining",
+"s": 14.72,
+"e": 15.5
+},
+{
+"w": "eng",
+"s": 15.5,
+"e": 15.88
+},
+{
+"w": "shov-shuvli,",
+"s": 15.88,
+"e": 16.8
+},
+{
+"w": "eng",
+"s": 16.8,
+"e": 17.0
+},
+{
+"w": "ochiqko‘ngil",
+"s": 17.0,
+"e": 17.84
+},
+{
+"w": "va",
+"s": 17.84,
+"e": 18.02
+},
+{
+"w": "eng",
+"s": 18.02,
+"e": 18.42
+},
+{
+"w": "talabgir",
+"s": 18.42,
+"e": 18.94
+},
+{
+"w": "xonandalaridan",
+"s": 18.94,
+"e": 19.72
+},
+{
+"w": "biri.",
+"s": 19.72,
+"e": 19.92
+}
+]
+},
+{
+"start": 20.28,
+"end": 27.56,
+"text": "Biz uni hashamatli mashinalarda, dabdabali to‘ylarda va millionlab obunachilarga ega sahifasida har kuni ko‘ramiz.",
+"words": [
+{
+"w": "Biz",
+"s": 20.28,
+"e": 20.78
+},
+{
+"w": "uni",
+"s": 20.78,
+"e": 20.98
+},
+{
+"w": "hashamatli",
+"s": 20.98,
+"e": 21.62
+},
+{
+"w": "mashinalarda,",
+"s": 21.62,
+"e": 22.38
+},
+{
+"w": "dabdabali",
+"s": 22.76,
+"e": 23.26
+},
+{
+"w": "to‘ylarda",
+"s": 23.26,
+"e": 23.74
+},
+{
+"w": "va",
+"s": 23.74,
+"e": 23.9
+},
+{
+"w": "millionlab",
+"s": 23.9,
+"e": 24.7
+},
+{
+"w": "obunachilarga",
+"s": 24.7,
+"e": 25.42
+},
+{
+"w": "ega",
+"s": 25.42,
+"e": 25.64
+},
+{
+"w": "sahifasida",
+"s": 25.64,
+"e": 26.3
+},
+{
+"w": "har",
+"s": 26.3,
+"e": 26.9
+},
+{
+"w": "kuni",
+"s": 26.9,
+"e": 27.16
+},
+{
+"w": "ko‘ramiz.",
+"s": 27.16,
+"e": 27.56
+}
+]
+},
+{
+"start": 28.1,
+"end": 30.8,
+"text": "Ko‘pchilik uning hayotini ertakdagidek yengil deb o‘ylaydi.",
+"words": [
+{
+"w": "Ko‘pchilik",
+"s": 28.1,
+"e": 28.4
+},
+{
+"w": "uning",
+"s": 28.5,
+"e": 28.72
+},
+{
+"w": "hayotini",
+"s": 28.72,
+"e": 29.26
+},
+{
+"w": "ertakdagidek",
+"s": 29.26,
+"e": 30.04
+},
+{
+"w": "yengil",
+"s": 30.04,
+"e": 30.32
+},
+{
+"w": "deb",
+"s": 30.32,
+"e": 30.42
+},
+{
+"w": "o‘ylaydi.",
+"s": 30.42,
+"e": 30.8
+}
+]
+},
+{
+"start": 31.08,
+"end": 44.86,
+"text": "Lekin aslida Londondagi talabalar yotoqxonasidan tortib, bir kunda o‘ndan ortiq to‘yga borishgacha, bitta Instagram posti uchun yuz yigirma ming dollar olishdan tortib, qirq yosh arafasida erishgan eng katta baxtlarigacha —",
+"words": [
+{
+"w": "Lekin",
+"s": 31.08,
+"e": 31.46
+},
+{
+"w": "aslida",
+"s": 31.46,
+"e": 32.0
+},
+{
+"w": "Londondagi",
+"s": 32.0,
+"e": 32.98
+},
+{
+"w": "talabalar",
+"s": 32.98,
+"e": 33.5
+},
+{
+"w": "yotoqxonasidan",
+"s": 33.5,
+"e": 34.26
+},
+{
+"w": "tortib,",
+"s": 34.26,
+"e": 34.72
+},
+{
+"w": "bir",
+"s": 35.02,
+"e": 35.12
+},
+{
+"w": "kunda",
+"s": 35.12,
+"e": 35.42
+},
+{
+"w": "o‘ndan",
+"s": 35.42,
+"e": 36.0
+},
+{
+"w": "ortiq",
+"s": 36.0,
+"e": 36.3
+},
+{
+"w": "to‘yga",
+"s": 36.3,
+"e": 36.58
+},
+{
+"w": "borishgacha,",
+"s": 36.58,
+"e": 37.52
+},
+{
+"w": "bitta",
+"s": 37.52,
+"e": 37.86
+},
+{
+"w": "Instagram",
+"s": 37.86,
+"e": 38.42
+},
+{
+"w": "posti",
+"s": 38.42,
+"e": 38.88
+},
+{
+"w": "uchun",
+"s": 38.88,
+"e": 39.1
+},
+{
+"w": "yuz",
+"s": 39.1,
+"e": 39.42
+},
+{
+"w": "yigirma",
+"s": 39.42,
+"e": 39.78
+},
+{
+"w": "ming",
+"s": 39.78,
+"e": 39.94
+},
+{
+"w": "dollar",
+"s": 39.94,
+"e": 40.12
+},
+{
+"w": "olishdan",
+"s": 40.12,
+"e": 40.62
+},
+{
+"w": "tortib,",
+"s": 40.62,
+"e": 41.0
+},
+{
+"w": "qirq",
+"s": 41.46,
+"e": 41.7
+},
+{
+"w": "yosh",
+"s": 41.7,
+"e": 42.0
+},
+{
+"w": "arafasida",
+"s": 42.0,
+"e": 42.6
+},
+{
+"w": "erishgan",
+"s": 42.6,
+"e": 43.06
+},
+{
+"w": "eng",
+"s": 43.06,
+"e": 43.62
+},
+{
+"w": "katta",
+"s": 43.62,
+"e": 44.0
+},
+{
+"w": "baxtlarigacha —",
+"s": 44.0,
+"e": 44.86
+}
+]
+},
+{
+"start": 45.16,
+"end": 50.6,
+"text": "Munisa Rizayevaning hayotida siz bilmagan shunday faktlar borki, eshitib hayron qolishingiz aniq.",
+"words": [
+{
+"w": "Munisa",
+"s": 45.16,
+"e": 45.82
+},
+{
+"w": "Rizayevaning",
+"s": 45.82,
+"e": 46.34
+},
+{
+"w": "hayotida",
+"s": 46.34,
+"e": 46.82
+},
+{
+"w": "siz",
+"s": 46.82,
+"e": 47.04
+},
+{
+"w": "bilmagan",
+"s": 47.04,
+"e": 47.56
+},
+{
+"w": "shunday",
+"s": 47.56,
+"e": 47.88
+},
+{
+"w": "faktlar",
+"s": 47.88,
+"e": 48.24
+},
+{
+"w": "borki,",
+"s": 48.24,
+"e": 48.64
+},
+{
+"w": "eshitib",
+"s": 48.9,
+"e": 49.28
+},
+{
+"w": "hayron",
+"s": 49.28,
+"e": 49.86
+},
+{
+"w": "qolishingiz",
+"s": 49.86,
+"e": 50.34
+},
+{
+"w": "aniq.",
+"s": 50.34,
+"e": 50.6
+}
+]
+},
+{
+"start": 51.4,
+"end": 59.36,
+"text": "Agar o‘zbek estradasining eng yorqin va bahsli yulduzi haqidagi eng qiziqarli o‘nta faktni bilishga tayyor bo‘lsangiz, unda boshladik.",
+"words": [
+{
+"w": "Agar",
+"s": 51.4,
+"e": 51.7
+},
+{
+"w": "o‘zbek",
+"s": 51.58,
+"e": 52.12
+},
+{
+"w": "estradasining",
+"s": 52.12,
+"e": 52.88
+},
+{
+"w": "eng",
+"s": 52.88,
+"e": 53.22
+},
+{
+"w": "yorqin",
+"s": 53.22,
+"e": 53.66
+},
+{
+"w": "va",
+"s": 53.66,
+"e": 53.8
+},
+{
+"w": "bahsli",
+"s": 53.8,
+"e": 54.26
+},
+{
+"w": "yulduzi",
+"s": 54.26,
+"e": 54.64
+},
+{
+"w": "haqidagi",
+"s": 54.64,
+"e": 55.12
+},
+{
+"w": "eng",
+"s": 55.12,
+"e": 55.46
+},
+{
+"w": "qiziqarli",
+"s": 55.46,
+"e": 56.1
+},
+{
+"w": "o‘nta",
+"s": 56.1,
+"e": 56.58
+},
+{
+"w": "faktni",
+"s": 56.58,
+"e": 56.82
+},
+{
+"w": "bilishga",
+"s": 56.82,
+"e": 57.18
+},
+{
+"w": "tayyor",
+"s": 57.18,
+"e": 57.48
+},
+{
+"w": "bo‘lsangiz,",
+"s": 57.48,
+"e": 58.12
+},
+{
+"w": "unda",
+"s": 58.44,
+"e": 58.72
+},
+{
+"w": "boshladik.",
+"s": 58.72,
+"e": 59.36
+}
+]
+},
+{
+"start": 59.8,
+"end": 63.52,
+"text": "Birinchi fakt — uning bolaligi va otasining qat’iy qarshiligi haqida.",
+"words": [
+{
+"w": "Birinchi",
+"s": 59.8,
+"e": 60.28
+},
+{
+"w": "fakt —",
+"s": 60.28,
+"e": 60.48
+},
+{
+"w": "uning",
+"s": 60.64,
+"e": 60.88
+},
+{
+"w": "bolaligi",
+"s": 60.88,
+"e": 61.4
+},
+{
+"w": "va",
+"s": 61.4,
+"e": 61.58
+},
+{
+"w": "otasining",
+"s": 61.58,
+"e": 62.14
+},
+{
+"w": "qat’iy",
+"s": 62.14,
+"e": 62.66
+},
+{
+"w": "qarshiligi",
+"s": 62.66,
+"e": 63.16
+},
+{
+"w": "haqida.",
+"s": 63.16,
+"e": 63.52
+}
+]
+},
+{
+"start": 63.94,
+"end": 70.36,
+"text": "Munisa Rizayeva 1986-yil 21-oktabrda Toshkent shahrida tadbirkor oilasida tug‘ilgan.",
+"words": [
+{
+"w": "Munisa",
+"s": 63.94,
+"e": 64.52
+},
+{
+"w": "Rizayeva",
+"s": 64.52,
+"e": 65.0
+},
+{
+"w": "1986-yil",
+"s": 65.0,
+"e": 66.27
+},
+{
+"w": "21-oktabrda",
+"s": 66.27,
+"e": 67.96
+},
+{
+"w": "Toshkent",
+"s": 67.96,
+"e": 68.46
+},
+{
+"w": "shahrida",
+"s": 68.46,
+"e": 68.92
+},
+{
+"w": "tadbirkor",
+"s": 68.92,
+"e": 69.52
+},
+{
+"w": "oilasida",
+"s": 69.52,
+"e": 69.96
+},
+{
+"w": "tug‘ilgan.",
+"s": 69.96,
+"e": 70.36
+}
+]
+},
+{
+"start": 70.54,
+"end": 76.32,
+"text": "Uning ikki singlisi bor, lekin uch opa-singil ichida faqat Munisa bolaligidan sahnani orzu qilgan.",
+"words": [
+{
+"w": "Uning",
+"s": 70.54,
+"e": 71.02
+},
+{
+"w": "ikki",
+"s": 71.02,
+"e": 71.34
+},
+{
+"w": "singlisi",
+"s": 71.34,
+"e": 71.66
+},
+{
+"w": "bor,",
+"s": 71.66,
+"e": 71.86
+},
+{
+"w": "lekin",
+"s": 72.12,
+"e": 72.5
+},
+{
+"w": "uch",
+"s": 72.5,
+"e": 72.78
+},
+{
+"w": "opa-singil",
+"s": 72.78,
+"e": 73.12
+},
+{
+"w": "ichida",
+"s": 73.12,
+"e": 73.64
+},
+{
+"w": "faqat",
+"s": 73.64,
+"e": 74.1
+},
+{
+"w": "Munisa",
+"s": 74.1,
+"e": 74.48
+},
+{
+"w": "bolaligidan",
+"s": 74.48,
+"e": 75.1
+},
+{
+"w": "sahnani",
+"s": 75.1,
+"e": 75.76
+},
+{
+"w": "orzu",
+"s": 75.76,
+"e": 76.04
+},
+{
+"w": "qilgan.",
+"s": 76.04,
+"e": 76.32
+}
+]
+},
+{
+"start": 76.54,
+"end": 85.36,
+"text": "Onasi uning raqs va musiqaga bo‘lgan kuchli ishtiyoqini ko‘rib, mashhur raqqosa, O‘zbekiston xalq artisti Malika Ahmedovaga shogirdlikka bergan.",
+"words": [
+{
+"w": "Onasi",
+"s": 76.54,
+"e": 77.14
+},
+{
+"w": "uning",
+"s": 77.18,
+"e": 77.5
+},
+{
+"w": "raqs",
+"s": 77.5,
+"e": 77.78
+},
+{
+"w": "va",
+"s": 77.78,
+"e": 77.94
+},
+{
+"w": "musiqaga",
+"s": 77.94,
+"e": 78.38
+},
+{
+"w": "bo‘lgan",
+"s": 78.38,
+"e": 78.76
+},
+{
+"w": "kuchli",
+"s": 78.76,
+"e": 79.2
+},
+{
+"w": "ishtiyoqini",
+"s": 79.2,
+"e": 79.68
+},
+{
+"w": "ko‘rib,",
+"s": 79.68,
+"e": 80.5
+},
+{
+"w": "mashhur",
+"s": 80.5,
+"e": 80.78
+},
+{
+"w": "raqqosa,",
+"s": 80.78,
+"e": 81.38
+},
+{
+"w": "O‘zbekiston",
+"s": 81.38,
+"e": 82.26
+},
+{
+"w": "xalq",
+"s": 82.26,
+"e": 82.58
+},
+{
+"w": "artisti",
+"s": 82.58,
+"e": 83.16
+},
+{
+"w": "Malika",
+"s": 83.16,
+"e": 83.68
+},
+{
+"w": "Ahmedovaga",
+"s": 83.68,
+"e": 84.46
+},
+{
+"w": "shogirdlikka",
+"s": 84.46,
+"e": 85.06
+},
+{
+"w": "bergan.",
+"s": 85.06,
+"e": 85.36
+}
+]
+},
+{
+"start": 85.76,
+"end": 92.16,
+"text": "Biroq uning tadbirkor otasi qizining qo‘shiqchi bo‘lishiga mutlaqo qarshi chiqqan va bu haqda eshitishni ham istamagan.",
+"words": [
+{
+"w": "Biroq",
+"s": 85.76,
+"e": 86.06
+},
+{
+"w": "uning",
+"s": 86.06,
+"e": 86.34
+},
+{
+"w": "tadbirkor",
+"s": 86.34,
+"e": 86.78
+},
+{
+"w": "otasi",
+"s": 86.78,
+"e": 87.34
+},
+{
+"w": "qizining",
+"s": 87.34,
+"e": 87.82
+},
+{
+"w": "qo‘shiqchi",
+"s": 87.82,
+"e": 88.24
+},
+{
+"w": "bo‘lishiga",
+"s": 88.24,
+"e": 88.74
+},
+{
+"w": "mutlaqo",
+"s": 88.74,
+"e": 89.32
+},
+{
+"w": "qarshi",
+"s": 89.32,
+"e": 89.58
+},
+{
+"w": "chiqqan",
+"s": 89.58,
+"e": 90.06
+},
+{
+"w": "va",
+"s": 90.06,
+"e": 90.3
+},
+{
+"w": "bu",
+"s": 90.3,
+"e": 90.56
+},
+{
+"w": "haqda",
+"s": 90.56,
+"e": 90.96
+},
+{
+"w": "eshitishni",
+"s": 90.96,
+"e": 91.54
+},
+{
+"w": "ham",
+"s": 91.54,
+"e": 91.7
+},
+{
+"w": "istamagan.",
+"s": 91.7,
+"e": 92.16
+}
+]
+},
+{
+"start": 92.38,
+"end": 102.34,
+"text": "Lekin tabiatan qat’iyatli bo‘lgan Munisa otasining qarshiligiga qaramay yashirincha vokal kurslariga qatnashda davom etgan va o‘z orzusidan bir soniya ham voz kechmagan.",
+"words": [
+{
+"w": "Lekin",
+"s": 92.38,
+"e": 93.0
+},
+{
+"w": "tabiatan",
+"s": 93.0,
+"e": 93.56
+},
+{
+"w": "qat’iyatli",
+"s": 93.56,
+"e": 94.12
+},
+{
+"w": "bo‘lgan",
+"s": 94.12,
+"e": 94.46
+},
+{
+"w": "Munisa",
+"s": 94.46,
+"e": 94.82
+},
+{
+"w": "otasining",
+"s": 94.82,
+"e": 95.52
+},
+{
+"w": "qarshiligiga",
+"s": 95.52,
+"e": 96.18
+},
+{
+"w": "qaramay",
+"s": 96.18,
+"e": 96.56
+},
+{
+"w": "yashirincha",
+"s": 96.56,
+"e": 97.26
+},
+{
+"w": "vokal",
+"s": 97.26,
+"e": 97.6
+},
+{
+"w": "kurslariga",
+"s": 97.6,
+"e": 98.08
+},
+{
+"w": "qatnashda",
+"s": 98.08,
+"e": 98.58
+},
+{
+"w": "davom",
+"s": 98.58,
+"e": 99.04
+},
+{
+"w": "etgan",
+"s": 99.04,
+"e": 99.32
+},
+{
+"w": "va",
+"s": 99.32,
+"e": 99.86
+},
+{
+"w": "o‘z",
+"s": 99.86,
+"e": 100.22
+},
+{
+"w": "orzusidan",
+"s": 100.22,
+"e": 100.78
+},
+{
+"w": "bir",
+"s": 100.78,
+"e": 101.18
+},
+{
+"w": "soniya",
+"s": 101.18,
+"e": 101.56
+},
+{
+"w": "ham",
+"s": 101.56,
+"e": 101.72
+},
+{
+"w": "voz",
+"s": 101.72,
+"e": 101.9
+},
+{
+"w": "kechmagan.",
+"s": 101.9,
+"e": 102.34
+}
+]
+},
+{
+"start": 102.74,
+"end": 106.7,
+"text": "Ikkinchi fakt ko‘pchilikning tasavvurini butunlay o‘zgartirib yuboradi.",
+"words": [
+{
+"w": "Ikkinchi",
+"s": 102.74,
+"e": 103.36
+},
+{
+"w": "fakt",
+"s": 103.36,
+"e": 103.56
+},
+{
+"w": "ko‘pchilikning",
+"s": 103.74,
+"e": 104.3
+},
+{
+"w": "tasavvurini",
+"s": 104.3,
+"e": 105.04
+},
+{
+"w": "butunlay",
+"s": 105.04,
+"e": 105.72
+},
+{
+"w": "o‘zgartirib",
+"s": 105.72,
+"e": 106.34
+},
+{
+"w": "yuboradi.",
+"s": 106.34,
+"e": 106.7
+}
+]
+},
+{
+"start": 107.1,
+"end": 111.64,
+"text": "Munisa maktab davridayoq oilasi bilan Buyuk Britaniyaga, London shahriga ko‘chib o‘tgan.",
+"words": [
+{
+"w": "Munisa",
+"s": 107.1,
+"e": 107.4
+},
+{
+"w": "maktab",
+"s": 107.68,
+"e": 108.02
+},
+{
+"w": "davridayoq",
+"s": 108.02,
+"e": 108.64
+},
+{
+"w": "oilasi",
+"s": 108.64,
+"e": 109.04
+},
+{
+"w": "bilan",
+"s": 109.04,
+"e": 109.26
+},
+{
+"w": "Buyuk",
+"s": 109.26,
+"e": 109.54
+},
+{
+"w": "Britaniyaga,",
+"s": 109.54,
+"e": 110.16
+},
+{
+"w": "London",
+"s": 110.16,
+"e": 110.64
+},
+{
+"w": "shahriga",
+"s": 110.64,
+"e": 111.14
+},
+{
+"w": "ko‘chib",
+"s": 111.14,
+"e": 111.44
+},
+{
+"w": "o‘tgan.",
+"s": 111.44,
+"e": 111.64
+}
+]
+},
+{
+"start": 111.9,
+"end": 115.96,
+"text": "Ko‘pchilik uni Angliyada tayyor boylik va hashamat ichida o‘qigan deb o‘ylaydi.",
+"words": [
+{
+"w": "Ko‘pchilik",
+"s": 111.9,
+"e": 112.5
+},
+{
+"w": "uni",
+"s": 112.5,
+"e": 112.76
+},
+{
+"w": "Angliyada",
+"s": 112.76,
+"e": 113.42
+},
+{
+"w": "tayyor",
+"s": 113.42,
+"e": 113.84
+},
+{
+"w": "boylik",
+"s": 113.84,
+"e": 114.24
+},
+{
+"w": "va",
+"s": 114.24,
+"e": 114.38
+},
+{
+"w": "hashamat",
+"s": 114.38,
+"e": 114.86
+},
+{
+"w": "ichida",
+"s": 114.86,
+"e": 115.12
+},
+{
+"w": "o‘qigan",
+"s": 115.12,
+"e": 115.46
+},
+{
+"w": "deb",
+"s": 115.46,
+"e": 115.58
+},
+{
+"w": "o‘ylaydi.",
+"s": 115.58,
+"e": 115.96
+}
+]
+},
+{
+"start": 116.38,
+"end": 120.15,
+"text": "Lekin uning Londonga borgandagi maqsadi butunlay boshqa bo‘lgan.",
+"words": [
+{
+"w": "Lekin",
+"s": 116.38,
+"e": 116.84
+},
+{
+"w": "uning",
+"s": 116.84,
+"e": 117.1
+},
+{
+"w": "Londonga",
+"s": 117.28,
+"e": 117.8
+},
+{
+"w": "borgandagi",
+"s": 117.8,
+"e": 118.28
+},
+{
+"w": "maqsadi",
+"s": 118.28,
+"e": 118.76
+},
+{
+"w": "butunlay",
+"s": 118.76,
+"e": 119.38
+},
+{
+"w": "boshqa",
+"s": 119.38,
+"e": 119.7
+},
+{
+"w": "bo‘lgan.",
+"s": 119.7,
+"e": 120.15
+}
+]
+},
+{
+"start": 120.46,
+"end": 127.1,
+"text": "U o‘sha shaharni bosib o‘tgan birinchi qadamlarda o‘qishga qatnashgan va orzu qilgan universitetlarga hujjat topshirgan.",
+"words": [
+{
+"w": "U",
+"s": 120.46,
+"e": 120.74
+},
+{
+"w": "o‘sha",
+"s": 120.74,
+"e": 121.08
+},
+{
+"w": "shaharni",
+"s": 121.08,
+"e": 121.48
+},
+{
+"w": "bosib",
+"s": 121.48,
+"e": 121.74
+},
+{
+"w": "o‘tgan",
+"s": 121.74,
+"e": 122.06
+},
+{
+"w": "birinchi",
+"s": 122.06,
+"e": 122.58
+},
+{
+"w": "qadamlarda",
+"s": 122.58,
+"e": 123.1
+},
+{
+"w": "o‘qishga",
+"s": 123.1,
+"e": 123.54
+},
+{
+"w": "qatnashgan",
+"s": 123.54,
+"e": 124.04
+},
+{
+"w": "va",
+"s": 124.04,
+"e": 124.5
+},
+{
+"w": "orzu",
+"s": 124.5,
+"e": 124.92
+},
+{
+"w": "qilgan",
+"s": 124.92,
+"e": 125.28
+},
+{
+"w": "universitetlarga",
+"s": 125.28,
+"e": 126.2
+},
+{
+"w": "hujjat",
+"s": 126.2,
+"e": 126.56
+},
+{
+"w": "topshirgan.",
+"s": 126.56,
+"e": 127.1
+}
+]
+},
+{
+"start": 127.5,
+"end": 134.04,
+"text": "O‘qiydi deganlarga o‘xshab, qishda o‘qishga kelishgan va Londonga o‘qishga kelgan o‘zbek qizini birinchilardan bo‘lib kutib olgan.",
+"words": [
+{
+"w": "O‘qiydi",
+"s": 127.5,
+"e": 127.8
+},
+{
+"w": "deganlarga",
+"s": 127.96,
+"e": 128.46
+},
+{
+"w": "o‘xshab,",
+"s": 128.46,
+"e": 128.86
+},
+{
+"w": "qishda",
+"s": 128.86,
+"e": 129.2
+},
+{
+"w": "o‘qishga",
+"s": 129.2,
+"e": 129.64
+},
+{
+"w": "kelishgan",
+"s": 129.64,
+"e": 130.08
+},
+{
+"w": "va",
+"s": 130.08,
+"e": 130.42
+},
+{
+"w": "Londonga",
+"s": 130.42,
+"e": 130.94
+},
+{
+"w": "o‘qishga",
+"s": 130.94,
+"e": 131.32
+},
+{
+"w": "kelgan",
+"s": 131.32,
+"e": 131.62
+},
+{
+"w": "o‘zbek",
+"s": 131.62,
+"e": 132.14
+},
+{
+"w": "qizini",
+"s": 132.14,
+"e": 132.54
+},
+{
+"w": "birinchilardan",
+"s": 132.54,
+"e": 133.2
+},
+{
+"w": "bo‘lib",
+"s": 133.2,
+"e": 133.48
+},
+{
+"w": "kutib",
+"s": 133.48,
+"e": 133.74
+},
+{
+"w": "olgan.",
+"s": 133.74,
+"e": 134.04
+}
+]
+},
+{
+"start": 134.5,
+"end": 139.05,
+"text": "Birinchi fakt esa aynan uning birinchi marta o‘zbek estradasiga kirib kelishi bilan bog‘liq.",
+"words": [
+{
+"w": "Birinchi",
+"s": 134.5,
+"e": 134.9
+},
+{
+"w": "fakt",
+"s": 134.9,
+"e": 135.04
+},
+{
+"w": "esa",
+"s": 135.04,
+"e": 135.32
+},
+{
+"w": "aynan",
+"s": 135.32,
+"e": 135.7
+},
+{
+"w": "uning",
+"s": 135.7,
+"e": 136.0
+},
+{
+"w": "birinchi",
+"s": 136.0,
+"e": 136.44
+},
+{
+"w": "marta",
+"s": 136.44,
+"e": 136.72
+},
+{
+"w": "o‘zbek",
+"s": 136.72,
+"e": 137.16
+},
+{
+"w": "estradasiga",
+"s": 137.16,
+"e": 137.78
+},
+{
+"w": "kirib",
+"s": 137.78,
+"e": 138.1
+},
+{
+"w": "kelishi",
+"s": 138.12,
+"e": 138.42
+},
+{
+"w": "bilan",
+"s": 138.4,
+"e": 138.6
+},
+{
+"w": "bog‘liq.",
+"s": 138.6,
+"e": 139.05
+}
+]
+},
+{
+"start": 139.26,
+"end": 143.06,
+"text": "U o‘zi orzu qilgan katta sahna uchun birinchi bo‘lib uchta qo‘shiq yozdirgan.",
+"words": [
+{
+"w": "U",
+"s": 139.26,
+"e": 139.54
+},
+{
+"w": "o‘zi",
+"s": 139.54,
+"e": 139.82
+},
+{
+"w": "orzu",
+"s": 139.82,
+"e": 140.08
+},
+{
+"w": "qilgan",
+"s": 140.08,
+"e": 140.44
+},
+{
+"w": "katta",
+"s": 140.44,
+"e": 140.84
+},
+{
+"w": "sahna",
+"s": 140.84,
+"e": 141.08
+},
+{
+"w": "uchun",
+"s": 141.08,
+"e": 141.38
+},
+{
+"w": "birinchi",
+"s": 141.38,
+"e": 141.72
+},
+{
+"w": "bo‘lib",
+"s": 141.72,
+"e": 141.96
+},
+{
+"w": "uchta",
+"s": 141.96,
+"e": 142.3
+},
+{
+"w": "qo‘shiq",
+"s": 142.3,
+"e": 142.56
+},
+{
+"w": "yozdirgan.",
+"s": 142.56,
+"e": 143.06
+}
+]
+},
+{
+"start": 143.52,
+"end": 147.28,
+"text": "Birinchi marta efirda o‘z qo‘shig‘i yangragan paytda u Toshkentda edi",
+"words": [
+{
+"w": "Birinchi",
+"s": 143.52,
+"e": 143.96
+},
+{
+"w": "marta",
+"s": 143.96,
+"e": 144.22
+},
+{
+"w": "efirda",
+"s": 144.22,
+"e": 144.58
+},
+{
+"w": "o‘z",
+"s": 144.58,
+"e": 144.73
+},
+{
+"w": "qo‘shig‘i",
+"s": 144.73,
+"e": 145.12
+},
+{
+"w": "yangragan",
+"s": 145.12,
+"e": 145.52
+},
+{
+"w": "paytda",
+"s": 145.52,
+"e": 145.92
+},
+{
+"w": "u",
+"s": 145.92,
+"e": 146.2
+},
+{
+"w": "Toshkentda",
+"s": 146.2,
+"e": 146.84
+},
+{
+"w": "edi",
+"s": 146.84,
+"e": 147.28
+}
+]
+},
+{
+"start": 147.28,
+"end": 156.88,
+"text": "va o‘sha payt u birinchi marta o‘zining qo‘shiqchi bo‘lishi uchun qilgan harakatlarining mevasini ko‘rishni boshlagan va o‘z orzularining yo‘lida bir qadam bo‘lsa ham olg‘a siljigan.",
+"words": [
+{
+"w": "va",
+"s": 147.28,
+"e": 147.54
+},
+{
+"w": "o‘sha",
+"s": 147.54,
+"e": 147.86
+},
+{
+"w": "payt",
+"s": 147.86,
+"e": 148.04
+},
+{
+"w": "u",
+"s": 148.04,
+"e": 148.22
+},
+{
+"w": "birinchi",
+"s": 148.22,
+"e": 148.62
+},
+{
+"w": "marta",
+"s": 148.62,
+"e": 149.12
+},
+{
+"w": "o‘zining",
+"s": 149.12,
+"e": 149.56
+},
+{
+"w": "qo‘shiqchi",
+"s": 149.56,
+"e": 150.04
+},
+{
+"w": "bo‘lishi",
+"s": 150.04,
+"e": 150.36
+},
+{
+"w": "uchun",
+"s": 150.36,
+"e": 150.58
+},
+{
+"w": "qilgan",
+"s": 150.58,
+"e": 150.88
+},
+{
+"w": "harakatlarining",
+"s": 150.88,
+"e": 151.6
+},
+{
+"w": "mevasini",
+"s": 151.6,
+"e": 152.1
+},
+{
+"w": "ko‘rishni",
+"s": 152.1,
+"e": 152.46
+},
+{
+"w": "boshlagan",
+"s": 152.46,
+"e": 152.92
+},
+{
+"w": "va",
+"s": 152.92,
+"e": 153.44
+},
+{
+"w": "o‘z",
+"s": 153.44,
+"e": 153.8
+},
+{
+"w": "orzularining",
+"s": 153.8,
+"e": 154.38
+},
+{
+"w": "yo‘lida",
+"s": 154.38,
+"e": 154.86
+},
+{
+"w": "bir",
+"s": 154.86,
+"e": 155.3
+},
+{
+"w": "qadam",
+"s": 155.3,
+"e": 155.58
+},
+{
+"w": "bo‘lsa",
+"s": 155.58,
+"e": 155.86
+},
+{
+"w": "ham",
+"s": 155.86,
+"e": 156.12
+},
+{
+"w": "olg‘a",
+"s": 156.12,
+"e": 156.5
+},
+{
+"w": "siljigan.",
+"s": 156.5,
+"e": 156.88
+}
+]
+},
+{
+"start": 157.56,
+"end": 172.54,
+"text": "Ammo asl haqiqat shundaki, u Londondagi Temza vodiysi universitetining vokal yo‘nalishiga o‘qishga kirganida, otasi uning san’at yo‘lini qo‘llab-quvvatlamagani sababli Munisa yotoqxonada yashagan va qo‘shimcha ishga joylashib, o‘qishining pulini o‘zi to‘lagan.",
+"words": [
+{
+"w": "Ammo",
+"s": 157.56,
+"e": 158.0
+},
+{
+"w": "asl",
+"s": 158.0,
+"e": 158.38
+},
+{
+"w": "haqiqat",
+"s": 158.38,
+"e": 158.86
+},
+{
+"w": "shundaki,",
+"s": 158.86,
+"e": 159.28
+},
+{
+"w": "u",
+"s": 159.5,
+"e": 159.62
+},
+{
+"w": "Londondagi",
+"s": 159.62,
+"e": 160.34
+},
+{
+"w": "Temza",
+"s": 160.34,
+"e": 160.82
+},
+{
+"w": "vodiysi",
+"s": 160.82,
+"e": 161.26
+},
+{
+"w": "universitetining",
+"s": 161.26,
+"e": 161.9
+},
+{
+"w": "vokal",
+"s": 161.9,
+"e": 162.4
+},
+{
+"w": "yo‘nalishiga",
+"s": 162.4,
+"e": 162.94
+},
+{
+"w": "o‘qishga",
+"s": 162.94,
+"e": 163.28
+},
+{
+"w": "kirganida,",
+"s": 163.28,
+"e": 163.76
+},
+{
+"w": "otasi",
+"s": 163.76,
+"e": 164.72
+},
+{
+"w": "uning",
+"s": 164.72,
+"e": 164.94
+},
+{
+"w": "san’at",
+"s": 164.94,
+"e": 165.32
+},
+{
+"w": "yo‘lini",
+"s": 165.32,
+"e": 165.6
+},
+{
+"w": "qo‘llab-quvvatlamagani",
+"s": 165.6,
+"e": 166.68
+},
+{
+"w": "sababli",
+"s": 166.68,
+"e": 167.06
+},
+{
+"w": "Munisa",
+"s": 167.06,
+"e": 167.9
+},
+{
+"w": "yotoqxonada",
+"s": 167.9,
+"e": 168.62
+},
+{
+"w": "yashagan",
+"s": 168.62,
+"e": 169.08
+},
+{
+"w": "va",
+"s": 169.08,
+"e": 169.46
+},
+{
+"w": "qo‘shimcha",
+"s": 169.46,
+"e": 170.1
+},
+{
+"w": "ishga",
+"s": 170.1,
+"e": 170.44
+},
+{
+"w": "joylashib,",
+"s": 170.44,
+"e": 170.98
+},
+{
+"w": "o‘qishining",
+"s": 170.98,
+"e": 171.44
+},
+{
+"w": "pulini",
+"s": 171.44,
+"e": 171.82
+},
+{
+"w": "o‘zi",
+"s": 171.82,
+"e": 172.18
+},
+{
+"w": "to‘lagan.",
+"s": 172.18,
+"e": 172.54
+}
+]
+},
+{
+"start": 173.3,
+"end": 182.72,
+"text": "Bu ham yetmagandek, u Angliyada ikkinchi oliy mutaxassislik sifatida yana bir nufuzli universitetda mehmonxona biznesi va turizm yo‘nalishini ham muvaffaqiyatli tamomlagan.",
+"words": [
+{
+"w": "Bu",
+"s": 173.3,
+"e": 173.6
+},
+{
+"w": "ham",
+"s": 173.4,
+"e": 173.56
+},
+{
+"w": "yetmagandek,",
+"s": 173.56,
+"e": 174.22
+},
+{
+"w": "u",
+"s": 174.44,
+"e": 174.62
+},
+{
+"w": "Angliyada",
+"s": 174.62,
+"e": 175.1
+},
+{
+"w": "ikkinchi",
+"s": 175.1,
+"e": 175.72
+},
+{
+"w": "oliy",
+"s": 175.72,
+"e": 176.06
+},
+{
+"w": "mutaxassislik",
+"s": 176.06,
+"e": 176.62
+},
+{
+"w": "sifatida",
+"s": 176.62,
+"e": 177.04
+},
+{
+"w": "yana",
+"s": 177.04,
+"e": 177.4
+},
+{
+"w": "bir",
+"s": 177.4,
+"e": 177.56
+},
+{
+"w": "nufuzli",
+"s": 177.56,
+"e": 178.02
+},
+{
+"w": "universitetda",
+"s": 178.02,
+"e": 178.68
+},
+{
+"w": "mehmonxona",
+"s": 178.68,
+"e": 179.28
+},
+{
+"w": "biznesi",
+"s": 179.28,
+"e": 179.72
+},
+{
+"w": "va",
+"s": 179.72,
+"e": 179.86
+},
+{
+"w": "turizm",
+"s": 179.86,
+"e": 180.34
+},
+{
+"w": "yo‘nalishini",
+"s": 180.34,
+"e": 180.82
+},
+{
+"w": "ham",
+"s": 180.82,
+"e": 180.94
+},
+{
+"w": "muvaffaqiyatli",
+"s": 180.94,
+"e": 182.18
+},
+{
+"w": "tamomlagan.",
+"s": 182.18,
+"e": 182.72
+}
+]
+},
+{
+"start": 183.6,
+"end": 187.38,
+"text": "Uchinchi fakt — uning ilk mashinasi va til bilish qobiliyati haqida.",
+"words": [
+{
+"w": "Uchinchi",
+"s": 183.6,
+"e": 183.9
+},
+{
+"w": "fakt —",
+"s": 183.92,
+"e": 184.18
+},
+{
+"w": "uning",
+"s": 184.4,
+"e": 184.7
+},
+{
+"w": "ilk",
+"s": 184.7,
+"e": 185.12
+},
+{
+"w": "mashinasi",
+"s": 185.12,
+"e": 185.72
+},
+{
+"w": "va",
+"s": 185.72,
+"e": 185.96
+},
+{
+"w": "til",
+"s": 185.96,
+"e": 186.3
+},
+{
+"w": "bilish",
+"s": 186.3,
+"e": 186.6
+},
+{
+"w": "qobiliyati",
+"s": 186.6,
+"e": 187.04
+},
+{
+"w": "haqida.",
+"s": 187.04,
+"e": 187.38
+}
+]
+},
+{
+"start": 187.64,
+"end": 195.98,
+"text": "Bugun Munisa Rizayevani ko‘chalarda bir yuz yigirma ming dollarlik Gelendvagen va qimmatbaho Mercedes mashinalarida ko‘rishga o‘rganib qolganmiz.",
+"words": [
+{
+"w": "Bugun",
+"s": 187.64,
+"e": 188.52
+},
+{
+"w": "Munisa",
+"s": 188.52,
+"e": 188.86
+},
+{
+"w": "Rizayevani",
+"s": 188.86,
+"e": 189.42
+},
+{
+"w": "ko‘chalarda",
+"s": 189.42,
+"e": 190.02
+},
+{
+"w": "bir",
+"s": 190.02,
+"e": 190.5
+},
+{
+"w": "yuz",
+"s": 190.5,
+"e": 190.66
+},
+{
+"w": "yigirma",
+"s": 190.66,
+"e": 191.02
+},
+{
+"w": "ming",
+"s": 191.02,
+"e": 191.2
+},
+{
+"w": "dollarlik",
+"s": 191.2,
+"e": 191.68
+},
+{
+"w": "Gelendvagen",
+"s": 191.68,
+"e": 192.38
+},
+{
+"w": "va",
+"s": 192.38,
+"e": 192.84
+},
+{
+"w": "qimmatbaho",
+"s": 192.84,
+"e": 193.56
+},
+{
+"w": "Mercedes",
+"s": 193.56,
+"e": 194.1
+},
+{
+"w": "mashinalarida",
+"s": 194.1,
+"e": 194.74
+},
+{
+"w": "ko‘rishga",
+"s": 194.74,
+"e": 195.16
+},
+{
+"w": "o‘rganib",
+"s": 195.16,
+"e": 195.54
+},
+{
+"w": "qolganmiz.",
+"s": 195.54,
+"e": 195.98
+}
+]
+},
+{
+"start": 196.22,
+"end": 203.84,
+"text": "Lekin u hayotida birinchi marta rulga o‘tirgan o‘zining ilk mashinasi oddiygina Jiguli bo‘lganini kamdan-kam muxlis biladi.",
+"words": [
+{
+"w": "Lekin",
+"s": 196.22,
+"e": 196.68
+},
+{
+"w": "u",
+"s": 196.68,
+"e": 196.8
+},
+{
+"w": "hayotida",
+"s": 196.8,
+"e": 197.32
+},
+{
+"w": "birinchi",
+"s": 197.32,
+"e": 197.76
+},
+{
+"w": "marta",
+"s": 197.76,
+"e": 198.12
+},
+{
+"w": "rulga",
+"s": 198.12,
+"e": 198.42
+},
+{
+"w": "o‘tirgan",
+"s": 198.42,
+"e": 198.84
+},
+{
+"w": "o‘zining",
+"s": 198.84,
+"e": 199.34
+},
+{
+"w": "ilk",
+"s": 199.34,
+"e": 199.74
+},
+{
+"w": "mashinasi",
+"s": 199.74,
+"e": 200.38
+},
+{
+"w": "oddiygina",
+"s": 200.38,
+"e": 201.34
+},
+{
+"w": "Jiguli",
+"s": 201.34,
+"e": 201.82
+},
+{
+"w": "bo‘lganini",
+"s": 201.82,
+"e": 202.42
+},
+{
+"w": "kamdan-kam",
+"s": 202.42,
+"e": 203.18
+},
+{
+"w": "muxlis",
+"s": 203.18,
+"e": 203.54
+},
+{
+"w": "biladi.",
+"s": 203.54,
+"e": 203.84
+}
+]
+},
+{
+"start": 204.0,
+"end": 211.84,
+"text": "Oddiy Jigulidan hashamatli avtomobillargacha bo‘lgan bu yo‘l uning qanchalik tinimsiz mehnat qilganidan dalolat beradi.",
+"words": [
+{
+"w": "Oddiy",
+"s": 204.0,
+"e": 204.56
+},
+{
+"w": "Jigulidan",
+"s": 204.56,
+"e": 205.3
+},
+{
+"w": "hashamatli",
+"s": 205.3,
+"e": 206.14
+},
+{
+"w": "avtomobillargacha",
+"s": 206.14,
+"e": 206.98
+},
+{
+"w": "bo‘lgan",
+"s": 206.98,
+"e": 207.36
+},
+{
+"w": "bu",
+"s": 207.36,
+"e": 207.66
+},
+{
+"w": "yo‘l",
+"s": 207.66,
+"e": 208.06
+},
+{
+"w": "uning",
+"s": 208.06,
+"e": 208.66
+},
+{
+"w": "qanchalik",
+"s": 208.66,
+"e": 209.46
+},
+{
+"w": "tinimsiz",
+"s": 209.46,
+"e": 210.08
+},
+{
+"w": "mehnat",
+"s": 210.08,
+"e": 210.44
+},
+{
+"w": "qilganidan",
+"s": 210.44,
+"e": 210.9
+},
+{
+"w": "dalolat",
+"s": 210.9,
+"e": 211.52
+},
+{
+"w": "beradi.",
+"s": 211.52,
+"e": 211.84
+}
+]
+},
+{
+"start": 212.2,
+"end": 221.58,
+"text": "Bundan tashqari, u nafaqat o‘zbek va rus tillarida, balki jami beshta tilda bemalol muloqot qila oladigan zamonaviy va bilimli san’atkor hisoblanadi.",
+"words": [
+{
+"w": "Bundan",
+"s": 212.2,
+"e": 212.5
+},
+{
+"w": "tashqari,",
+"s": 212.96,
+"e": 213.36
+},
+{
+"w": "u",
+"s": 213.52,
+"e": 213.62
+},
+{
+"w": "nafaqat",
+"s": 213.62,
+"e": 214.06
+},
+{
+"w": "o‘zbek",
+"s": 214.06,
+"e": 214.48
+},
+{
+"w": "va",
+"s": 214.48,
+"e": 214.64
+},
+{
+"w": "rus",
+"s": 214.64,
+"e": 214.88
+},
+{
+"w": "tillarida,",
+"s": 214.88,
+"e": 215.4
+},
+{
+"w": "balki",
+"s": 215.56,
+"e": 216.02
+},
+{
+"w": "jami",
+"s": 216.02,
+"e": 216.28
+},
+{
+"w": "beshta",
+"s": 216.28,
+"e": 216.79
+},
+{
+"w": "tilda",
+"s": 216.79,
+"e": 217.22
+},
+{
+"w": "bemalol",
+"s": 217.22,
+"e": 218.04
+},
+{
+"w": "muloqot",
+"s": 218.04,
+"e": 218.52
+},
+{
+"w": "qila",
+"s": 218.52,
+"e": 218.68
+},
+{
+"w": "oladigan",
+"s": 218.68,
+"e": 219.12
+},
+{
+"w": "zamonaviy",
+"s": 219.12,
+"e": 219.82
+},
+{
+"w": "va",
+"s": 219.82,
+"e": 219.96
+},
+{
+"w": "bilimli",
+"s": 219.96,
+"e": 220.5
+},
+{
+"w": "san’atkor",
+"s": 220.5,
+"e": 220.98
+},
+{
+"w": "hisoblanadi.",
+"s": 220.98,
+"e": 221.58
+}
+]
+},
+{
+"start": 222.18,
+"end": 228.58,
+"text": "To‘rtinchi fakt — uning o‘zbek estradasiga kechroq kirib kelib, juda qisqa vaqtda portlash yasagani bilan bog‘liq.",
+"words": [
+{
+"w": "To‘rtinchi",
+"s": 222.18,
+"e": 222.84
+},
+{
+"w": "fakt —",
+"s": 222.84,
+"e": 223.12
+},
+{
+"w": "uning",
+"s": 223.28,
+"e": 223.46
+},
+{
+"w": "o‘zbek",
+"s": 223.46,
+"e": 223.8
+},
+{
+"w": "estradasiga",
+"s": 223.8,
+"e": 224.42
+},
+{
+"w": "kechroq",
+"s": 224.42,
+"e": 224.92
+},
+{
+"w": "kirib",
+"s": 224.92,
+"e": 225.18
+},
+{
+"w": "kelib,",
+"s": 225.18,
+"e": 225.46
+},
+{
+"w": "juda",
+"s": 225.78,
+"e": 226.0
+},
+{
+"w": "qisqa",
+"s": 226.0,
+"e": 226.44
+},
+{
+"w": "vaqtda",
+"s": 226.44,
+"e": 226.86
+},
+{
+"w": "portlash",
+"s": 226.86,
+"e": 227.5
+},
+{
+"w": "yasagani",
+"s": 227.5,
+"e": 227.96
+},
+{
+"w": "bilan",
+"s": 227.96,
+"e": 228.22
+},
+{
+"w": "bog‘liq.",
+"s": 228.22,
+"e": 228.58
+}
+]
+},
+{
+"start": 229.08,
+"end": 237.06,
+"text": "Munisa 2010-yilda O‘zbekistonga qaytgan va professional sahnaga faqat 2011-yilda, ya’ni yigirma besh yoshida qadam qo‘ygan.",
+"words": [
+{
+"w": "Munisa",
+"s": 229.08,
+"e": 229.52
+},
+{
+"w": "2010-yilda",
+"s": 229.52,
+"e": 230.48
+},
+{
+"w": "O‘zbekistonga",
+"s": 230.48,
+"e": 231.12
+},
+{
+"w": "qaytgan",
+"s": 231.12,
+"e": 231.52
+},
+{
+"w": "va",
+"s": 231.52,
+"e": 231.8
+},
+{
+"w": "professional",
+"s": 231.8,
+"e": 232.28
+},
+{
+"w": "sahnaga",
+"s": 232.28,
+"e": 232.9
+},
+{
+"w": "faqat",
+"s": 232.9,
+"e": 233.48
+},
+{
+"w": "2011-yilda,",
+"s": 233.48,
+"e": 235.02
+},
+{
+"w": "ya’ni",
+"s": 235.02,
+"e": 235.32
+},
+{
+"w": "yigirma",
+"s": 235.32,
+"e": 235.82
+},
+{
+"w": "besh",
+"s": 235.82,
+"e": 236.2
+},
+{
+"w": "yoshida",
+"s": 236.2,
+"e": 236.52
+},
+{
+"w": "qadam",
+"s": 236.52,
+"e": 236.8
+},
+{
+"w": "qo‘ygan.",
+"s": 236.8,
+"e": 237.06
+}
+]
+},
+{
+"start": 237.5,
+"end": 246.5,
+"text": "O‘shanda ko‘pchilik bu yoshdan noldan boshlab yulduz bo‘lish qiyin deb o‘ylagan, ammo uning “Ayrilma yor” qo‘shig‘i chiqishi bilanoq butun mamlakatda mashhur bo‘lib ketdi.",
+"words": [
+{
+"w": "O‘shanda",
+"s": 237.5,
+"e": 237.8
+},
+{
+"w": "ko‘pchilik",
+"s": 238.14,
+"e": 238.64
+},
+{
+"w": "bu",
+"s": 238.64,
+"e": 238.84
+},
+{
+"w": "yoshdan",
+"s": 238.84,
+"e": 239.2
+},
+{
+"w": "noldan",
+"s": 239.2,
+"e": 239.68
+},
+{
+"w": "boshlab",
+"s": 239.68,
+"e": 240.08
+},
+{
+"w": "yulduz",
+"s": 240.08,
+"e": 240.4
+},
+{
+"w": "bo‘lish",
+"s": 240.4,
+"e": 240.64
+},
+{
+"w": "qiyin",
+"s": 240.64,
+"e": 241.08
+},
+{
+"w": "deb",
+"s": 241.08,
+"e": 241.16
+},
+{
+"w": "o‘ylagan,",
+"s": 241.16,
+"e": 241.56
+},
+{
+"w": "ammo",
+"s": 241.8,
+"e": 242.14
+},
+{
+"w": "uning",
+"s": 242.14,
+"e": 242.44
+},
+{
+"w": "“Ayrilma",
+"s": 242.44,
+"e": 243.14
+},
+{
+"w": "yor”",
+"s": 243.14,
+"e": 243.42
+},
+{
+"w": "qo‘shig‘i",
+"s": 243.42,
+"e": 243.9
+},
+{
+"w": "chiqishi",
+"s": 243.9,
+"e": 244.16
+},
+{
+"w": "bilanoq",
+"s": 244.16,
+"e": 244.52
+},
+{
+"w": "butun",
+"s": 244.52,
+"e": 244.9
+},
+{
+"w": "mamlakatda",
+"s": 244.9,
+"e": 245.6
+},
+{
+"w": "mashhur",
+"s": 245.6,
+"e": 245.96
+},
+{
+"w": "bo‘lib",
+"s": 245.96,
+"e": 246.18
+},
+{
+"w": "ketdi.",
+"s": 246.18,
+"e": 246.5
+}
+]
+},
+{
+"start": 246.8,
+"end": 259.4,
+"text": "2012-yilda ilk albomini taqdim etgan xonanda ketma-ket “Ko‘zlarim yana”, “Aha-oho”, “Hollywood”, “Sekin-asta”, “Ey samo”, “Armon” va “Yomg‘ir” kabi o‘lmas hitlarni yaratib,",
+"words": [
+{
+"w": "2012-yilda",
+"s": 246.8,
+"e": 247.1
+},
+{
+"w": "ilk",
+"s": 248.28,
+"e": 248.64
+},
+{
+"w": "albomini",
+"s": 248.64,
+"e": 249.1
+},
+{
+"w": "taqdim",
+"s": 249.1,
+"e": 249.44
+},
+{
+"w": "etgan",
+"s": 249.44,
+"e": 249.68
+},
+{
+"w": "xonanda",
+"s": 249.68,
+"e": 250.12
+},
+{
+"w": "ketma-ket",
+"s": 250.12,
+"e": 250.76
+},
+{
+"w": "“Ko‘zlarim",
+"s": 250.76,
+"e": 251.72
+},
+{
+"w": "yana”,",
+"s": 251.72,
+"e": 252.26
+},
+{
+"w": "“Aha-oho”,",
+"s": 252.26,
+"e": 253.18
+},
+{
+"w": "“Hollywood”,",
+"s": 253.18,
+"e": 254.26
+},
+{
+"w": "“Sekin-asta”,",
+"s": 254.26,
+"e": 255.42
+},
+{
+"w": "“Ey",
+"s": 255.42,
+"e": 255.76
+},
+{
+"w": "samo”,",
+"s": 255.76,
+"e": 256.34
+},
+{
+"w": "“Armon”",
+"s": 256.34,
+"e": 257.0
+},
+{
+"w": "va",
+"s": 257.0,
+"e": 257.1
+},
+{
+"w": "“Yomg‘ir”",
+"s": 257.1,
+"e": 257.76
+},
+{
+"w": "kabi",
+"s": 257.76,
+"e": 257.9
+},
+{
+"w": "o‘lmas",
+"s": 257.9,
+"e": 258.54
+},
+{
+"w": "hitlarni",
+"s": 258.54,
+"e": 259.06
+},
+{
+"w": "yaratib,",
+"s": 259.06,
+"e": 259.4
+}
+]
+},
+{
+"start": 260.5,
+"end": 265.2,
+"text": "sanoqli yillar ichida O‘zbekiston va qo‘shni davlatlarning eng mashhur yulduzlaridan biriga aylandi.",
+"words": [
+{
+"w": "sanoqli",
+"s": 260.5,
+"e": 260.8
+},
+{
+"w": "yillar",
+"s": 260.2,
+"e": 260.58
+},
+{
+"w": "ichida",
+"s": 260.58,
+"e": 260.86
+},
+{
+"w": "O‘zbekiston",
+"s": 260.86,
+"e": 261.58
+},
+{
+"w": "va",
+"s": 261.58,
+"e": 261.72
+},
+{
+"w": "qo‘shni",
+"s": 261.72,
+"e": 262.16
+},
+{
+"w": "davlatlarning",
+"s": 262.16,
+"e": 262.82
+},
+{
+"w": "eng",
+"s": 262.82,
+"e": 263.36
+},
+{
+"w": "mashhur",
+"s": 263.36,
+"e": 263.86
+},
+{
+"w": "yulduzlaridan",
+"s": 263.86,
+"e": 264.5
+},
+{
+"w": "biriga",
+"s": 264.5,
+"e": 264.78
+},
+{
+"w": "aylandi.",
+"s": 264.78,
+"e": 265.2
+}
+]
+},
+{
+"start": 265.78,
+"end": 268.96,
+"text": "Beshinchi fakt — uning kino olamidagi muvaffaqiyati haqida.",
+"words": [
+{
+"w": "Beshinchi",
+"s": 265.78,
+"e": 266.54
+},
+{
+"w": "fakt —",
+"s": 266.54,
+"e": 266.78
+},
+{
+"w": "uning",
+"s": 266.94,
+"e": 267.18
+},
+{
+"w": "kino",
+"s": 267.18,
+"e": 267.52
+},
+{
+"w": "olamidagi",
+"s": 267.52,
+"e": 268.06
+},
+{
+"w": "muvaffaqiyati",
+"s": 268.06,
+"e": 268.62
+},
+{
+"w": "haqida.",
+"s": 268.62,
+"e": 268.96
+}
+]
+},
+{
+"start": 269.4,
+"end": 277.4,
+"text": "Munisa Rizayeva faqat sahnada qo‘shiq kuylab qolmasdan, o‘zini aktrisa sifatida ham sinab ko‘rgan va bu borada ham tomoshabinlar mehrini qozongan.",
+"words": [
+{
+"w": "Munisa",
+"s": 269.4,
+"e": 270.02
+},
+{
+"w": "Rizayeva",
+"s": 270.02,
+"e": 270.52
+},
+{
+"w": "faqat",
+"s": 270.52,
+"e": 270.86
+},
+{
+"w": "sahnada",
+"s": 270.86,
+"e": 271.3
+},
+{
+"w": "qo‘shiq",
+"s": 271.3,
+"e": 271.62
+},
+{
+"w": "kuylab",
+"s": 271.62,
+"e": 271.92
+},
+{
+"w": "qolmasdan,",
+"s": 271.92,
+"e": 272.42
+},
+{
+"w": "o‘zini",
+"s": 272.42,
+"e": 272.86
+},
+{
+"w": "aktrisa",
+"s": 272.86,
+"e": 273.44
+},
+{
+"w": "sifatida",
+"s": 273.44,
+"e": 273.86
+},
+{
+"w": "ham",
+"s": 273.86,
+"e": 274.02
+},
+{
+"w": "sinab",
+"s": 274.02,
+"e": 274.3
+},
+{
+"w": "ko‘rgan",
+"s": 274.3,
+"e": 274.62
+},
+{
+"w": "va",
+"s": 274.62,
+"e": 275.06
+},
+{
+"w": "bu",
+"s": 275.06,
+"e": 275.28
+},
+{
+"w": "borada",
+"s": 275.28,
+"e": 275.64
+},
+{
+"w": "ham",
+"s": 275.64,
+"e": 275.82
+},
+{
+"w": "tomoshabinlar",
+"s": 275.82,
+"e": 276.52
+},
+{
+"w": "mehrini",
+"s": 276.52,
+"e": 276.94
+},
+{
+"w": "qozongan.",
+"s": 276.94,
+"e": 277.4
+}
+]
+},
+{
+"start": 277.54,
+"end": 292.42,
+"text": "U 2012-yilda suratga olingan “Hay-hay, qizaloq” hamda 2014-yildagi “Salom, Natasha” kabi mashhur filmlarda asosiy rollardan birini ijro etib, ekranda ham o‘zining sho‘x, samimiy va tabiiy obrazi bilan tomoshabinlar yodida qolgan.",
+"words": [
+{
+"w": "U",
+"s": 277.54,
+"e": 278.1
+},
+{
+"w": "2012-yilda",
+"s": 278.1,
+"e": 279.3
+},
+{
+"w": "suratga",
+"s": 279.3,
+"e": 279.7
+},
+{
+"w": "olingan",
+"s": 279.7,
+"e": 280.06
+},
+{
+"w": "“Hay-hay,",
+"s": 280.06,
+"e": 280.78
+},
+{
+"w": "qizaloq”",
+"s": 280.78,
+"e": 281.34
+},
+{
+"w": "hamda",
+"s": 281.34,
+"e": 281.66
+},
+{
+"w": "2014-yildagi",
+"s": 281.66,
+"e": 283.08
+},
+{
+"w": "“Salom,",
+"s": 283.08,
+"e": 283.78
+},
+{
+"w": "Natasha”",
+"s": 283.86,
+"e": 284.28
+},
+{
+"w": "kabi",
+"s": 284.28,
+"e": 284.52
+},
+{
+"w": "mashhur",
+"s": 284.52,
+"e": 285.06
+},
+{
+"w": "filmlarda",
+"s": 285.06,
+"e": 285.56
+},
+{
+"w": "asosiy",
+"s": 285.56,
+"e": 285.98
+},
+{
+"w": "rollardan",
+"s": 285.98,
+"e": 286.5
+},
+{
+"w": "birini",
+"s": 286.5,
+"e": 286.78
+},
+{
+"w": "ijro",
+"s": 286.78,
+"e": 286.98
+},
+{
+"w": "etib,",
+"s": 286.98,
+"e": 287.26
+},
+{
+"w": "ekranda",
+"s": 287.62,
+"e": 288.06
+},
+{
+"w": "ham",
+"s": 288.06,
+"e": 288.2
+},
+{
+"w": "o‘zining",
+"s": 288.2,
+"e": 288.64
+},
+{
+"w": "sho‘x,",
+"s": 288.64,
+"e": 289.16
+},
+{
+"w": "samimiy",
+"s": 289.28,
+"e": 289.76
+},
+{
+"w": "va",
+"s": 289.76,
+"e": 289.94
+},
+{
+"w": "tabiiy",
+"s": 289.94,
+"e": 290.5
+},
+{
+"w": "obrazi",
+"s": 290.5,
+"e": 290.9
+},
+{
+"w": "bilan",
+"s": 290.9,
+"e": 291.1
+},
+{
+"w": "tomoshabinlar",
+"s": 291.1,
+"e": 291.74
+},
+{
+"w": "yodida",
+"s": 291.74,
+"e": 292.1
+},
+{
+"w": "qolgan.",
+"s": 292.1,
+"e": 292.42
+}
+]
+},
+{
+"start": 293.4,
+"end": 298.2,
+"text": "Oltinchi fakt — uning faqat qo‘shiqchilik bilan cheklanib qolmagan tadbirkor ayol ekani haqida.",
+"words": [
+{
+"w": "Oltinchi",
+"s": 293.4,
+"e": 293.7
+},
+{
+"w": "fakt —",
+"s": 293.72,
+"e": 294.0
+},
+{
+"w": "uning",
+"s": 294.12,
+"e": 294.36
+},
+{
+"w": "faqat",
+"s": 294.36,
+"e": 294.7
+},
+{
+"w": "qo‘shiqchilik",
+"s": 294.7,
+"e": 295.36
+},
+{
+"w": "bilan",
+"s": 295.36,
+"e": 295.58
+},
+{
+"w": "cheklanib",
+"s": 295.58,
+"e": 296.02
+},
+{
+"w": "qolmagan",
+"s": 296.02,
+"e": 296.42
+},
+{
+"w": "tadbirkor",
+"s": 296.42,
+"e": 297.26
+},
+{
+"w": "ayol",
+"s": 297.26,
+"e": 297.64
+},
+{
+"w": "ekani",
+"s": 297.64,
+"e": 297.88
+},
+{
+"w": "haqida.",
+"s": 297.88,
+"e": 298.2
+}
+]
+},
+{
+"start": 298.56,
+"end": 308.06,
+"text": "Ko‘pchilik san’atkorlar faqat to‘y va konsert daromadiga suyanib qolsa, Munisa Angliyada olgan mehmonxona biznesi va turizm bo‘yicha bilimini Toshkentda amalda qo‘llagan.",
+"words": [
+{
+"w": "Ko‘pchilik",
+"s": 298.56,
+"e": 299.32
+},
+{
+"w": "san’atkorlar",
+"s": 299.32,
+"e": 299.94
+},
+{
+"w": "faqat",
+"s": 299.94,
+"e": 300.26
+},
+{
+"w": "to‘y",
+"s": 300.26,
+"e": 300.5
+},
+{
+"w": "va",
+"s": 300.5,
+"e": 300.62
+},
+{
+"w": "konsert",
+"s": 300.62,
+"e": 301.02
+},
+{
+"w": "daromadiga",
+"s": 301.02,
+"e": 301.52
+},
+{
+"w": "suyanib",
+"s": 301.52,
+"e": 301.9
+},
+{
+"w": "qolsa,",
+"s": 301.9,
+"e": 302.24
+},
+{
+"w": "Munisa",
+"s": 302.44,
+"e": 302.8
+},
+{
+"w": "Angliyada",
+"s": 302.8,
+"e": 303.46
+},
+{
+"w": "olgan",
+"s": 303.46,
+"e": 303.78
+},
+{
+"w": "mehmonxona",
+"s": 303.78,
+"e": 304.68
+},
+{
+"w": "biznesi",
+"s": 304.68,
+"e": 305.16
+},
+{
+"w": "va",
+"s": 305.16,
+"e": 305.26
+},
+{
+"w": "turizm",
+"s": 305.26,
+"e": 305.72
+},
+{
+"w": "bo‘yicha",
+"s": 305.72,
+"e": 305.98
+},
+{
+"w": "bilimini",
+"s": 305.98,
+"e": 306.36
+},
+{
+"w": "Toshkentda",
+"s": 306.36,
+"e": 307.18
+},
+{
+"w": "amalda",
+"s": 307.18,
+"e": 307.64
+},
+{
+"w": "qo‘llagan.",
+"s": 307.64,
+"e": 308.06
+}
+]
+},
+{
+"start": 308.42,
+"end": 317.42,
+"text": "U poytaxtimizda o‘z shaxsiy mehmonxonasini ochgan, shuningdek, o‘z nomi bilan atalgan modellar agentligi va turizm sohasida ham biznes loyihalarini yo‘lga qo‘ygan.",
+"words": [
+{
+"w": "U",
+"s": 308.42,
+"e": 308.84
+},
+{
+"w": "poytaxtimizda",
+"s": 308.84,
+"e": 309.54
+},
+{
+"w": "o‘z",
+"s": 309.52,
+"e": 309.86
+},
+{
+"w": "shaxsiy",
+"s": 309.86,
+"e": 310.16
+},
+{
+"w": "mehmonxonasini",
+"s": 310.16,
+"e": 310.82
+},
+{
+"w": "ochgan,",
+"s": 310.82,
+"e": 311.16
+},
+{
+"w": "shuningdek,",
+"s": 311.26,
+"e": 311.7
+},
+{
+"w": "o‘z",
+"s": 312.06,
+"e": 312.26
+},
+{
+"w": "nomi",
+"s": 312.26,
+"e": 312.52
+},
+{
+"w": "bilan",
+"s": 312.52,
+"e": 312.68
+},
+{
+"w": "atalgan",
+"s": 312.68,
+"e": 313.04
+},
+{
+"w": "modellar",
+"s": 313.04,
+"e": 313.54
+},
+{
+"w": "agentligi",
+"s": 313.54,
+"e": 314.12
+},
+{
+"w": "va",
+"s": 314.12,
+"e": 314.28
+},
+{
+"w": "turizm",
+"s": 314.28,
+"e": 314.74
+},
+{
+"w": "sohasida",
+"s": 314.74,
+"e": 315.2
+},
+{
+"w": "ham",
+"s": 315.2,
+"e": 315.36
+},
+{
+"w": "biznes",
+"s": 315.36,
+"e": 316.12
+},
+{
+"w": "loyihalarini",
+"s": 316.12,
+"e": 316.8
+},
+{
+"w": "yo‘lga",
+"s": 316.8,
+"e": 317.1
+},
+{
+"w": "qo‘ygan.",
+"s": 317.1,
+"e": 317.42
+}
+]
+},
+{
+"start": 318.0,
+"end": 323.32,
+"text": "Ya’ni sahna ortida u anchagina tajribali va hisob-kitobli ishbilarmon ayoldir.",
+"words": [
+{
+"w": "Ya’ni",
+"s": 318.0,
+"e": 318.3
+},
+{
+"w": "sahna",
+"s": 318.34,
+"e": 318.8
+},
+{
+"w": "ortida",
+"s": 318.8,
+"e": 319.2
+},
+{
+"w": "u",
+"s": 319.2,
+"e": 319.44
+},
+{
+"w": "anchagina",
+"s": 319.44,
+"e": 320.12
+},
+{
+"w": "tajribali",
+"s": 320.12,
+"e": 320.72
+},
+{
+"w": "va",
+"s": 320.72,
+"e": 320.98
+},
+{
+"w": "hisob-kitobli",
+"s": 320.98,
+"e": 322.1
+},
+{
+"w": "ishbilarmon",
+"s": 322.1,
+"e": 322.8
+},
+{
+"w": "ayoldir.",
+"s": 322.8,
+"e": 323.32
+}
+]
+},
+{
+"start": 323.6,
+"end": 330.82,
+"text": "Yettinchi fakt — internetda eng ko‘p shov-shuv ko‘targan raqamlar, uning Instagram sahifasi va reklama daromadlari haqida.",
+"words": [
+{
+"w": "Yettinchi",
+"s": 323.6,
+"e": 324.14
+},
+{
+"w": "fakt —",
+"s": 324.14,
+"e": 324.42
+},
+{
+"w": "internetda",
+"s": 324.58,
+"e": 325.16
+},
+{
+"w": "eng",
+"s": 325.16,
+"e": 325.54
+},
+{
+"w": "ko‘p",
+"s": 325.54,
+"e": 325.86
+},
+{
+"w": "shov-shuv",
+"s": 325.86,
+"e": 326.22
+},
+{
+"w": "ko‘targan",
+"s": 326.22,
+"e": 326.7
+},
+{
+"w": "raqamlar,",
+"s": 326.7,
+"e": 327.28
+},
+{
+"w": "uning",
+"s": 327.52,
+"e": 327.92
+},
+{
+"w": "Instagram",
+"s": 327.92,
+"e": 328.4
+},
+{
+"w": "sahifasi",
+"s": 328.4,
+"e": 329.12
+},
+{
+"w": "va",
+"s": 329.12,
+"e": 329.32
+},
+{
+"w": "reklama",
+"s": 329.32,
+"e": 329.96
+},
+{
+"w": "daromadlari",
+"s": 329.96,
+"e": 330.5
+},
+{
+"w": "haqida.",
+"s": 330.5,
+"e": 330.82
+}
+]
+},
+{
+"start": 331.16,
+"end": 340.4,
+"text": "Munisa 2012-yilda ochgan Instagram sahifasi bugun O‘zbekiston shou-biznesidagi eng yirik maydonlardan biriga aylanib, yetti milliondan ortiq obunachini jamlagan.",
+"words": [
+{
+"w": "Munisa",
+"s": 331.16,
+"e": 331.56
+},
+{
+"w": "2012-yilda",
+"s": 331.56,
+"e": 332.56
+},
+{
+"w": "ochgan",
+"s": 332.56,
+"e": 332.94
+},
+{
+"w": "Instagram",
+"s": 332.94,
+"e": 333.34
+},
+{
+"w": "sahifasi",
+"s": 333.34,
+"e": 334.04
+},
+{
+"w": "bugun",
+"s": 334.04,
+"e": 334.34
+},
+{
+"w": "O‘zbekiston",
+"s": 334.34,
+"e": 334.92
+},
+{
+"w": "shou-biznesidagi",
+"s": 334.92,
+"e": 335.76
+},
+{
+"w": "eng",
+"s": 335.76,
+"e": 336.22
+},
+{
+"w": "yirik",
+"s": 336.22,
+"e": 336.54
+},
+{
+"w": "maydonlardan",
+"s": 336.54,
+"e": 337.14
+},
+{
+"w": "biriga",
+"s": 337.14,
+"e": 337.46
+},
+{
+"w": "aylanib,",
+"s": 337.46,
+"e": 337.9
+},
+{
+"w": "yetti",
+"s": 338.28,
+"e": 338.68
+},
+{
+"w": "milliondan",
+"s": 338.68,
+"e": 339.14
+},
+{
+"w": "ortiq",
+"s": 339.14,
+"e": 339.46
+},
+{
+"w": "obunachini",
+"s": 339.46,
+"e": 340.0
+},
+{
+"w": "jamlagan.",
+"s": 340.0,
+"e": 340.4
+}
+]
+},
+{
+"start": 340.8,
+"end": 343.92,
+"text": "Uning sahifasini yuritish uchun maxsus katta jamoa ishlaydi.",
+"words": [
+{
+"w": "Uning",
+"s": 340.8,
+"e": 341.1
+},
+{
+"w": "sahifasini",
+"s": 340.96,
+"e": 341.56
+},
+{
+"w": "yuritish",
+"s": 341.56,
+"e": 341.92
+},
+{
+"w": "uchun",
+"s": 341.92,
+"e": 342.16
+},
+{
+"w": "maxsus",
+"s": 342.16,
+"e": 342.74
+},
+{
+"w": "katta",
+"s": 342.74,
+"e": 343.14
+},
+{
+"w": "jamoa",
+"s": 343.14,
+"e": 343.46
+},
+{
+"w": "ishlaydi.",
+"s": 343.46,
+"e": 343.92
+}
+]
+},
+{
+"start": 344.0,
+"end": 349.88,
+"text": "Bloger Jahongir Latipovga bergan ochiq intervyusida Munisa barchani hayratda qoldirgan raqamlarni aytgan edi.",
+"words": [
+{
+"w": "Bloger",
+"s": 344.0,
+"e": 344.7
+},
+{
+"w": "Jahongir",
+"s": 344.7,
+"e": 345.16
+},
+{
+"w": "Latipovga",
+"s": 345.16,
+"e": 345.66
+},
+{
+"w": "bergan",
+"s": 345.66,
+"e": 345.94
+},
+{
+"w": "ochiq",
+"s": 345.94,
+"e": 346.26
+},
+{
+"w": "intervyusida",
+"s": 346.26,
+"e": 346.88
+},
+{
+"w": "Munisa",
+"s": 346.88,
+"e": 347.36
+},
+{
+"w": "barchani",
+"s": 347.36,
+"e": 348.0
+},
+{
+"w": "hayratda",
+"s": 348.0,
+"e": 348.46
+},
+{
+"w": "qoldirgan",
+"s": 348.46,
+"e": 348.86
+},
+{
+"w": "raqamlarni",
+"s": 348.86,
+"e": 349.42
+},
+{
+"w": "aytgan",
+"s": 349.42,
+"e": 349.7
+},
+{
+"w": "edi.",
+"s": 349.7,
+"e": 349.88
+}
+]
+},
+{
+"start": 349.98,
+"end": 355.28,
+"text": "Uning Instagram storiesida reklama joylash uch ming besh yuz dollardan o‘n ming dollargacha turadi.",
+"words": [
+{
+"w": "Uning",
+"s": 349.98,
+"e": 350.44
+},
+{
+"w": "Instagram",
+"s": 350.44,
+"e": 350.88
+},
+{
+"w": "storiesida",
+"s": 350.88,
+"e": 351.46
+},
+{
+"w": "reklama",
+"s": 351.46,
+"e": 351.86
+},
+{
+"w": "joylash",
+"s": 351.86,
+"e": 352.26
+},
+{
+"w": "uch",
+"s": 352.26,
+"e": 352.6
+},
+{
+"w": "ming",
+"s": 352.6,
+"e": 352.86
+},
+{
+"w": "besh",
+"s": 352.86,
+"e": 353.12
+},
+{
+"w": "yuz",
+"s": 353.12,
+"e": 353.18
+},
+{
+"w": "dollardan",
+"s": 353.18,
+"e": 353.68
+},
+{
+"w": "o‘n",
+"s": 353.68,
+"e": 354.24
+},
+{
+"w": "ming",
+"s": 354.24,
+"e": 354.48
+},
+{
+"w": "dollargacha",
+"s": 354.48,
+"e": 355.0
+},
+{
+"w": "turadi.",
+"s": 355.0,
+"e": 355.28
+}
+]
+},
+{
+"start": 355.56,
+"end": 361.48,
+"text": "Bir safar esa yirik shartnoma asosida bitta postni naq yuz yigirma ming dollarga joylashtirib bergan.",
+"words": [
+{
+"w": "Bir",
+"s": 355.56,
+"e": 355.78
+},
+{
+"w": "safar",
+"s": 355.78,
+"e": 356.12
+},
+{
+"w": "esa",
+"s": 356.12,
+"e": 356.3
+},
+{
+"w": "yirik",
+"s": 356.58,
+"e": 357.0
+},
+{
+"w": "shartnoma",
+"s": 357.0,
+"e": 357.42
+},
+{
+"w": "asosida",
+"s": 357.42,
+"e": 357.86
+},
+{
+"w": "bitta",
+"s": 357.86,
+"e": 358.24
+},
+{
+"w": "postni",
+"s": 358.24,
+"e": 358.66
+},
+{
+"w": "naq",
+"s": 358.66,
+"e": 359.04
+},
+{
+"w": "yuz",
+"s": 359.04,
+"e": 359.64
+},
+{
+"w": "yigirma",
+"s": 359.64,
+"e": 360.08
+},
+{
+"w": "ming",
+"s": 360.08,
+"e": 360.28
+},
+{
+"w": "dollarga",
+"s": 360.28,
+"e": 360.66
+},
+{
+"w": "joylashtirib",
+"s": 360.66,
+"e": 361.22
+},
+{
+"w": "bergan.",
+"s": 361.22,
+"e": 361.48
+}
+]
+},
+{
+"start": 361.82,
+"end": 365.62,
+"text": "Bu o‘zbek shou-biznesida misli ko‘rilmagan ko‘rsatkichlardan biri hisoblanadi.",
+"words": [
+{
+"w": "Bu",
+"s": 361.82,
+"e": 362.08
+},
+{
+"w": "o‘zbek",
+"s": 362.08,
+"e": 362.43
+},
+{
+"w": "shou-biznesida",
+"s": 362.43,
+"e": 363.18
+},
+{
+"w": "misli",
+"s": 363.18,
+"e": 363.64
+},
+{
+"w": "ko‘rilmagan",
+"s": 363.64,
+"e": 364.15
+},
+{
+"w": "ko‘rsatkichlardan",
+"s": 364.15,
+"e": 364.92
+},
+{
+"w": "biri",
+"s": 364.92,
+"e": 365.06
+},
+{
+"w": "hisoblanadi.",
+"s": 365.1,
+"e": 365.62
+}
+]
+},
+{
+"start": 365.8,
+"end": 370.52,
+"text": "Sakkizinchi fakt — uning to‘y xizmatlaridagi aql bovar qilmas ish grafigi haqida.",
+"words": [
+{
+"w": "Sakkizinchi",
+"s": 365.8,
+"e": 366.6
+},
+{
+"w": "fakt —",
+"s": 366.6,
+"e": 366.88
+},
+{
+"w": "uning",
+"s": 367.08,
+"e": 367.32
+},
+{
+"w": "to‘y",
+"s": 367.32,
+"e": 367.58
+},
+{
+"w": "xizmatlaridagi",
+"s": 367.58,
+"e": 368.32
+},
+{
+"w": "aql",
+"s": 368.32,
+"e": 368.76
+},
+{
+"w": "bovar",
+"s": 368.76,
+"e": 369.1
+},
+{
+"w": "qilmas",
+"s": 369.1,
+"e": 369.44
+},
+{
+"w": "ish",
+"s": 369.44,
+"e": 369.76
+},
+{
+"w": "grafigi",
+"s": 369.76,
+"e": 370.16
+},
+{
+"w": "haqida.",
+"s": 370.16,
+"e": 370.52
+}
+]
+},
+{
+"start": 370.66,
+"end": 377.98,
+"text": "Bugun O‘zbekistonda eng ko‘p to‘yga chaqiriladigan xonandalar reytingida Munisa Rizayeva doim eng yuqori o‘rinlarda turadi.",
+"words": [
+{
+"w": "Bugun",
+"s": 370.66,
+"e": 371.08
+},
+{
+"w": "O‘zbekistonda",
+"s": 371.08,
+"e": 371.78
+},
+{
+"w": "eng",
+"s": 371.78,
+"e": 372.3
+},
+{
+"w": "ko‘p",
+"s": 372.3,
+"e": 372.62
+},
+{
+"w": "to‘yga",
+"s": 372.62,
+"e": 372.92
+},
+{
+"w": "chaqiriladigan",
+"s": 372.92,
+"e": 373.58
+},
+{
+"w": "xonandalar",
+"s": 373.58,
+"e": 374.26
+},
+{
+"w": "reytingida",
+"s": 374.26,
+"e": 374.88
+},
+{
+"w": "Munisa",
+"s": 374.88,
+"e": 375.62
+},
+{
+"w": "Rizayeva",
+"s": 375.62,
+"e": 376.04
+},
+{
+"w": "doim",
+"s": 376.04,
+"e": 376.48
+},
+{
+"w": "eng",
+"s": 376.48,
+"e": 376.9
+},
+{
+"w": "yuqori",
+"s": 376.9,
+"e": 377.3
+},
+{
+"w": "o‘rinlarda",
+"s": 377.3,
+"e": 377.7
+},
+{
+"w": "turadi.",
+"s": 377.7,
+"e": 377.98
+}
+]
+},
+{
+"start": 378.14,
+"end": 385.3,
+"text": "Uning o‘zi tan olishicha, eng tig‘iz mavsumlarda bir kunning o‘zida o‘ndan ortiq to‘y xizmatiga borgan paytlari bo‘lgan.",
+"words": [
+{
+"w": "Uning",
+"s": 378.14,
+"e": 378.74
+},
+{
+"w": "o‘zi",
+"s": 378.74,
+"e": 379.08
+},
+{
+"w": "tan",
+"s": 379.08,
+"e": 379.38
+},
+{
+"w": "olishicha,",
+"s": 379.38,
+"e": 380.2
+},
+{
+"w": "eng",
+"s": 380.2,
+"e": 380.36
+},
+{
+"w": "tig‘iz",
+"s": 380.36,
+"e": 380.78
+},
+{
+"w": "mavsumlarda",
+"s": 380.78,
+"e": 381.4
+},
+{
+"w": "bir",
+"s": 381.4,
+"e": 381.86
+},
+{
+"w": "kunning",
+"s": 381.86,
+"e": 382.2
+},
+{
+"w": "o‘zida",
+"s": 382.2,
+"e": 382.56
+},
+{
+"w": "o‘ndan",
+"s": 382.56,
+"e": 383.36
+},
+{
+"w": "ortiq",
+"s": 383.36,
+"e": 383.76
+},
+{
+"w": "to‘y",
+"s": 383.76,
+"e": 383.94
+},
+{
+"w": "xizmatiga",
+"s": 383.94,
+"e": 384.36
+},
+{
+"w": "borgan",
+"s": 384.36,
+"e": 384.64
+},
+{
+"w": "paytlari",
+"s": 384.64,
+"e": 385.06
+},
+{
+"w": "bo‘lgan.",
+"s": 385.06,
+"e": 385.3
+}
+]
+},
+{
+"start": 385.54,
+"end": 395.2,
+"text": "Tasavvur qiling, bir kechada o‘nta to‘yxonaga ulgurib, har birida energiya bilan qo‘shiq aytib, odamlarni o‘ynatish uchun qanchalik katta kuch va iroda kerak.",
+"words": [
+{
+"w": "Tasavvur",
+"s": 385.54,
+"e": 386.04
+},
+{
+"w": "qiling,",
+"s": 386.04,
+"e": 386.18
+},
+{
+"w": "bir",
+"s": 386.56,
+"e": 386.74
+},
+{
+"w": "kechada",
+"s": 386.74,
+"e": 387.26
+},
+{
+"w": "o‘nta",
+"s": 387.26,
+"e": 388.04
+},
+{
+"w": "to‘yxonaga",
+"s": 388.04,
+"e": 388.52
+},
+{
+"w": "ulgurib,",
+"s": 388.52,
+"e": 388.98
+},
+{
+"w": "har",
+"s": 389.28,
+"e": 389.5
+},
+{
+"w": "birida",
+"s": 389.5,
+"e": 389.86
+},
+{
+"w": "energiya",
+"s": 389.86,
+"e": 390.48
+},
+{
+"w": "bilan",
+"s": 390.48,
+"e": 390.68
+},
+{
+"w": "qo‘shiq",
+"s": 390.68,
+"e": 391.06
+},
+{
+"w": "aytib,",
+"s": 391.06,
+"e": 391.34
+},
+{
+"w": "odamlarni",
+"s": 391.72,
+"e": 392.2
+},
+{
+"w": "o‘ynatish",
+"s": 392.2,
+"e": 392.78
+},
+{
+"w": "uchun",
+"s": 392.78,
+"e": 393.02
+},
+{
+"w": "qanchalik",
+"s": 393.48,
+"e": 394.1
+},
+{
+"w": "katta",
+"s": 394.1,
+"e": 394.32
+},
+{
+"w": "kuch",
+"s": 394.32,
+"e": 394.46
+},
+{
+"w": "va",
+"s": 394.46,
+"e": 394.62
+},
+{
+"w": "iroda",
+"s": 394.62,
+"e": 394.88
+},
+{
+"w": "kerak.",
+"s": 394.88,
+"e": 395.2
+}
+]
+},
+{
+"start": 395.48,
+"end": 401.52,
+"text": "Hatto homiladorlik paytida ham u ijoddan to‘xtamasdan, kuniga beshtagacha xizmatga chiqishda davom etgan.",
+"words": [
+{
+"w": "Hatto",
+"s": 395.48,
+"e": 395.84
+},
+{
+"w": "homiladorlik",
+"s": 395.84,
+"e": 396.42
+},
+{
+"w": "paytida",
+"s": 396.42,
+"e": 396.76
+},
+{
+"w": "ham",
+"s": 396.76,
+"e": 396.96
+},
+{
+"w": "u",
+"s": 396.96,
+"e": 397.26
+},
+{
+"w": "ijoddan",
+"s": 397.26,
+"e": 397.68
+},
+{
+"w": "to‘xtamasdan,",
+"s": 397.68,
+"e": 398.78
+},
+{
+"w": "kuniga",
+"s": 398.78,
+"e": 399.22
+},
+{
+"w": "beshtagacha",
+"s": 399.22,
+"e": 399.96
+},
+{
+"w": "xizmatga",
+"s": 399.96,
+"e": 400.4
+},
+{
+"w": "chiqishda",
+"s": 400.4,
+"e": 400.92
+},
+{
+"w": "davom",
+"s": 400.92,
+"e": 401.24
+},
+{
+"w": "etgan.",
+"s": 401.24,
+"e": 401.52
+}
+]
+},
+{
+"start": 401.9,
+"end": 408.16,
+"text": "To‘qqizinchi fakt — uning uzoq kutilgan shaxsiy baxti, shov-shuvli to‘yi va onalik quvonchi haqida.",
+"words": [
+{
+"w": "To‘qqizinchi",
+"s": 401.9,
+"e": 402.2
+},
+{
+"w": "fakt —",
+"s": 402.58,
+"e": 402.82
+},
+{
+"w": "uning",
+"s": 403.16,
+"e": 403.6
+},
+{
+"w": "uzoq",
+"s": 403.6,
+"e": 403.84
+},
+{
+"w": "kutilgan",
+"s": 403.84,
+"e": 404.28
+},
+{
+"w": "shaxsiy",
+"s": 404.28,
+"e": 404.82
+},
+{
+"w": "baxti,",
+"s": 404.82,
+"e": 405.36
+},
+{
+"w": "shov-shuvli",
+"s": 405.36,
+"e": 406.3
+},
+{
+"w": "to‘yi",
+"s": 406.3,
+"e": 406.58
+},
+{
+"w": "va",
+"s": 406.58,
+"e": 406.74
+},
+{
+"w": "onalik",
+"s": 406.74,
+"e": 407.38
+},
+{
+"w": "quvonchi",
+"s": 407.38,
+"e": 407.82
+},
+{
+"w": "haqida.",
+"s": 407.82,
+"e": 408.16
+}
+]
+},
+{
+"start": 408.7,
+"end": 413.38,
+"text": "Yillar davomida muxlislar Munisaga eng ko‘p beradigan savol — qachon turmushga chiqish edi.",
+"words": [
+{
+"w": "Yillar",
+"s": 408.7,
+"e": 409.0
+},
+{
+"w": "davomida",
+"s": 408.98,
+"e": 409.34
+},
+{
+"w": "muxlislar",
+"s": 409.34,
+"e": 409.8
+},
+{
+"w": "Munisaga",
+"s": 409.8,
+"e": 410.26
+},
+{
+"w": "eng",
+"s": 410.26,
+"e": 410.72
+},
+{
+"w": "ko‘p",
+"s": 410.72,
+"e": 410.96
+},
+{
+"w": "beradigan",
+"s": 410.96,
+"e": 411.36
+},
+{
+"w": "savol —",
+"s": 411.36,
+"e": 411.74
+},
+{
+"w": "qachon",
+"s": 411.74,
+"e": 412.52
+},
+{
+"w": "turmushga",
+"s": 412.52,
+"e": 412.9
+},
+{
+"w": "chiqish",
+"s": 412.9,
+"e": 413.18
+},
+{
+"w": "edi.",
+"s": 413.18,
+"e": 413.38
+}
+]
+},
+{
+"start": 413.6,
+"end": 418.22,
+"text": "O‘tmishda uning ikki marta unashtiruvi buzilgani haqidagi xabarlar ham ko‘p muhokama qilingan.",
+"words": [
+{
+"w": "O‘tmishda",
+"s": 413.6,
+"e": 414.34
+},
+{
+"w": "uning",
+"s": 414.34,
+"e": 414.58
+},
+{
+"w": "ikki",
+"s": 414.58,
+"e": 414.86
+},
+{
+"w": "marta",
+"s": 414.86,
+"e": 415.12
+},
+{
+"w": "unashtiruvi",
+"s": 415.12,
+"e": 415.54
+},
+{
+"w": "buzilgani",
+"s": 415.54,
+"e": 416.0
+},
+{
+"w": "haqidagi",
+"s": 416.0,
+"e": 416.38
+},
+{
+"w": "xabarlar",
+"s": 416.38,
+"e": 416.8
+},
+{
+"w": "ham",
+"s": 416.8,
+"e": 417.0
+},
+{
+"w": "ko‘p",
+"s": 417.0,
+"e": 417.4
+},
+{
+"w": "muhokama",
+"s": 417.4,
+"e": 417.84
+},
+{
+"w": "qilingan.",
+"s": 417.84,
+"e": 418.22
+}
+]
+},
+{
+"start": 418.74,
+"end": 421.42,
+"text": "Lekin haqiqiy baxt o‘z vaqtida kelar ekan.",
+"words": [
+{
+"w": "Lekin",
+"s": 418.74,
+"e": 419.16
+},
+{
+"w": "haqiqiy",
+"s": 419.16,
+"e": 419.74
+},
+{
+"w": "baxt",
+"s": 419.74,
+"e": 420.28
+},
+{
+"w": "o‘z",
+"s": 420.28,
+"e": 420.6
+},
+{
+"w": "vaqtida",
+"s": 420.6,
+"e": 420.94
+},
+{
+"w": "kelar",
+"s": 420.94,
+"e": 421.16
+},
+{
+"w": "ekan.",
+"s": 421.16,
+"e": 421.42
+}
+]
+},
+{
+"start": 421.8,
+"end": 430.5,
+"text": "2023-yil 7-sentabrda Toshkentda u belaruslik Arseniy Moroz bilan dabdabali to‘y qilib, butun internetni larzaga soldi.",
+"words": [
+{
+"w": "2023-yil",
+"s": 421.8,
+"e": 422.1
+},
+{
+"w": "7-sentabrda",
+"s": 422.1,
+"e": 424.16
+},
+{
+"w": "Toshkentda",
+"s": 424.16,
+"e": 424.72
+},
+{
+"w": "u",
+"s": 424.72,
+"e": 425.0
+},
+{
+"w": "belaruslik",
+"s": 425.0,
+"e": 425.76
+},
+{
+"w": "Arseniy",
+"s": 425.76,
+"e": 426.4
+},
+{
+"w": "Moroz",
+"s": 426.4,
+"e": 426.66
+},
+{
+"w": "bilan",
+"s": 426.66,
+"e": 427.12
+},
+{
+"w": "dabdabali",
+"s": 427.12,
+"e": 427.7
+},
+{
+"w": "to‘y",
+"s": 427.7,
+"e": 427.84
+},
+{
+"w": "qilib,",
+"s": 427.84,
+"e": 428.32
+},
+{
+"w": "butun",
+"s": 428.7,
+"e": 428.98
+},
+{
+"w": "internetni",
+"s": 428.98,
+"e": 429.72
+},
+{
+"w": "larzaga",
+"s": 429.72,
+"e": 430.14
+},
+{
+"w": "soldi.",
+"s": 430.14,
+"e": 430.5
+}
+]
+},
+{
+"start": 430.84,
+"end": 435.46,
+"text": "O‘sha kundan beri ularning juftligi muxlislarning eng sevimli mavzusiga aylandi.",
+"words": [
+{
+"w": "O‘sha",
+"s": 430.84,
+"e": 431.18
+},
+{
+"w": "kundan",
+"s": 431.18,
+"e": 431.44
+},
+{
+"w": "beri",
+"s": 431.44,
+"e": 431.98
+},
+{
+"w": "ularning",
+"s": 431.98,
+"e": 432.42
+},
+{
+"w": "juftligi",
+"s": 432.42,
+"e": 433.0
+},
+{
+"w": "muxlislarning",
+"s": 433.0,
+"e": 433.72
+},
+{
+"w": "eng",
+"s": 433.72,
+"e": 434.26
+},
+{
+"w": "sevimli",
+"s": 434.26,
+"e": 434.66
+},
+{
+"w": "mavzusiga",
+"s": 434.66,
+"e": 435.1
+},
+{
+"w": "aylandi.",
+"s": 435.1,
+"e": 435.46
+}
+]
+},
+{
+"start": 435.9,
+"end": 442.16,
+"text": "2024-yil 24-noyabrda esa Munisa Rizayeva hayotidagi eng katta orzusiga yetishdi.",
+"words": [
+{
+"w": "2024-yil",
+"s": 435.9,
+"e": 436.2
+},
+{
+"w": "24-noyabrda",
+"s": 436.2,
+"e": 438.56
+},
+{
+"w": "esa",
+"s": 438.56,
+"e": 439.0
+},
+{
+"w": "Munisa",
+"s": 439.0,
+"e": 439.4
+},
+{
+"w": "Rizayeva",
+"s": 439.4,
+"e": 439.86
+},
+{
+"w": "hayotidagi",
+"s": 439.86,
+"e": 440.62
+},
+{
+"w": "eng",
+"s": 440.62,
+"e": 441.14
+},
+{
+"w": "katta",
+"s": 441.14,
+"e": 441.4
+},
+{
+"w": "orzusiga",
+"s": 441.4,
+"e": 441.8
+},
+{
+"w": "yetishdi.",
+"s": 441.8,
+"e": 442.16
+}
+]
+},
+{
+"start": 442.56,
+"end": 446.48,
+"text": "U ilk bor onalik baxtiga erishib, o‘g‘il farzandini dunyoga keltirdi.",
+"words": [
+{
+"w": "U",
+"s": 442.56,
+"e": 442.84
+},
+{
+"w": "ilk",
+"s": 442.84,
+"e": 443.18
+},
+{
+"w": "bor",
+"s": 443.18,
+"e": 443.44
+},
+{
+"w": "onalik",
+"s": 443.44,
+"e": 443.96
+},
+{
+"w": "baxtiga",
+"s": 443.96,
+"e": 444.3
+},
+{
+"w": "erishib,",
+"s": 444.3,
+"e": 444.78
+},
+{
+"w": "o‘g‘il",
+"s": 444.78,
+"e": 445.32
+},
+{
+"w": "farzandini",
+"s": 445.32,
+"e": 445.8
+},
+{
+"w": "dunyoga",
+"s": 445.8,
+"e": 446.18
+},
+{
+"w": "keltirdi.",
+"s": 446.08,
+"e": 446.48
+}
+]
+},
+{
+"start": 446.9,
+"end": 452.32,
+"text": "Va nihoyat, o‘ninchi fakt — uning so‘nggi yillardagi eng yuksak rasmiy e’tirofi haqida.",
+"words": [
+{
+"w": "Va",
+"s": 446.9,
+"e": 447.2
+},
+{
+"w": "nihoyat,",
+"s": 447.0,
+"e": 447.56
+},
+{
+"w": "o‘ninchi",
+"s": 447.74,
+"e": 448.08
+},
+{
+"w": "fakt —",
+"s": 448.08,
+"e": 448.36
+},
+{
+"w": "uning",
+"s": 448.74,
+"e": 448.96
+},
+{
+"w": "so‘nggi",
+"s": 448.96,
+"e": 449.52
+},
+{
+"w": "yillardagi",
+"s": 449.52,
+"e": 450.0
+},
+{
+"w": "eng",
+"s": 450.0,
+"e": 450.48
+},
+{
+"w": "yuksak",
+"s": 450.48,
+"e": 450.96
+},
+{
+"w": "rasmiy",
+"s": 450.96,
+"e": 451.6
+},
+{
+"w": "e’tirofi",
+"s": 451.6,
+"e": 451.98
+},
+{
+"w": "haqida.",
+"s": 451.98,
+"e": 452.32
+}
+]
+},
+{
+"start": 452.6,
+"end": 467.48,
+"text": "Ko‘pchilik uni shunchaki yengil estrada xonandasi deb baholab yurgan bir paytda, uning o‘n besh yillik tinimsiz mehnati, xalq orasidagi ulkan mashhurligi va zamonaviy o‘zbek estradasiga qo‘shgan hissasi davlat darajasida munosib taqdirlandi.",
+"words": [
+{
+"w": "Ko‘pchilik",
+"s": 452.6,
+"e": 452.9
+},
+{
+"w": "uni",
+"s": 452.9,
+"e": 453.4
+},
+{
+"w": "shunchaki",
+"s": 453.4,
+"e": 453.84
+},
+{
+"w": "yengil",
+"s": 454.08,
+"e": 454.38
+},
+{
+"w": "estrada",
+"s": 454.38,
+"e": 454.68
+},
+{
+"w": "xonandasi",
+"s": 454.68,
+"e": 455.16
+},
+{
+"w": "deb",
+"s": 455.16,
+"e": 455.26
+},
+{
+"w": "baholab",
+"s": 455.26,
+"e": 455.7
+},
+{
+"w": "yurgan",
+"s": 455.7,
+"e": 455.94
+},
+{
+"w": "bir",
+"s": 455.94,
+"e": 456.12
+},
+{
+"w": "paytda,",
+"s": 456.12,
+"e": 456.54
+},
+{
+"w": "uning",
+"s": 456.86,
+"e": 457.24
+},
+{
+"w": "o‘n",
+"s": 457.24,
+"e": 457.76
+},
+{
+"w": "besh",
+"s": 457.76,
+"e": 458.06
+},
+{
+"w": "yillik",
+"s": 458.06,
+"e": 458.44
+},
+{
+"w": "tinimsiz",
+"s": 458.44,
+"e": 459.16
+},
+{
+"w": "mehnati,",
+"s": 459.16,
+"e": 459.62
+},
+{
+"w": "xalq",
+"s": 459.96,
+"e": 460.28
+},
+{
+"w": "orasidagi",
+"s": 460.28,
+"e": 460.78
+},
+{
+"w": "ulkan",
+"s": 460.78,
+"e": 461.28
+},
+{
+"w": "mashhurligi",
+"s": 461.28,
+"e": 462.12
+},
+{
+"w": "va",
+"s": 462.12,
+"e": 462.52
+},
+{
+"w": "zamonaviy",
+"s": 462.52,
+"e": 463.0
+},
+{
+"w": "o‘zbek",
+"s": 463.0,
+"e": 463.34
+},
+{
+"w": "estradasiga",
+"s": 463.34,
+"e": 463.94
+},
+{
+"w": "qo‘shgan",
+"s": 463.94,
+"e": 464.26
+},
+{
+"w": "hissasi",
+"s": 464.26,
+"e": 464.78
+},
+{
+"w": "davlat",
+"s": 464.78,
+"e": 465.66
+},
+{
+"w": "darajasida",
+"s": 465.66,
+"e": 466.24
+},
+{
+"w": "munosib",
+"s": 466.24,
+"e": 466.96
+},
+{
+"w": "taqdirlandi.",
+"s": 466.96,
+"e": 467.48
+}
+]
+},
+{
+"start": 467.8,
+"end": 475.56,
+"text": "2026-yil 28-may kuni Munisa Rizayevaga “O‘zbekiston Respublikasida xizmat ko‘rsatgan artist” faxriy unvoni topshirildi.",
+"words": [
+{
+"w": "2026-yil",
+"s": 467.8,
+"e": 468.1
+},
+{
+"w": "28-may",
+"s": 468.1,
+"e": 469.62
+},
+{
+"w": "kuni",
+"s": 469.62,
+"e": 470.06
+},
+{
+"w": "Munisa",
+"s": 470.06,
+"e": 470.72
+},
+{
+"w": "Rizayevaga",
+"s": 470.72,
+"e": 471.3
+},
+{
+"w": "“O‘zbekiston",
+"s": 471.3,
+"e": 472.16
+},
+{
+"w": "Respublikasida",
+"s": 472.16,
+"e": 472.86
+},
+{
+"w": "xizmat",
+"s": 472.86,
+"e": 473.36
+},
+{
+"w": "ko‘rsatgan",
+"s": 473.36,
+"e": 473.8
+},
+{
+"w": "artist”",
+"s": 473.8,
+"e": 474.26
+},
+{
+"w": "faxriy",
+"s": 474.26,
+"e": 474.76
+},
+{
+"w": "unvoni",
+"s": 474.76,
+"e": 475.1
+},
+{
+"w": "topshirildi.",
+"s": 475.1,
+"e": 475.56
+}
+]
+},
+{
+"start": 475.56,
+"end": 486.54,
+"text": "Mana, o‘zbek shou-biznesining eng yorqin, eng samimiy va eng ko‘p muhokama qilinadigan yulduzi Munisa Rizayeva haqidagi eng hayratlanarli o‘nta fakt shulardan iborat edi.",
+"words": [
+{
+"w": "Mana,",
+"s": 475.56,
+"e": 476.1
+},
+{
+"w": "o‘zbek",
+"s": 476.1,
+"e": 476.4
+},
+{
+"w": "shou-biznesining",
+"s": 476.4,
+"e": 477.06
+},
+{
+"w": "eng",
+"s": 477.06,
+"e": 477.46
+},
+{
+"w": "yorqin,",
+"s": 477.46,
+"e": 478.1
+},
+{
+"w": "eng",
+"s": 478.3,
+"e": 478.58
+},
+{
+"w": "samimiy",
+"s": 478.58,
+"e": 479.26
+},
+{
+"w": "va",
+"s": 479.26,
+"e": 479.48
+},
+{
+"w": "eng",
+"s": 479.48,
+"e": 479.92
+},
+{
+"w": "ko‘p",
+"s": 479.92,
+"e": 480.32
+},
+{
+"w": "muhokama",
+"s": 480.32,
+"e": 480.74
+},
+{
+"w": "qilinadigan",
+"s": 480.74,
+"e": 481.16
+},
+{
+"w": "yulduzi",
+"s": 481.16,
+"e": 481.74
+},
+{
+"w": "Munisa",
+"s": 481.74,
+"e": 482.36
+},
+{
+"w": "Rizayeva",
+"s": 482.36,
+"e": 482.8
+},
+{
+"w": "haqidagi",
+"s": 482.8,
+"e": 483.24
+},
+{
+"w": "eng",
+"s": 483.24,
+"e": 483.8
+},
+{
+"w": "hayratlanarli",
+"s": 483.8,
+"e": 484.66
+},
+{
+"w": "o‘nta",
+"s": 484.66,
+"e": 485.26
+},
+{
+"w": "fakt",
+"s": 485.36,
+"e": 485.52
+},
+{
+"w": "shulardan",
+"s": 485.52,
+"e": 486.02
+},
+{
+"w": "iborat",
+"s": 486.02,
+"e": 486.36
+},
+{
+"w": "edi.",
+"s": 486.36,
+"e": 486.54
+}
+]
+},
+{
+"start": 486.94,
+"end": 491.26,
+"text": "Xo‘sh, ushbu faktlardan qaysi biri sizni eng ko‘p ajablantirdi?",
+"words": [
+{
+"w": "Xo‘sh,",
+"s": 486.94,
+"e": 487.44
+},
+{
+"w": "ushbu",
+"s": 487.6,
+"e": 487.84
+},
+{
+"w": "faktlardan",
+"s": 487.84,
+"e": 488.38
+},
+{
+"w": "qaysi",
+"s": 488.38,
+"e": 489.0
+},
+{
+"w": "biri",
+"s": 489.0,
+"e": 489.22
+},
+{
+"w": "sizni",
+"s": 489.22,
+"e": 490.06
+},
+{
+"w": "eng",
+"s": 490.06,
+"e": 490.46
+},
+{
+"w": "ko‘p",
+"s": 490.46,
+"e": 490.68
+},
+{
+"w": "ajablantirdi?",
+"s": 490.68,
+"e": 491.26
+}
+]
+},
+{
+"start": 491.64,
+"end": 501.32,
+"text": "Uning Londonda yotoqxonada yashab o‘qiganimi, ilk mashinasi Jiguli bo‘lganimi yoki bitta Instagram posti uchun yuz yigirma ming dollar olganimi?",
+"words": [
+{
+"w": "Uning",
+"s": 491.64,
+"e": 492.0
+},
+{
+"w": "Londonda",
+"s": 492.0,
+"e": 492.54
+},
+{
+"w": "yotoqxonada",
+"s": 492.54,
+"e": 493.3
+},
+{
+"w": "yashab",
+"s": 493.3,
+"e": 493.68
+},
+{
+"w": "o‘qiganimi,",
+"s": 493.68,
+"e": 494.88
+},
+{
+"w": "ilk",
+"s": 494.88,
+"e": 495.08
+},
+{
+"w": "mashinasi",
+"s": 495.08,
+"e": 495.7
+},
+{
+"w": "Jiguli",
+"s": 495.7,
+"e": 496.2
+},
+{
+"w": "bo‘lganimi",
+"s": 496.2,
+"e": 496.84
+},
+{
+"w": "yoki",
+"s": 496.84,
+"e": 497.76
+},
+{
+"w": "bitta",
+"s": 497.76,
+"e": 498.06
+},
+{
+"w": "Instagram",
+"s": 498.06,
+"e": 498.62
+},
+{
+"w": "posti",
+"s": 498.62,
+"e": 499.06
+},
+{
+"w": "uchun",
+"s": 499.02,
+"e": 499.58
+},
+{
+"w": "yuz",
+"s": 499.58,
+"e": 499.94
+},
+{
+"w": "yigirma",
+"s": 499.94,
+"e": 500.4
+},
+{
+"w": "ming",
+"s": 500.4,
+"e": 500.58
+},
+{
+"w": "dollar",
+"s": 500.58,
+"e": 500.84
+},
+{
+"w": "olganimi?",
+"s": 500.84,
+"e": 501.32
+}
+]
+},
+{
+"start": 501.84,
+"end": 504.2,
+"text": "Fikringizni albatta izohlarda yozib qoldiring.",
+"words": [
+{
+"w": "Fikringizni",
+"s": 501.84,
+"e": 502.58
+},
+{
+"w": "albatta",
+"s": 502.58,
+"e": 503.1
+},
+{
+"w": "izohlarda",
+"s": 503.1,
+"e": 503.56
+},
+{
+"w": "yozib",
+"s": 503.56,
+"e": 503.9
+},
+{
+"w": "qoldiring.",
+"s": 503.9,
+"e": 504.2
+}
+]
+},
+{
+"start": 505.0,
+"end": 511.77,
+"text": "Agar keyingi videoda yana qaysi sevimli o‘zbek san’atkorimiz haqida shunday o‘nta fakt tayyorlashimizni istasangiz, nomini izohda yozing,",
+"words": [
+{
+"w": "Agar",
+"s": 505.0,
+"e": 505.3
+},
+{
+"w": "keyingi",
+"s": 504.9,
+"e": 505.4
+},
+{
+"w": "videoda",
+"s": 505.4,
+"e": 505.68
+},
+{
+"w": "yana",
+"s": 505.68,
+"e": 505.96
+},
+{
+"w": "qaysi",
+"s": 505.96,
+"e": 506.38
+},
+{
+"w": "sevimli",
+"s": 506.38,
+"e": 506.74
+},
+{
+"w": "o‘zbek",
+"s": 506.74,
+"e": 507.06
+},
+{
+"w": "san’atkorimiz",
+"s": 507.06,
+"e": 507.7
+},
+{
+"w": "haqida",
+"s": 507.7,
+"e": 508.02
+},
+{
+"w": "shunday",
+"s": 508.02,
+"e": 508.54
+},
+{
+"w": "o‘nta",
+"s": 508.54,
+"e": 508.98
+},
+{
+"w": "fakt",
+"s": 508.98,
+"e": 509.1
+},
+{
+"w": "tayyorlashimizni",
+"s": 509.1,
+"e": 509.84
+},
+{
+"w": "istasangiz,",
+"s": 509.84,
+"e": 510.62
+},
+{
+"w": "nomini",
+"s": 510.94,
+"e": 511.26
+},
+{
+"w": "izohda",
+"s": 511.26,
+"e": 511.72
+},
+{
+"w": "yozing,",
+"s": 511.72,
+"e": 511.77
+}
+]
+},
+{
+"start": 512.26,
+"end": 515.0,
+"text": "kanalga obuna bo‘ling va layk bosishni unutmang.",
+"words": [
+{
+"w": "kanalga",
+"s": 512.26,
+"e": 512.7
+},
+{
+"w": "obuna",
+"s": 512.7,
+"e": 512.94
+},
+{
+"w": "bo‘ling",
+"s": 512.94,
+"e": 513.3
+},
+{
+"w": "va",
+"s": 513.3,
+"e": 513.68
+},
+{
+"w": "layk",
+"s": 513.68,
+"e": 514.08
+},
+{
+"w": "bosishni",
+"s": 514.08,
+"e": 514.52
+},
+{
+"w": "unutmang.",
+"s": 514.52,
+"e": 515.0
+}
+]
+},
+{
+"start": 515.4,
+"end": 517.86,
+"text": "Keyingi qiziqarli videolarda ko‘rishguncha, xayr!",
+"words": [
+{
+"w": "Keyingi",
+"s": 515.4,
+"e": 515.8
+},
+{
+"w": "qiziqarli",
+"s": 515.8,
+"e": 516.32
+},
+{
+"w": "videolarda",
+"s": 516.32,
+"e": 516.8
+},
+{
+"w": "ko‘rishguncha,",
+"s": 516.8,
+"e": 517.6
+},
+{
+"w": "xayr!",
+"s": 517.6,
+"e": 517.86
+}
+]
+}
+]

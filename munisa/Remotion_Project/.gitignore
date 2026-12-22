@@ -1,0 +1,7 @@
+node_modules
+out
+__pycache__
+public/audio/mix.wav
+# third-party frames and clips: rebuild with tools/fetch_frames.py + tools/plan.py
+public/img
+public/clips
