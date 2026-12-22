@@ -15,6 +15,6 @@ Skriptlar quyidagi joylashuvni kutadi: `dl/`, `ia/`, `img/`, `voice.mp3` ish pap
 1. `node tools/ld.js <youtube_id> dl/<id>.mp4 720` va `bash tools/iadl.sh`
 2. `python3 storyboard.py`, `storyboard.json` ni `src/` ga ko'chiring, `python3 cut.py`
 3. `python3 music.py && python3 mix.py && python3 subs.py`
-4. `npm install && npm run render`, so'ng ffmpeg bilan `mix.wav` (va xohlasangiz `subs.ass`) qo'shing.
+4. `npm install && npx remotion render src/index.ts Documentary out.mp4 --muted`, so'ng ffmpeg bilan `mix.wav` va (xohlasangiz) `subs.ass` ni qo'shing. `tools/enc.py` bo'laklab render qilingan versiyani shu tarzda birlashtiradi.
 
 Shriftlar: Montserrat, Playfair Display, Inter (SIL OFL).
