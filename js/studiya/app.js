@@ -294,7 +294,7 @@ addEventListener("keydown", (e) => {
 /* ---------- eksport ---------- */
 const hosted = !!window.claude?.use, saver = hosted ? window.claude.use("downloads") : null;
 $("export").onclick = () => { if (!out) return; if (job && !$("prog").hidden) { say("Ishlov tugashini kuting, keyin yuklab oling."); return; } const f = $("fmt").value; $("export").disabled = true; $("export").textContent = "0%"; W.postMessage({ t: "export", fmt: f, name: fname(), zipped: hosted }); };
-const fname = () => `${name.replace(/[\\/:*?"<>|]+/g, " ").trim() || "ovoz"} - studiya`;
+const fname = () => `${name.replace(/[‘’ʻʼ]/g, "'").replace(/[\\/:*?"<>|]+/g, " ").trim() || "ovoz"} - studiya`;
 async function finishExport(m) {
   const b = $("export"); b.disabled = false; b.textContent = "Yuklab olish"; if (m.err) { say(`Fayl tayyorlanmadi: ${m.err}`, true); return; }
   const file = `${fname()}.${m.ext}`;
