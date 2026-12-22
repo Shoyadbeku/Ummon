@@ -1,0 +1,7 @@
+node_modules/
+out/
+public/yt/
+public/audio/
+raw/
+Final_Video.mp4
+*.zip
