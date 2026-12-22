@@ -208,11 +208,10 @@
 },
 "s030": {
 "alias": "mal",
-"in": 936.77,
-"dur": 2.89,
+"in": 460.02,
+"dur": 2.51,
 "need": 2.89,
-"score": 1.66,
-"face": 0.6
+"pick": "manual"
 },
 "s031": {
 "alias": "ota",
@@ -667,11 +666,11 @@
 "face": 0.48
 },
 "s103": {
-"alias": "gap",
+"alias": "dch",
 "dur": 8.05,
 "need": 8.05,
 "pick": "manual",
-"in": 4408.2
+"in": 1435.9
 },
 "s104": {
 "alias": "liv",
@@ -704,14 +703,14 @@
 },
 "s108": {
 "alias": "boy",
-"in": 5689.64,
+"in": 5722.24,
 "dur": 3.51,
 "need": 3.51,
 "pick": "manual"
 },
 "s109": {
 "alias": "boy",
-"in": 5770.61,
+"in": 5735.26,
 "dur": 3.09,
 "need": 3.09,
 "pick": "manual"
@@ -863,12 +862,11 @@
 "pick": "manual"
 },
 "s131": {
-"alias": "boy",
-"in": 5475.79,
+"alias": "sho",
+"in": 771.95,
 "dur": 3.51,
 "need": 3.51,
-"score": 0.69,
-"face": 0.26
+"pick": "manual"
 },
 "s132": {
 "alias": "sho",

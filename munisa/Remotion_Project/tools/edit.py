@@ -72,9 +72,9 @@ seg(395.4,401.9,'ph:birth hom:1','fade'); ov('counter',398.6,401.8,to=5,label='t
 fact(9,401.9,'Kutilgan baxt','boy:1',408.7)
 seg(408.7,421.8,'dch:t uxl:3 yom:1 sch:1','fade')
 seg(421.8,430.9,'dar:t kel:t boy:1','flash'); ov('big',422.2,426.6,text='7-sentabr 2023',sub='Toshkent')
-ov('lower',426.9,430.8,name='Munisa Rizayeva va Arseniy Moroz',role='nikoh to‘yi')
+ov('lower',427.99,430.84,name='Munisa Rizayeva va Arseniy Moroz',role='nikoh to‘yi')
 seg(430.9,435.9,'sho:t hom:t','cut')
-seg(435.9,442.5,'ph:birth','fade',shift=400); ov('big',436.2,442.2,text='24-noyabr 2024')
+seg(435.9,442.5,'ph:birth','fade',shift=460); ov('big',436.2,442.2,text='24-noyabr 2024')
 seg(442.5,446.9,'jon:3 ph:baby','fade')
 # --- 10
 fact(10,446.9,'Eng yuksak rasmiy e’tirof','ijo:3',452.6)

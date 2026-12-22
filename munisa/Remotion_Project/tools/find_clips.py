@@ -1,6 +1,7 @@
 """Pick a moving segment for every YouTube shot. Pool: whole video, or +-35 s around the 25/50/75 % points for long ones.
 A window scores by likeness to the already verified reference frame, by size of the detected face (close-ups), and by having no internal cut.
 Face *detection* only decides framing; who is shown is checked by eye on clip_sheet.py. Manual picks: tools/clip_overrides.json {shotId: {alias?,in,dur?,crop?,skip?}}.
+Run plan.py without tools/clips.json first (tokens must name the reference frames).
 Usage: python3 tools/find_clips.py <research_dir>   (ONLY=<videoId> just warms the cache; needs research_dir/yunet.onnx)"""
 import json,os,sys,pathlib,subprocess,numpy as np,cv2
 from PIL import Image
@@ -41,7 +42,9 @@ for a in sorted({s['tok'].split(':')[0] for s in tl['shots'] if s.get('tok') and
             if sc>best[0]:best=(sc,t[i],float(np.median(fc)))
         if best[0]>-9:
             o={'alias':a,'in':round(float(best[1])+.1,2),'dur':round(need,2),'need':round(need,2),'score':round(best[0],2),'face':round(best[2],2)};taken.append((o['in'],o['in']+need));C[s['id']]=o
-L={s['id']:s['end']-s['start']+.45 for s in tl['shots']};A={s['id']:s.get('tok','').split(':')[0] for s in tl['shots']}
+L={s['id']:s['end']-s['start']+.45 for s in tl['shots']}
+if any(s.get('tok','').endswith(':clip') for s in tl['shots']):sys.exit('run plan.py with tools/clips.json moved away first')
+A={s['id']:s.get('tok','').split(':')[0] for s in tl['shots']}
 def near(a):
     """longest cut-free stretch around the hand-picked moment; short stretches are slowed at most 2x, else run over the cut"""
     k,v=a;T=v['near'];x0=max(0,T-9);cf=D/'an'/f'near_{v.get("alias",A[k])}_{T}.npy';f=D/'yt'/f'{CH[v.get("alias",A[k])][0]}.mp4';F=6

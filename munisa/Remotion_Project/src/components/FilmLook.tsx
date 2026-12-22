@@ -29,7 +29,7 @@ export const FilmLook: React.FC<{letterbox: {start: number; end: number}[]; flas
             'radial-gradient(ellipse 75% 70% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 85%, rgba(0,0,0,0.62) 100%)',
         }}
       />
-      {/* film grain is added in the ffmpeg master (finish.sh): identical look, ~3x faster render */}
+      {/* no film grain: it triples render time and doubles the file size */}
       {flash > 0 ? <AbsoluteFill style={{backgroundColor: '#FFF3DE', opacity: flash}} /> : null}
       {barH > 0.5 ? (
         <>

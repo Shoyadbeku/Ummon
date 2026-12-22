@@ -380,7 +380,7 @@
    "start": 83.16,
    "end": 85.6,
    "trans": "cut",
-   "frames": 88
+   "frames": 87
   },
   {
    "type": "video",
@@ -1274,8 +1274,8 @@
    "type": "video",
    "file": "clips/s103.mp4",
    "fit": "cover",
-   "source": "Manba: NmaGap / YouTube",
-   "tok": "gap:t",
+   "source": "Manba: Darakchi / YouTube",
+   "tok": "dch:clip",
    "id": "s103",
    "start": 323.7,
    "end": 331.3,
@@ -1620,8 +1620,8 @@
    "type": "video",
    "file": "clips/s131.mp4",
    "fit": "cover",
-   "source": "Manba: Jahongir Latipov / YouTube",
-   "tok": "boy:1",
+   "source": "Manba: Lazizashokuz / YouTube",
+   "tok": "sho:clip",
    "id": "s131",
    "start": 427.84,
    "end": 430.9,
@@ -1667,7 +1667,7 @@
    "start": 435.9,
    "end": 442.5,
    "trans": "fade",
-   "shift": 400
+   "shift": 460
   },
   {
    "type": "video",
@@ -2267,8 +2267,8 @@
   },
   {
    "type": "lower",
-   "start": 426.9,
-   "end": 430.8,
+   "start": 427.99,
+   "end": 430.84,
    "name": "Munisa Rizayeva va Arseniy Moroz",
    "role": "nikoh to‘yi"
   },
