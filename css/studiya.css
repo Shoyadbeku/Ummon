@@ -109,3 +109,7 @@
   .st-stats div { padding-inline: 14px; }
   .st-dock .st-play { width: 46px; height: 46px; }
 }
+.st-help { display: grid; gap: 12px; justify-items: start; }
+#plain { width: 100%; display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--surface); border-radius: 20px; padding: 16px; }
+#plain label { display: grid; gap: 6px; font-weight: 700; } #plain audio { width: 100%; } #plain p { grid-column: 1 / -1; }
+@media (max-width: 640px) { #plain { grid-template-columns: minmax(0, 1fr); } }

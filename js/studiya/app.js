@@ -1,5 +1,5 @@
 /* Studiya interfeysi: fayl, montaj, uslublar, ijro, chizish, eksport. Hisob-kitob worker.js da. */
-import { SR, splitEDL, edlLength, biquad, response, makeFFT, lin } from "./dsp.js";
+import { SR, splitEDL, edlLength, biquad, response, makeFFT, lin, wav } from "./dsp.js";
 import { PRESETS, BANDS, make } from "./presets.js";
 
 const $ = (id) => document.getElementById(id), css = getComputedStyle(document.documentElement), col = (n) => css.getPropertyValue(n).trim();
@@ -91,11 +91,11 @@ W.onmessage = ({ data: m }) => {
 function done(m) {
   progress(null); const first = !out, wasAll = !out || (view[0] <= 0.001 && view[1] >= dur() - 0.001);
   out = { dry: m.dry, L: m.L, R: m.R || m.L, intro: m.intro / SR, tempo: effective().tempo, info: m.info, dur: m.L.length / SR };
-  out.pw = peaks(m.L); out.pd = peaks(m.dry); specCache = null;
+  out.pw = peaks(m.L); out.pd = peaks(m.dry); out.dryPeak = out.pd.reduce((a, v) => Math.max(a, Math.abs(v)), 1e-4); specCache = null;
   if (wasAll) view = [0, dur()]; else view = [clamp(view[0], 0, dur()), Math.min(view[1], dur())]; if (view[1] - view[0] < 0.02) view = [0, dur()];
   if (sel && sel[1] > dur()) sel = null; cur = Math.min(cur, dur());
   $("export").disabled = false; stats(m.info); load(); dirty = dirtyMini = dirtyEQ = true; buttons();
-  if (first && m.info.silent) say("Bu yozuvda ovoz topilmadi: signal deyarli jim.", true);
+  if (first && (m.info.silent || m.info.in.lufs < -60)) say("Bu yozuvda ovoz deyarli yo‘q. Mikrofon o‘chiq yoki boshqa mikrofon tanlangan bo‘lishi mumkin.", true);
 }
 function stats(i) {
   const f = (v, d = 1) => neg(v, d), rows = [[`${f(i.in.lufs)} → ${f(i.lufs)}`, "Balandlik, LUFS"], [`${f(Math.max(0, i.in.snr), 0)} → ${f(Math.max(0, i.snr), 0)} dB`, "Ovoz shovqindan baland"], [`${f(i.tp)} dBTP`, "Eng yuqori cho‘qqi"], [i.hum ? `${i.hum.slice(0, 3).join(", ")}${i.hum.length > 3 ? "…" : ""} Hz` : "Yo‘q", i.hum ? "G‘uvillash olib tashlandi" : "Elektr g‘uvillashi"]];
@@ -124,13 +124,13 @@ addEventListener("drop", (e) => { e.preventDefault(); $("stage").classList.remov
 let rec = null;
 $("recBtn").onclick = async () => {
   if (rec) { rec.stop(); return; }
-  stop(); let s; const b = $("recBtn");
+  stop(); dropCtx(); session("play-and-record"); let s; const b = $("recBtn");
   try { s = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); }
-  catch (e) { say(e?.name === "NotFoundError" ? "Mikrofon topilmadi." : "Mikrofonga ruxsat berilmadi yoki bu yerda ishlamaydi. Ovozni telefoningizda yozib, fayl qilib yuklang.", true); return; }
+  catch (e) { session("playback"); say(e?.name === "NotFoundError" ? "Mikrofon topilmadi." : "Mikrofonga ruxsat berilmadi yoki bu yerda ishlamaydi. Ovozni telefoningizda yozib, fayl qilib yuklang.", true); return; }
   const parts = [], t0 = Date.now(); rec = new MediaRecorder(s, { audioBitsPerSecond: 256000 });
   const tk = setInterval(() => { const q = (Date.now() - t0) / 1000; b.textContent = `To‘xtatish ${mmss(q, 0)}`; if (q > MAX_MIN * 60 - 5) rec?.stop(); }, 200);
   rec.ondataavailable = (e) => parts.push(e.data);
-  rec.onstop = () => { clearInterval(tk); s.getTracks().forEach((t) => t.stop()); b.classList.remove("on"); b.textContent = "Mikrofonga yozish"; const type = rec.mimeType; rec = null; openAudio(new Blob(parts, { type }), `Yozuv ${new Date().toLocaleTimeString("uz", { hour: "2-digit", minute: "2-digit" })}`); };
+  rec.onstop = () => { clearInterval(tk); s.getTracks().forEach((t) => t.stop()); b.classList.remove("on"); b.textContent = "Mikrofonga yozish"; const type = rec.mimeType; rec = null; session("playback"); openAudio(new Blob(parts, { type }), `Yozuv ${new Date().toLocaleTimeString("uz", { hour: "2-digit", minute: "2-digit" })}`); };
   rec.start(500); b.classList.add("on"); b.textContent = "To‘xtatish 0:00";
 };
 $("musicBtn").onclick = () => $("musicFile").click();
@@ -168,12 +168,26 @@ function buttons() { for (const b of $("tools").querySelectorAll("[data-ed]")) {
 
 /* ---------- ijro ---------- */
 let ac = null, nodes = null, bufs = null, playing = false, startAt = 0, startPos = 0, an = null, gDry, gWet;
+/* iPhone ovozsiz rejimda Web Audio'ni o‘chiradi: sessiya turi «playback» bo‘lsa yoki oddiy <audio> chalinib tursa, ovoz chiqadi */
+const session = (t) => { try { if (navigator.audioSession) navigator.audioSession.type = t; } catch { /* qo‘llanmaydi */ } };
+let hush = null;
+function unlock() {
+  session("playback"); if (!/iP(hone|ad|od)/.test(navigator.userAgent) && !(navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) return;
+  if (!hush) { const z = new Float32Array(SR / 2); hush = new Audio(URL.createObjectURL(new Blob([wav(z, z, 16)], { type: "audio/wav" }))); hush.loop = true; hush.setAttribute("playsinline", ""); }
+  hush.play().catch(() => {});
+}
+function dropCtx() { kill(); ac?.close().catch(() => {}); ac = null; an = null; bufs = null; spec = null; }
+let watch = 0;
+function guard(retry) {                                  // soat yurmasa, ovoz tizimi to‘xtab qolgan: bir marta qayta ochamiz, bo‘lmasa oddiy pleyer
+  clearTimeout(watch); const c = ac, t = c.currentTime;
+  watch = setTimeout(() => { if (!playing || ac !== c || c.currentTime > t + 0.05) return; const p = startPos; playing = false; dropCtx(); if (retry) play(p, false); else { icon(); openPlain(); say("Brauzer ovozni to‘xtatib qo‘ydi. Pastdagi oddiy pleyerdan eshiting."); } }, 900);
+}
 function ctx() {
   if (ac) return ac; ac = new AudioContext({ sampleRate: SR, latencyHint: "playback" }); an = ac.createAnalyser(); an.fftSize = 4096; an.smoothingTimeConstant = 0.75; an.connect(ac.destination);
   gDry = ac.createGain(); gWet = ac.createGain(); gDry.connect(an); gWet.connect(an); mix(true); return ac;
 }
-function mix(now) { if (!ac) return; const t = ac.currentTime, i = out?.info, m = $("match").checked && i ? clamp(lin(i.lufs - i.dryLufs), 0, 100) : 1; for (const [g, v] of [[gDry, ab === "dry" ? m : 0], [gWet, ab === "wet" ? 1 : 0]]) { g.gain.cancelScheduledValues(t); if (now) g.gain.value = v; else g.gain.setTargetAtTime(v, t, 0.012); } }
-function load() { bufs = null; if (playing) { const p = pos(); play(p); } }
+function mix(now) { if (!ac) return; const t = ac.currentTime, i = out?.info, m = $("match").checked && i ? Math.min(lin(i.lufs - i.dryLufs), 0.95 / out.dryPeak) : 1; for (const [g, v] of [[gDry, ab === "dry" ? m : 0], [gWet, ab === "wet" ? 1 : 0]]) { g.gain.cancelScheduledValues(t); if (now) g.gain.value = v; else g.gain.setTargetAtTime(v, t, 0.012); } }
+function load() { bufs = null; if (!$("plain").hidden) openPlain(); if (playing) { const p = pos(); play(p); } }
 function mkBufs() {
   if (bufs) return bufs; const w = ac.createBuffer(2, out.L.length, SR); w.copyToChannel(out.L, 0); w.copyToChannel(out.R, 1);
   const d = ac.createBuffer(1, Math.max(1, out.dry.length), SR); d.copyToChannel(out.dry, 0); return (bufs = { w, d });
@@ -181,19 +195,26 @@ function mkBufs() {
 const pos = () => { if (!playing) return cur; let t = startPos + Math.max(0, ac.currentTime - startAt); const [a, b] = range(); if ($("loop").checked && t >= b) t = a + ((t - a) % (b - a)); return Math.min(t, dur()); };
 const range = () => (sel && sel[1] - sel[0] > 0.03 ? sel : [0, dur()]);
 function kill() { if (nodes) for (const n of nodes) { n.onended = null; try { n.stop(); } catch { /* hali boshlanmagan */ } n.disconnect(); } nodes = null; }
-function play(at) {
-  if (!out) return; ctx(); ac.resume(); const { w, d } = mkBufs(); kill(); mix(); const [a, b] = range(), loop = $("loop").checked;
+function play(at, retry = true) {
+  if (!out) return; unlock(); ctx(); ac.resume().catch(() => {}); const { w, d } = mkBufs(); kill(); mix(); const [a, b] = range(), loop = $("loop").checked;
   let p = clamp(at, 0, dur()); if (loop && (p < a || p >= b - 0.01)) p = a; if (p >= dur() - 0.02) p = 0;
   const W1 = ac.createBufferSource(), D1 = ac.createBufferSource(), t = ac.currentTime + 0.03; W1.buffer = w; D1.buffer = d; W1.connect(gWet); D1.connect(gDry);
   if (loop) {                                            // ikkala manba bir xil oraliqda aylanadi; asl yozuvga kirish jimligi qo‘shiladi
     W1.loop = true; W1.loopStart = a; W1.loopEnd = b; const pad = ac.createBuffer(1, w.length, SR), o = Math.round(out.intro * SR); pad.copyToChannel(out.dry.subarray(0, Math.max(0, w.length - o)), 0, o); D1.buffer = pad; D1.loop = true; D1.loopStart = a; D1.loopEnd = b; W1.start(t, p); D1.start(t, p);
   } else { const o = p - out.intro; W1.start(t, p); D1.start(t + Math.max(0, -o), Math.max(0, o)); if (sel && p >= a - 0.01 && p < b) { W1.stop(t + b - p); } W1.onended = () => { const e = pos(); playing = false; cur = sel && e >= b - 0.1 ? a : e >= dur() - 0.1 ? 0 : e; kill(); icon(); dirty = true; }; }
-  nodes = [W1, D1]; playing = true; startAt = t; startPos = p; icon();
+  nodes = [W1, D1]; playing = true; startAt = t; startPos = p; icon(); guard(retry);
 }
-function stop() { if (!playing) return; cur = pos(); playing = false; kill(); icon(); dirty = true; }
+function stop() { if (!playing) return; cur = pos(); playing = false; kill(); hush?.pause(); icon(); dirty = true; }
 const icon = () => { $("playIcon").setAttribute("d", playing ? "M6 4h4v16H6zM14 4h4v16h-4z" : "M7 4v16l13-8z"); $("play").setAttribute("aria-label", playing ? "To‘xtatish" : "Ijro"); };
 const toggle = () => (playing ? stop() : play(sel ? sel[0] : cur));
 $("play").onclick = toggle;
+/* zaxira: brauzerning o‘z pleyeri, Web Audio'siz */
+let plainURL = [];
+function openPlain() {
+  if (!out) return; stop(); plainURL.forEach((u) => URL.revokeObjectURL(u)); $("plain").hidden = false;
+  plainURL = [[out.L, out.R, "plainWet"], [out.dry, out.dry, "plainDry"]].map(([l, r, id]) => { const u = URL.createObjectURL(new Blob([wav(l, r, 16)], { type: "audio/wav" })); $(id).src = u; return u; });
+}
+$("noSound").onclick = () => { if ($("plain").hidden) { openPlain(); $("plain").scrollIntoView({ block: "center" }); } else { $("plain").hidden = true; $("plainWet").pause(); $("plainDry").pause(); } };
 $("loop").onchange = () => { if (playing) play(pos()); };
 $("match").onchange = () => mix();
 function setAB(v) { ab = v; document.querySelectorAll("[data-ab]").forEach((b) => { b.classList.toggle("active", b.dataset.ab === v); b.setAttribute("aria-pressed", b.dataset.ab === v); }); mix(); dirty = true; }
