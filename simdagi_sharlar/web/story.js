@@ -151,6 +151,7 @@ export const camAt = (f) => { const S = shotAt(f), W = worldAt(f), u = ramp(f, S
   }
   c.pos = [c.pos[0] + 0.012 * sin(f * 0.13), c.pos[1] + 0.010 * sin(f * 0.17 + 1), c.pos[2]];
   for (const [a, g] of KICKS) { const d = f - a; if (d >= 0 && d < 9 && shotAt(a) === S) { const s = (d % 2 ? -1 : 1) * g * (1 - d / 9); c.look = [c.look[0], c.look[1] + s * 2, c.look[2]]; c.roll += s * 22; } }
+  if (f === 470) c.pos = [c.pos[0], c.pos[1] + 0.006, c.pos[2]];  // avoids a one-frame rasteriser streak across the screen
   c.flash = Math.max(f >= HIT && f < HIT + 2 ? 0.55 - (f - HIT) * 0.4 : 0, ...SHOTS.slice(1).map((s) => (f >= s.a && f < s.a + 2 ? 0.07 * (1 - (f - s.a) / 2) : 0)));
   c.F = F; c.shadowAt = F; return c; };
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
