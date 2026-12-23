@@ -7,7 +7,7 @@ Fayllar: `Final_YouTube_Video_16x9.mp4` (subtitrli) va `Final_YouTube_Video_16x9
 | Format | 1920×1080 (16:9), 30 fps, H.264 High, level 4.1, yuv420p, AAC 48 kHz |
 | Davomiylik | 490,0 s, 14 700 kadr: 479,4 s ovoz + 10,6 s "Video manbalari" sahnasi |
 | Ovoz siljishi | 6 nuqtada o'lchandi (0:05–7:45): 1 ms dan kam |
-| Balandlik | −15,2 LUFS, true peak −2,4 dBFS |
+| Balandlik | −15,2 LUFS, true peak −2,5 dBFS |
 | Qora kadr (>0,3 s), qotgan kadr (>2,5 s) | Avtomatik tekshiruvda topilmadi |
 | Dekodlash xatosi | 0 |
 | Subtitr | 149 ta; so'zma-so'z vaqtlash (994 so'zdan 991 tasi avtomatik mos keldi) |

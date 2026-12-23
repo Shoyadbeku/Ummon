@@ -30,7 +30,7 @@ Style: D,Inter,48,&H00FFFFFF,&H00FFFFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 # captions move away from text that is already burned into the source clip
-HI=[(144.2,146.2,900),(164.9,166.9,230),(396.1,400.5,335),(135,137.4,240)]
+HI=[(144.2,146.2,900),(164.9,166.9,310),(396.1,400.5,335),(135,137.4,240)]
 def mv(a,b):return next((m for x,y,m in HI if min(b,y)-max(a,x)>.5),0)
 open('subs.ass','w').write(H+''.join("Dialogue: 0,%s,%s,D,,0,0,%d,,{\\fad(100,60)}%s\n"%(g(a),g(b),mv(a,b),wrap(c).replace('\n','\\N')) for a,b,c in C))
 print(len(C),'cues; shortest',min((round(b-a,2),c) for a,b,c in C),'max cps',max((round(len(c)/(b-a),1),c) for a,b,c in C));assert all(x[1]<=y[0] for x,y in zip(C,C[1:]))
