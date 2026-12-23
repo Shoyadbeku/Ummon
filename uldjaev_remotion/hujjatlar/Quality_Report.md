@@ -2,7 +2,7 @@
 
 | Tekshiruv | Natija |
 |---|---|
-| Format | 1080×1920, 30 fps, H.264 High 4.1, yuv420p, bt709, AAC stereo 48 kHz, faststart, 45 MB |
+| Format | 1080×1920, 30 fps, H.264 High 4.1, yuv420p, bt709, AAC stereo 48 kHz, faststart, 48 MB |
 | Davomiyligi | 66,07 s (ovoz 66,04 s), 1982 kadr |
 | Umumiy balandlik | −14,0 LUFS, eng yuqori nuqta −1,4 dBFS |
 | Qora kadr | Yo'q (blackdetect) |
@@ -15,7 +15,7 @@
 2. G'isht sahnasi boshida bir necha qora kadr. Xarita ustidan suriladigan o'tish qilindi.
 3. Yakuniy savol yuzni to'sardi. Pastga tushirildi.
 4. 0-kadrdagi pufak ekran chetiga tegardi. Muqova uchun to'g'rilandi.
-5. Hajm 85 MB dan 45 MB ga tushirildi.
+5. Hajm 85 MB dan 48 MB ga tushirildi.
 
 ## Bilib qo'yish kerak
 - 3,0–4,3 s dagi ibora aniq eshitilmaydi. Ekranda «Demaysanmi keyin?» deb yozilgan.
