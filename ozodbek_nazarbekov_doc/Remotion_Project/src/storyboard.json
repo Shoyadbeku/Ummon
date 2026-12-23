@@ -655,7 +655,7 @@
 "src": "SAI",
 "ss": 10.4,
 "fit": "cover",
-"crop": "1152:648:64:0",
+"crop": "980:551:150:84",
 "opt": "whip force",
 "t1": 90.6,
 "take": "forced"
@@ -671,7 +671,7 @@
 "src": "SAI",
 "ss": 13.6,
 "fit": "cover",
-"crop": "1152:648:64:0",
+"crop": "980:551:150:84",
 "opt": "force",
 "t1": 92.4,
 "take": "forced"
@@ -687,7 +687,7 @@
 "src": "SAI",
 "ss": 336.8,
 "fit": "cover",
-"crop": "1152:648:64:0",
+"crop": "980:551:150:84",
 "opt": "force",
 "t1": 94.5,
 "take": "forced"
@@ -1145,9 +1145,9 @@
 "kind": "video",
 "src": "QH",
 "ss": 13.6,
-"fit": "cover",
-"crop": "1400:788:255:50",
-"opt": "force",
+"fit": "blur",
+"crop": "1400:694:255:145",
+"opt": "force band",
 "t1": 166.9,
 "take": "forced"
 },
@@ -3251,15 +3251,6 @@
 "props": {
 "kicker": "2009-YIL",
 "text": "«MUSHTARAK MANZIL»"
-}
-},
-{
-"t0": 165.1,
-"t1": 166.8,
-"comp": "Tag",
-"props": {
-"kicker": "2010-YIL",
-"text": "«QADAMLAR HIKMATI»"
 }
 },
 {

@@ -25,5 +25,5 @@ for o in D['overlays']:
 sfx.build_track(sorted(ev),490,'sfx.wav')
 V="highpass=f=75,afftdn=nr=10:nf=-45,equalizer=f=220:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1.2:g=2,deesser=i=0.35,acompressor=threshold=-20dB:ratio=2.6:attack=8:release=140:makeup=2"
 subprocess.run(["ffmpeg","-v","error","-y","-i","../../a.mp3","-i","music.wav","-i","sfx.wav","-filter_complex",
-f"[0]{V},aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=490,loudnorm=I=-15:TP=-2:LRA=9,aresample=48000,asplit[v][k];[1]volume=-9dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=500[md];[2]volume=-12dB[s];[v][md][s]amix=inputs=3:normalize=0,alimiter=limit=0.84:level=0,atrim=0:490,afade=t=out:st=487:d=3","-ar","48000","mix.wav"],check=True)
+f"[0]{V},atrim=start=0.03,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=490,loudnorm=I=-15:TP=-2:LRA=9,aresample=48000,asplit[v][k];[1]volume=-9dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=500[md];[2]volume=-12dB[s];[v][md][s]amix=inputs=3:normalize=0,alimiter=limit=0.70:level=0,atrim=0:490,afade=t=out:st=487:d=3","-ar","48000","mix.wav"],check=True)
 print(len(ev))
