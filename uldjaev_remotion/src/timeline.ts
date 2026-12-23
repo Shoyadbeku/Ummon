@@ -1,0 +1,48 @@
+export const FPS = 30;
+export const DURATION = 1982; // 66.04 s, the length of the voice-over
+export const f = (sec: number) => Math.round(sec * FPS);
+export type Trans = 'cut' | 'whip' | 'whipL' | 'flash' | 'zoom' | 'fade' | 'up' | 'punch' | 'slide';
+export type Shot = {id: string; t0: number; t1: number; clip?: string; z?: [number, number]; pan?: [number, number]; tr?: Trans; look?: 'cold' | 'warm' | 'none'; shake?: number};
+// clip: file in public/clips; z: slow zoom from→to; pan: horizontal drift in px; tr: how the shot enters
+export const SHOTS: Shot[] = [
+  {id: 'h1', t0: 0, t1: 1.6, clip: 'h1', z: [1.04, 1.16], tr: 'punch', look: 'cold'},
+  {id: 'h2', t0: 1.6, t1: 3.0, clip: 'h2', z: [1.18, 1.05], tr: 'whip', look: 'cold'},
+  {id: 'h3', t0: 3.0, t1: 4.5, clip: 'h3', z: [1.1, 1.24], tr: 'flash', look: 'cold', shake: 1},
+  {id: 'split', t0: 4.5, t1: 7.95, tr: 'cut'},
+  {id: 'map1', t0: 7.95, t1: 9.3, tr: 'zoom'},
+  {id: 's3', t0: 9.3, t1: 10.4, clip: 's3', z: [1.12, 1.02], tr: 'whip', look: 'cold'},
+  {id: 's4a', t0: 10.4, t1: 12.1, clip: 's4a', z: [1.0, 1.1], tr: 'cut', look: 'cold'},
+  {id: 's4b', t0: 12.1, t1: 13.95, clip: 's4b', z: [1.12, 1.02], tr: 'whipL', look: 'cold'},
+  {id: 's5b', t0: 13.95, t1: 15.95, clip: 's5b', z: [1.02, 1.08], tr: 'zoom', look: 'cold'},
+  {id: 's5c', t0: 15.95, t1: 17.1, clip: 's5c', z: [1.0, 1.18], tr: 'whip', look: 'cold'},
+  {id: 's5d', t0: 17.1, t1: 17.95, clip: 's5d', z: [1.05, 1.14], tr: 'flash', look: 'none', shake: 0.7},
+  {id: 's5e', t0: 17.95, t1: 19.4, clip: 's5e', z: [1.04, 1.12], tr: 'cut', look: 'none'},
+  {id: 's6', t0: 19.4, t1: 21.05, clip: 's6', z: [1.1, 1.2], tr: 'cut', look: 'none'},
+  {id: 's7', t0: 21.05, t1: 23.4, clip: 's7', z: [1.0, 1.14], tr: 'fade', look: 'cold'},
+  {id: 'map2', t0: 23.4, t1: 24.6, tr: 'zoom'},
+  {id: 's8a', t0: 24.6, t1: 25.35, clip: 's8a', z: [1.0, 1.05], tr: 'whip', look: 'warm'},
+  {id: 's8b', t0: 25.35, t1: 26.95, clip: 's8b', z: [1.0, 1.12], tr: 'cut', look: 'cold'},
+  {id: 's9', t0: 26.95, t1: 28.5, clip: 's9', z: [1.14, 1.04], tr: 'up', look: 'cold'},
+  {id: 's9b', t0: 28.5, t1: 31.25, clip: 's9b', z: [1.04, 1.14], tr: 'cut', look: 'cold'},
+  {id: 's10', t0: 31.25, t1: 34.25, clip: 's10', z: [1.0, 1.1], tr: 'whip', look: 'cold'},
+  {id: 's10b', t0: 34.25, t1: 35.9, clip: 's10b', z: [1.02, 1.12], tr: 'zoom', look: 'warm'},
+  {id: 's11a', t0: 35.9, t1: 37.65, clip: 's11a', z: [1.1, 1.0], tr: 'fade', look: 'none'},
+  {id: 's11b', t0: 37.65, t1: 39.15, clip: 's11b', z: [1.0, 1.08], tr: 'fade', look: 'none'},
+  {id: 's11c', t0: 39.15, t1: 40.85, clip: 's11c', z: [1.12, 1.02], tr: 'fade', look: 'none'},
+  {id: 's11d', t0: 40.85, t1: 42.85, clip: 's11d', z: [1.02, 1.12], tr: 'fade', look: 'none'},
+  {id: 's12a', t0: 42.85, t1: 44.1, clip: 's12a', z: [1.14, 1.03], tr: 'flash', look: 'warm', shake: 0.8},
+  {id: 'map3', t0: 44.1, t1: 45.95, tr: 'zoom'},
+  {id: 's12c', t0: 45.95, t1: 47.05, clip: 's12c', z: [1.0, 1.06], tr: 'up', look: 'none'},
+  {id: 's12d', t0: 47.05, t1: 48.45, clip: 's12d', z: [1.02, 1.1], tr: 'whipL', look: 'warm'},
+  {id: 's13a', t0: 48.45, t1: 49.75, clip: 's13a', z: [1.0, 1.06], tr: 'cut', look: 'warm'},
+  {id: 'map4', t0: 49.75, t1: 50.75, tr: 'zoom'},
+  {id: 'bricks', t0: 50.75, t1: 52.0, tr: 'slide'},
+  {id: 's14a', t0: 52.0, t1: 52.95, clip: 's14a', z: [1.0, 1.08], tr: 'whip', look: 'warm'},
+  {id: 's14b', t0: 52.95, t1: 53.7, clip: 's14b', z: [1.12, 1.02], tr: 'zoom', look: 'warm'},
+  {id: 's14c', t0: 53.7, t1: 54.45, clip: 's14c', z: [1.12, 1.2], tr: 'whipL', look: 'warm'},
+  {id: 's15a', t0: 54.45, t1: 56.6, clip: 's15a', z: [1.0, 1.3], tr: 'fade', look: 'none'},
+  {id: 's15b', t0: 56.6, t1: 59.15, clip: 's15b', z: [1.0, 1.08], tr: 'cut', look: 'warm'},
+  {id: 's16a', t0: 59.15, t1: 60.85, clip: 's16a', z: [1.0, 1.1], tr: 'cut', look: 'warm'},
+  {id: 's16b', t0: 60.85, t1: 62.35, clip: 's16b', z: [1.06, 1.14], tr: 'flash', look: 'warm', shake: 0.6},
+  {id: 's17', t0: 62.35, t1: 66.07, clip: 's17', z: [1.0, 1.12], tr: 'zoom', look: 'warm'},
+];
