@@ -1,0 +1,7 @@
+node_modules/
+out/
+# Uchinchi tomon media fayllari ochiq repoga qo'yilmaydi (Media_Sources.md ga qarang)
+public/
+audio/sfx/
+audio/music.mp3
+audio/voice.mp3
