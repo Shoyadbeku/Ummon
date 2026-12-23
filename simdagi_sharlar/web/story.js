@@ -159,7 +159,7 @@ export const dofAt = (f) => { const S = shotAt(f), C = camAt(f); return { focus:
 // ---------- 2D characters ----------
 const CS = 1.25, blinkAt = (f, seed) => ((f + seed * 13) % (38 + (seed * 17) % 31) < 4 ? 1 : 0), talk = (f, a, b) => (f >= a && f <= b && Math.floor(f / 3) % 2 ? 1 : 0);
 const SEAT = { jeep: [0, 1.2, 0.35], truck: [0, 1.72, -1.7], tuk: [0, 1.15, 0.2] };
-export const actorsAt = (f, T) => { const S = shotAt(f), W = worldAt(f), out = [], up = ['ball', 'order', 'heavy', 'angry', 'no'].includes(S.id) ? 0.1 : 0;  // yard ground lies higher
+export const actorsAt = (f, T) => { const S = shotAt(f), W = worldAt(f), out = [], up = ['ball', 'order', 'heavy', 'angry', 'no'].includes(S.id) ? 0.1 : ['plain', 'sag'].includes(S.id) ? 0.05 : 0;  // keep shoes above the yard and road surface
   const A = (who, opts, pos0, extra = {}) => { const pos = [pos0[0], pos0[1] + up, pos0[2]]; const o = { blink: blinkAt(f, who.length * 7), ...opts }, cy = 975;
     out.push({ key: who + JSON.stringify(o) + (extra.pk || ''), draw: (p) => { const g = p.g; g.save(); g.translate(300, cy); g.scale(CS, CS); T.rick(g, CAST[who], o); g.restore(); if (extra.cut) g.clearRect(0, extra.cut, 600, 1000 - extra.cut); }, x: pos[0], y: pos[1], z: pos[2], ground: extra.g0 ?? up, ...extra }); };
   for (const c of W.veh) { if (!c.who) continue; const [lx, ly, lz] = c.seat || SEAT[c.t], s = c.ss || 0.84, a = c.ry || 0, rx = c.rx || 0, rz = c.rz || 0; const x1 = lx * cos(rz) - ly * sin(rz), y1 = lx * sin(rz) + ly * cos(rz), y2 = y1 * cos(rx) - lz * sin(rx), z2 = y1 * sin(rx) + lz * cos(rx), x3 = x1 * cos(a) + z2 * sin(a), z3 = -x1 * sin(a) + z2 * cos(a);
