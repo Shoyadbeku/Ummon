@@ -1,0 +1,7 @@
+*.mp4
+*.mp3
+*.wav
+Remotion_Project/node_modules/
+Remotion_Project/build*/
+Remotion_Project/out/
+Remotion_Project/public/clips/
