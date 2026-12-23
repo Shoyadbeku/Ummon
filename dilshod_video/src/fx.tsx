@@ -77,8 +77,8 @@ export const Rays: React.FC<{color?: string; op?: number; y?: string; speed?: nu
 export const Look: React.FC = () => {
   const fr = useCurrentFrame();
   return <AbsoluteFill style={{pointerEvents: 'none'}}>
-    <AbsoluteFill style={{background: `radial-gradient(circle at ${20 + 60 * Math.sin(fr / 70)}% ${8 + 6 * Math.cos(fr / 40)}%, rgba(255,150,50,.20), transparent 42%)`, mixBlendMode: 'screen'}} />
+    <AbsoluteFill style={{background: `radial-gradient(circle at ${20 + 60 * Math.sin(fr / 70)}% ${8 + 6 * Math.cos(fr / 40)}%, rgba(255,150,50,.20), transparent 42%)`}} />
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 48%, transparent 55%, rgba(0,0,0,.5) 105%)'}} />
-    <Img src={staticFile(`img/grain${Math.floor(fr / 2) % 4}.jpg`)} style={{width: '100%', height: '100%', opacity: 0.1, mixBlendMode: 'overlay', transform: fr % 4 < 2 ? 'scaleX(-1)' : undefined}} />
+    <Img src={staticFile(`img/grain${Math.floor(fr / 2) % 4}.jpg`)} style={{width: '100%', height: '100%', opacity: 0.045, transform: fr % 4 < 2 ? 'scaleX(-1)' : undefined}} />
   </AbsoluteFill>;
 };

@@ -7,7 +7,7 @@ npm install
 ./fetch_media.sh           # Mixkit lavhalari va tovushlari
 python3 audio/mix.py      # numpy, scipy va ffmpeg kerak -> public/mix.wav
 npm run studio            # tahrirlash
-npm run render
+./render.sh               # -> out/Final_Video.mp4
 ```
 
 `hero_cut.png`, `podium.jpg` va `podium_cut.png` uchinchi tomon suratlari (ruxsati olinmagan), shuning uchun repoga qo‘yilmagan: `Media_Sources.md`.

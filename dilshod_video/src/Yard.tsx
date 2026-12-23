@@ -66,12 +66,12 @@ export const Yard: React.FC<{cam: Cam; night?: number; kid?: {x: number; walk: n
       <radialGradient id="win"><stop offset="0" stopColor="#fff0b0" /><stop offset="1" stopColor="#ffa83d" /></radialGradient>
       <radialGradient id="sun"><stop offset="0" stopColor="#fff6cf" /><stop offset=".18" stopColor="#ffdc8a" stopOpacity=".85" /><stop offset="1" stopColor="#ff9a45" stopOpacity="0" /></radialGradient>
       <pattern id="br" width="92" height="52" patternUnits="userSpaceOnUse"><rect width="92" height="52" fill="#8a5238" /><rect x="2" y="2" width="86" height="21" fill="#a5674a" /><rect x="-44" y="28" width="86" height="21" fill="#9c5f43" /><rect x="48" y="28" width="86" height="21" fill="#ad7050" /></pattern>
-      <filter id="b8"><feGaussianBlur stdDeviation="9" /></filter><filter id="b3"><feGaussianBlur stdDeviation="3" /></filter>
+      
     </defs>
     <rect width="1080" height="1920" fill="url(#sky)" />
     {Array.from({length: 60}, (_, i) => <circle key={i} cx={random(`a${i}`) * 1080} cy={random(`b${i}`) * 760} r={1 + random(`c${i}`) * 2.4} fill="#fff" opacity={(night ? 0.9 : 0.35) * (0.5 + 0.5 * Math.sin(fr / 11 + i))} />)}
     {L(0.25, <circle cx={1500} cy={night ? 420 : 1010} r={night ? 260 : 620} fill="url(#sun)" opacity={night ? 0.8 : 1} />, 'sun')}
-    {L(0.45, <g filter="url(#b3)"><path d="M-400 1180 Q300 1040 900 1130 T2200 1090 T3200 1160 V1500 H-400Z" fill={night ? '#1a1d3b' : '#8a3c4a'} />{[60, 330, 700, 980, 1430, 1700, 2020, 2300, 2560].map((q, i) => <Poplar key={q} x={q} h={420 + (i % 3) * 110} c={night ? '#12142c' : '#57253a'} />)}</g>, 'far')}
+    {L(0.45, <g opacity=".94"><path d="M-400 1180 Q300 1040 900 1130 T2200 1090 T3200 1160 V1500 H-400Z" fill={night ? '#1a1d3b' : '#8a3c4a'} />{[60, 330, 700, 980, 1430, 1700, 2020, 2300, 2560].map((q, i) => <Poplar key={q} x={q} h={420 + (i % 3) * 110} c={night ? '#12142c' : '#57253a'} />)}</g>, 'far')}
     {L(0.8, <g>{[1010, 1120, 1560, 2500].map((q, i) => <Poplar key={q} x={q} h={620 + (i % 2) * 90} c={night ? '#0b0d1f' : '#33172a'} />)}</g>, 'mid')}
     {L(1, <g>
       <rect x="-800" y="1310" width="4400" height="1400" fill="url(#gr)" />
@@ -88,7 +88,7 @@ export const Yard: React.FC<{cam: Cam; night?: number; kid?: {x: number; walk: n
       {rings > 0 && Array.from({length: 7}, (_, i) => {const q = ((fr * 0.9 + i * 17) % 120) / 120; return <text key={i} x={1640 - q * 1000} y={1000 - Math.sin(q * Math.PI) * 330 + Math.sin(fr / 7 + i) * 20} fontSize={62} fill="#fff1c4" opacity={rings * Math.sin(q * Math.PI)} transform={`rotate(${Math.sin(fr / 10 + i) * 12} ${1640 - q * 1000} 900)`}>{i % 2 ? '♪' : '♫'}</text>;})}
       {children}
     </g>, 'main')}
-    {L(1.35, <g filter="url(#b8)" fill="#0d070c"><path d="M-300 1960 Q-60 1610 330 1840 L330 2500 H-300Z" /><path d="M2350 1960 Q2700 1560 3000 1830 V2500 H2350Z" /></g>, 'fg')}
+    {L(1.35, <g fill="#0d070c" opacity=".9"><path d="M-300 1960 Q-60 1610 330 1840 L330 2500 H-300Z" /><path d="M2350 1960 Q2700 1560 3000 1830 V2500 H2350Z" /></g>, 'fg')}
     {Array.from({length: 26}, (_, i) => <circle key={i} cx={(random(`p${i}`) * 1080 + fr * (0.4 + random(`q${i}`))) % 1080} cy={900 + random(`r${i}`) * 800 - ((fr * 0.7 * random(`s${i}`)) % 300)} r={2 + random(`t${i}`) * 3} fill="#ffe2a0" opacity={0.25 + 0.35 * Math.sin(fr / 13 + i) ** 2} />)}
   </svg></AbsoluteFill>;
 };
