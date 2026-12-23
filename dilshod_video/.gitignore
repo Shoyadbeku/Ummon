@@ -1,0 +1,10 @@
+node_modules
+out
+raw
+public/v
+public/sfx
+public/mix.wav
+__pycache__
+public/img/hero_cut.png
+public/img/podium.jpg
+public/img/podium_cut.png
