@@ -20,7 +20,7 @@ const Marker: React.FC<{at: number; w: number; h?: number; color?: string}> = ({
   return <div style={{width: w * p, height: h, background: color, transform: 'rotate(-2deg)', marginTop: 14}} />;
 };
 const Split: React.FC = () => {
-  const a = useP(0, 0.35), b = useP(0.85, 1.2);
+  const a = useP(0, 0.35), b = useP(0.12, 0.5);
   const half = (top: boolean, src: string, p: number, label: string, at: number) => (
     <div style={{position: 'absolute', left: 0, right: 0, top: top ? 0 : 960, height: 960, overflow: 'hidden', transform: `translateX(${(top ? -1 : 1) * (1 - p) * 100}%)`}}>
       <AbsoluteFill style={{height: 1920, top: top ? -480 : -480}}><Cam src={src} dur={2.4} z={[1.08, 1.16]} filter="blur(7px) brightness(.55) saturate(.5)" /></AbsoluteFill>
@@ -129,7 +129,7 @@ export const Video: React.FC = () => (
     <Seg a={32.58} b={33.96} tail={T} name="intervyu 2"><Enter type="left"><Cam src="v/d_talk2.mp4" dur={1.6} z={[1.04, 1.14]} /></Enter></Seg>
     <Seg a={33.96} b={35.72} tail={T} name="hurmat"><Enter type="zoom">
       <Depth img="i/smile.jpg" cut="i/smile_c.png" dur={1.9} y={505}><div style={{position: 'absolute', top: 165, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center'}}><Rise t="O‘zini" at={0.02} size={190} /><Rise t="hurmat" at={0.5} size={290} color={C.gold} /></div></Depth></Enter></Seg>
-    <Seg a={35.72} b={36.98} tail={T} name="yaqin plan"><Enter type="cut"><Cam src="v/d_close2.mp4" dur={1.4} z={[1.03, 1.16]} /></Enter></Seg>
+    <Seg a={35.72} b={36.98} tail={T} name="yaqin plan"><Enter type="cut"><Cam src="v/d_close2.mp4" from={0.24} dur={1.4} z={[1.03, 1.16]} /></Enter></Seg>
     <Seg a={36.98} b={38.76} tail={T} name="hech qachon"><Never /></Seg>
     <Seg a={38.76} b={41.4} tail={T} name="yo'l"><Enter type="up"><Cam src="v/s_city.mp4" dur={2.7} z={[1.25, 1.1]} filter="brightness(.85) blur(4px)" /><Road /></Enter></Seg>
     <Seg a={41.4} b={42.94} tail={T} name="sahna"><Enter type="left"><Cam src="v/d_stage.mp4" dur={1.7} z={[1.05, 1.2]} shake={18} /></Enter></Seg>
@@ -153,8 +153,8 @@ export const Video: React.FC = () => (
       <Depth img="" bg="transparent" cut="i/white_c.png" dur={2.9} y={330} scale={0.92}>{null}</Depth>
       <Center top={210}><Rise t="Qo‘rqadi" at={2.2} size={280} color={C.red} /></Center>
     </Enter></Seg>
-    <Seg a={56.8} b={58.66} tail={T} name="yordamsiz"><Enter type="up"><Cam src="i/captain.jpg" dur={2} z={[1.25, 1.05]} origin="55% 60%" />
-      <Center top={210}><Rise t="Hech kimning" at={0.05} size={160} /><Rise t="yordamisiz" at={0.95} size={210} color={C.gold} /></Center></Enter></Seg>
+    <Seg a={56.8} b={58.66} tail={T} name="yordamsiz"><Enter type="up"><Cam src="i/captain.jpg" dur={2} z={[1.32, 1.22]} y={[150, 130]} origin="55% 75%" />
+      <Center top={170}><Rise t="Hech kimning" at={0.05} size={150} /><Rise t="yordamisiz" at={0.95} size={210} color={C.gold} /></Center></Enter></Seg>
     <Seg a={58.66} b={60.56} tail={T} name="katta natija"><Enter type="zoom"><Cam src="v/s_phone.mp4" dur={2} z={[1.05, 1.25]} /><Shade /><Leak color="#ff2e60" />
       <Center top={1090}><Slam t="Katta" at={0.24} size={250} from={2.4} /><Slam t="natija" at={0.76} size={290} color={C.gold} from={2.4} /></Center></Enter></Seg>
 
