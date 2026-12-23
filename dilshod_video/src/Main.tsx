@@ -163,7 +163,7 @@ const Mom = () => {const fr = useCurrentFrame(); const c = camMove(fr, 0, 128, {
 
 /* 17–19. Savol va CTA */
 const Ask = () => {const fr = useCurrentFrame(); const p = sp(fr, 0, 15, 130); return <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%,#234a9a,#0a1230 60%,#04060f)'}}><Rays color="rgba(130,170,255,.22)" speed={0.7} />
-  <div style={{position: 'absolute', left: 0, width: 1080, top: 330, textAlign: 'center', fontFamily: 'Oswald', fontWeight: 700, fontSize: 1180, lineHeight: 1, color: 'rgba(255,194,58,.32)', transform: `scale(${0.9 + fr * 0.0015}) rotate(${Math.sin(fr / 18) * 4}deg)`}}>?</div>
+  {[[70, 620, 420, -14], [800, 560, 480, 12], [40, 1010, 230, 10], [900, 1010, 250, -10]].map(([x, y, z, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, fontFamily: 'Oswald', fontWeight: 700, fontSize: z, lineHeight: 1, color: C.gold, opacity: 0.85, transform: `scale(${sp(fr, 4 + i * 4)}) rotate(${r + Math.sin(fr / 9 + i) * 7}deg)`}}>?</div>)}
   <Cut src="hero_cut.png" w={1130} x={-25} y={560 + (1 - p) * 700} glow="rgba(130,180,255,.7)" s={1 + fr * 0.001} /><AbsoluteFill style={{background: 'linear-gradient(180deg,transparent 58%,rgba(4,6,15,.94) 90%)'}} />
   <At y={270}><Kin t="SIZNINGCHA" at={3} size={176} color={C.gold} /></At><At y={1290}><Kin t="NIMA OLIB CHIQDI?" at={f(1.65)} size={168} mode="slam" /></At></AbsoluteFill>;};
 const Vote = () => {const fr = useCurrentFrame(); const b = f(1.0), p = lerp(fr, b - 2, b + 11, 0, 1), y = 1920 - p * 960;
