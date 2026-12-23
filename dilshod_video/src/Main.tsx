@@ -54,10 +54,10 @@ const Duo: React.FC<{sub?: React.ReactNode; swap?: boolean; names?: boolean}> = 
     <div style={{position: 'absolute', inset: 0, clipPath: `polygon(0 0, 100% 0, 100% ${100 - q * 53}%, 0 ${100 - q * 45}%)`}}><AbsoluteFill style={{transform: `translateY(${(1 - p) * -200}px)`}}>
       <Photo src="p6.jpg" h={[1720, 1800]} cx={[0.47, 0.44]} cy={0.5} oy={-60 - q * 170} len={100} blur={7} /><Photo src="p6_cut.png" h={[1720, 1900]} cx={[0.45, 0.43]} cy={0.5} oy={-40 - q * 190} len={100} /></AbsoluteFill></div>
     <div style={{position: 'absolute', inset: 0, clipPath: `polygon(0 ${156 - q * 100}%, 100% ${148 - q * 100}%, 100% 100%, 0 100%)`, opacity: q > 0 ? 1 : 0}}>
-      <Photo src="podium.jpg" ar={16 / 9} h={[1560, 1640]} cx={[0.58, 0.55]} cy={0.5} oy={600} len={100} /></div>
+      <Photo src="podium.jpg" ar={16 / 9} h={[1560, 1640]} cx={[0.58, 0.55]} cy={0.5} oy={530} len={100} /></div>
     <svg viewBox="0 0 1080 1920" style={{position: 'absolute', opacity: q}}><path d={`M0 ${1066} L1080 ${912}`} stroke={C.gold} strokeWidth="12" strokeDasharray="1100" strokeDashoffset={1100 * (1 - q)} /></svg>
     <Shade top={0.25} bottom={0.6} />
-    {names && <At y={215} x={60}><Tag t="Shavkat Mirziyoyev · Prezident" at={8} /></At>}{names && <At y={1540} x={60}><Tag t="Dilshod Mirzamurodov" at={f(1.05) + 8} bg={C.cyan} /></At>}{sub}
+    {names && <At y={215} x={60}><Tag t="Shavkat Mirziyoyev · Prezident" at={8} /></At>}{names && <At y={1585} x={60}><Tag t="Dilshod Mirzamurodov" at={f(1.05) + 8} bg={C.cyan} /></At>}{sub}
   </AbsoluteFill>;};
 
 /* 4. Xarita: Sirdaryo 11.33–13.0 */
@@ -152,7 +152,7 @@ const Hall = () => {const fr = useCurrentFrame(); return <AbsoluteFill><Photo sr
 const Cam = () => <AbsoluteFill><Vid id={44069} z={[1.05, 1.2]} len={26} /><Shade /></AbsoluteFill>;
 const Crowd = () => <AbsoluteFill><Photo src="p1.jpg" h={[2050, 2260]} cx={[0.2, 0.45]} len={34} /><Shade top={0.3} /></AbsoluteFill>;
 const Pres = () => {const fr = useCurrentFrame(); return <AbsoluteFill><Photo src="p2.jpg" h={[1930, 2020]} cx={[0.5, 0.5]} len={40} blur={5} /><Photo src="p2_cut.png" h={[1930, 2240]} cx={[0.5, 0.5]} cy={0.46} len={40} /><Shade top={0.1} bottom={0.8} /><At y={1370}><Kin t="PREZIDENT" at={2} size={210} mode="slam" /></At>{fr < 0 && null}</AbsoluteFill>;};
-const Watch = () => <Duo names={false} sub={<><At y={1500}><Kin t="YO‘LINI KUZATIB BORMOQDA" at={8} size={122} color={C.gold} stagger={0.6} /></At></>} />;
+const Watch = () => <Duo names={false} sub={<><At y={1530}><Kin t="YO‘LINI KUZATIB BORMOQDA" at={8} size={122} color={C.gold} stagger={0.6} /></At></>} />;
 
 /* 16. Onasiga rahmat 63.44–67.84 */
 const Mom = () => {const fr = useCurrentFrame(); const c = camMove(fr, 0, 128, {x: 860, y: 1050, z: 1.05}, {x: 700, y: 1210, z: 1.9}); const q = lerp(fr, f(1.0), f(2.6), 0, 1, EIO); const ex = 1500 + (735 - 1500) * q, ey = 480 + (1290 - 480) * q - Math.sin(q * Math.PI) * 190; const op = lerp(fr, f(2.6), f(2.6) + 12, 0, 1);
