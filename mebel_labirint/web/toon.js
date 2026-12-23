@@ -2069,16 +2069,16 @@ export const fxBurst = (p, t, col = "#fff3b0", rays = 10, r0 = 40, r1 = 230)=>{
         const a = rad(i * 360 / rays + 7 * (i % 2)), ra = r0 + (r1 - r0) * e * (0.75 + 0.25 * (i % 2));
         p.poly([
             [
-                c + r0 * 0.5 * Math.cos(a + 0.18),
-                c + r0 * 0.5 * Math.sin(a + 0.18)
+                c + r0 * 1.1 * Math.cos(a + 0.2),
+                c + r0 * 1.1 * Math.sin(a + 0.2)
             ],
             [
                 c + ra * Math.cos(a),
                 c + ra * Math.sin(a)
             ],
             [
-                c + r0 * 0.5 * Math.cos(a - 0.18),
-                c + r0 * 0.5 * Math.sin(a - 0.18)
+                c + r0 * 1.1 * Math.cos(a - 0.2),
+                c + r0 * 1.1 * Math.sin(a - 0.2)
             ]
         ], col, Math.max(3, 8 * (1 - t)));
     }
