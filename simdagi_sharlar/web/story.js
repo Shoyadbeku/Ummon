@@ -159,9 +159,9 @@ export const dofAt = (f) => { const S = shotAt(f), C = camAt(f); return { focus:
 // ---------- 2D characters ----------
 const CS = 1.25, blinkAt = (f, seed) => ((f + seed * 13) % (38 + (seed * 17) % 31) < 4 ? 1 : 0), talk = (f, a, b) => (f >= a && f <= b && Math.floor(f / 3) % 2 ? 1 : 0);
 const SEAT = { jeep: [0, 1.2, 0.35], truck: [0, 1.72, -1.7], tuk: [0, 1.15, 0.2] };
-export const actorsAt = (f, T) => { const S = shotAt(f), W = worldAt(f), out = [];
-  const A = (who, opts, pos, extra = {}) => { const o = { blink: blinkAt(f, who.length * 7), ...opts }, cy = 975;
-    out.push({ key: who + JSON.stringify(o) + (extra.pk || ''), draw: (p) => { const g = p.g; g.save(); g.translate(300, cy); g.scale(CS, CS); T.rick(g, CAST[who], o); g.restore(); if (extra.cut) g.clearRect(0, extra.cut, 600, 1000 - extra.cut); }, x: pos[0], y: pos[1], z: pos[2], ground: extra.g0 ?? 0, ...extra }); };
+export const actorsAt = (f, T) => { const S = shotAt(f), W = worldAt(f), out = [], up = ['ball', 'order', 'heavy', 'angry', 'no'].includes(S.id) ? 0.1 : 0;  // yard ground lies higher
+  const A = (who, opts, pos0, extra = {}) => { const pos = [pos0[0], pos0[1] + up, pos0[2]]; const o = { blink: blinkAt(f, who.length * 7), ...opts }, cy = 975;
+    out.push({ key: who + JSON.stringify(o) + (extra.pk || ''), draw: (p) => { const g = p.g; g.save(); g.translate(300, cy); g.scale(CS, CS); T.rick(g, CAST[who], o); g.restore(); if (extra.cut) g.clearRect(0, extra.cut, 600, 1000 - extra.cut); }, x: pos[0], y: pos[1], z: pos[2], ground: extra.g0 ?? up, ...extra }); };
   for (const c of W.veh) { if (!c.who) continue; const [lx, ly, lz] = c.seat || SEAT[c.t], s = c.ss || 0.84, a = c.ry || 0, rx = c.rx || 0, rz = c.rz || 0; const x1 = lx * cos(rz) - ly * sin(rz), y1 = lx * sin(rz) + ly * cos(rz), y2 = y1 * cos(rx) - lz * sin(rx), z2 = y1 * sin(rx) + lz * cos(rx), x3 = x1 * cos(a) + z2 * sin(a), z3 = -x1 * sin(a) + z2 * cos(a);
     A(c.who, c.o, [c.x + x3, (c.y || 0) + y2 - (c.full ? 0.2 : 0.71 * s), c.z + z3], { ...(c.full ? {} : { cut: 660, pk: 'car' }), s, blob: false, roll: rz * cos(a) }); }
   const O = (w, q = 0) => osc(f, w, q), by = (x) => wireP(0, x, W, f);
@@ -200,15 +200,15 @@ export const fxAt = (f, T) => { const S = shotAt(f), W = worldAt(f), out = [];
   switch (S.id) {
     case 'open': { const p = wireP(0, HX, W, f); burst(-3, HX - 0.75, p[1] + 0.9, 6.3, 0.55, 11, '#7ff0ff'); burst(-1, HX + 1.05, p[1] + 1.3, 6.3, 0.6, 11, '#ffe45c'); if (f < 30) streaks(0.75); break; }
     case 'volt': streaks(0.45); burst(138, 33.0, 19.6, 4.6, 1.3, 9, '#7ff0ff'); smoke(141, 33.2, 19.4, 4.2, 0.7); smoke(147, 33.3, 19.5, 4.2, 0.7); break;
-    case 'ball': if (f >= 178 && f < 194) { const b = q2(ramp(f, 178, 183)), e = q2(ramp(f, 188, 194)); out.push(FX('pour' + b + e, (p) => { const g = p.g, y0 = 170 + 560 * e, y1 = 170 + 640 * b; g.beginPath(); g.moveTo(262, y0); g.lineTo(338, y0); for (let y = y0; y <= y1; y += 20) g.lineTo(334 + 10 * sin(y * 0.03 + f), y); for (let y = y1; y >= y0; y -= 20) g.lineTo(266 + 10 * sin(y * 0.035 + f + 1), y); g.closePath(); g.fillStyle = '#ff8a10'; g.fill(); g.lineWidth = 9; g.strokeStyle = '#2b1f1c'; g.stroke(); }, [27.2, 2.45, 10.4], 0.7)); } for (const s of [-1, 1]) { puff(163, 27 + s * 1.5, -0.4, 10.6, 1.3, 16); puff(165, 27 + s * 2.2, -0.4, 11.2, 1.0, 14); } burst(184, 27.1, 3.2, 10.7, 1.1, 9, '#ffb03a'); break;
+    case 'ball': if (f >= 178 && f < 194) { const b = q2(ramp(f, 178, 183)), e = q2(ramp(f, 188, 194)); out.push(FX('pour' + b + e, (p) => { const g = p.g, y0 = 170 + 560 * e, y1 = 170 + 640 * b; g.beginPath(); g.moveTo(262, y0); g.lineTo(338, y0); for (let y = y0; y <= y1; y += 20) g.lineTo(334 + 10 * sin(y * 0.03 + f), y); for (let y = y1; y >= y0; y -= 20) g.lineTo(266 + 10 * sin(y * 0.035 + f + 1), y); g.closePath(); g.fillStyle = '#ff8a10'; g.fill(); g.lineWidth = 9; g.strokeStyle = '#2b1f1c'; g.stroke(); }, [27.2, 2.45, 10.4], 0.7)); } for (const s of [-1, 1]) { puff(163, 27 + s * 1.5, -0.05, 10.6, 1.3, 16); puff(165, 27 + s * 2.2, -0.05, 11.2, 1.0, 14); } burst(184, 27.1, 3.2, 10.7, 1.1, 9, '#ffb03a'); break;
     case 'hang': ROW.forEach((x, i) => burst(203 + i * 5, x, wireP(0, x, W, f)[1] + 0.2, 5.6, 1.5, 8)); break;
     case 'deco': [[313, -9, 22.6, -3, '#ff4fa0'], [320, -2, 23.6, -4, '#ffe45c'], [327, -6.4, 21.8, -3, '#7dff8a'], [334, -9.6, 23.4, -4, '#7ff0ff'], [340, -1.6, 22.2, -3, '#ff8a3a'], [345, -5.6, 24.0, -4, '#ff4fa0']].forEach(([a, x, y, z, c]) => firework(a, x + 1, y - 3.2, z, 4.2, c)); break;
     case 'scare': burst(384, -6, 16.2, 2.6, 4.4, 12, '#ffe45c'); if (on(384, 14)) streaks(0.9); for (let i = 0; i < 5; i++) smoke(385 + i, [-8.8, -7.6, -4.4, -3.3, -6][i], 16.2 + (i % 2) * 0.4, 5, 0.55, 14, '255,255,255'); break;
     case 'plain': bubble(432, 470, 12.7, 1.95, 20.0, 0.92, 'balloons', 1.7); break;
     case 'wind': streaks(0.75, 1); break;
-    case 'heavy': for (let i = 0; i < 5; i++) puff(546 + i * 8, 26.3 + (i % 2) * 1.4, -0.35, 11.2, 0.7, 12); break;
+    case 'heavy': for (let i = 0; i < 5; i++) puff(546 + i * 8, 26.3 + (i % 2) * 1.4, 0.0, 11.2, 0.7, 12); break;
     case 'sag': for (const s of [-1, 1]) smoke(604, 13 + s * 1.7, 4.6, 6, 0.7, 12, '255,255,255'); break;
-    case 'angry': for (const a of [630, 644, 653]) for (const s of [-1, 1]) smoke(a, 27 + s * 0.55, 1.35, 10.8, 0.45, 10, '255,255,255'); for (const a of [645, 655]) puff(a, 27, -0.4, 11.1, 0.8, 9); break;
+    case 'angry': for (const a of [630, 644, 653]) for (const s of [-1, 1]) smoke(a, 27 + s * 0.55, 1.35, 10.8, 0.45, 10, '255,255,255'); for (const a of [645, 655]) puff(a, 27, -0.05, 11.1, 0.8, 9); break;
     case 'pilots': if (f < 780) streaks(0.6); break;
     case 'heli': for (let i = 0; i < 10; i++) { const a = 826 + i * 7, z = lerp(-64, -30, ramp(a, 830, 889)) + 1.5; splash(a, riverX(z) + (i % 2 ? 2.0 : -2.0), -0.8, z, 1.1, 13); smoke(a + 2, riverX(z) + (i % 2 ? 2.4 : -2.4), -0.6, z, 0.9, 14, '255,255,255'); } streaks(0.35); break;
     case 'plane': streaks(0.5); break;
