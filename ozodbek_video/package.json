@@ -1,0 +1,1 @@
+{"name":"ozodbek-video","private":true,"version":"1.0.0","scripts":{"studio":"remotion studio src/index.ts","render":"bash render.sh"},"dependencies":{"@remotion/cli":"4.0.551","@remotion/motion-blur":"4.0.551","@remotion/google-fonts":"4.0.551","react":"19.2.3","react-dom":"19.2.3","remotion":"4.0.551"},"devDependencies":{"@types/react":"19.2.7","typescript":"5.9.3"}}
