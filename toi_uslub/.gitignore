@@ -3,3 +3,5 @@ web/m/
 node_modules
 fr/
 st/
+st_*
+__pycache__

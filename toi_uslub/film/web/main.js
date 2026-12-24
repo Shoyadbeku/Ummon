@@ -1,0 +1,5 @@
+import{load,frame,setLight,FPS,ov}from'./engine.js';import{buildAll,LIGHT}from'./sets.js';import{SH,END}from'./story.js';
+await load((await(await fetch('models.txt')).text()).split(/\s+/).filter(Boolean));buildAll();
+for(let i=0;i<SH.length;i++)SH[i].e=SH[i+1]?SH[i+1].t:END;const WP=[[20.6,'#e8352f'],[47.2,'#ffb52e'],[69.1,'#5a34b8'],[89.15,'#ff8a3a'],[144.2,'#1a1050'],[204,'#5fae4a'],[236.15,'#7a4fd0'],[279.45,'#e8352f']],W=1920;function wipe(t){for(const[T,c]of WP){const d=(t-T)/.3;if(d>-1&&d<1)ov(g=>{for(const[k,w,q]of[[0,1500,'#fff'],[90,1320,c],[330,840,'#2a1470'],[420,660,c]]){const x=-W/2+(W+1500)*(d*.5+.5)*1.0-W*.28,X=x+k;g.fillStyle=q;const hw=(w+1500)/2;g.beginPath();g.moveTo(W/2+d*3300-hw+260+k*.2,0);g.lineTo(W/2+d*3300+hw+260-k*.2,0);g.lineTo(W/2+d*3300+hw-260-k*.2,1080);g.lineTo(W/2+d*3300-hw-260+k*.2,1080);g.fill()}})}}
+window.shots=SH.map(s=>[s.t,s.e,s.set]);
+window.renderFrame=f=>{const t=(f+.01)/FPS;let i=SH.length-1;while(i&&SH[i].t>t)i--;const s=SH[i];frame(s.set,o=>{setLight(o,LIGHT[s.li],s.set==='yard'?-1:0,s.set==='yard'?-4:-2);if(o.board)o.board('★★★');s.fn((t-s.t)/(s.e-s.t),t-s.t,o);wipe(t)})};window.ready=1;

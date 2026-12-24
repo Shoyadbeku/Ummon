@@ -1,0 +1,6 @@
+<!doctype html><body style="margin:0;background:#ffc67a"><canvas id=o width=1920 height=1080></canvas><script type=module>
+import{draw,CAST}from'./char3.js';const g=o.getContext('2d');g.fillStyle='#ffc67a';g.fillRect(0,0,1920,1080);
+const mk=(n,p,x,y)=>{const c=document.createElement('canvas'),U=CAST[n].U||215;c.width=c.height=U*2.3;draw(c,n,p);const h=U*2.3*(CAST[n].k||1)*.82;g.drawImage(c,x-h/2,y-h,h,h)};
+const A=[['hero',{rg:[1,1,1,1],mouth:'flat'}],['usta',{l:[.1,.6],lp:'plum',lpr:0}],['bahay',{l:[.35,.5],r:[.35,.5],mouth:'smirk',angry:1}],['yug',{r:[.55,-.75],rp:'pistol',rpr:-1.2,mouth:'smirk'}],['nayza',{r:[.6,-.5],rp:'jav',rpr:-.3,mouth:'grit',angry:1}],['uzun',{l:[.6,.3],r:[.6,.3],lt:'open',rt:'open',mouth:'laugh'}]];
+A.forEach(([n,p],i)=>mk(n,p,150+i*325,600));
+[['coach',{l:[-.1,.45],lp:'watch',mouth:'talk'}],['girl',{shut:'joy',mouth:'laugh'}],['s1',{r:[.95,0],rt:'point',shut:'joy',mouth:'laugh'}],['s2',{l:[-.2,-.1],r:[-.2,-.1],lid:0,wide:1,mouth:'o',lt:'open',rt:'open'}],['s3',{walk:1,run:1}],['s4',{back:1}],['s5',{turn:1}],['hero',{rg:[1,1],l:[-.3,.35],r:[-.3,.35],turn:.8,angry:1}]].forEach(([n,p],i)=>mk(n,p,130+i*240,1060));window.ok=1</script>
