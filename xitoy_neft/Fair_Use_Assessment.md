@@ -13,7 +13,7 @@ Umumiy omillar:
 
 | Manba | Kanal | Parcha | Jami, s | Asl videodan ulushi | Huquq holati | Xavf |
 |---|---|---|---|---|---|---|
-| [Shinjondagi Shanshan neft ombori, CCTV hujjatli filmi](https://www.youtube.com/watch?v=v77_KlVrBvY) | CCTV纪录 | 19 | 63.0 | 21 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
+| [Shinjondagi Shanshan neft ombori, CCTV hujjatli filmi](https://www.youtube.com/watch?v=v77_KlVrBvY) | CCTV纪录 | 18 | 60.6 | 20 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Pekin, Si Szinpinning 2026 yangi yil murojaati](https://www.youtube.com/watch?v=RbZ7Hk80tpo) | CGTN | 15 | 48.6 | 8 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Si Szinpin va Vladimir Putin, Pekin, may 2026](https://www.youtube.com/watch?v=zdo2XQAknsY) | Associated Press | 14 | 48.4 | 5 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | yuqori |
 | [Ningbo Dase orolidagi yer osti neft ombori](https://www.youtube.com/watch?v=8rv5Rihyjh4) | 且听龙吟 | 13 | 38.6 | 7 % | Mustaqil kanal/kompaniya, standart YouTube litsenziyasi deb hisoblandi; ruxsat olinmagan | o‘rta-yuqori |
@@ -23,8 +23,8 @@ Umumiy omillar:
 | [Tramp Pekindagi Osmon ibodatxonasida, may 2026](https://www.youtube.com/watch?v=R_2Ue6hkRqA) | The White House | 9 | 27.0 | 62 % | AQSH federal hukumati materiali, odatda public domain | past |
 | [Dollar bosish, AQSH](https://www.youtube.com/watch?v=Nj4Kk_ykJhU) | C-SPAN | 9 | 26.2 | 13 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Xitoy parlamenti ochilishi, Si Szinpin, mart 2026](https://www.youtube.com/watch?v=AMnit9Cyss0) | CGTN | 9 | 26.1 | 40 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
+| [Dongjyakou neft ombori, Sindao porti](https://www.youtube.com/watch?v=d3j2Y80SwwM) | TVOC Media | 8 | 23.4 | 17 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Hurmuz bo‘g‘ozidagi kemalar, iyun 2026](https://www.youtube.com/watch?v=yI8i_GD0SHU) | AP Archive | 9 | 21.9 | 25 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | yuqori |
-| [Dongjyakou neft ombori, Sindao porti](https://www.youtube.com/watch?v=d3j2Y80SwwM) | TVOC Media | 7 | 21.0 | 15 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Hurmuz va Fors ko‘rfazidagi kemalar, 2026](https://www.youtube.com/watch?v=rZdUuTN7tzg) | news.com.au | 8 | 20.6 | 17 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Sichuandagi ko‘mir elektr stansiyasi](https://www.youtube.com/watch?v=rgPExAuxG5w) | CGTN | 8 | 19.7 | 25 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
 | [Szyansudagi neft-kimyo majmuasi](https://www.youtube.com/watch?v=gwDe24-gGEg) | ShanghaiEye魔都眼 | 8 | 18.8 | 23 % | OAV materiali, mualliflik huquqi himoyasida; ruxsat olinmagan, Fair Use da’vosi | o‘rta-yuqori |
