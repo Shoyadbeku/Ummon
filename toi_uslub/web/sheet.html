@@ -1,0 +1,9 @@
+<!doctype html><body style="margin:0;background:#fff"><canvas id=o width=1920 height=1080></canvas><script type=module>
+import{draw}from'./char2.js';const g=o.getContext('2d');const b=g.createLinearGradient(0,0,1920,1080);b.addColorStop(0,'#ffd27a');b.addColorStop(1,'#ff9f5e');g.fillStyle=b;g.fillRect(0,0,1920,1080);
+const mk=(n,p,h)=>{const c=document.createElement('canvas');c.width=h;c.height=h;draw(c,n,p);return c};
+const full=(n,p,x,h,y=1050)=>{g.fillStyle='rgba(60,10,90,.25)';g.beginPath();g.ellipse(x,y-h*.03,h*.17,h*.025,0,0,7);g.fill();g.drawImage(mk(n,p,h),x-h/2,y-h)};
+full('hero',{lh:[-30,-55],rh:[60,-126],rt:'open',mouth:'smile',lid:.36,browR:3},235,1000);
+full('hero',{walk:1.1,lh:[-36,-62],rh:[33,-56],look:[.7,0],mouth:'smirk'},865,800);
+const F=[[{lid:.45,mouth:'smirk',browR:4},'#7fd1ff'],[{lid:0,wide:1,brow:-3.5,mouth:'o',lh:[-37,-112],rh:[37,-112],lt:'open',rt:'open',front:1},'#ff7c86'],[{shut:'joy',mouth:'talk',brow:1},'#8be08f'],[{lid:.42,angry:1.3,mouth:'sad'},'#b79bff']];
+F.forEach(([p,c],i)=>{const x=1085+i%2*415,y=45+(i>>1)*505;g.save();g.beginPath();g.roundRect(x,y,390,480,40);g.fillStyle=c;g.fill();g.clip();g.drawImage(mk('hero',p,1010),x+195-505,y+20);g.restore();g.lineWidth=7;g.strokeStyle='#2a1470';g.beginPath();g.roundRect(x,y,390,480,40);g.stroke()});
+window.ok=1</script>

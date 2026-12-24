@@ -1,0 +1,3 @@
+import{chromium}from'playwright';import http from'http';import fs from'fs';
+const s=http.createServer((q,r)=>{const p='web'+q.url;if(!fs.existsSync(p)){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':p.endsWith('.js')?'text/javascript':'text/html'});r.end(fs.readFileSync(p))}).listen(0);await new Promise(r=>s.on('listening',r));
+const b=await chromium.launch(),g=await b.newPage({viewport:{width:1920,height:1080}});g.on('pageerror',e=>console.log(e.message));await g.goto(`http://localhost:${s.address().port}/sheet.html`);await g.waitForFunction(()=>window.ok,null,{timeout:15000});await g.screenshot({path:'personaj.png'});await b.close();s.close()
