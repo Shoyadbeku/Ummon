@@ -16,7 +16,7 @@
 | 36.3–42.4 | Litsenziyani olib qo'ygan (uning aytishicha) | Imzo, 3D karta, muhr, karta uloqtiriladi | riser, stamp |
 | 42.4–45.3 | Taqdir… kutilmagan joyga | Eshik ochiladi, yorug'likka zoom | riser |
 | 45.3–48.7 | Birinchi o'rinbosar | Lavozim sxemasi | impact |
-| 48.7–55.2 | Maosh va eng qimmat xonanda | Split-screen, ustunlar (raqamsiz, ramziy), "?" | whoosh, impact |
+| 48.7–55.2 | Maosh va eng qimmat xonanda | Pul lavhasi butun ekranda, 51.0 da split-screen; ustunlar (raqamsiz, ramziy), "?" | whoosh, impact |
 | 55.2–60.9 | Butun o'zbek san'atini o'zgartirish | Oq-qora milliy san'at "o'zgartirish"da ranglanadi | riser, shimmer |
 | 60.9–65.4 | Ma'naviy / moddiy manfaat | Tarozi; moddiy tomoni orqaga chekinadi | stamp |
 | 65.4–69.1 | San'atkordan chiqqan vazir | Arxiv ↔ bayroq foni va kostyumli siluet | whoosh, impact |
