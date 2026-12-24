@@ -20,7 +20,7 @@ export const ClipScene: React.FC<{s: T.Clip}> = ({s}) => {
         <OffthreadVideo muted src={staticFile(`clips/${s.file}`)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.18), transparent 22%, transparent 68%, rgba(0,0,0,.42))'}} />
-      {s.big ? <BigOver big={s.big} sub={s.sub} up={/^(wind|dong|cny|kun|yang|su7|coal)_/.test(s.file)} /> : null}
+      {s.big ? <BigOver big={s.big} sub={s.sub} up={/^(wind|dong|cny|kun|yang|su7|coal|dark|indq|aosh)_/.test(s.file)} /> : null}
       {s.lt ? <LowerThird {...s.lt} /> : null}
       <SourceLabel text={s.label} date={s.date} />
     </AbsoluteFill>
