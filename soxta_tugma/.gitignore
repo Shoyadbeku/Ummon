@@ -4,3 +4,6 @@ st/
 __pycache__/
 /*.jpg
 /*.wav
+dr/
+st4/
+words.json
