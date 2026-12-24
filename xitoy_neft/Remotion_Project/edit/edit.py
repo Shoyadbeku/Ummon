@@ -37,7 +37,7 @@ T(111.0,'','Xitoy dunyoni qanday qutqardi?','bj',20.5)
 P4=['Xitoy nima qildi?','Buni qanday uddaladi?','Nega bunday qildi?','Dunyo tartibida nima o\'zgardi?']
 g(116.0,'list',title='Bo\'lak-bo\'lak tiklaymiz',items=P4,on=0); g(119.8,'list',title='Bo\'lak-bo\'lak tiklaymiz',items=P4,on=1); c(122.1,'shan',.2); g(125.2,'list',title='Bo\'lak-bo\'lak tiklaymiz',items=P4,on=2); g(130.4,'list',title='Bo\'lak-bo\'lak tiklaymiz',items=P4,on=3); c(135.4,'xp',197)
 # --- BITTA BOZOR
-T(138.4,'1-bob','Yagona bozor','aram',44.8); c(142.6,'aram',24); c(146.0,'cent',23)
+T(138.4,'1-bob','Yagona bozor','aram',45.15); c(142.3,'aram',23.6); c(146.0,'cent',23)
 c(148.4,'ning',0); g(150.5,'map',view=[[40,25,310],[60,22,330]],hi2=['Saudi Arabia','Russia','United States of America','Iraq','United Arab Emirates','Iran','Canada','Brazil','Kuwait'],routes=[dict(pts=IND,at=.4),dict(pts=UKR,at=.8),dict(pts=[[-92,28.5],[-80,24.5],[-60,33],[-20,45],[-5.5,48.7]],at=1.2)],title='Yagona global bozor')
 c(156.6,'adcop',66.2); c(159.4,'nbc',148); c(161.6,'ships',38); g(163.8,'map',view=[[50,28,900],[53,29,1500]],hi=['Iran'],title='Bir burchakda urush...'); c(167.6,'frq',79,big='...hammaga ta\'sir qiladi')
 B(170.7,100,'mln barrel neft har kuni aylanadi'); g(174.6,'bars',title='Har kuni teng',unit='mln barrel / kun',items=[dict(n='Qazib olinadi',v=100,txt='100',col='oil',at=.1),dict(n='Ishlatiladi',v=100,txt='100',col='blue',at=2.4)])
