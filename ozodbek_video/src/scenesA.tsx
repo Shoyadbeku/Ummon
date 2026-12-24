@@ -1,31 +1,30 @@
 import React from 'react';
-import {AbsoluteFill,Freeze,OffthreadVideo,interpolate,staticFile,Easing} from 'remotion';
+import {AbsoluteFill,Easing} from 'remotion';
 import {C,Clip,Col,Credit,Enter,Roll,S,Shade,Shake,Tag,W,inOut,mix,outExpo,p,sp,useT} from './lib';
 import map from './data/map.json';
 
-const feather='radial-gradient(60% 50% at 50% 50%,#000 55%,transparent 100%)';
-export const ArchCredit=()=><Credit>Arxiv: Abdu Malik Nur</Credit>;
+/** Lavha muallifi — kadr burchagida */
+export const Src:React.FC<{a:number;b:number;children:string}>=({a,b,children})=>{const t=useT();return t>=a&&t<b?<Credit>{children}</Credit>:null;};
 
 /* 1. HOOK — "Bir paytlar uning qo'shiq aytish huquqini tortib olishgan" */
 const Tape:React.FC<{at:number;y:number;r:number;text:string}>=({at,y,r,text})=>{const t=useT(),k=p(t,at,.2);if(t<at)return null;
   return <div style={{position:'absolute',left:-160,width:1400,top:y,transform:`rotate(${r}deg) translateX(${(1-k)*(r>0?-110:110)}%)`,background:C.red,color:'#fff',fontFamily:'Anton',fontSize:92,lineHeight:1.45,textAlign:'center',whiteSpace:'nowrap',boxShadow:'0 18px 50px rgba(0,0,0,.6)'}}>{text}</div>;};
-export const Hook=()=>{const t=useT(),cut=2.3,g=p(t,cut,.12),z=mix(1.9,1.2,p(t,-.03,.6))+t*.035,ring=t<cut?1:0;
-  const v=<OffthreadVideo muted src={staticFile('clips/arch_hook.mp4')} style={{width:'100%'}}/>;
+export const Hook=()=>{const t=useT(),cut=2.3,g=p(t,cut,.12),ring=t<cut?1:0;
   return <Shake at={[0,2.3,2.72]} amp={30}><AbsoluteFill style={{background:C.ink}}>
     <AbsoluteFill style={{background:`radial-gradient(70% 45% at 50% 38%,${g>.5?'#3a0a12':'#6b1020'} 0%,#1a070d 60%,${C.ink} 100%)`}}/>
+    <AbsoluteFill style={{transform:`scale(${mix(1.55,1.02,p(t,-.03,.6))+t*.02})`,transformOrigin:'50% 32%'}}><Clip n="oz_sing" a={0} b={cut} z={[1,1]} f="contrast(1.15) saturate(1.2) brightness(1.15)"/></AbsoluteFill>
+    <AbsoluteFill style={{transform:`scale(${mix(1.3,1.04,g)+(t-cut)*.05})`,transformOrigin:'50% 34%'}}><Clip n="oz_shush" a={cut} b={3.35} z={[1,1]} f="contrast(1.25) grayscale(1) brightness(.85)"/></AbsoluteFill>
     {ring?[0,1,2,3].map(i=>{const q=((t*1.1+i/4)%1);return <div key={i} style={{position:'absolute',left:540,top:800,width:1500*q,height:1500*q,transform:'translate(-50%,-50%)',borderRadius:'50%',border:`${8*(1-q)}px solid ${C.gold}`,opacity:(1-q)*.75}}/>;}):null}
-    <div style={{position:'absolute',top:270,width:1080,height:1080,transform:`scale(${z})`,transformOrigin:'46% 45%',WebkitMaskImage:feather,maskImage:feather,filter:`contrast(1.25) saturate(${mix(1.25,0,g)}) brightness(${mix(1.08,.72,g)})`}}>
-      {t<cut?v:<Freeze frame={Math.round(cut*30)}>{v}</Freeze>}</div>
     <Shade o={.96}/>
     <Col y={1160}><W at={-.12} out={.72} size={150}>BIR PAYTLAR…</W></Col><Col y={1130}><W at={.92} size={215}>QOʻSHIQ</W><W at={1.36} size={150} c={C.gold}>AYTISH HUQUQI</W></Col>
     <Tape at={cut} y={1225} r={-7} text="TORTIB OLISHGAN  ✕  TORTIB OLISHGAN"/><Tape at={2.62} y={1390} r={5} text="✕  TORTIB OLISHGAN  ✕  TORTIB OLISHGAN"/>
-    <ArchCredit/>
+    <Src a={0} b={9}>Klip: RizaNovaUZ</Src>
   </AbsoluteFill></Shake>;};
 
 /* 2. Yillar o'tib — rahbar */
 export const Years=()=>{const t=useT(),k=p(t,3.65,1.5,inOut),y=Math.round(mix(2002,2020,k));
-  return <Shake at={[6.68]} amp={26}><Clip n="city_night" a={3.35} b={4.75} z={[1.3,1.05]}/><Enter at={4.75} type="zoom"><Clip n="city_top" a={4.75} b={6.05} z={[1.05,1.3]}/></Enter><Enter at={6.05} type="whipU"><Clip n="museum" a={6.05} b={7.75}/></Enter>
-    <Shade o={.9}/>
+  return <Shake at={[6.68]} amp={26}><Clip n="city_night" a={3.35} b={4.75} z={[1.3,1.05]}/><Enter at={4.75} type="zoom"><Clip n="city_top" a={4.75} b={6.05} z={[1.05,1.3]}/></Enter><Enter at={6.05} type="whipU"><Clip n="oz_talk" a={6.05} b={7.75} z={[1.2,1.05]}/></Enter>
+    <Shade o={.9}/><Src a={6.05} b={9}>Lavha: Kun.uz</Src>
     {t<5.15?<Col y={700}><div style={{fontFamily:'Anton',fontSize:440,lineHeight:1,color:C.ivory,opacity:1-p(t,4.95,.2),filter:k>.02&&k<.95?'blur(3px)':undefined,textShadow:'0 10px 60px rgba(0,0,0,.7)',transform:`scale(${1+k*.08})`}}>{y}</div><div style={{width:760,height:12,background:'rgba(255,255,255,.22)',marginTop:36}}><div style={{width:`${k*100}%`,height:'100%',background:C.gold}}/></div></Col>:null}
     {t>=5&&t<6.75?<svg viewBox="-20 -20 1040 700" style={{position:'absolute',top:560,left:40,width:1000,opacity:p(t,5,.2)*(1-p(t,6.5,.2))}}>{map.regions.map((r,i)=><path key={i} d={r.d} fill={C.gold} fillOpacity={.35*p(t,5.15+i*.05,.4)} stroke={C.gold} strokeWidth={3} pathLength={1} strokeDasharray={1} strokeDashoffset={1-p(t,5+i*.03,.8)}/>)}</svg>:null}
     <Col y={1150}><W at={6.02} from="up" size={118}>MADANIYATIGA</W><W at={6.68} size={270} c={C.gold}>RAHBAR</W></Col>
@@ -34,7 +33,7 @@ export const Years=()=>{const t=useT(),k=p(t,3.65,1.5,inOut),y=Math.round(mix(20
 /* 3. Ism, sana, joy */
 export const Name=()=>{const t=useT();return <AbsoluteFill style={{background:C.ivory}}>
     <AbsoluteFill style={{backgroundImage:'radial-gradient(rgba(11,10,13,.13) 2px,transparent 2.4px)',backgroundSize:'22px 22px'}}/>
-    <div style={{position:'absolute',top:470,left:110,width:860,height:860,transform:`rotate(${mix(-9,-2.5,sp(t,7.75,12))}deg) scale(${mix(.7,1,sp(t,7.75,12))})`,background:'#fff',padding:26,boxSizing:'border-box',boxShadow:'0 40px 90px rgba(30,10,10,.4)'}}><Clip n="arch_b" a={7.75} b={9.3} f="contrast(1.2) saturate(1.05)" style={{}}/></div>
+    <div style={{position:'absolute',top:470,left:110,width:860,height:860,transform:`rotate(${mix(-9,-2.5,sp(t,7.75,12))}deg) scale(${mix(.7,1,sp(t,7.75,12))})`,background:'#fff',padding:26,boxSizing:'border-box',boxShadow:'0 40px 90px rgba(30,10,10,.4)'}}><Clip n="oz_studio" a={7.75} b={9.3}/></div>
     <Col y={250}><W at={7.8} size={230} c={C.ink} from="left" style={{textShadow:'none'}}>OZODBEK</W></Col>
     <Col y={1330}><W at={8.5} size={196} c={C.red} from="right" style={{textShadow:'none'}}>NAZARBEKOV</W></Col></AbsoluteFill>;};
 export const Birth=()=>{const t=useT(),day=Math.min(7,Math.max(1,1+Math.floor(p(t,11.0,.55,Easing.linear)*6.99))),fl=(p(t,11.0,.55,Easing.linear)*6.99)%1;
@@ -71,8 +70,8 @@ export const Family=()=>{const t=useT(),N=[[300,640,0],[780,640,.1],[540,1080,.2
         <svg style={{position:'absolute'}} width={130} height={130} viewBox="0 0 130 130"><path d="M24 24L106 106" stroke={C.red} strokeWidth={15} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1-X} opacity={X>0?1:0}/></svg></div></div>;})}
     <Col y={1310}><W at={16.36} size={150} c={C.ink} from="up" style={{textShadow:'none'}}>SANʼATKOR</W><W at={16.92} size={150} c={C.red} style={{textShadow:'none'}}>BOʻLMAGAN</W></Col></AbsoluteFill>;};
 export const Love=()=>{const t=useT(),pts=Array.from({length:109},(_,i)=>{const q=(i%36)/36;return `${i*10},${120+(q>.42&&q<.47?-100:q>=.47&&q<.53?85:q>.3&&q<.38?-18:0)}`;}).join(' ');
-  return <Shake at={[20.52]} amp={18}><Clip n="gala_hall" a={17.5} b={18.62} z={[1.25,1.05]}/><Enter at={18.62} type="whipL"><Clip n="maq_hand" a={18.62} b={19.55} z={[1.05,1.2]}/></Enter><Enter at={19.55} type="flash"><Clip n="maq_girl" a={19.55} b={20.5} z={[1.18,1.05]} f="contrast(1.15) saturate(1.35) sepia(.15)"/></Enter><Enter at={20.5} type="zoom"><Clip n="maq_spot" a={20.5} b={21.55} z={[1.5,1.3]}/></Enter>
-    <Shade o={.92}/><svg viewBox="0 0 1080 240" style={{position:'absolute',top:1180,width:1080,opacity:1-p(t,21.35,.2)}}><polyline points={pts} fill="none" stroke={C.gold} strokeWidth={7} strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1-p(t,17.6,3.4,Easing.linear)} style={{filter:`drop-shadow(0 0 14px ${C.gold})`}}/></svg>
+  return <Shake at={[20.52]} amp={18}><Clip n="oz_stage" a={17.5} b={18.62} z={[1.25,1.05]}/><Enter at={18.62} type="whipL"><Clip n="maq_hand" a={18.62} b={19.55} z={[1.05,1.2]}/></Enter><Enter at={19.55} type="flash"><Clip n="maq_girl" a={19.55} b={20.5} z={[1.18,1.05]} f="contrast(1.15) saturate(1.35) sepia(.15)"/></Enter><Enter at={20.5} type="zoom"><Clip n="oz_mehr" a={20.5} b={21.55} z={[1.2,1.05]}/></Enter>
+    <Shade o={.92}/><Src a={17.5} b={18.62}>Lavha: ZOʻR TV</Src><Src a={20.5} b={22}>Lavha: ZOʻR TV</Src><svg viewBox="0 0 1080 240" style={{position:'absolute',top:1180,width:1080,opacity:1-p(t,21.35,.2)}}><polyline points={pts} fill="none" stroke={C.gold} strokeWidth={7} strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1-p(t,17.6,3.4,Easing.linear)} style={{filter:`drop-shadow(0 0 14px ${C.gold})`}}/></svg>
     <Col y={1370}>{t<18.62?<W at={17.98} size={230}>SAHNA</W>:t<19.5?<W at={18.66} size={230}>MUSIQA</W>:t<20.5?<W at={19.86} size={170}>CHEKSIZ</W>:<W at={20.52} size={280} c={C.gold}>MEHR</W>}</Col></Shake>;};
 
 /* 5. 1994 — eski televizor */
@@ -80,10 +79,10 @@ export const Tv=()=>{const t=useT(),k=p(t,21.55,3.9,Easing.linear),e=sp(t,21.55,
   return <Shake at={[24.0]}><AbsoluteFill style={{background:'linear-gradient(#3b0a14,#120509)'}}><AbsoluteFill style={{background:'repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 34px,rgba(255,80,90,.07) 60px,rgba(0,0,0,.35) 96px)'}}/>
     <div style={{position:'absolute',left:70,top:360,width:940,height:850,borderRadius:64,background:'linear-gradient(160deg,#6b4a30,#2c1b11 70%)',boxShadow:'0 60px 120px rgba(0,0,0,.75), inset 0 4px 0 rgba(255,220,170,.25)',transform:`perspective(1500px) rotateY(${mix(-16,5,k)}deg) scale(${mix(.6,1,e)+k*.06})`}}>
       <div style={{position:'absolute',left:42,top:42,width:856,height:690,borderRadius:'70px/90px',overflow:'hidden',background:'#000',boxShadow:'inset 0 0 0 14px #110c0a'}}>
-        <Clip n="arch_first" a={21.55} b={23.35} z={[1.12,1.2]} f="contrast(1.2) saturate(1.3)"/><Clip n="arch_hand" a={23.35} b={25.55} z={[1.05,1.12]} f="contrast(1.2) saturate(1.3)"/>
+        <Clip n="oz_1993" a={21.55} b={23.35} z={[1.04,1.12]} f="contrast(1.15) saturate(1.2)"/><Clip n="arch_hand" a={23.35} b={25.55} z={[1.05,1.12]} f="contrast(1.2) saturate(1.3)"/>
         <AbsoluteFill style={{background:'repeating-linear-gradient(rgba(0,0,0,.28) 0 3px,transparent 3px 7px)'}}/><AbsoluteFill style={{boxShadow:'inset 0 0 130px 30px rgba(0,0,0,.75)'}}/>
         <div style={{position:'absolute',left:0,right:0,height:90,top:`${(t*43)%120-15}%`,background:'rgba(255,255,255,.09)'}}/>{t<21.75?<AbsoluteFill style={{background:'#fff',transform:`scaleY(${1-p(t,21.55,.2)})`}}/>:null}
         <div style={{position:'absolute',left:64,top:52,fontFamily:'monospace',fontWeight:700,fontSize:40,color:'#fff'}}>▶ PLAY</div></div>
       <div style={{position:'absolute',bottom:26,left:64,right:64,display:'flex',justifyContent:'space-between',alignItems:'center'}}><div style={{width:480,height:44,background:'repeating-linear-gradient(90deg,#140c07 0 8px,transparent 8px 18px)'}}/><div style={{display:'flex',gap:26}}>{[0,1].map(i=><div key={i} style={{width:64,height:64,borderRadius:32,background:'conic-gradient(#d9c7a5,#6d5a3c,#d9c7a5)',transform:`rotate(${t*60*(i?1:-1)}deg)`}}/>)}</div></div></div>
     <Col y={205}><W at={22.28} size={112} from="up">IJODIY YOʻLI</W></Col>
-    {t>22.9?<Col y={1265}><Roll v="1994" at={22.95} d={.85} size={380} c={C.gold}/></Col>:null}<ArchCredit/></AbsoluteFill></Shake>;};
+    {t>22.9?<Col y={1265}><Roll v="1994" at={22.95} d={.85} size={380} c={C.gold}/></Col>:null}<Src a={21.5} b={23.35}>Arxiv, 1993: Shahrixon (Baxor ayyomi)</Src><Src a={23.35} b={26}>Arxiv: Abdu Malik Nur</Src></AbsoluteFill></Shake>;};
