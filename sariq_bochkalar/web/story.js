@@ -202,16 +202,16 @@ const FX = (key, draw, pos, s, extra = {}) => ({ key, draw, x: pos[0], y: pos[1]
 export const fxAt = (f, T) => { const S = shotAt(f), out = [];
   const puff = (a, x, z, s = 1, n = 16, y = 0) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('puff' + t, (p) => { p.g.translate(150, 560); p.g.scale(1.4, 1.4); T.fxPuff(p, t); }, [x, y, z], s)); };
   const burst = (a, x, y, z, s, n = 10) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('b' + t, (p) => { p.g.translate(50, 450); T.fxBurst(p, t, '#ffe45c', 12, 60, 240); }, [x, y, z], s)); };
-  const conf = (a, x, y, z, s, n) => burst(a, x, y, z, s, n);
+  // confetti pop: chunky coloured pieces that fly out and fall (thin rays turn into black needles under the ink outline)
+  const conf = (a, x, y, z, s, n) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n), e = 1 - (1 - t) ** 3, k = Math.min(1, t * 6) * Math.min(1, (1 - t) * 4); out.push(FX('c' + a + '_' + t, (p) => { const g = p.g; g.translate(300, 700); for (let i = 0; i < 26; i++) { const b = i * 2.4, r = (110 + 190 * ((i * 7) % 10) / 10) * e, w = 17 * k, h = 11 * k; g.save(); g.translate(r * Math.cos(b), r * Math.sin(b) * 0.9 + 170 * t * t); g.rotate(i + t * 7); g.fillStyle = ['#ff3b3b', '#2f8bff', '#ffc814', '#2fb872', '#ff6fae'][i % 5]; g.strokeStyle = '#241f30'; g.lineWidth = 3; g.beginPath(); if (i % 3) g.rect(-w, -h, 2 * w, 2 * h); else g.arc(0, 0, 1.05 * h, 0, 7); g.fill(); g.stroke(); g.restore(); } }, [x, y, z], s)); };
   if (S.id === 'hook') { burst(9, 0.35, 0.3, 1.9, 2.0, 9); for (const [x, z] of [[-1.2, 2.6], [1.3, 2.7]]) puff(10, x, z, 1.1, 18, 0.1); }
   if (S.id === 'pile') { burst(68, 1.2, 0.3, 2.2, 1.6, 9); puff(69, 1.9, 3, 1, 16); burst(85, -0.4, 0.3, 5.0, 1.4, 9); puff(86, -1.3, 5.4, 1, 16); }
   if (S.id === 'bring') { puff(169, 0.15, 4.3, 0.8, 14); puff(170, 1.05, 4.3, 0.8, 14); }
   if (S.id === 'row') BAR.forEach(([x, z], i) => puff(dropT(i), x, z + 0.55, 0.6, 11));
   if (S.id === 'speed') for (let i = 0; i < 12; i++) { const a = 361 + i * 4; puff(a, 4.2 + (i % 2 ? 0.9 : -0.9), speedZ(a) + 2.6, 0.8, 12); }
-  if (S.id === 'iron') { burst(427, 499.4, 0.6, 1.75, 0.8, 8); }
-  if (S.id === 'flimsy') { burst(512, 500.55, 0.7, 1.75, 0.7, 8); }
+  if (S.id === 'iron') { for (const x of [498.95, 500.05]) puff(427, x, 1.7, 0.55, 14, 0.95); }
+  if (S.id === 'flimsy') { for (const x of [500.1, 501.05]) puff(512, x, 1.7, 0.5, 14, 0.95); }
   if (S.id === 'dream') { burst(577, 0.35, 0.3, 1.9, 2.0, 9); }
-  if (S.id === 'genius') burst(626, 299.45, 2.5, 0.3, 0.9, 9);
   if (S.id === 'burst' || S.id === 'hit' || S.id === 'sand' || S.id === 'step') HITS.forEach((h, r) => burst(h, 0.2, 0.2, ROWZ[r] + 0.6, 1.1, 7));
-  if (S.id === 'crowd' || S.id === 'end') for (let i = 0; i < 6; i++) burst(S.a + 3 + i * 6, [-2, 2.2, 0, -2.6, 1.4, 2.8][i], 2.6 + (i % 3) * 0.5, S.id === 'end' ? 7 : 12, 0.9, 10);
+  if (S.id === 'crowd' || S.id === 'end') for (let i = 0; i < 6; i++) conf(S.a + 3 + i * 5, [-2, 2.2, 0, -2.6, 1.4, 2.8][i], 2.6 + (i % 3) * 0.5, S.id === 'end' ? 7 : 12, 1.1, 20);
   return out; };
