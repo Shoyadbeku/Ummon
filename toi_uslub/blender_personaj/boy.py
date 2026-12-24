@@ -21,8 +21,9 @@ def ink():
     MATS['ink']=m;return m
 LINE=.03
 class Ch:
-    def __init__(s,loc=(0,0,0),rot=0,sc=1):
+    def __init__(s,loc=(0,0,0),rot=0,sc=1,M=None,lw=1):
         s.M=Matrix.Translation(V(loc))@Matrix.Rotation(rot,4,'Z')@Matrix.Scale(sc,4);s.sc=sc
+        if M is not None:s.M=M
     def mesh(s,vs,fs,uv,m,line=LINE):
         c0=sum((V(v) for v in vs),V())/len(vs);vol=0
         for f in fs:
@@ -64,7 +65,7 @@ class Ch:
                 k=(abs(x)**sq+abs(y)**sq)**(-1/sq);d=1+(fold(a,i/(len(prof)-1)) if fold else 0)
                 p=V((x*k*rx*d,y*k*ry*d,z));r.append((R@p if R else p)+c)
             out.append(r)
-        return s.grid(out,m,line,capa=caps[0],capb=caps[1])
+        Z0,Z1=prof[0][0],prof[-1][0];return s.grid(out,m,line,capa=caps[0],capb=caps[1],uv=(lambda i:.001+.998*(prof[i][0]-Z0)/(Z1-Z0)) if Z1>Z0 else None)
     def tube(s,pts,rad,m,n=40,sub=14,cap=True,line=LINE,fold=0,flat=1,seed=0,up=(0,-1,0)):
         P=[V(p) for p in pts];Q=[];T=[]
         def cr(a,b,c,d,t):return .5*((2*b)+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t**3)
@@ -109,22 +110,24 @@ def hand(c,p,d,side,palm,pose='rest',sc=1):
     q=x*-1;b=p+d*.09*sc+q*.1*sc
     pts=[b,b+q*.07*sc+d*.07*sc+palm*.03*sc,b+q*(.1 if pose=='open' else .05)*sc+d*.15*sc+palm*.07*sc]
     c.tube(pts,[.052*sc,.05*sc,.043*sc],W,n=20,sub=8,line=.015)
-def band(c,p,d,r,h):
+def band(c,p,d,r,h,q=1):
     """og'ir temir halqa"""
     M=mat('metal',tex='metal',rough=.28,spec=.6,glow=.05,metal=.35);d=V(d).normalized();R=V((0,0,1)).rotation_difference(d).to_matrix()
     e=.03;prof=[(-h,r*.8,r*.8),(-h,r-e,r-e),(-h+e*.6,r-e*.2,r-e*.2),(-h+e*1.6,r,r),(h-e*1.6,r,r),(h-e*.6,r-e*.2,r-e*.2),(h,r-e,r-e),(h,r*.8,r*.8)]
     c.lathe(prof,M,p,R=R,caps=(1,1));B=mat('bolt',col='#4a4f73',rough=.3,spec=.6)
     for i in range(6):
-        a=i*pi/3+.5;c.ball(V(p)+R@V((math.cos(a)*r,math.sin(a)*r,0)),.036,B,line=.012,n=20)
-def boy(loc=(0,0,0),rot=0,face='calm',arms=None,legs=None,headrot=(0,0),hands=('rest','rest'),palms=None):
-    c=Ch(loc,rot);sk=mat('f_'+face,tex='f_'+face,rough=.5,glow=.2)
-    HC=V((0,-.02,4.13));hr=.86;HR=Matrix.Rotation(headrot[0],3,'Z')@Matrix.Rotation(headrot[1],3,'X')
+        a=i*pi/3+.5;c.ball(V(p)+R@V((math.cos(a)*r,math.sin(a)*r,0)),.036*q,B,line=.012*q,n=20)
+def head(c,face,HR,HC,k=1,kind='bola'):
+    c=Ch(M=c.M@Matrix.Translation(HC)@Matrix.Scale(k,4)@Matrix.Translation(V((0,.02,-4.13))),sc=c.sc,lw=1)
+    sk=mat('f_'+face,tex='f_'+face,rough=.5,glow=.2);HC=V((0,-.02,4.13))
+    hr=.86
     hp=lambda p:HR@V(p)+HC
     c.ball(HC,(hr,hr*.97,hr*.96),sk,R=HR,n=128)
     # quloq
     E=mat('ear',col='#fff1ea')
     for s in(-1,1):
         c.ball(hp((s*.86,.07,-.1)),(.1,.13,.17),E,R=HR,line=.018);c.ball(hp((s*.93,.02,-.1)),(.035,.06,.095),mat('earin',col='#ffc3c0'),R=HR,line=0)
+    if kind!='bola':return c,hp,HC,HR
     # soch: do'ppi ostidan tutamlar
     G=mat('hair',col='#2a1c63',rough=.38,spec=.5,glow=.12)
     def sph(az,el,r):return hp((math.sin(az)*math.cos(el)*r,-math.cos(az)*math.cos(el)*r*.97,math.sin(el)*r*.96))
@@ -151,6 +154,9 @@ def boy(loc=(0,0,0),rot=0,face='calm',arms=None,legs=None,headrot=(0,0),hands=('
     for k in range(4):
         a=k*pi/2+pi/4;pts=[HC+HR@V((0,.03,0))+tilt@V((math.cos(a)*.72*1.09*math.cos(t*pi/2),math.sin(a)*.71*1.09*math.cos(t*pi/2),z1+.012+.10*math.sin(t*pi/2))) for t in(.02,.3,.6,1)]
         c.tube(pts,[.017]*4,WS,n=10,sub=6,line=0)
+def boy(loc=(0,0,0),rot=0,face='calm',arms=None,legs=None,headrot=(0,0),hands=('rest','rest'),palms=None):
+    c=Ch(loc,rot)
+    HR=Matrix.Rotation(headrot[0],3,'Z')@Matrix.Rotation(headrot[1],3,'X');head(c,face,HR,V((0,-.02,4.13)))
     # bo'yin/yoqa
     J=mat('jacket',tex='jacket',rough=.7,spec=.15)
     c.lathe([(3.28,.40,.36),(3.33,.455,.41),(3.41,.46,.415),(3.47,.42,.38)],mat('collar',col='#fff0d8',rough=.7),caps=(1,1))
@@ -176,9 +182,9 @@ def boy(loc=(0,0,0),rot=0,face='calm',arms=None,legs=None,headrot=(0,0),hands=('
         band(c,w-d*.07,d,.245,.115)
         hand(c,w+d*.17,d,s,(palms[i] if palms else (-s*1,-.35,0)),hands[i])
     return c
-def shoe(c,p,ta,d):
+def shoe(c,p,ta,d,sc=1):
     R=Matrix.Rotation(ta,3,'Z');W=mat('shoe',col='#ffffff');S=mat('sole',col='#e5262f');K=mat('toe',col='#ffc62b')
-    L=lambda x,y,z:p+R@V((x,y,z))
+    L=lambda x,y,z:p+R@V((x,y,z))*sc
     def foot(prof,m,line=LINE):
         rings=[]
         for z,sx,yb,yf in prof:
@@ -191,7 +197,7 @@ def shoe(c,p,ta,d):
     foot([(-.215,.19,.2,-.46),(-.205,.205,.225,-.485),(-.15,.21,.23,-.49),(-.135,.2,.22,-.48)],S)
     foot([(-.14,.19,.21,-.46),(-.08,.195,.215,-.465),(0,.185,.21,-.42),(.06,.17,.205,-.30),(.12,.16,.2,-.18),(.18,.15,.19,-.13)],W)
     for i in range(3):
-        y=-.2-.075*i;z=.105-.04*i;c.tube([L(-.1,y,z),L(0,y-.01,z+.03),L(.1,y,z)],[.018]*3,K,n=12,sub=6,line=.01)
+        y=-.2-.075*i;z=.105-.04*i;c.tube([L(-.1,y,z),L(0,y-.01,z+.03),L(.1,y,z)],[.018*sc]*3,K,n=12,sub=6,line=.01)
 def studio(w,h,cam,tgt,lens=60,samples=48,bg='#7a5cff',floor='#6a4be8',ortho=None):
     s=bpy.context.scene
     try:s.render.engine='CYCLES'
@@ -216,3 +222,67 @@ def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True);MATS.clear()
 def render(p):
     s=bpy.context.scene;s.render.filepath=p;s.render.image_settings.file_format='PNG';bpy.ops.render.render(write_still=True)
+
+G2=lambda x,s:math.exp(-(x/s)**2)
+def prof(pr,n=60):
+    """silliq kesim: [(z,rx,ry)]"""
+    P=[V(p) for p in pr];o=[]
+    for i in range(len(P)-1):
+        a=P[max(i-1,0)];b=P[i];c=P[i+1];d=P[min(i+2,len(P)-1)];k=max(2,n//len(P))
+        for j in range(k):
+            t=j/k;q=.5*((2*b)+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t**3);q.x=b.x+(c.x-b.x)*t;o.append(tuple(q))
+    return o+[tuple(P[-1])]
+def big(loc=(0,0,0),rot=0,face='calm',arms=None,legs=None,headrot=(0,0),hands=('fist','fist'),palms=None,kind='bola',sc=1):
+    """odam bo'yli, yelkador gavda"""
+    c=Ch(loc,rot,sc);bola=kind=='bola';HR=Matrix.Rotation(headrot[0],3,'Z')@Matrix.Rotation(headrot[1],3,'X')
+    sk=mat('skin',col='#fffaf6',rough=.5,glow=.2);w=1 if bola else 1.16
+    h=head(c,face,HR,V((0,-.12,6.82)),.80,kind)
+    c.tube([(0,.06,5.6),(0,.0,6.1),(0,-.06,6.45)],[.50*w,.43*w,.42*w],sk)          # bo'yin
+    d=lambda a,b:math.atan2(math.sin(a-b),math.cos(a-b))
+    def chest(a,v):  # ko'krak, qorin, kurak mushaklari
+        f=0
+        for q in(-1,1):f+=.085*G2(d(a,pi+q*.52),.42)*G2(v-.70,.13)+.05*G2(d(a,q*.7),.5)*G2(v-.72,.16)
+        f-=.045*G2(d(a,pi),.12)*G2(v-.68,.16)+.05*G2(d(a,0),.13)*G2(v-.6,.3)
+        return f
+    if bola:
+        T=mat('jacket',tex='jacket',rough=.7,spec=.15)
+        c.lathe(prof([(3.12,.80,.60),(3.17,.93,.70),(3.36,.95,.71),(3.5,.98,.73),(3.9,.96,.70),(4.4,1.03,.70),(4.95,1.20,.74),(5.35,1.20,.70),(5.7,.98,.60),(5.93,.66,.50),(6.0,.52,.45)]),T,sq=2.4,fold=lambda a,v:chest(a,v)+.010*math.sin(a*5+v*17)*(v>.14)*(v<.6))
+        c.lathe([(5.9,.50,.46),(5.95,.58,.53),(6.12,.58,.53),(6.2,.53,.48)],mat('collar',col='#fff0d8',rough=.7),R=Matrix.Rotation(.12,3,'X'),c=(0,.70,.04))
+    else:
+        T=mat('mayka',tex='mayka',rough=.6)
+        c.lathe(prof([(2.85,.30,.28),(3.02,.72,.58),(3.3,1.02,.82),(3.7,1.12,.92),(4.2,1.20,.95),(4.8,1.38,.94),(5.3,1.42,.86),(5.7,1.18,.70),(6.0,.76,.56),(6.12,.55,.48)]),T,sq=2.3,fold=lambda a,v:1.25*chest(a,v))
+        g=mat('belt',col='#8a4a24',rough=.5);y=mat('gold',col='#ffc62b',rough=.3,spec=.6,metal=.2)
+        c.lathe([(3.52,1.0,.8),(3.52,1.15,.93),(3.56,1.19,.965),(3.94,1.23,1.0),(3.98,1.2,.97),(3.98,1.0,.8)],g,sq=2.3)
+        c.ball((0,-.98,3.75),(.40,.09,.31),y);st=[]
+        import itertools
+        for i in range(10):
+            a=pi/2+i*pi/5;q=(.2,.09)[i%2];st.append((math.cos(a)*q,-1.12,3.75+math.sin(a)*q))
+        bk=[(x,-1.02,z) for x,_,z in st];c.grid([bk,st],mat('oq',col='#ffffff'),line=.018)
+    # oyoqlar
+    legs=legs or [((-.44,0,3.3),(-.60,-.08,1.98),(-.70,.06,.62),-.3),((.44,0,3.3),(.60,-.08,1.98),(.70,.06,.62),.3)]
+    A1,A2=(mat('leg1',tex='leg1',rough=.75,spec=.1),mat('leg2',tex='leg2',rough=.75,spec=.1)) if bola else (mat('trus',col='#4b1fa8',rough=.6),sk)
+    for h0,k,f,ta in legs:
+        h0,k,f=V(h0),V(k),V(f);c.tube([h0,h0.lerp(k,.3),h0.lerp(k,.7),k],[.42*w,.475*w,.42*w,.335*w],A1,fold=.014 if bola else 0,seed=h0.x*9)
+        c.tube([k+(h0-k).normalized()*.04,k.lerp(f,.3),k.lerp(f,.7),f],[.335*w,.375*w,.31*w,.27*w],A2,fold=.018 if bola else 0,seed=h0.x*5+1)
+        q=(f-k).normalized()
+        if bola:band(c,f-q*.14,q,.40,.17,1.4)
+        shoe(c,f+V((0,0,-.27 if bola else -.23)),ta,q,1.62 if bola else 1.8)
+    # qo'llar
+    X=1.16*w;arms=arms or [((-X,0,5.38),(-X-.52,.10,4.35),(-X-.42,-.22,3.45)),((X,0,5.38),(X+.52,.10,4.35),(X+.42,-.22,3.45))]
+    B1,B2=(mat('sleeve1',tex='sleeve1',rough=.7,spec=.15),mat('sleeve2',tex='sleeve2',rough=.7,spec=.15)) if bola else (sk,sk)
+    for i,(a,b,e) in enumerate(arms):
+        s=[-1,1][i];a,b,e=V(a),V(b),V(e);w2=w*(1 if bola else 1.08)
+        c.tube([a,a.lerp(b,.28),a.lerp(b,.62),b],[.43*w2,.45*w2,.43*w2,.30*w2],B1,fold=.014 if bola else 0,seed=i*2)
+        c.tube([b,b.lerp(e,.3),b.lerp(e,.7),e],[.305*w2,.37*w2,.30*w2,.225*w2],B2,fold=.018 if bola else 0,seed=i+3)
+        q=(e-b).normalized();RR=V((0,0,1)).rotation_difference(q).to_matrix()
+        if bola:
+            c.lathe([(-.07,.16,.16),(-.07,.21,.21),(-.04,.235,.235),(.04,.235,.235),(.07,.21,.21),(.07,.14,.14)],mat('collar'),e+q*.17,R=RR);band(c,e-q*.10,q,.35,.17,1.4)
+        else:c.lathe([(-.13,.2,.2),(-.13,.27,.27),(-.1,.29,.29),(.1,.29,.29),(.13,.27,.27),(.13,.2,.2)],mat('gold'),e+q*.02,R=RR)
+        hand(c,e+q*(.22 if bola else .14),q,s,(palms[i] if palms else (-s,-.35,0)),hands[i],1.75 if bola else 2.0)
+    if not bola: # soch va mo'ylov
+        c2,hp,HC,HR=h;G=mat('hair2',col='#2a1c63',rough=.38,spec=.5,glow=.12)
+        for i in range(8):
+            t=i/7;el=.9+t*1.75;p=V((0,-math.cos(el)*.8,math.sin(el)*.8));u=p.normalized();u2=(u+V((0,.35,.25))).normalized();L=.50+.16*math.sin(t*pi)
+            c2.tube([hp(p*.95),hp(p+u*L*.5),hp(p+u2*L)],[.19,.16,.012],G,n=20,sub=8,line=.02)
+        for s in(-1,1):c2.tube([hp((s*.0,-.86,-.30)),hp((s*.17,-.86,-.29)),hp((s*.34,-.79,-.37)),hp((s*.46,-.76,-.26))],[.085,.10,.07,.012],G,n=20,sub=8,line=.02)
+    return c
