@@ -6,7 +6,7 @@ import {PORTRAIT} from './portrait';
 
 /* 6. 2002–2008 */
 export const Timeline=()=>{const t=useT(),k=p(t,26.55,1.75,inOut),y=mix(2002,2008,k),X=(q:number)=>540+(q-2002)*460-(y-2002)*460;
-  const cards:[string,number,number][]=[['arch_doira',2002.05,1],['mixer',2003.2,0],['crowd_drone',2004.3,1],['mic',2005.5,0],['crowd_blue',2006.7,1],['stylus',2008.05,0]];
+  const cards:[string,number,number][]=[['mic',2002.05,1],['mixer',2003.2,0],['crowd_drone',2004.3,1],['stylus',2005.5,0],['crowd_blue',2006.7,1],['gala_blue',2008.05,0]];
   return <AbsoluteFill style={{background:'#120b10'}}><AbsoluteFill style={{background:'radial-gradient(70% 45% at 50% 55%,#4a1523,transparent)'}}/>
     {cards.map(([n,q,d],i)=><div key={i} style={{position:'absolute',left:X(q)-230,top:d?1010:530,width:460,height:d?500:430,borderRadius:14,overflow:'hidden',border:`10px solid ${C.ivory}`,transform:`rotate(${d?3:-3}deg)`,boxShadow:'0 30px 70px rgba(0,0,0,.6)'}}><Clip n={n} a={25.55} b={29}/></div>)}
     <div style={{position:'absolute',top:975,left:0,width:1080,height:12,background:'rgba(255,255,255,.2)'}}/><div style={{position:'absolute',top:975,left:X(2002),width:Math.max(0,540-X(2002)),height:12,background:C.gold}}/>
@@ -17,7 +17,7 @@ export const Navo=()=><Shake at={[29.42,32.62]} amp={16}><Clip n="crowd_red" a={
   <NavoT/></Shake>;
 const NavoT=()=>{const t=useT();return t<31.72?<Col y={1090}><W at={29.42} size={186} c={C.gold}>OʻZBEKNAVO</W><W at={30.32} size={104} from="up">ESTRADA BIRLASHMASI</W></Col>:null;};
 const Solo=()=>{const t=useT();return t<31.72?null:<AbsoluteFill style={{background:'#0a0508'}}><AbsoluteFill style={{background:'conic-gradient(from 160deg at 50% -8%,transparent 0deg,rgba(255,225,170,.5) 20deg,transparent 40deg)'}}/>
-  <div style={{position:'absolute',top:400,width:1080,height:868,transform:`scale(${mix(1.2,1.34,p(t,31.72,2.1,Easing.linear))})`,maskImage:'radial-gradient(60% 50% at 52% 50%,#000 55%,transparent 100%)',WebkitMaskImage:'radial-gradient(60% 50% at 52% 50%,#000 55%,transparent 100%)'}}><Clip n="arch_hand" a={31.72} b={33.85} skip={1.3} z={[1,1]} f="contrast(1.25) saturate(1.2)"/></div>
+  <div style={{position:'absolute',top:400,width:1080,height:868,transform:`scale(${mix(1.2,1.34,p(t,31.72,2.1,Easing.linear))})`,maskImage:'radial-gradient(60% 50% at 52% 50%,#000 55%,transparent 100%)',WebkitMaskImage:'radial-gradient(60% 50% at 52% 50%,#000 55%,transparent 100%)'}}><Clip n="arch_hand" a={31.72} b={33.85} skip={.42} z={[1,1]} f="contrast(1.25) saturate(1.2)"/></div>
   <Shade o={.95}/><Col y={1250}><W at={31.76} size={190}>YAKKAXON</W><W at={32.6} size={190} c={C.gold}>XONANDA</W></Col><ArchCredit/></AbsoluteFill>;};
 
 /* 7. Silliq kechmadi */
@@ -57,10 +57,10 @@ export const Deputy=()=>{const t=useT(),k=p(t,46.35,.5);return <Shake at={[47.12
   <Col y={1285}><W at={47.08} size={150} c={C.gold} style={{background:C.ink,padding:'0 .25em'}}>BIRINCHI</W><W at={47.6} size={150} style={{background:C.red,padding:'0 .25em'}}>OʻRINBOSARI</W></Col></Shake>;};
 
 /* 11. Savol: maosh vs eng qimmat xonanda */
-export const Salary=()=>{const t=useT(),a=p(t,48.8,.5),b=p(t,51.0,.5),q=sp(t,53.55,9),out=p(t,54.2,.35,inOut);
+export const Salary=()=>{const t=useT(),b=p(t,50.95,.5),q=sp(t,53.55,9),out=p(t,54.2,.35,inOut);
   const Bar=({k,c}:{k:number;c:string})=><div style={{width:820,height:44,background:'rgba(255,255,255,.2)',marginTop:26}}><div style={{height:'100%',width:`${k*100}%`,background:c}}/></div>;
   return <Shake at={[53.55]} amp={26}><AbsoluteFill style={{background:C.ink}}>
-    <div style={{position:'absolute',top:0,width:1080,height:960,overflow:'hidden',transform:`translateX(${(1-a)*-100}%)`}}><Clip n="money" a={48.72} b={55.2} f="contrast(1.2) brightness(.62) sepia(.2)"/><Col y={480}><W at={49.92} size={138}>VAZIRLIK MAOSHI</W>{t>50.2?<Bar k={p(t,50.25,.9)*.3} c={C.ivory}/>:null}</Col></div>
+    <div style={{position:'absolute',top:0,width:1080,height:1920-960*b,overflow:'hidden'}}><Clip n="money" a={48.7} b={55.2} f="contrast(1.2) brightness(.62) sepia(.2)"/><Col y={mix(850,480,b)}><W at={49.92} size={138}>VAZIRLIK MAOSHI</W>{t>50.2?<Bar k={p(t,50.25,.9)*.3} c={C.ivory}/>:null}</Col></div>
     <div style={{position:'absolute',top:960,width:1080,height:960,overflow:'hidden',transform:`translateX(${(1-b)*100}%)`}}><Clip n="crowd_top" a={51} b={55.2} f="contrast(1.15) brightness(.85)"/><Col y={210}><W at={52.08} size={150} c={C.gold}>ENG QIMMAT</W><W at={53.02} size={150}>XONANDA</W>{t>52.2?<Bar k={p(t,52.3,1.1)*.94} c={C.gold}/>:null}</Col></div>
     <div style={{position:'absolute',top:954,width:1080,height:12,background:C.gold,transform:`scaleX(${b})`}}/>
     {t>53.5?<><AbsoluteFill style={{background:C.red,clipPath:`circle(${out*120}% at 50% 50%)`}}/><div style={{position:'absolute',left:540,top:960,width:330,height:330,borderRadius:165,background:C.red,display:'grid',placeItems:'center',transform:`translate(-50%,-50%) scale(${q*(1+out*1.9)})`,fontFamily:'Anton',fontSize:260,color:'#fff',boxShadow:out>.4?undefined:'0 20px 60px rgba(0,0,0,.6)'}}>?</div></>:null}</AbsoluteFill></Shake>;};
@@ -102,9 +102,9 @@ export const Yulduz=()=>{const t=useT(),me=p(t,76.4,.6),yu=p(t,77.2,1),K=(k:numb
 /* 15. Savol + CTA */
 export const Ask=()=>{const t=useT(),c=sp(t,83.18,10),n=Math.floor(p(t,83.35,.6,Easing.linear)*16);
   return <Shake at={[81.36]} amp={14}><AbsoluteFill style={{background:'radial-gradient(75% 50% at 50% 42%,#7a1226,#14060b 75%)'}}/>
-    {Array.from({length:60},(_,i)=>{const h=40+130*Math.abs(Math.sin(t*6.1+i*1.7)*Math.sin(t*3.3+i*.61));return <div key={i} style={{position:'absolute',left:535,top:790,width:10,height:h,background:i%3?C.gold:C.ivory,transformOrigin:'50% 0',transform:`rotate(${i*6}deg) translateY(395px)`,borderRadius:5}}/>;})}
+    {Array.from({length:60},(_,i)=>{const h=(40+130*(.2+.8*Math.abs(Math.sin(i*Math.PI/30))))*Math.abs(Math.sin(t*6.1+i*1.7)*Math.sin(t*3.3+i*.61));return <div key={i} style={{position:'absolute',left:535,top:790,width:10,height:h,background:i%3?C.gold:C.ivory,transformOrigin:'50% 0',transform:`rotate(${i*6}deg) translateY(395px)`,borderRadius:5}}/>;})}
     <div style={{position:'absolute',left:160,top:410,width:760,height:760,borderRadius:'50%',background:'repeating-radial-gradient(#0c0b0d 0 6px,#232026 7px 9px)',boxShadow:'0 40px 90px rgba(0,0,0,.6)',transform:`scale(${sp(t,79.5,13)}) rotate(${t*70}deg)`}}><div style={{position:'absolute',inset:0,borderRadius:'50%',background:'conic-gradient(transparent 0 8%,rgba(255,255,255,.16) 13%,transparent 18% 58%,rgba(255,255,255,.16) 63%,transparent 68%)'}}/></div>
     <div style={{position:'absolute',left:315,top:565,width:450,height:450,borderRadius:'50%',overflow:'hidden',border:`12px solid ${C.gold}`,boxSizing:'border-box',transform:`scale(${sp(t,79.6,12)})`}}><Clip n="arch_face" a={79.5} b={84.5} skip={.5} f="contrast(1.2) saturate(1.1)"/></div>
-    <Col y={215}><W at={80.2} size={118} from="up">OZODBEKNING</W></Col>
-    <Col y={1225}><W at={81.1} size={120} c={C.gold}>ENG ZOʻR QOʻSHIGʻI</W>{t<83.1?<W at={82.28} size={215}>QAYSI?</W>:null}</Col>
-    {t>83.1?<div style={{position:'absolute',left:110,top:1400,width:780,height:140,borderRadius:70,background:'#fff',transform:`scale(${c})`,display:'flex',alignItems:'center',padding:'0 30px 0 26px',boxSizing:'border-box',boxShadow:'0 24px 60px rgba(0,0,0,.5)'}}><div style={{width:90,height:90,borderRadius:45,background:C.red,display:'grid',placeItems:'center'}}><svg width={52} viewBox="0 0 24 24"><path fill="#fff" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div style={{fontFamily:'Manrope',fontWeight:800,fontSize:62,color:C.ink,marginLeft:28}}>{'Izohlarda yozing'.slice(0,n)}<span style={{color:C.red,opacity:Math.floor(t*5)%2}}>|</span></div></div>:null}<ArchCredit/></Shake>;};
+    <Col y={192}><W at={80.2} size={118} from="up">OZODBEKNING</W></Col>
+    <Col y={1262}><W at={81.1} size={120} c={C.gold}>ENG ZOʻR QOʻSHIGʻI</W>{t<83.1?<W at={82.28} size={215}>QAYSI?</W>:null}</Col>
+    {t>83.1?<div style={{position:'absolute',left:110,top:1440,width:780,height:140,borderRadius:70,background:'#fff',transform:`scale(${c})`,display:'flex',alignItems:'center',padding:'0 30px 0 26px',boxSizing:'border-box',boxShadow:'0 24px 60px rgba(0,0,0,.5)'}}><div style={{width:90,height:90,borderRadius:45,background:C.red,display:'grid',placeItems:'center'}}><svg width={52} viewBox="0 0 24 24"><path fill="#fff" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div style={{fontFamily:'Manrope',fontWeight:800,fontSize:62,color:C.ink,marginLeft:28}}>{'Izohlarda yozing'.slice(0,n)}<span style={{color:C.red,opacity:Math.floor(t*5)%2}}>|</span></div></div>:null}<ArchCredit/></Shake>;};

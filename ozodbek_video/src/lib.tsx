@@ -58,5 +58,5 @@ export const Film:React.FC<{leaks:number[]}>=({leaks})=>{
   const f=useCurrentFrame(),t=f/30;let l=0,s=0;leaks.forEach((a,i)=>{const q=t-a+.12;if(q>0&&q<.6){l=Math.max(l,Math.sin(q/.6*Math.PI));s=i;}});
   return <AbsoluteFill style={{pointerEvents:'none'}}>
     {l>.02?<AbsoluteFill style={{mixBlendMode:'screen',opacity:l*.75,background:`radial-gradient(60% 45% at ${s%2?100:0}% ${20+(s*37)%60}%,rgba(255,150,50,.95),rgba(230,40,50,.45) 45%,transparent 75%)`}}/>:null}
-    <AbsoluteFill style={{backgroundImage:`url(${staticFile('img/grain.png')})`,backgroundPosition:`${(f*137)%512}px ${(f*211)%512}px`,mixBlendMode:'overlay',opacity:.30}}/>
+    <AbsoluteFill style={{backgroundImage:`url(${staticFile('img/grain.png')})`,backgroundPosition:`${(f*137)%512}px ${(f*211)%512}px`,mixBlendMode:'overlay',opacity:.17}}/>
     <AbsoluteFill style={{background:'radial-gradient(75% 62% at 50% 48%,transparent 60%,rgba(0,0,0,.5) 100%)'}}/></AbsoluteFill>;};
