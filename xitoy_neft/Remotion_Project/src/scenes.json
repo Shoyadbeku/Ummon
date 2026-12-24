@@ -1,0 +1,7092 @@
+[
+{
+"t": 0,
+"k": "clip",
+"big": "Esingizdami?",
+"e": 1.2,
+"file": "ships_7d2485d3.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 24.3
+}
+},
+{
+"t": 1.2,
+"k": "clip",
+"e": 3.6,
+"file": "cent_4af792e6.mp4",
+"label": "Manba: AP / US CENTCOM / YouTube",
+"date": "2026",
+"yt": {
+"id": "_s_RB3JbQ2o",
+"at": 13.6
+}
+},
+{
+"t": 3.6,
+"k": "clip",
+"e": 5.6,
+"file": "nbc_f56f337d.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 0.3
+}
+},
+{
+"t": 5.6,
+"k": "clip",
+"e": 7.6,
+"file": "nca_e62e6519.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 29
+}
+},
+{
+"t": 7.6,
+"k": "clip",
+"big": "Neft shoki",
+"sub": "Dunyo undan qo‘rqdi",
+"e": 9.5,
+"file": "frq_052404e2.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 0
+}
+},
+{
+"t": 9.5,
+"k": "clip",
+"e": 12.0,
+"file": "indq_1efe34c6.mp4",
+"label": "Manba: Reuters / YouTube",
+"date": "Hindiston, mart 2026",
+"yt": {
+"id": "edIr9jw3aEg",
+"at": 3
+}
+},
+{
+"t": 12.0,
+"k": "chart",
+"from": "2026-02-02",
+"to": "2026-04-02",
+"title": "Brent: urushning ilk haftalari",
+"mark": [
+{
+"d": "2026-03-02",
+"txt": "Urush"
+}
+],
+"e": 15.4
+},
+{
+"t": 15.4,
+"k": "clip",
+"e": 17.9,
+"file": "sky_2e5b1164.mp4",
+"label": "Manba: Sky News / YouTube",
+"date": "2026",
+"yt": {
+"id": "jRGfXZjjnZ4",
+"at": 34
+}
+},
+{
+"t": 17.9,
+"k": "clip",
+"e": 19.5,
+"file": "abc_5cf04512.mp4",
+"label": "Manba: ABC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "IkauFyUJBlg",
+"at": 75
+}
+},
+{
+"t": 19.5,
+"k": "clip",
+"e": 21.0,
+"file": "abc_12bc1ca0.mp4",
+"label": "Manba: ABC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "IkauFyUJBlg",
+"at": 83.6
+}
+},
+{
+"t": 21.0,
+"k": "clip",
+"big": "O‘n minglab reyslar",
+"sub": "bekor qilinish xavfi ostida",
+"e": 23.3,
+"file": "sky_befdc8de.mp4",
+"label": "Manba: Sky News / YouTube",
+"date": "2026",
+"yt": {
+"id": "jRGfXZjjnZ4",
+"at": 60
+}
+},
+{
+"t": 23.3,
+"k": "clip",
+"e": 25.5,
+"file": "cuba_92a55a34.mp4",
+"label": "Manba: CBS Miami / YouTube",
+"date": "Kuba, 2026",
+"yt": {
+"id": "XiIr-fNCpig",
+"at": 17.4
+}
+},
+{
+"t": 25.5,
+"k": "map",
+"view": [
+[
+42,
+30,
+900
+],
+[
+20,
+38,
+820
+]
+],
+"hi": [
+"Iran"
+],
+"hi2": [
+"United Kingdom"
+],
+"routes": [
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+],
+[
+61,
+21.5
+],
+[
+56.5,
+16
+],
+[
+52,
+12.6
+],
+[
+45,
+11.9
+],
+[
+43.3,
+12.7
+],
+[
+41,
+16
+],
+[
+38,
+20
+],
+[
+33,
+28.5
+],
+[
+32.5,
+30.5
+],
+[
+32.4,
+31.8
+],
+[
+24,
+33.6
+],
+[
+11.3,
+37.7
+],
+[
+4,
+38
+],
+[
+-5.6,
+35.95
+],
+[
+-9.8,
+36.3
+],
+[
+-10,
+43.5
+],
+[
+-5.5,
+48.7
+],
+[
+0.5,
+50.4
+],
+[
+1.4,
+51.4
+]
+],
+"at": 0.1
+}
+],
+"pts": [
+{
+"ll": [
+0,
+51.5
+],
+"txt": "Britaniya",
+"at": 1.6
+}
+],
+"title": "So‘nggi kema: 48 soat",
+"e": 30.4
+},
+{
+"t": 30.4,
+"k": "clip",
+"big": "Keyin esa hech narsa",
+"e": 33.0,
+"file": "sky_6ec559f2.mp4",
+"label": "Manba: Sky News / YouTube",
+"date": "2026",
+"yt": {
+"id": "jRGfXZjjnZ4",
+"at": 80
+}
+},
+{
+"t": 33.0,
+"k": "clip",
+"big": "Benzin 3 baravar?",
+"e": 35.6,
+"file": "usgas_e49dbb13.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 5.4
+}
+},
+{
+"t": 35.6,
+"k": "clip",
+"e": 38.2,
+"file": "cnnq_d9a03ba6.mp4",
+"label": "Manba: CNN / YouTube",
+"date": "2026",
+"yt": {
+"id": "Uu5KHAMtBL0",
+"at": 11.5
+}
+},
+{
+"t": 38.2,
+"k": "clip",
+"e": 40.2,
+"file": "nbc_0d05bebd.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 23.4
+}
+},
+{
+"t": 40.2,
+"k": "clip",
+"e": 42.8,
+"file": "nca_2c8c9acc.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 85.2
+}
+},
+{
+"t": 42.8,
+"k": "ledger",
+"from": 0,
+"to": 20,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+}
+],
+"note2": "Bu shunchaki matematika edi",
+"e": 46.8
+},
+{
+"t": 46.8,
+"k": "clip",
+"e": 49.3,
+"file": "teh_c044ffe4.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Tehron, 2026",
+"yt": {
+"id": "vgptQnsBBSU",
+"at": 5
+}
+},
+{
+"t": 49.3,
+"k": "clip",
+"e": 51.6,
+"file": "frq_e42b8360.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 73.5
+}
+},
+{
+"t": 51.6,
+"k": "clip",
+"e": 53.6,
+"file": "nca_6131bf5d.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 93
+}
+},
+{
+"t": 53.6,
+"k": "big",
+"txt": "Keyin esa bu shunchaki\nsodir bo‘lmadi.",
+"e": 56.5
+},
+{
+"t": 56.5,
+"k": "chart",
+"from": "2026-02-02",
+"to": "2026-08-07",
+"title": "Avgustga kelib narx pasaydi",
+"mark": [
+{
+"d": "2026-03-02",
+"txt": "Urush"
+},
+{
+"d": "2026-08-03",
+"txt": "Avgust"
+}
+],
+"e": 61.8
+},
+{
+"t": 61.8,
+"k": "clip",
+"e": 64.2,
+"file": "usgas_76dac1b7.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 16
+}
+},
+{
+"t": 64.2,
+"k": "clip",
+"e": 67.3,
+"file": "nca_433ab267.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 4
+}
+},
+{
+"t": 67.3,
+"k": "clip",
+"e": 69.6,
+"file": "nbc_e8d4423b.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 111
+}
+},
+{
+"t": 69.6,
+"k": "ledger",
+"from": 20,
+"to": 10.5,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+},
+{
+"txt": "Aylanma quvurlar",
+"val": 7
+},
+{
+"txt": "Strategik zaxiralar",
+"val": 2.5
+}
+],
+"note2": "Hisob-kitob to‘g‘ri edi",
+"e": 74.3
+},
+{
+"t": 74.3,
+"k": "clip",
+"big": "Hech kim kutmagan voqea",
+"e": 77.4,
+"file": "nbc_4b0ff495.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 85
+}
+},
+{
+"t": 77.4,
+"k": "clip",
+"e": 79.9,
+"file": "bj_56a81922.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 0
+}
+},
+{
+"t": 79.9,
+"k": "clip",
+"big": "Qutqaruvchi keldi",
+"e": 82.7,
+"file": "bj_f5d971c9.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 10.5
+}
+},
+{
+"t": 82.7,
+"k": "clip",
+"e": 85.5,
+"file": "bj_5fa9d7f0.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 30.5
+}
+},
+{
+"t": 85.5,
+"k": "clip",
+"e": 87.6,
+"file": "npc_67190eec.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 15
+}
+},
+{
+"t": 87.6,
+"k": "clip",
+"lt": {
+"name": "Si Szinpin",
+"role": "Xitoy raisi, Kommunistik partiya bosh kotibi"
+},
+"e": 91.3,
+"file": "xp_fe879f18.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 136.5
+}
+},
+{
+"t": 91.3,
+"k": "clip",
+"e": 94.6,
+"file": "bj_09ef4983.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 40.5
+}
+},
+{
+"t": 94.6,
+"k": "clip",
+"big": "Deyarli maxfiy",
+"e": 97.8,
+"file": "xp_f1e500a2.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 74
+}
+},
+{
+"t": 97.8,
+"k": "clip",
+"e": 100.7,
+"file": "sh_9ca7ac78.mp4",
+"label": "Manba: DJI / YouTube",
+"date": "Shanxay",
+"yt": {
+"id": "n5cW4FpGvhI",
+"at": 3.2
+}
+},
+{
+"t": 100.7,
+"k": "clip",
+"e": 103.2,
+"file": "sh_0044cb03.mp4",
+"label": "Manba: DJI / YouTube",
+"date": "Shanxay",
+"yt": {
+"id": "n5cW4FpGvhI",
+"at": 8.4
+}
+},
+{
+"t": 103.2,
+"k": "clip",
+"e": 106.6,
+"file": "wh1_17181adf.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "PmypsMDxbSA",
+"at": 12
+}
+},
+{
+"t": 106.6,
+"k": "map",
+"view": [
+[
+-60,
+38,
+430
+],
+[
+-98,
+39,
+760
+]
+],
+"hi": [
+"China"
+],
+"hi2": [
+"United States of America"
+],
+"pts": [
+{
+"ll": [
+-98,
+39
+],
+"txt": "AQSH",
+"at": 0.6
+}
+],
+"title": "Eng ko‘p yutgan davlat: bosh raqib",
+"e": 111.0
+},
+{
+"t": 111.0,
+"k": "title",
+"no": "",
+"txt": "Xitoy dunyoni qanday qutqardi?",
+"e": 116.0,
+"file": "bj_0791434c.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 20.5
+}
+},
+{
+"t": 116.0,
+"k": "list",
+"title": "Bo‘lak-bo‘lak tiklaymiz",
+"items": [
+"Xitoy nima qildi?",
+"Buni qanday uddaladi?",
+"Nega bunday qildi?",
+"Dunyo tartibida nima o‘zgardi?"
+],
+"on": 0,
+"e": 119.8
+},
+{
+"t": 119.8,
+"k": "list",
+"title": "Bo‘lak-bo‘lak tiklaymiz",
+"items": [
+"Xitoy nima qildi?",
+"Buni qanday uddaladi?",
+"Nega bunday qildi?",
+"Dunyo tartibida nima o‘zgardi?"
+],
+"on": 1,
+"e": 122.1
+},
+{
+"t": 122.1,
+"k": "clip",
+"e": 125.2,
+"file": "shan_65d39d8c.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 0.2
+}
+},
+{
+"t": 125.2,
+"k": "list",
+"title": "Bo‘lak-bo‘lak tiklaymiz",
+"items": [
+"Xitoy nima qildi?",
+"Buni qanday uddaladi?",
+"Nega bunday qildi?",
+"Dunyo tartibida nima o‘zgardi?"
+],
+"on": 2,
+"e": 130.4
+},
+{
+"t": 130.4,
+"k": "list",
+"title": "Bo‘lak-bo‘lak tiklaymiz",
+"items": [
+"Xitoy nima qildi?",
+"Buni qanday uddaladi?",
+"Nega bunday qildi?",
+"Dunyo tartibida nima o‘zgardi?"
+],
+"on": 3,
+"e": 135.4
+},
+{
+"t": 135.4,
+"k": "clip",
+"e": 138.4,
+"file": "xp_8c7491ae.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 197
+}
+},
+{
+"t": 138.4,
+"k": "title",
+"no": "1-bob",
+"txt": "Yagona bozor",
+"e": 142.6,
+"file": "aram_1cac4917.mp4",
+"label": "Manba: Aramco / YouTube",
+"yt": {
+"id": "3Rw8oc70Ow0",
+"at": 44
+}
+},
+{
+"t": 142.6,
+"k": "clip",
+"e": 146.0,
+"file": "aram_7e9ada38.mp4",
+"label": "Manba: Aramco / YouTube",
+"yt": {
+"id": "3Rw8oc70Ow0",
+"at": 24
+}
+},
+{
+"t": 146.0,
+"k": "clip",
+"e": 148.4,
+"file": "cent_7e4547bd.mp4",
+"label": "Manba: AP / US CENTCOM / YouTube",
+"date": "2026",
+"yt": {
+"id": "_s_RB3JbQ2o",
+"at": 23
+}
+},
+{
+"t": 148.4,
+"k": "clip",
+"e": 150.5,
+"file": "ning_a39c30d3.mp4",
+"label": "Manba: CGTN Global Watch / YouTube",
+"date": "Ningbo-Chjoushan porti",
+"yt": {
+"id": "z_PdOZZR6BE",
+"at": 0
+}
+},
+{
+"t": 150.5,
+"k": "map",
+"view": [
+[
+40,
+25,
+310
+],
+[
+60,
+22,
+330
+]
+],
+"hi2": [
+"Saudi Arabia",
+"Russia",
+"United States of America",
+"Iraq",
+"United Arab Emirates",
+"Iran",
+"Canada",
+"Brazil",
+"Kuwait"
+],
+"routes": [
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+],
+[
+66,
+18
+],
+[
+76,
+7.2
+],
+[
+80.5,
+5.3
+],
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+108,
+8
+],
+[
+112,
+15
+],
+[
+118,
+21.5
+],
+[
+121.5,
+27
+]
+],
+"at": 0.4
+},
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+],
+[
+61,
+21.5
+],
+[
+56.5,
+16
+],
+[
+52,
+12.6
+],
+[
+45,
+11.9
+],
+[
+43.3,
+12.7
+],
+[
+41,
+16
+],
+[
+38,
+20
+],
+[
+33,
+28.5
+],
+[
+32.5,
+30.5
+],
+[
+32.4,
+31.8
+],
+[
+24,
+33.6
+],
+[
+11.3,
+37.7
+],
+[
+4,
+38
+],
+[
+-5.6,
+35.95
+],
+[
+-9.8,
+36.3
+],
+[
+-10,
+43.5
+],
+[
+-5.5,
+48.7
+],
+[
+0.5,
+50.4
+],
+[
+1.4,
+51.4
+]
+],
+"at": 0.8
+},
+{
+"pts": [
+[
+-92,
+28.5
+],
+[
+-80,
+24.5
+],
+[
+-60,
+33
+],
+[
+-20,
+45
+],
+[
+-5.5,
+48.7
+]
+],
+"at": 1.2
+}
+],
+"title": "Yagona global bozor",
+"e": 156.6
+},
+{
+"t": 156.6,
+"k": "clip",
+"e": 159.4,
+"file": "adcop_9fec2d79.mp4",
+"label": "Manba: IPIC / YouTube",
+"date": "ADCOP quvuri",
+"yt": {
+"id": "SS2QktoD5-c",
+"at": 66.2
+}
+},
+{
+"t": 159.4,
+"k": "clip",
+"e": 161.6,
+"file": "nbc_74272be7.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 148
+}
+},
+{
+"t": 161.6,
+"k": "clip",
+"e": 163.8,
+"file": "ships_bd5d3af5.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 38
+}
+},
+{
+"t": 163.8,
+"k": "map",
+"view": [
+[
+50,
+28,
+900
+],
+[
+53,
+29,
+1500
+]
+],
+"hi": [
+"Iran"
+],
+"title": "Bir burchakda urush...",
+"e": 167.6
+},
+{
+"t": 167.6,
+"k": "clip",
+"big": "...hammaga ta’sir qiladi",
+"e": 170.7,
+"file": "frq_963cd83d.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 79
+}
+},
+{
+"t": 170.7,
+"k": "big",
+"num": 100,
+"txt": "mln barrel neft har kuni aylanadi",
+"e": 174.6
+},
+{
+"t": 174.6,
+"k": "bars",
+"title": "Har kuni teng",
+"unit": "mln barrel / kun",
+"items": [
+{
+"n": "Qazib olinadi",
+"v": 100,
+"txt": "100",
+"col": "oil",
+"at": 0.1
+},
+{
+"n": "Ishlatiladi",
+"v": 100,
+"txt": "100",
+"col": "blue",
+"at": 2.4
+}
+],
+"e": 180.2
+},
+{
+"t": 180.2,
+"k": "ledger",
+"from": 0,
+"to": 0,
+"rows": [
+{
+"txt": "Taklif",
+"val": 100
+},
+{
+"txt": "Talab",
+"val": -100
+}
+],
+"e": 187.4
+},
+{
+"t": 187.4,
+"k": "big",
+"txt": "Tizimda ortiqcha\nzaxira yo‘q.",
+"e": 189.9
+},
+{
+"t": 189.9,
+"k": "map",
+"view": [
+[
+52,
+27.5,
+1700
+],
+[
+56.2,
+26.4,
+5200
+]
+],
+"hi": [
+"Iran"
+],
+"cut": [
+56.45,
+26.55
+],
+"routes": [
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+]
+],
+"at": 0.1,
+"col": "red"
+}
+],
+"pts": [
+{
+"ll": [
+56.9,
+25.4
+],
+"txt": "Hurmuz bo‘g‘ozi",
+"at": 1.2
+}
+],
+"title": "Eron Hurmuzni yopdi",
+"e": 193.8
+},
+{
+"t": 193.8,
+"k": "clip",
+"e": 195.8,
+"file": "f24_6a3e4433.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 48
+}
+},
+{
+"t": 195.8,
+"k": "clip",
+"big": "-20 mln barrel",
+"sub": "har kuni bozorga chiqmay qoldi",
+"e": 198.6,
+"file": "ships_a534810e.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 47
+}
+},
+{
+"t": 198.6,
+"k": "clip",
+"e": 200.7,
+"file": "f24_b2a088f0.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 43
+}
+},
+{
+"t": 200.7,
+"k": "ledger",
+"from": 0,
+"to": 20,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+}
+],
+"e": 207.3
+},
+{
+"t": 207.3,
+"k": "clip",
+"big": "Taqchillik: 20 mln",
+"e": 209.9,
+"file": "nca_3fb41eec.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 70
+}
+},
+{
+"t": 209.9,
+"k": "big",
+"num": 20,
+"txt": "neft iste’moli to‘xtashi kerak edi",
+"suf": "%",
+"e": 213.2
+},
+{
+"t": 213.2,
+"k": "clip",
+"e": 215.3,
+"file": "cnnq_954d138c.mp4",
+"label": "Manba: CNN / YouTube",
+"date": "2026",
+"yt": {
+"id": "Uu5KHAMtBL0",
+"at": 14
+}
+},
+{
+"t": 215.3,
+"k": "clip",
+"big": "Har beshinchi samolyot",
+"e": 217.2,
+"file": "abc_fbfd0d19.mp4",
+"label": "Manba: ABC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "IkauFyUJBlg",
+"at": 178
+}
+},
+{
+"t": 217.2,
+"k": "clip",
+"big": "Har beshinchi zavod",
+"e": 219.1,
+"file": "refi_adab762d.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 28
+}
+},
+{
+"t": 219.1,
+"k": "clip",
+"e": 220.9,
+"file": "nca_cf012144.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 100.8
+}
+},
+{
+"t": 220.9,
+"k": "clip",
+"e": 224.0,
+"file": "jog_35540a08.mp4",
+"label": "Manba: JOGMEC / YouTube",
+"date": "Yaponiya",
+"yt": {
+"id": "XS7i1M2vGi8",
+"at": 56
+}
+},
+{
+"t": 224.0,
+"k": "map",
+"view": [
+[
+47,
+25,
+1500
+],
+[
+46.5,
+25,
+2100
+]
+],
+"hi2": [
+"Saudi Arabia",
+"United Arab Emirates"
+],
+"hi": [
+"Iran"
+],
+"routes": [
+{
+"pts": [
+[
+49.7,
+25.9
+],
+[
+46,
+24.9
+],
+[
+42,
+24.4
+],
+[
+38.1,
+24.1
+]
+],
+"at": 2.4
+},
+{
+"pts": [
+[
+53.6,
+23.8
+],
+[
+55,
+24.4
+],
+[
+56.35,
+25.15
+]
+],
+"at": 6.5,
+"col": "blue"
+}
+],
+"pts": [
+{
+"ll": [
+38.1,
+24.1
+],
+"txt": "Yanbu",
+"at": 3.6
+},
+{
+"ll": [
+56.35,
+25.15
+],
+"txt": "Fujayra",
+"at": 7.4
+}
+],
+"cut": [
+56.45,
+26.55
+],
+"title": "Petroline va Abu-Dabi quvuri",
+"e": 232.6
+},
+{
+"t": 232.6,
+"k": "clip",
+"e": 235.5,
+"file": "adcop_bc4addb3.mp4",
+"label": "Manba: IPIC / YouTube",
+"date": "ADCOP quvuri",
+"yt": {
+"id": "SS2QktoD5-c",
+"at": 36
+}
+},
+{
+"t": 235.5,
+"k": "clip",
+"big": "+7 mln barrel",
+"e": 238.0,
+"file": "adcop_8df35ef4.mp4",
+"label": "Manba: IPIC / YouTube",
+"date": "ADCOP quvuri",
+"yt": {
+"id": "SS2QktoD5-c",
+"at": 121
+}
+},
+{
+"t": 238.0,
+"k": "clip",
+"e": 240.3,
+"file": "adcop_5ffed5da.mp4",
+"label": "Manba: IPIC / YouTube",
+"date": "ADCOP quvuri",
+"yt": {
+"id": "SS2QktoD5-c",
+"at": 187
+}
+},
+{
+"t": 240.3,
+"k": "ledger",
+"from": 20,
+"to": 13,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+},
+{
+"txt": "Aylanma quvurlar",
+"val": 7
+}
+],
+"e": 247.9
+},
+{
+"t": 247.9,
+"k": "clip",
+"e": 250.7,
+"file": "nbc_bd6213dd.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 47
+}
+},
+{
+"t": 250.7,
+"k": "clip",
+"e": 253.4,
+"file": "spr_d51568a6.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 215.8
+}
+},
+{
+"t": 253.4,
+"k": "clip",
+"e": 256.0,
+"file": "spr_de708576.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 29.8
+}
+},
+{
+"t": 256.0,
+"k": "clip",
+"e": 259.0,
+"file": "spr_b108d5a4.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 159.5
+}
+},
+{
+"t": 259.0,
+"k": "clip",
+"e": 262.8,
+"file": "spr_1d9b3f13.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 64
+}
+},
+{
+"t": 262.8,
+"k": "caves",
+"title": "AQSH: yer ostidagi tuz g‘orlari",
+"e": 267.4
+},
+{
+"t": 267.4,
+"k": "clip",
+"e": 270.3,
+"file": "spr_805e1c0a.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 88
+}
+},
+{
+"t": 270.3,
+"k": "clip",
+"e": 272.4,
+"file": "jog_7d84438d.mp4",
+"label": "Manba: JOGMEC / YouTube",
+"date": "Yaponiya",
+"yt": {
+"id": "XS7i1M2vGi8",
+"at": 53
+}
+},
+{
+"t": 272.4,
+"k": "clip",
+"e": 274.0,
+"file": "jog_31add1cb.mp4",
+"label": "Manba: JOGMEC / YouTube",
+"date": "Yaponiya",
+"yt": {
+"id": "XS7i1M2vGi8",
+"at": 141
+}
+},
+{
+"t": 274.0,
+"k": "map",
+"view": [
+[
+20,
+35,
+270
+],
+[
+20,
+35,
+300
+]
+],
+"hi2": [
+"Australia",
+"Austria",
+"Belgium",
+"Canada",
+"Czechia",
+"Denmark",
+"Estonia",
+"Finland",
+"France",
+"Germany",
+"Greece",
+"Hungary",
+"Ireland",
+"Italy",
+"Japan",
+"South Korea",
+"Latvia",
+"Lithuania",
+"Luxembourg",
+"Mexico",
+"Netherlands",
+"New Zealand",
+"Norway",
+"Poland",
+"Portugal",
+"Slovakia",
+"Spain",
+"Sweden",
+"Switzerland",
+"Turkey",
+"United Kingdom",
+"United States of America"
+],
+"title": "32 davlat zaxirasini ochdi",
+"e": 279.0
+},
+{
+"t": 279.0,
+"k": "headline",
+"items": [
+{
+"pub": "International Energy Agency",
+"date": "11-mart 2026",
+"title": "IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict",
+"uz": "Tarixdagi eng katta neft zaxirasi chiqarilishi"
+}
+],
+"e": 283.9
+},
+{
+"t": 283.9,
+"k": "big",
+"num": 400,
+"txt": "barrel: IEA tarixidagi eng katta chiqarish",
+"suf": "mln",
+"src": "Manba: IEA, 11-mart 2026",
+"e": 288.1
+},
+{
+"t": 288.1,
+"k": "clip",
+"e": 290.6,
+"file": "spr_2ffb093c.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 270
+}
+},
+{
+"t": 290.6,
+"k": "clip",
+"e": 293.2,
+"file": "spr_e3abc374.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 322
+}
+},
+{
+"t": 293.2,
+"k": "ledger",
+"from": 13,
+"to": 10.5,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+},
+{
+"txt": "Aylanma quvurlar",
+"val": 7
+},
+{
+"txt": "Strategik zaxiralar",
+"val": 2.5
+}
+],
+"e": 300.6
+},
+{
+"t": 300.6,
+"k": "clip",
+"e": 303.0,
+"file": "nbc_a38a1c3d.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 14
+}
+},
+{
+"t": 303.0,
+"k": "flow",
+"title": "Barcha himoya choralari birga",
+"nodes": [
+{
+"t": "-20 mln",
+"s": "Hurmuz yopildi",
+"at": 0.1
+},
+{
+"t": "+7 mln",
+"s": "Aylanma quvurlar",
+"at": 0.7
+},
+{
+"t": "+2,5 mln",
+"s": "Strategik zaxiralar",
+"at": 1.3
+},
+{
+"t": "-10,5 mln",
+"s": "Kunlik taqchillik qoldi",
+"at": 2.2
+}
+],
+"bad": 3,
+"e": 308.6
+},
+{
+"t": 308.6,
+"k": "clip",
+"e": 311.0,
+"file": "cnnq_803ff04a.mp4",
+"label": "Manba: CNN / YouTube",
+"date": "2026",
+"yt": {
+"id": "Uu5KHAMtBL0",
+"at": 26.5
+}
+},
+{
+"t": 311.0,
+"k": "clip",
+"e": 313.6,
+"file": "frq_621257be.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 56
+}
+},
+{
+"t": 313.6,
+"k": "clip",
+"e": 316.2,
+"file": "jog_6bfbf8a4.mp4",
+"label": "Manba: JOGMEC / YouTube",
+"date": "Yaponiya",
+"yt": {
+"id": "XS7i1M2vGi8",
+"at": 153
+}
+},
+{
+"t": 316.2,
+"k": "clip",
+"e": 318.9,
+"file": "spr_49b5e159.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 97.5
+}
+},
+{
+"t": 318.9,
+"k": "clip",
+"e": 322.3,
+"file": "kare_6446929a.mp4",
+"label": "Manba: KARE 11 / YouTube",
+"date": "2026",
+"yt": {
+"id": "VZkHOA6Sf40",
+"at": 7
+}
+},
+{
+"t": 322.3,
+"k": "clip",
+"e": 325.4,
+"file": "jpn_54f9bae5.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Yaponiya, 2026",
+"yt": {
+"id": "kXL3FoVKTVU",
+"at": 56.5
+}
+},
+{
+"t": 325.4,
+"k": "clip",
+"e": 327.1,
+"file": "jog_1666abc8.mp4",
+"label": "Manba: JOGMEC / YouTube",
+"date": "Yaponiya",
+"yt": {
+"id": "XS7i1M2vGi8",
+"at": 110
+}
+},
+{
+"t": 327.1,
+"k": "big",
+"txt": "Zaxiralar bir necha oyga yetadi,\nxolos.",
+"e": 331.0
+},
+{
+"t": 331.0,
+"k": "clip",
+"e": 334.5,
+"file": "spr_d39058fe.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 41.2
+}
+},
+{
+"t": 334.5,
+"k": "clip",
+"e": 337.2,
+"file": "nbc_d82705f2.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 205
+}
+},
+{
+"t": 337.2,
+"k": "clip",
+"e": 339.9,
+"file": "indq_e50674ea.mp4",
+"label": "Manba: Reuters / YouTube",
+"date": "Hindiston, mart 2026",
+"yt": {
+"id": "edIr9jw3aEg",
+"at": 18
+}
+},
+{
+"t": 339.9,
+"k": "clip",
+"e": 343.8,
+"file": "nca_b7068f2a.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 12
+}
+},
+{
+"t": 343.8,
+"k": "clip",
+"lt": {
+"name": "Kpler",
+"role": "Neft bozori tahlil kompaniyasi, aprel oyidagi vebinar"
+},
+"e": 347.4,
+"file": "kpl_bda629b8.mp4",
+"label": "Manba: Kpler / YouTube",
+"date": "aprel 2026",
+"yt": {
+"id": "-qnJeE7s06A",
+"at": 120
+}
+},
+{
+"t": 347.4,
+"k": "clip",
+"e": 350.4,
+"file": "kpl_0348dbbe.mp4",
+"label": "Manba: Kpler / YouTube",
+"date": "aprel 2026",
+"yt": {
+"id": "-qnJeE7s06A",
+"at": 354
+}
+},
+{
+"t": 350.4,
+"k": "clip",
+"e": 353.0,
+"file": "kpl_fc9a3c78.mp4",
+"label": "Manba: Kpler / YouTube",
+"date": "aprel 2026",
+"yt": {
+"id": "-qnJeE7s06A",
+"at": 156
+}
+},
+{
+"t": 353.0,
+"k": "big",
+"txt": "Xitoyda nima\nbo‘lyapti?",
+"e": 355.1
+},
+{
+"t": 355.1,
+"k": "bars",
+"title": "Xitoyning neft importi yarmiga tushdi",
+"unit": "mln barrel / kun, taxminiy",
+"items": [
+{
+"n": "Urushgacha",
+"v": 11,
+"txt": "~11",
+"col": "oil",
+"at": 0
+},
+{
+"n": "Keyin",
+"v": 5.5,
+"txt": "~5,5",
+"col": "red",
+"at": 0.8
+}
+],
+"e": 359.0
+},
+{
+"t": 359.0,
+"k": "headline",
+"items": [
+{
+"pub": "Semafor",
+"date": "11-iyun 2026",
+"title": "China’s reduced oil purchases help keep global prices lower",
+"uz": "Xitoy xaridini kamaytirgani narxni ushlab turibdi"
+}
+],
+"e": 362.6
+},
+{
+"t": 362.6,
+"k": "headline",
+"items": [
+{
+"pub": "Fortune",
+"date": "10-iyun 2026",
+"title": "Analysts were wrong about sky-high oil prices, and they have China to thank for it",
+"uz": "Tahlilchilar adashdi, sababi Xitoy"
+}
+],
+"e": 365.9
+},
+{
+"t": 365.9,
+"k": "clip",
+"e": 368.8,
+"file": "daq5_47870a5f.mp4",
+"label": "Arxiv: CGTN / YouTube",
+"date": "Datsin, 1959",
+"yt": {
+"id": "1xbvxLyo64E",
+"at": 5
+}
+},
+{
+"t": 368.8,
+"k": "bars",
+"title": "Xitoyning neft importi",
+"unit": "mln barrel / kun, yaxlitlangan. Manba: Xitoy bojxonasi, EIA",
+"items": [
+{
+"n": "2000",
+"v": 1.4,
+"txt": "1,4",
+"at": 0.2
+},
+{
+"n": "2010",
+"v": 4.8,
+"txt": "4,8",
+"at": 1
+},
+{
+"n": "2017",
+"v": 8.4,
+"txt": "8,4",
+"at": 1.8
+},
+{
+"n": "2023",
+"v": 11.3,
+"txt": "11,3",
+"at": 2.6
+}
+],
+"e": 375.8
+},
+{
+"t": 375.8,
+"k": "map",
+"view": [
+[
+0,
+35,
+300
+],
+[
+70,
+33,
+420
+]
+],
+"hi": [
+"United States of America"
+],
+"hi2": [
+"China"
+],
+"title": "Dunyodagi eng yirik neft importchisi",
+"e": 381.0
+},
+{
+"t": 381.0,
+"k": "clip",
+"e": 382.9,
+"file": "daq6_1fb601d4.mp4",
+"label": "Arxiv: VideoChinaTV / YouTube",
+"date": "Datsin, 1960-yillar",
+"yt": {
+"id": "ubKIeNbiPJE",
+"at": 10
+}
+},
+{
+"t": 382.9,
+"k": "clip",
+"e": 384.6,
+"file": "daq6_0ad8f914.mp4",
+"label": "Arxiv: VideoChinaTV / YouTube",
+"date": "Datsin, 1960-yillar",
+"yt": {
+"id": "ubKIeNbiPJE",
+"at": 62
+}
+},
+{
+"t": 384.6,
+"k": "clip",
+"e": 386.0,
+"file": "nev_2ae23736.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 42.5
+}
+},
+{
+"t": 386.0,
+"k": "clip",
+"e": 387.8,
+"file": "sh_94ca2a4e.mp4",
+"label": "Manba: DJI / YouTube",
+"date": "Shanxay",
+"yt": {
+"id": "n5cW4FpGvhI",
+"at": 6.4
+}
+},
+{
+"t": 387.8,
+"k": "clip",
+"e": 389.6,
+"file": "yang_be0915d2.mp4",
+"label": "Manba: New China TV / YouTube",
+"date": "Yanshan porti",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 47
+}
+},
+{
+"t": 389.6,
+"k": "clip",
+"e": 392.0,
+"file": "solar_4cfc6363.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sinxay",
+"yt": {
+"id": "SjD3j-5kTdw",
+"at": 10
+}
+},
+{
+"t": 392.0,
+"k": "clip",
+"e": 394.8,
+"file": "wind_b07f9568.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "Guandun",
+"yt": {
+"id": "gqUqSQXk-ZM",
+"at": 22
+}
+},
+{
+"t": 394.8,
+"k": "clip",
+"e": 397.2,
+"file": "wind_e79a8341.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "Guandun",
+"yt": {
+"id": "gqUqSQXk-ZM",
+"at": 43
+}
+},
+{
+"t": 397.2,
+"k": "clip",
+"e": 400.9,
+"file": "coal_5a384507.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 0.5
+}
+},
+{
+"t": 400.9,
+"k": "clip",
+"e": 403.6,
+"file": "ref2_64239ae0.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 0.3
+}
+},
+{
+"t": 403.6,
+"k": "clip",
+"e": 406.2,
+"file": "daq6_8f04758b.mp4",
+"label": "Arxiv: VideoChinaTV / YouTube",
+"date": "Datsin, 1960-yillar",
+"yt": {
+"id": "ubKIeNbiPJE",
+"at": 80
+}
+},
+{
+"t": 406.2,
+"k": "big",
+"txt": "Bir kechada\nyarmiga kamaydi.",
+"e": 409.6
+},
+{
+"t": 409.6,
+"k": "big",
+"num": 5.5,
+"txt": "mln barrel / kun: Xitoy importi shunchaga qisqardi",
+"dec": 1,
+"pre": "-",
+"e": 413.6
+},
+{
+"t": 413.6,
+"k": "bars",
+"title": "Hindistonning butun importidan ko‘p",
+"unit": "mln barrel / kun, taxminiy",
+"items": [
+{
+"n": "Xitoy qisqartirdi",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Hindiston importi",
+"v": 4.9,
+"txt": "~4,9",
+"col": "blue",
+"at": 0.8
+}
+],
+"e": 420.0
+},
+{
+"t": 420.0,
+"k": "clip",
+"e": 423.1,
+"file": "bj_a5286312.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 18.2
+}
+},
+{
+"t": 423.1,
+"k": "clip",
+"e": 428.2,
+"file": "daxie_6268f9f7.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 466.3
+}
+},
+{
+"t": 428.2,
+"k": "flow",
+"title": "20 milliondan 5 milliongacha",
+"nodes": [
+{
+"t": "-20",
+"s": "Hurmuz yopildi",
+"at": 0.1
+},
+{
+"t": "+7",
+"s": "Quvurlar",
+"at": 2.4
+},
+{
+"t": "+2,5",
+"s": "Zaxiralar",
+"at": 3.6
+},
+{
+"t": "+5,5",
+"s": "Xitoy",
+"at": 4.8
+}
+],
+"bad": 0,
+"e": 434.8
+},
+{
+"t": 434.8,
+"k": "ledger",
+"from": 10.5,
+"to": 5,
+"rows": [
+{
+"txt": "Hurmuz yopildi",
+"val": -20
+},
+{
+"txt": "Aylanma quvurlar",
+"val": 7
+},
+{
+"txt": "Strategik zaxiralar",
+"val": 2.5
+},
+{
+"txt": "Xitoy importni kesdi",
+"val": 5.5
+}
+],
+"e": 440.3
+},
+{
+"t": 440.3,
+"k": "clip",
+"e": 442.3,
+"file": "frq_b86d499b.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 90
+}
+},
+{
+"t": 442.3,
+"k": "big",
+"num": 5,
+"txt": "yigirma foiz emas, atigi besh foiz",
+"suf": "%",
+"e": 446.4
+},
+{
+"t": 446.4,
+"k": "clip",
+"big": "Elektr uzilishi emas",
+"e": 449.2,
+"file": "cuba_4db29569.mp4",
+"label": "Manba: CBS Miami / YouTube",
+"date": "Kuba, 2026",
+"yt": {
+"id": "XiIr-fNCpig",
+"at": 22.6
+}
+},
+{
+"t": 449.2,
+"k": "clip",
+"big": "Qimmatroq benzin",
+"e": 451.8,
+"file": "usgas_df0fb65f.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 0.2
+}
+},
+{
+"t": 451.8,
+"k": "clip",
+"e": 454.2,
+"file": "sky_40abc324.mp4",
+"label": "Manba: Sky News / YouTube",
+"date": "2026",
+"yt": {
+"id": "jRGfXZjjnZ4",
+"at": 95
+}
+},
+{
+"t": 454.2,
+"k": "clip",
+"big": "Osiyoda navbatlar",
+"e": 456.8,
+"file": "nbc_908de559.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 21.8
+}
+},
+{
+"t": 456.8,
+"k": "clip",
+"e": 459.4,
+"file": "nbc_a4471500.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 18.1
+}
+},
+{
+"t": 459.4,
+"k": "headline",
+"items": [
+{
+"pub": "The National",
+"date": "1-iyun 2026",
+"title": "The Beijing way: China is quietly calming global oil markets",
+"uz": "Xitoy jahon neft bozorini jimgina tinchlantirmoqda"
+}
+],
+"e": 463.0
+},
+{
+"t": 463.0,
+"k": "clip",
+"e": 466.0,
+"file": "npc_db83b7aa.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 29
+}
+},
+{
+"t": 466.0,
+"k": "headline",
+"items": [
+{
+"pub": "Council on Foreign Relations",
+"date": "2026",
+"title": "The Import Cut Beijing Did Not Order",
+"uz": "Bahsli jihat: ayrim ekspertlar buni buyruq emas, bozor natijasi deydi"
+}
+],
+"e": 470.4
+},
+{
+"t": 470.4,
+"k": "clip",
+"e": 472.6,
+"file": "ships_d09d71c0.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 51
+}
+},
+{
+"t": 472.6,
+"k": "clip",
+"e": 474.7,
+"file": "f24_0b3539c0.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 36
+}
+},
+{
+"t": 474.7,
+"k": "clip",
+"e": 477.4,
+"file": "daq6_d7819438.mp4",
+"label": "Arxiv: VideoChinaTV / YouTube",
+"date": "Datsin, 1960-yillar",
+"yt": {
+"id": "ubKIeNbiPJE",
+"at": 131
+}
+},
+{
+"t": 477.4,
+"k": "clip",
+"e": 480.2,
+"file": "daq6_155c98ed.mp4",
+"label": "Arxiv: VideoChinaTV / YouTube",
+"date": "Datsin, 1960-yillar",
+"yt": {
+"id": "ubKIeNbiPJE",
+"at": 145
+}
+},
+{
+"t": 480.2,
+"k": "clip",
+"e": 483.5,
+"file": "refi_94b13316.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 42.6
+}
+},
+{
+"t": 483.5,
+"k": "clip",
+"e": 486.6,
+"file": "shan_e2ddf17f.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 36
+}
+},
+{
+"t": 486.6,
+"k": "clip",
+"e": 489.7,
+"file": "xp_435490e0.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 255
+}
+},
+{
+"t": 489.7,
+"k": "title",
+"no": "1-qadam",
+"txt": "Yonilg‘i eksportiga taqiq",
+"e": 494.6,
+"file": "refi_be675d89.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 0.3
+}
+},
+{
+"t": 494.6,
+"k": "headline",
+"items": [
+{
+"pub": "Reuters / The Standard",
+"date": "12-mart 2026",
+"title": "China orders immediate ban on March fuel exports, sources say",
+"uz": "Xitoy mart oyidagi yonilg‘i eksportini darhol taqiqladi"
+}
+],
+"e": 500.2
+},
+{
+"t": 500.2,
+"k": "clip",
+"e": 502.6,
+"file": "ref2_f7d6d6da.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 14
+}
+},
+{
+"t": 502.6,
+"k": "clip",
+"e": 504.7,
+"file": "refi_3f9be25b.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 63
+}
+},
+{
+"t": 504.7,
+"k": "clip",
+"e": 506.3,
+"file": "refi_221de7f3.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 10.9
+}
+},
+{
+"t": 506.3,
+"k": "clip",
+"e": 507.8,
+"file": "ref2_9e8e2a30.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 48.3
+}
+},
+{
+"t": 507.8,
+"k": "clip",
+"e": 510.3,
+"file": "refi_e1a0b212.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 85.6
+}
+},
+{
+"t": 510.3,
+"k": "map",
+"view": [
+[
+112,
+22,
+620
+],
+[
+112,
+18,
+720
+]
+],
+"hi2": [
+"China"
+],
+"routes": [
+{
+"pts": [
+[
+121,
+30
+],
+[
+125,
+33
+],
+[
+126.5,
+34.5
+]
+],
+"at": 0.1
+},
+{
+"pts": [
+[
+121,
+30
+],
+[
+122,
+22
+],
+[
+120.5,
+16
+]
+],
+"at": 0.3
+},
+{
+"pts": [
+[
+113.8,
+22
+],
+[
+112,
+14
+],
+[
+107.5,
+9.5
+]
+],
+"at": 0.5
+},
+{
+"pts": [
+[
+113.8,
+22
+],
+[
+110,
+8
+],
+[
+104.5,
+1.5
+]
+],
+"at": 0.7
+}
+],
+"title": "Osiyoga eksport",
+"e": 513.3
+},
+{
+"t": 513.3,
+"k": "clip",
+"big": "Eksport taqiqlandi",
+"sub": "mart oyi uchun, manbalarga ko‘ra",
+"e": 516.2,
+"file": "refi_98c442c5.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 69.5
+}
+},
+{
+"t": 516.2,
+"k": "clip",
+"e": 518.8,
+"file": "refi_fa6dedb5.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 17.5
+}
+},
+{
+"t": 518.8,
+"k": "clip",
+"e": 521.1,
+"file": "dong_434588c7.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 16
+}
+},
+{
+"t": 521.1,
+"k": "clip",
+"e": 523.2,
+"file": "ref2_6ff6bc1a.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 61.8
+}
+},
+{
+"t": 523.2,
+"k": "big",
+"num": 4,
+"txt": "xabardor manba. Rasmiy e’lon emas.",
+"src": "Reuters xabari, 12-mart 2026",
+"e": 527.8
+},
+{
+"t": 527.8,
+"k": "clip",
+"e": 530.4,
+"file": "refi_3a509d53.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 50.5
+}
+},
+{
+"t": 530.4,
+"k": "big",
+"txt": "Bu taxmin\nnoto‘g‘ri edi.",
+"e": 532.3
+},
+{
+"t": 532.3,
+"k": "clip",
+"e": 535.6,
+"file": "refi_9ccdb1f8.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 23.2
+}
+},
+{
+"t": 535.6,
+"k": "clip",
+"e": 539.2,
+"file": "ref2_3acabf8f.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 10.4
+}
+},
+{
+"t": 539.2,
+"k": "clip",
+"e": 541.2,
+"file": "refi_f0826cad.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 53.9
+}
+},
+{
+"t": 541.2,
+"k": "clip",
+"e": 542.9,
+"file": "ref2_9d029737.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 56.9
+}
+},
+{
+"t": 542.9,
+"k": "bars",
+"title": "5,5 mln barrel qayerdan chiqdi?",
+"unit": "mln barrel / kun, matndagi taxminiy hisob",
+"items": [
+{
+"n": "Jami qisqarish",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Eksport taqig‘i",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.5
+}
+],
+"e": 548.5
+},
+{
+"t": 548.5,
+"k": "clip",
+"e": 550.6,
+"file": "solar_ee79444b.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sinxay",
+"yt": {
+"id": "SjD3j-5kTdw",
+"at": 62.5
+}
+},
+{
+"t": 550.6,
+"k": "clip",
+"e": 553.0,
+"file": "wind_033109cd.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "Guandun",
+"yt": {
+"id": "gqUqSQXk-ZM",
+"at": 27.6
+}
+},
+{
+"t": 553.0,
+"k": "clip",
+"e": 555.5,
+"file": "wind_f8c7459f.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "Guandun",
+"yt": {
+"id": "gqUqSQXk-ZM",
+"at": 32
+}
+},
+{
+"t": 555.5,
+"k": "title",
+"no": "2-qadam",
+"txt": "Ko‘mir",
+"e": 557.9,
+"file": "coal_3f2d6fc0.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 12.2
+}
+},
+{
+"t": 557.9,
+"k": "headline",
+"items": [
+{
+"pub": "CREA / Global Energy Monitor",
+"date": "fevral 2026",
+"title": "Built to peak: Coal power expansion runs out of room in China",
+"uz": "2025-yil: 1 GVt va undan katta 52 ta yangi ko‘mir bloki"
+}
+],
+"e": 562.2
+},
+{
+"t": 562.2,
+"k": "clip",
+"e": 563.9,
+"file": "coal2_3443bfdc.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "CmLSyL2zrH0",
+"at": 2
+}
+},
+{
+"t": 563.9,
+"k": "clip",
+"e": 565.7,
+"file": "coal_5b3e1331.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 4.8
+}
+},
+{
+"t": 565.7,
+"k": "clip",
+"e": 568.4,
+"file": "coal_9f43ed15.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 22.5
+}
+},
+{
+"t": 568.4,
+"k": "clip",
+"e": 571.2,
+"file": "coal_c1a7ca08.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 45.7
+}
+},
+{
+"t": 571.2,
+"k": "clip",
+"e": 573.0,
+"file": "mine_2def871b.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "ClgVMA63icE",
+"at": 15.6
+}
+},
+{
+"t": 573.0,
+"k": "clip",
+"e": 574.6,
+"file": "coal_301a641c.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 34.7
+}
+},
+{
+"t": 574.6,
+"k": "clip",
+"e": 577.2,
+"file": "ctl_30cdafee.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Ningsya, ko‘mir kimyosi",
+"yt": {
+"id": "9vIKDLQWJVw",
+"at": 0.3
+}
+},
+{
+"t": 577.2,
+"k": "clip",
+"e": 579.8,
+"file": "ctl_10159c18.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Ningsya, ko‘mir kimyosi",
+"yt": {
+"id": "9vIKDLQWJVw",
+"at": 9.4
+}
+},
+{
+"t": 579.8,
+"k": "clip",
+"e": 582.4,
+"file": "ctl_9a6d0a76.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Ningsya, ko‘mir kimyosi",
+"yt": {
+"id": "9vIKDLQWJVw",
+"at": 28.7
+}
+},
+{
+"t": 582.4,
+"k": "clip",
+"e": 585.0,
+"file": "coal_fa9e2ecb.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 20.4
+}
+},
+{
+"t": 585.0,
+"k": "bars",
+"title": "5,5 mln barrel qayerdan chiqdi?",
+"unit": "mln barrel / kun, matndagi taxminiy hisob",
+"items": [
+{
+"n": "Jami qisqarish",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Eksport taqig‘i",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.1
+},
+{
+"n": "Ko‘mir",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.5
+}
+],
+"e": 588.4
+},
+{
+"t": 588.4,
+"k": "clip",
+"e": 591.0,
+"file": "bj_d4bd956d.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 24
+}
+},
+{
+"t": 591.0,
+"k": "clip",
+"e": 593.5,
+"file": "bj_c4d81aca.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 15.3
+}
+},
+{
+"t": 593.5,
+"k": "clip",
+"e": 595.7,
+"file": "usgas_d453c770.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 21.5
+}
+},
+{
+"t": 595.7,
+"k": "clip",
+"e": 597.8,
+"file": "usgas_3ae92b74.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 74.8
+}
+},
+{
+"t": 597.8,
+"k": "title",
+"no": "3-qadam",
+"txt": "Odamlar yo‘lni o‘zgartirdi",
+"e": 602.0,
+"file": "hsr_6c72a891.mp4",
+"label": "Manba: New China TV / YouTube",
+"yt": {
+"id": "34xuM9dxUEI",
+"at": 12.9
+}
+},
+{
+"t": 602.0,
+"k": "clip",
+"e": 604.6,
+"file": "hsr_6a47665b.mp4",
+"label": "Manba: New China TV / YouTube",
+"yt": {
+"id": "34xuM9dxUEI",
+"at": 39.5
+}
+},
+{
+"t": 604.6,
+"k": "clip",
+"e": 607.4,
+"file": "flyc_0abd5551.mp4",
+"label": "Arxiv: CGTN / YouTube",
+"date": "2020",
+"yt": {
+"id": "4LzOXN00xcM",
+"at": 10
+}
+},
+{
+"t": 607.4,
+"k": "clip",
+"e": 609.4,
+"file": "flyc_036ddeaf.mp4",
+"label": "Arxiv: CGTN / YouTube",
+"date": "2020",
+"yt": {
+"id": "4LzOXN00xcM",
+"at": 20
+}
+},
+{
+"t": 609.4,
+"k": "clip",
+"e": 611.6,
+"file": "flyc_3e60beef.mp4",
+"label": "Arxiv: CGTN / YouTube",
+"date": "2020",
+"yt": {
+"id": "4LzOXN00xcM",
+"at": 30
+}
+},
+{
+"t": 611.6,
+"k": "bars",
+"title": "Havodan temir yo‘lga",
+"unit": "Yo‘lovchilar soni o‘zgarishi. Raqamlar: The Wall Street Journal, matn bo‘yicha",
+"items": [
+{
+"n": "Samolyot",
+"v": 6,
+"txt": "-6 %",
+"col": "red",
+"at": 0
+},
+{
+"n": "Poyezd",
+"v": 5,
+"txt": "+5 %",
+"col": "oil",
+"at": 1.6
+}
+],
+"e": 617.2
+},
+{
+"t": 617.2,
+"k": "clip",
+"e": 619.6,
+"file": "rail_4bfb6459.mp4",
+"label": "Manba: New China TV / YouTube",
+"yt": {
+"id": "mjy7sLZWMcM",
+"at": 70.5
+}
+},
+{
+"t": 619.6,
+"k": "big",
+"num": 25,
+"txt": "yo‘ldagi avtomobillar: elektromobil. Bir yilda +33 %",
+"pre": "~",
+"suf": "%",
+"src": "Raqam: diktor matni bo‘yicha",
+"e": 625.5
+},
+{
+"t": 625.5,
+"k": "clip",
+"e": 628.5,
+"file": "nev_8a753e4b.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 86.3
+}
+},
+{
+"t": 628.5,
+"k": "clip",
+"e": 631.0,
+"file": "nev_18f0264d.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 0.4
+}
+},
+{
+"t": 631.0,
+"k": "clip",
+"e": 633.6,
+"file": "nev_4087be82.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 26.3
+}
+},
+{
+"t": 633.6,
+"k": "clip",
+"e": 636.6,
+"file": "nev_09185b5e.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 51.7
+}
+},
+{
+"t": 636.6,
+"k": "clip",
+"e": 639.6,
+"file": "roro_29262f45.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "2025",
+"yt": {
+"id": "r2wdl70LR8U",
+"at": 63.2
+}
+},
+{
+"t": 639.6,
+"k": "clip",
+"big": "Xiaomi SU7",
+"e": 642.0,
+"file": "su7_d3d7af5d.mp4",
+"label": "Manba: OTOFOOTAGE / YouTube",
+"date": "Xiaomi SU7 zavodi",
+"yt": {
+"id": "FxVdWbPAl0I",
+"at": 120.6
+}
+},
+{
+"t": 642.0,
+"k": "clip",
+"e": 644.2,
+"file": "su7_d9038d9f.mp4",
+"label": "Manba: OTOFOOTAGE / YouTube",
+"date": "Xiaomi SU7 zavodi",
+"yt": {
+"id": "FxVdWbPAl0I",
+"at": 112.2
+}
+},
+{
+"t": 644.2,
+"k": "clip",
+"e": 646.2,
+"file": "su7_cde0e590.mp4",
+"label": "Manba: OTOFOOTAGE / YouTube",
+"date": "Xiaomi SU7 zavodi",
+"yt": {
+"id": "FxVdWbPAl0I",
+"at": 117.4
+}
+},
+{
+"t": 646.2,
+"k": "clip",
+"e": 649.0,
+"file": "rail_babedc14.mp4",
+"label": "Manba: New China TV / YouTube",
+"yt": {
+"id": "mjy7sLZWMcM",
+"at": 0.3
+}
+},
+{
+"t": 649.0,
+"k": "bars",
+"title": "5,5 mln barrel qayerdan chiqdi?",
+"unit": "mln barrel / kun, matndagi taxminiy hisob",
+"items": [
+{
+"n": "Jami qisqarish",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Eksport taqig‘i",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.1
+},
+{
+"n": "Ko‘mir",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.1
+},
+{
+"n": "Transport",
+"v": 0.5,
+"txt": "~0,5",
+"col": "oil",
+"at": 0.5
+}
+],
+"e": 654.6
+},
+{
+"t": 654.6,
+"k": "map",
+"view": [
+[
+8,
+46,
+1300
+],
+[
+3,
+46.6,
+2300
+]
+],
+"hi2": [
+"France"
+],
+"title": "Fransiya importining yarmidan ko‘pi",
+"e": 659.4
+},
+{
+"t": 659.4,
+"k": "bars",
+"title": "Hisob hali yopilmadi",
+"unit": "mln barrel / kun, matndagi taxminiy hisob",
+"items": [
+{
+"n": "Jami qisqarish",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Topildi",
+"v": 1.5,
+"txt": "1,5",
+"col": "oil",
+"at": 1
+},
+{
+"n": "Yetishmaydi",
+"v": 4,
+"txt": "4 ?",
+"col": "dim",
+"at": 2
+}
+],
+"e": 666.0
+},
+{
+"t": 666.0,
+"k": "clip",
+"e": 668.4,
+"file": "shan_76bfe879.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 28.8
+}
+},
+{
+"t": 668.4,
+"k": "title",
+"no": "4-qadam",
+"txt": "Maxfiy qurol",
+"e": 673.7,
+"file": "shan_366c3da7.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 2.4
+}
+},
+{
+"t": 673.7,
+"k": "clip",
+"e": 677.1,
+"file": "dong_cb575668.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 0.3
+}
+},
+{
+"t": 677.1,
+"k": "map",
+"view": [
+[
+60,
+30,
+300
+],
+[
+104,
+35,
+700
+]
+],
+"hi": [
+"China"
+],
+"title": "Ro‘yxatda bitta davlat yo‘q edi",
+"e": 682.6
+},
+{
+"t": 682.6,
+"k": "clip",
+"big": "Davlat siri",
+"e": 685.5,
+"file": "shan_92661913.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 110
+}
+},
+{
+"t": 685.5,
+"k": "clip",
+"e": 688.8,
+"file": "shan_1e8872ae.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 75.5
+}
+},
+{
+"t": 688.8,
+"k": "clip",
+"e": 691.8,
+"file": "dong_0fbb51d1.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 9.8
+}
+},
+{
+"t": 691.8,
+"k": "clip",
+"e": 695.4,
+"file": "shan_86e4e5f4.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 128
+}
+},
+{
+"t": 695.4,
+"k": "clip",
+"big": "Kosmosdan ko‘rinadi",
+"e": 698.1,
+"file": "aosh_0b01c960.mp4",
+"label": "Manba: Kepu Dili Jun / YouTube",
+"date": "Chjoushan, sun’iy yo‘ldosh",
+"yt": {
+"id": "LXKO5-D-s6g",
+"at": 1
+}
+},
+{
+"t": 698.1,
+"k": "clip",
+"e": 701.0,
+"file": "aosh_bb16dc95.mp4",
+"label": "Manba: Kepu Dili Jun / YouTube",
+"date": "Chjoushan, sun’iy yo‘ldosh",
+"yt": {
+"id": "LXKO5-D-s6g",
+"at": 6.4
+}
+},
+{
+"t": 701.0,
+"k": "clip",
+"e": 703.8,
+"file": "daxie_e1da0f17.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 182.5
+}
+},
+{
+"t": 703.8,
+"k": "clip",
+"e": 706.5,
+"file": "shan_7856c32f.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 141.5
+}
+},
+{
+"t": 706.5,
+"k": "big",
+"num": 1.4,
+"txt": "barrel: ko‘rinib turgan zaxiraning o‘zi",
+"dec": 1,
+"suf": "mlrd",
+"src": "Raqam: diktor matni; ochiq baholar 1,2-1,4 mlrd",
+"e": 712.4
+},
+{
+"t": 712.4,
+"k": "bars",
+"title": "Dunyodagi eng katta zaxira",
+"unit": "mlrd barrel. IEA: 32 davlatning davlat zaxiralari, mart 2026",
+"items": [
+{
+"n": "Xitoy",
+"v": 1.4,
+"txt": "1,4",
+"col": "red",
+"at": 0
+},
+{
+"n": "32 davlat (IEA)",
+"v": 1.2,
+"txt": "1,2",
+"col": "blue",
+"at": 0.8
+}
+],
+"e": 718.0
+},
+{
+"t": 718.0,
+"k": "clip",
+"big": "Manxetten kattaligidagi hovuz",
+"sub": "chuqurligi 12 fut, ya’ni 3,7 metr",
+"e": 721.4,
+"file": "man_1f9ce14b.mp4",
+"label": "Manba: LoveMetaverse / YouTube",
+"date": "Nyu-York, 2025",
+"yt": {
+"id": "7dnLjw9dBCk",
+"at": 0.5
+}
+},
+{
+"t": 721.4,
+"k": "clip",
+"e": 724.3,
+"file": "man_c7379a7e.mp4",
+"label": "Manba: LoveMetaverse / YouTube",
+"date": "Nyu-York, 2025",
+"yt": {
+"id": "7dnLjw9dBCk",
+"at": 42.5
+}
+},
+{
+"t": 724.3,
+"k": "clip",
+"e": 726.9,
+"file": "daxie_f3f01125.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 197.7
+}
+},
+{
+"t": 726.9,
+"k": "clip",
+"e": 729.6,
+"file": "ref2_4a1fe5d6.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 68.4
+}
+},
+{
+"t": 729.6,
+"k": "clip",
+"e": 732.4,
+"file": "shan_f4630dac.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 69.9
+}
+},
+{
+"t": 732.4,
+"k": "clip",
+"e": 734.8,
+"file": "daxie_9e2a07bc.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 0.3
+}
+},
+{
+"t": 734.8,
+"k": "clip",
+"e": 737.3,
+"file": "daxie_671e8c35.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 10.2
+}
+},
+{
+"t": 737.3,
+"k": "clip",
+"e": 740.4,
+"file": "daxie_30103ab5.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 86.2
+}
+},
+{
+"t": 740.4,
+"k": "clip",
+"e": 743.4,
+"file": "daxie_c8606c09.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 131.8
+}
+},
+{
+"t": 743.4,
+"k": "flow",
+"title": "Zaxira qancha yetadi?",
+"nodes": [
+{
+"t": "1,4 mlrd",
+"s": "barrel, ko‘rinib turgani",
+"at": 0.2
+},
+{
+"t": "/ 4 mln",
+"s": "barrel har kuni",
+"at": 1.6
+},
+{
+"t": "~350 kun",
+"s": "faqat ko‘rinib turgan qismi",
+"at": 3.2
+},
+{
+"t": "+ g‘orlar",
+"s": "hajmi noma’lum",
+"at": 5.6
+}
+],
+"e": 751.2
+},
+{
+"t": 751.2,
+"k": "clip",
+"e": 754.4,
+"file": "daxie_faa9aa6a.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 152
+}
+},
+{
+"t": 754.4,
+"k": "clip",
+"e": 757.9,
+"file": "shan_7b65eb90.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 101.4
+}
+},
+{
+"t": 757.9,
+"k": "clip",
+"big": "Hindiston: 4 kun",
+"e": 762.1,
+"file": "indq_8f7da706.mp4",
+"label": "Manba: Reuters / YouTube",
+"date": "Hindiston, mart 2026",
+"yt": {
+"id": "edIr9jw3aEg",
+"at": 0.3
+}
+},
+{
+"t": 762.1,
+"k": "bars",
+"title": "Zaxira necha kunga yetadi?",
+"unit": "Kun. Raqamlar: diktor matni bo‘yicha",
+"items": [
+{
+"n": "Hindiston",
+"v": 4,
+"txt": "4",
+"col": "dim",
+"at": 0
+},
+{
+"n": "Yevropa",
+"v": 20,
+"txt": "10-20",
+"col": "blue",
+"at": 0.4
+},
+{
+"n": "AQSH",
+"v": 60,
+"txt": "60",
+"col": "blue",
+"at": 4.5
+},
+{
+"n": "Xitoy",
+"v": 365,
+"txt": "365+",
+"col": "red",
+"at": 6.5
+}
+],
+"e": 771.8
+},
+{
+"t": 771.8,
+"k": "clip",
+"lt": {
+"name": "Donald Tramp",
+"role": "AQSH prezidenti"
+},
+"e": 775.4,
+"file": "wsjt_071f5154.mp4",
+"label": "Manba: WSJ News / YouTube",
+"date": "2026",
+"yt": {
+"id": "8EjxEjzsFMk",
+"at": 5
+}
+},
+{
+"t": 775.4,
+"k": "clip",
+"e": 778.0,
+"file": "f24t_306c76f2.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "WE-DkZb50-I",
+"at": 23
+}
+},
+{
+"t": 778.0,
+"k": "clip",
+"e": 780.5,
+"file": "cbst_06255d28.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"date": "2026",
+"yt": {
+"id": "-pF-1Rbnqlw",
+"at": 35
+}
+},
+{
+"t": 780.5,
+"k": "clip",
+"e": 783.6,
+"file": "roro_571e238f.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "2025",
+"yt": {
+"id": "r2wdl70LR8U",
+"at": 8.4
+}
+},
+{
+"t": 783.6,
+"k": "clip",
+"e": 786.8,
+"file": "ning_74443ced.mp4",
+"label": "Manba: CGTN Global Watch / YouTube",
+"date": "Ningbo-Chjoushan porti",
+"yt": {
+"id": "z_PdOZZR6BE",
+"at": 25.2
+}
+},
+{
+"t": 786.8,
+"k": "clip",
+"e": 790.1,
+"file": "shan_e667f8fb.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 138.4
+}
+},
+{
+"t": 790.1,
+"k": "big",
+"txt": "Buncha neft\nqayerdan keldi?",
+"e": 793.1
+},
+{
+"t": 793.1,
+"k": "clip",
+"e": 796.2,
+"file": "shan_6751fd41.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 30
+}
+},
+{
+"t": 796.2,
+"k": "clip",
+"e": 799.6,
+"file": "daxie_44541be9.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 177.4
+}
+},
+{
+"t": 799.6,
+"k": "map",
+"view": [
+[
+75,
+42,
+420
+],
+[
+80,
+42,
+470
+]
+],
+"hi": [
+"Iran",
+"Russia"
+],
+"hi2": [
+"China"
+],
+"routes": [
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+],
+[
+66,
+18
+],
+[
+76,
+7.2
+],
+[
+80.5,
+5.3
+],
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+108,
+8
+],
+[
+112,
+15
+],
+[
+118,
+21.5
+],
+[
+121.5,
+27
+]
+],
+"at": 3.8,
+"col": "red"
+},
+{
+"pts": [
+[
+72,
+61
+],
+[
+90,
+57
+],
+[
+110,
+52
+],
+[
+125,
+46.6
+]
+],
+"at": 5.2,
+"col": "red"
+}
+],
+"pts": [
+{
+"ll": [
+53,
+32
+],
+"txt": "Eron",
+"at": 3.6,
+"side": "l"
+},
+{
+"ll": [
+90,
+62
+],
+"txt": "Rossiya",
+"at": 5
+}
+],
+"title": "Ikki manba",
+"e": 806.2
+},
+{
+"t": 806.2,
+"k": "clip",
+"lt": {
+"name": "Bill Klinton",
+"role": "AQSH prezidenti, 1996-yil avgust"
+},
+"e": 809.8,
+"file": "clin_d23eaca2.mp4",
+"label": "Arxiv: Clinton Presidential Library / YouTube",
+"date": "1996",
+"yt": {
+"id": "rFqW1Lp4Cyg",
+"at": 43
+}
+},
+{
+"t": 809.8,
+"k": "clip",
+"e": 812.4,
+"file": "clin_00f1d909.mp4",
+"label": "Arxiv: Clinton Presidential Library / YouTube",
+"date": "1996",
+"yt": {
+"id": "rFqW1Lp4Cyg",
+"at": 262
+}
+},
+{
+"t": 812.4,
+"k": "clip",
+"e": 815.0,
+"file": "clin_ef40023e.mp4",
+"label": "Arxiv: Clinton Presidential Library / YouTube",
+"date": "1996",
+"yt": {
+"id": "rFqW1Lp4Cyg",
+"at": 283
+}
+},
+{
+"t": 815.0,
+"k": "clip",
+"e": 817.2,
+"file": "ukr_703df91f.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Kiyev, 2022",
+"yt": {
+"id": "mBaBrX1Tu0w",
+"at": 0.2
+}
+},
+{
+"t": 817.2,
+"k": "clip",
+"e": 819.0,
+"file": "ukr_691ca36e.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Kiyev, 2022",
+"yt": {
+"id": "mBaBrX1Tu0w",
+"at": 9.4
+}
+},
+{
+"t": 819.0,
+"k": "clip",
+"lt": {
+"name": "Ursula fon der Lyayen",
+"role": "Yevropa komissiyasi rahbari, Bryussel"
+},
+"e": 822.1,
+"file": "vdl_d422e797.mp4",
+"label": "Manba: Guardian News / YouTube",
+"date": "may 2022",
+"yt": {
+"id": "JFdFeiAzhv4",
+"at": 10
+}
+},
+{
+"t": 822.1,
+"k": "clip",
+"e": 824.8,
+"file": "vdl_678689cb.mp4",
+"label": "Manba: Guardian News / YouTube",
+"date": "may 2022",
+"yt": {
+"id": "JFdFeiAzhv4",
+"at": 57
+}
+},
+{
+"t": 824.8,
+"k": "map",
+"view": [
+[
+60,
+45,
+330
+],
+[
+65,
+45,
+380
+]
+],
+"hi": [
+"Iran",
+"Russia"
+],
+"title": "Bozordan deyarli uzildi",
+"e": 829.6
+},
+{
+"t": 829.6,
+"k": "clip",
+"e": 832.7,
+"file": "f24t_9ce6df9c.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "WE-DkZb50-I",
+"at": 93.2
+}
+},
+{
+"t": 832.7,
+"k": "clip",
+"e": 836.0,
+"file": "f24_6772571d.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 12.2
+}
+},
+{
+"t": 836.0,
+"k": "clip",
+"e": 839.4,
+"file": "xp_7c0358fa.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 481
+}
+},
+{
+"t": 839.4,
+"k": "clip",
+"e": 843.3,
+"file": "ara_aaff05cc.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "PK7L9wRwr7c",
+"at": 5.7
+}
+},
+{
+"t": 843.3,
+"k": "headline",
+"items": [
+{
+"pub": "Atlantic Council",
+"date": "2024",
+"title": "The Axis of Evasion: Behind China’s Oil Trade with Iran and Russia",
+"uz": "Xitoyning Eron va Rossiya bilan neft savdosi ortida"
+}
+],
+"e": 847.2
+},
+{
+"t": 847.2,
+"k": "clip",
+"e": 849.6,
+"file": "dark_16cfa220.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 78.5
+}
+},
+{
+"t": 849.6,
+"k": "clip",
+"big": "Soya floti",
+"e": 851.8,
+"file": "dark_44b2f2bb.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 102
+}
+},
+{
+"t": 851.8,
+"k": "clip",
+"e": 854.2,
+"file": "dark_4cfe0a56.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 109
+}
+},
+{
+"t": 854.2,
+"k": "clip",
+"big": "“Choynak” zavodlari",
+"e": 857.0,
+"file": "tea_5e23cc63.mp4",
+"label": "Manba: TRT World / YouTube",
+"date": "Shandun, choynak zavodlari",
+"yt": {
+"id": "R1Kuew9eAzk",
+"at": 0.3
+}
+},
+{
+"t": 857.0,
+"k": "clip",
+"e": 859.2,
+"file": "tea_18d7f91a.mp4",
+"label": "Manba: TRT World / YouTube",
+"date": "Shandun, choynak zavodlari",
+"yt": {
+"id": "R1Kuew9eAzk",
+"at": 65.6
+}
+},
+{
+"t": 859.2,
+"k": "clip",
+"big": "Kunlun banki",
+"e": 864.5,
+"file": "kun_c6125a2f.mp4",
+"label": "Manba: Mint / YouTube",
+"yt": {
+"id": "ydZcz6HKvMw",
+"at": 26.4
+}
+},
+{
+"t": 864.5,
+"k": "clip",
+"e": 867.4,
+"file": "kun_957269d4.mp4",
+"label": "Manba: Mint / YouTube",
+"yt": {
+"id": "ydZcz6HKvMw",
+"at": 115.5
+}
+},
+{
+"t": 867.4,
+"k": "clip",
+"e": 870.2,
+"file": "dark_c7cfec60.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 120
+}
+},
+{
+"t": 870.2,
+"k": "clip",
+"e": 872.7,
+"file": "dark_c7d19f33.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 125.4
+}
+},
+{
+"t": 872.7,
+"k": "title",
+"no": "",
+"txt": "Ikkinchi maxfiy qurol: yuan",
+"e": 878.1,
+"file": "cny_ed7cd765.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 142.5
+}
+},
+{
+"t": 878.1,
+"k": "clip",
+"big": "Renminbi, ya’ni yuan",
+"e": 880.0,
+"file": "cny_0dcd8184.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 152.4
+}
+},
+{
+"t": 880.0,
+"k": "clip",
+"e": 882.8,
+"file": "ships_56a727b7.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 56
+}
+},
+{
+"t": 882.8,
+"k": "clip",
+"e": 885.5,
+"file": "f24_184b5e91.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 100.2
+}
+},
+{
+"t": 885.5,
+"k": "clip",
+"big": "Neft = dollar",
+"e": 889.2,
+"file": "usd_08e4fb67.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 12
+}
+},
+{
+"t": 889.2,
+"k": "clip",
+"e": 892.2,
+"file": "usd2_e1609b99.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 82
+}
+},
+{
+"t": 892.2,
+"k": "clip",
+"e": 895.0,
+"file": "eur_bba77819.mp4",
+"label": "Manba: European Central Bank / YouTube",
+"yt": {
+"id": "F_ZmLarKbEg",
+"at": 56.4
+}
+},
+{
+"t": 895.0,
+"k": "clip",
+"e": 898.1,
+"file": "yen_09b0db8e.mp4",
+"label": "Manba: Nippon TV News / YouTube",
+"yt": {
+"id": "FBBwSbyhyiI",
+"at": 23.4
+}
+},
+{
+"t": 898.1,
+"k": "clip",
+"e": 900.6,
+"file": "cny_3cb7bd9d.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 365.9
+}
+},
+{
+"t": 900.6,
+"k": "clip",
+"e": 902.7,
+"file": "eur_f28ae69a.mp4",
+"label": "Manba: European Central Bank / YouTube",
+"yt": {
+"id": "F_ZmLarKbEg",
+"at": 102.5
+}
+},
+{
+"t": 902.7,
+"k": "clip",
+"e": 905.0,
+"file": "usd_d894432b.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 21.7
+}
+},
+{
+"t": 905.0,
+"k": "clip",
+"e": 907.3,
+"file": "usd_fb03617a.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 159.2
+}
+},
+{
+"t": 907.3,
+"k": "clip",
+"e": 910.0,
+"file": "usd_2c9e8b1f.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 164.2
+}
+},
+{
+"t": 910.0,
+"k": "clip",
+"e": 913.3,
+"file": "usd2_8d7f85b8.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 59.8
+}
+},
+{
+"t": 913.3,
+"k": "flow",
+"title": "Dollar savdosi qayerdan o‘tadi?",
+"nodes": [
+{
+"t": "Xaridor",
+"s": "dollar to‘laydi",
+"at": 0.1
+},
+{
+"t": "AQSH banki",
+"s": "har bir o‘tkazma shu yerdan",
+"at": 1
+},
+{
+"t": "AQSH hukumati",
+"s": "xohlasa, bloklaydi",
+"at": 4
+},
+{
+"t": "Sotuvchi",
+"s": "dollar oladi yoki olmaydi",
+"at": 5.5
+}
+],
+"bad": 2,
+"e": 921.2
+},
+{
+"t": 921.2,
+"k": "clip",
+"e": 923.6,
+"file": "wsjt_bf9ad280.mp4",
+"label": "Manba: WSJ News / YouTube",
+"date": "2026",
+"yt": {
+"id": "8EjxEjzsFMk",
+"at": 45
+}
+},
+{
+"t": 923.6,
+"k": "clip",
+"e": 926.6,
+"file": "usd2_a5cf144f.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 70.9
+}
+},
+{
+"t": 926.6,
+"k": "clip",
+"e": 929.9,
+"file": "usd_ebfe6da3.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 103
+}
+},
+{
+"t": 929.9,
+"k": "clip",
+"e": 933.2,
+"file": "xp_ae7f0756.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 370
+}
+},
+{
+"t": 933.2,
+"k": "clip",
+"e": 936.3,
+"file": "cny_84592373.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 395
+}
+},
+{
+"t": 936.3,
+"k": "flow",
+"title": "Yuan savdosi qayerdan o‘tadi?",
+"nodes": [
+{
+"t": "Xitoy",
+"s": "yuan to‘laydi",
+"at": 0.1
+},
+{
+"t": "Kunlun banki",
+"s": "kichik, yashirin bank",
+"at": 0.9
+},
+{
+"t": "Eron",
+"s": "yuan oladi",
+"at": 1.8
+},
+{
+"t": "Xitoy tovari",
+"s": "yuan ortga qaytadi",
+"at": 3
+}
+],
+"e": 943.5
+},
+{
+"t": 943.5,
+"k": "clip",
+"e": 946.6,
+"file": "eur_78653a70.mp4",
+"label": "Manba: European Central Bank / YouTube",
+"yt": {
+"id": "F_ZmLarKbEg",
+"at": 112.7
+}
+},
+{
+"t": 946.6,
+"k": "clip",
+"e": 950.9,
+"file": "yen_94e7f804.mp4",
+"label": "Manba: Nippon TV News / YouTube",
+"yt": {
+"id": "FBBwSbyhyiI",
+"at": 57.7
+}
+},
+{
+"t": 950.9,
+"k": "clip",
+"e": 953.6,
+"file": "cny_3c472e6f.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 249
+}
+},
+{
+"t": 953.6,
+"k": "clip",
+"e": 956.5,
+"file": "kun_4b25a3ad.mp4",
+"label": "Manba: Mint / YouTube",
+"yt": {
+"id": "ydZcz6HKvMw",
+"at": 97.6
+}
+},
+{
+"t": 956.5,
+"k": "clip",
+"big": "Eng yirik eksportchi",
+"e": 959.8,
+"file": "yang_a89c148e.mp4",
+"label": "Manba: New China TV / YouTube",
+"date": "Yanshan porti",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 0.4
+}
+},
+{
+"t": 959.8,
+"k": "clip",
+"e": 962.6,
+"file": "ara_568a4f5e.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "PK7L9wRwr7c",
+"at": 17
+}
+},
+{
+"t": 962.6,
+"k": "clip",
+"e": 964.6,
+"file": "yen_211b5cdc.mp4",
+"label": "Manba: Nippon TV News / YouTube",
+"yt": {
+"id": "FBBwSbyhyiI",
+"at": 34.9
+}
+},
+{
+"t": 964.6,
+"k": "clip",
+"e": 967.0,
+"file": "eur_6ff6d35b.mp4",
+"label": "Manba: European Central Bank / YouTube",
+"yt": {
+"id": "F_ZmLarKbEg",
+"at": 174.2
+}
+},
+{
+"t": 967.0,
+"k": "map",
+"view": [
+[
+60,
+42,
+300
+],
+[
+70,
+42,
+320
+]
+],
+"hi": [
+"Japan",
+"Austria",
+"Belgium",
+"Bulgaria",
+"Croatia",
+"Cyprus",
+"Czechia",
+"Denmark",
+"Estonia",
+"Finland",
+"France",
+"Germany",
+"Greece",
+"Hungary",
+"Ireland",
+"Italy",
+"Latvia",
+"Lithuania",
+"Luxembourg",
+"Malta",
+"Netherlands",
+"Poland",
+"Portugal",
+"Romania",
+"Slovakia",
+"Slovenia",
+"Spain",
+"Sweden"
+],
+"hi2": [
+"China"
+],
+"title": "Yaponiya va Yevropa sanksiya tarafida",
+"e": 971.8
+},
+{
+"t": 971.8,
+"k": "clip",
+"e": 974.2,
+"file": "cny_2ea6cf0a.mp4",
+"label": "Manba: Factory China / YouTube",
+"yt": {
+"id": "NhLyWO6d2y8",
+"at": 279
+}
+},
+{
+"t": 974.2,
+"k": "clip",
+"big": "Ulkan chegirmalar",
+"e": 976.8,
+"file": "dark_cfb9c4bf.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 130.4
+}
+},
+{
+"t": 976.8,
+"k": "clip",
+"e": 979.2,
+"file": "tea_e31d66cf.mp4",
+"label": "Manba: TRT World / YouTube",
+"date": "Shandun, choynak zavodlari",
+"yt": {
+"id": "R1Kuew9eAzk",
+"at": 140.9
+}
+},
+{
+"t": 979.2,
+"k": "clip",
+"big": "1 mlrd barreldan ortiq",
+"e": 982.4,
+"file": "dong_6df9c119.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 5
+}
+},
+{
+"t": 982.4,
+"k": "clip",
+"e": 985.4,
+"file": "shan_ff7b1215.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 178.5
+}
+},
+{
+"t": 985.4,
+"k": "clip",
+"e": 988.4,
+"file": "daxie_c0402115.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 163
+}
+},
+{
+"t": 988.4,
+"k": "clip",
+"e": 991.6,
+"file": "ning_a34e3de6.mp4",
+"label": "Manba: CGTN Global Watch / YouTube",
+"date": "Ningbo-Chjoushan porti",
+"yt": {
+"id": "z_PdOZZR6BE",
+"at": 10.2
+}
+},
+{
+"t": 991.6,
+"k": "bars",
+"title": "Xitoy buni shunday qildi",
+"unit": "mln barrel / kun, matndagi taxminiy hisob",
+"items": [
+{
+"n": "Jami qisqarish",
+"v": 5.5,
+"txt": "5,5",
+"col": "red",
+"at": 0
+},
+{
+"n": "Eksport taqig‘i",
+"v": 0.5,
+"txt": "~0,5",
+"at": 0.8
+},
+{
+"n": "Ko‘mir",
+"v": 0.5,
+"txt": "~0,5",
+"at": 1.2
+},
+{
+"n": "Transport",
+"v": 0.5,
+"txt": "~0,5",
+"at": 1.6
+},
+{
+"n": "Maxfiy zaxira",
+"v": 4,
+"txt": "~4",
+"at": 2.2
+}
+],
+"e": 998.2
+},
+{
+"t": 998.2,
+"k": "clip",
+"e": 1001.3,
+"file": "wsjt_000fd52f.mp4",
+"label": "Manba: WSJ News / YouTube",
+"date": "2026",
+"yt": {
+"id": "8EjxEjzsFMk",
+"at": 60
+}
+},
+{
+"t": 1001.3,
+"k": "title",
+"no": "2-bob",
+"txt": "Nima uchun?",
+"e": 1006.2,
+"file": "wh2_39781985.mp4",
+"label": "Manba: The White House / YouTube",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 0.2
+}
+},
+{
+"t": 1006.2,
+"k": "clip",
+"e": 1007.9,
+"file": "wh2_c055505e.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 9.2
+}
+},
+{
+"t": 1007.9,
+"k": "big",
+"txt": "Va nega mutlaqo\njimjitlikda?",
+"e": 1011.0
+},
+{
+"t": 1011.0,
+"k": "clip",
+"big": "To‘rtta nazariya",
+"e": 1014.2,
+"file": "wh2_5f109ca2.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 35.1
+}
+},
+{
+"t": 1014.2,
+"k": "clip",
+"e": 1016.8,
+"file": "wh2_a4eb5765.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 32.5
+}
+},
+{
+"t": 1016.8,
+"k": "list",
+"title": "Avval ikkita noto‘g‘ri taxmin",
+"items": [
+"Xitoy o‘zini qimmat neftdan himoya qildi",
+"Bu yumshoq kuch, obro’ uchun edi"
+],
+"on": -1,
+"e": 1021.7
+},
+{
+"t": 1021.7,
+"k": "list",
+"title": "Avval ikkita noto‘g‘ri taxmin",
+"items": [
+"Xitoy o‘zini qimmat neftdan himoya qildi",
+"Bu yumshoq kuch, obro’ uchun edi"
+],
+"on": 0,
+"e": 1025.0
+},
+{
+"t": 1025.0,
+"k": "clip",
+"e": 1028.6,
+"file": "jpn_811f575b.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Yaponiya, 2026",
+"yt": {
+"id": "kXL3FoVKTVU",
+"at": 58
+}
+},
+{
+"t": 1028.6,
+"k": "clip",
+"e": 1032.0,
+"file": "shan_86c3500c.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 132.8
+}
+},
+{
+"t": 1032.0,
+"k": "big",
+"num": 74,
+"txt": "Xitoy zaxirasini to‘ldirishning o‘rtacha narxi",
+"pre": "$",
+"src": "Raqam: diktor matni bo‘yicha",
+"e": 1038.4
+},
+{
+"t": 1038.4,
+"k": "chart",
+"from": "2026-02-02",
+"to": "2026-08-14",
+"title": "Narx 74 dollardan ham pastga tushgan",
+"ref": {
+"v": 74,
+"txt": "$74"
+},
+"e": 1045.0
+},
+{
+"t": 1045.0,
+"k": "clip",
+"e": 1048.0,
+"file": "refi_5394f9b8.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"yt": {
+"id": "Y8mlaogPJls",
+"at": 8.3
+}
+},
+{
+"t": 1048.0,
+"k": "clip",
+"e": 1052.2,
+"file": "dong_ded29c23.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 19
+}
+},
+{
+"t": 1052.2,
+"k": "big",
+"txt": "Lekin ular\nsotib olishmadi.",
+"e": 1053.8
+},
+{
+"t": 1053.8,
+"k": "clip",
+"e": 1055.8,
+"file": "daxie_1db12fda.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 189
+}
+},
+{
+"t": 1055.8,
+"k": "clip",
+"e": 1058.4,
+"file": "npc_dc13f872.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 38.6
+}
+},
+{
+"t": 1058.4,
+"k": "list",
+"title": "Avval ikkita noto‘g‘ri taxmin",
+"items": [
+"Xitoy o‘zini qimmat neftdan himoya qildi",
+"Bu yumshoq kuch, obro’ uchun edi"
+],
+"on": 1,
+"e": 1064.0
+},
+{
+"t": 1064.0,
+"k": "clip",
+"e": 1066.0,
+"file": "ara_1c0a0dc9.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "PK7L9wRwr7c",
+"at": 20.2
+}
+},
+{
+"t": 1066.0,
+"k": "map",
+"view": [
+[
+112,
+20,
+600
+],
+[
+112,
+15,
+700
+]
+],
+"hi": [
+"Vietnam",
+"Philippines",
+"Indonesia",
+"Malaysia",
+"Thailand",
+"Myanmar",
+"Cambodia",
+"Laos",
+"South Korea",
+"Japan"
+],
+"hi2": [
+"China"
+],
+"title": "Taqiq qo‘shnilarga zarba berdi",
+"e": 1070.4
+},
+{
+"t": 1070.4,
+"k": "clip",
+"e": 1072.8,
+"file": "nbc_6d8ee852.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 16
+}
+},
+{
+"t": 1072.8,
+"k": "clip",
+"e": 1075.3,
+"file": "indq_7e1f437a.mp4",
+"label": "Manba: Reuters / YouTube",
+"date": "Hindiston, mart 2026",
+"yt": {
+"id": "edIr9jw3aEg",
+"at": 10
+}
+},
+{
+"t": 1075.3,
+"k": "clip",
+"big": "Hammasi sir edi",
+"e": 1078.7,
+"file": "npc_4fe11cf5.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 48.6
+}
+},
+{
+"t": 1078.7,
+"k": "clip",
+"e": 1081.8,
+"file": "xp_078cedf0.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 822
+}
+},
+{
+"t": 1081.8,
+"k": "clip",
+"e": 1085.0,
+"file": "bj_ce720347.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 50.6
+}
+},
+{
+"t": 1085.0,
+"k": "list",
+"title": "Mantiqiy to‘rtta nazariya",
+"items": [
+"Tayvan va Malakka",
+"Trampga bosim",
+"Eksport iqtisodiyoti",
+"Narx quroli"
+],
+"on": -1,
+"e": 1089.2
+},
+{
+"t": 1089.2,
+"k": "title",
+"no": "1-nazariya",
+"txt": "Tayvan",
+"e": 1092.3,
+"file": "pla1_93bccaaf.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"yt": {
+"id": "a3C1x2TWD8o",
+"at": 46.3
+}
+},
+{
+"t": 1092.3,
+"k": "map",
+"view": [
+[
+53,
+27,
+1500
+],
+[
+56,
+26.4,
+3000
+]
+],
+"hi": [
+"Iran"
+],
+"pts": [
+{
+"ll": [
+56.45,
+26.55
+],
+"txt": "Hurmuz: dunyo neftining 20 %",
+"at": 0.3
+}
+],
+"e": 1096.1
+},
+{
+"t": 1096.1,
+"k": "map",
+"view": [
+[
+104,
+8,
+900
+],
+[
+101,
+3.5,
+2400
+]
+],
+"hi2": [
+"Malaysia",
+"Singapore",
+"Indonesia"
+],
+"routes": [
+{
+"pts": [
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+106.5,
+6
+]
+],
+"at": 0.4
+}
+],
+"pts": [
+{
+"ll": [
+100.5,
+3
+],
+"txt": "Malakka bo‘g‘ozi",
+"at": 0.5,
+"side": "l"
+}
+],
+"e": 1099.6
+},
+{
+"t": 1099.6,
+"k": "clip",
+"e": 1101.8,
+"file": "mal_0aabb155.mp4",
+"label": "Manba: Royal Australian Navy / YouTube",
+"date": "Malakka bo‘g‘ozi",
+"yt": {
+"id": "gqj-Zj8RES0",
+"at": 2
+}
+},
+{
+"t": 1101.8,
+"k": "big",
+"num": 80,
+"txt": "Xitoy nefti shu bo‘g‘ozdan o‘tadi",
+"suf": "%",
+"src": "Raqam: diktor matni bo‘yicha",
+"e": 1105.2
+},
+{
+"t": 1105.2,
+"k": "clip",
+"e": 1108.0,
+"file": "navy_849eab07.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 18.6
+}
+},
+{
+"t": 1108.0,
+"k": "clip",
+"e": 1110.8,
+"file": "navy_503cd496.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 53.6
+}
+},
+{
+"t": 1110.8,
+"k": "map",
+"view": [
+[
+104,
+8,
+900
+],
+[
+102,
+4,
+1700
+]
+],
+"hi2": [
+"Malaysia",
+"Singapore",
+"Indonesia"
+],
+"routes": [
+{
+"pts": [
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+106.5,
+6
+]
+],
+"at": 0.1,
+"col": "red"
+}
+],
+"cut": [
+100.5,
+3
+],
+"title": "Malakkani yopish",
+"e": 1114.9
+},
+{
+"t": 1114.9,
+"k": "clip",
+"e": 1118.2,
+"file": "navy_33d986bc.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 130.4
+}
+},
+{
+"t": 1118.2,
+"k": "clip",
+"e": 1121.8,
+"file": "pla1_33a78e5f.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "a3C1x2TWD8o",
+"at": 26
+}
+},
+{
+"t": 1121.8,
+"k": "clip",
+"e": 1125.4,
+"file": "mal_686979a0.mp4",
+"label": "Manba: Royal Australian Navy / YouTube",
+"date": "Malakka bo‘g‘ozi",
+"yt": {
+"id": "gqj-Zj8RES0",
+"at": 9.5
+}
+},
+{
+"t": 1125.4,
+"k": "map",
+"view": [
+[
+82,
+16,
+560
+],
+[
+86,
+14,
+620
+]
+],
+"hi": [
+"Iran"
+],
+"hi2": [
+"China"
+],
+"routes": [
+{
+"pts": [
+[
+49.9,
+28.6
+],
+[
+51.5,
+27.2
+],
+[
+54.2,
+25.9
+],
+[
+55.9,
+26.35
+],
+[
+56.5,
+26.5
+],
+[
+57.0,
+25.6
+],
+[
+59.5,
+24
+],
+[
+66,
+18
+],
+[
+76,
+7.2
+],
+[
+80.5,
+5.3
+],
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+108,
+8
+],
+[
+112,
+15
+],
+[
+118,
+21.5
+],
+[
+121.5,
+27
+]
+],
+"at": 0.1
+}
+],
+"pts": [
+{
+"ll": [
+100.5,
+3
+],
+"txt": "Malakka",
+"at": 1
+}
+],
+"title": "“Malakka dilemmasi”",
+"e": 1130.4
+},
+{
+"t": 1130.4,
+"k": "clip",
+"e": 1133.1,
+"file": "ships_74b70825.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 30
+}
+},
+{
+"t": 1133.1,
+"k": "clip",
+"big": "1. Shamol va quyosh: bajarildi",
+"e": 1136.1,
+"file": "wind_2b146dbd.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "Guandun",
+"yt": {
+"id": "gqUqSQXk-ZM",
+"at": 6
+}
+},
+{
+"t": 1136.1,
+"k": "clip",
+"big": "2. Ko‘mir: bajarildi",
+"e": 1138.2,
+"file": "coal_07351831.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "Sichuan",
+"yt": {
+"id": "rgPExAuxG5w",
+"at": 15.4
+}
+},
+{
+"t": 1138.2,
+"k": "clip",
+"big": "3. Ulkan zaxira",
+"e": 1141.4,
+"file": "shan_9b362390.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 42.8
+}
+},
+{
+"t": 1141.4,
+"k": "clip",
+"e": 1144.5,
+"file": "daxie_b8dc6ca4.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 103.2
+}
+},
+{
+"t": 1144.5,
+"k": "clip",
+"e": 1147.5,
+"file": "dong_0df357ec.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 12.8
+}
+},
+{
+"t": 1147.5,
+"k": "clip",
+"e": 1150.4,
+"file": "pla2_b660ed5e.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "uLdZZ599nbs",
+"at": 16.4
+}
+},
+{
+"t": 1150.4,
+"k": "clip",
+"e": 1153.2,
+"file": "pla2_e28b6774.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "uLdZZ599nbs",
+"at": 21.9
+}
+},
+{
+"t": 1153.2,
+"k": "clip",
+"e": 1155.0,
+"file": "npc_92af8453.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 53.5
+}
+},
+{
+"t": 1155.0,
+"k": "clip",
+"e": 1157.4,
+"file": "pla1_cdd2f995.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "a3C1x2TWD8o",
+"at": 76.9
+}
+},
+{
+"t": 1157.4,
+"k": "clip",
+"e": 1160.2,
+"file": "tpe_7623ded1.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "oom_OnF45UA",
+"at": 5.6
+}
+},
+{
+"t": 1160.2,
+"k": "clip",
+"e": 1163.8,
+"file": "pla1_c59dd868.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "a3C1x2TWD8o",
+"at": 51.4
+}
+},
+{
+"t": 1163.8,
+"k": "title",
+"no": "2-nazariya",
+"txt": "Trampga bosim",
+"e": 1167.5,
+"file": "wh2_958678a0.mp4",
+"label": "Manba: The White House / YouTube",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 2.2
+}
+},
+{
+"t": 1167.5,
+"k": "clip",
+"lt": {
+"name": "Tramp va Si Szinpin",
+"role": "Pekin, may 2026"
+},
+"e": 1170.9,
+"file": "wh2_a2c9f8a0.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 7.8
+}
+},
+{
+"t": 1170.9,
+"k": "clip",
+"e": 1173.6,
+"file": "wh2_36e44e45.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 26.8
+}
+},
+{
+"t": 1173.6,
+"k": "clip",
+"e": 1176.2,
+"file": "wh2_c2aa464c.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 17.9
+}
+},
+{
+"t": 1176.2,
+"k": "clip",
+"e": 1179.2,
+"file": "tx_7b688512.mp4",
+"label": "Manba: Bloomberg News / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "3rQXY0MRB0U",
+"at": 0.2
+}
+},
+{
+"t": 1179.2,
+"k": "clip",
+"e": 1181.4,
+"file": "wh2_b9ede391.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "R_2Ue6hkRqA",
+"at": 37.4
+}
+},
+{
+"t": 1181.4,
+"k": "clip",
+"e": 1183.6,
+"file": "tx_128c49d9.mp4",
+"label": "Manba: Bloomberg News / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "3rQXY0MRB0U",
+"at": 35.2
+}
+},
+{
+"t": 1183.6,
+"k": "clip",
+"e": 1187.9,
+"file": "wsjt_d69f101f.mp4",
+"label": "Manba: WSJ News / YouTube",
+"date": "2026",
+"yt": {
+"id": "8EjxEjzsFMk",
+"at": 68
+}
+},
+{
+"t": 1187.9,
+"k": "big",
+"txt": "Buni hech kim\nisbotlay olmaydi.",
+"e": 1190.4
+},
+{
+"t": 1190.4,
+"k": "clip",
+"e": 1193.0,
+"file": "thaad_f77f7488.mp4",
+"label": "Manba: MBN News / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "2q7531PAWIo",
+"at": 21
+}
+},
+{
+"t": 1193.0,
+"k": "clip",
+"e": 1195.6,
+"file": "thaad_69ee9203.mp4",
+"label": "Manba: MBN News / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "2q7531PAWIo",
+"at": 53.6
+}
+},
+{
+"t": 1195.6,
+"k": "clip",
+"e": 1198.0,
+"file": "thaad_a71eb29e.mp4",
+"label": "Manba: MBN News / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "2q7531PAWIo",
+"at": 79.6
+}
+},
+{
+"t": 1198.0,
+"k": "clip",
+"e": 1200.6,
+"file": "thaad_9638a040.mp4",
+"label": "Manba: MBN News / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "2q7531PAWIo",
+"at": 109.6
+}
+},
+{
+"t": 1200.6,
+"k": "list",
+"title": "Mantiqiy to‘rtta nazariya",
+"items": [
+"Tayvan va Malakka",
+"Trampga bosim",
+"Eksport iqtisodiyoti",
+"Narx quroli"
+],
+"on": 1,
+"e": 1206.1
+},
+{
+"t": 1206.1,
+"k": "clip",
+"e": 1209.2,
+"file": "bj_2768a69c.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 46
+}
+},
+{
+"t": 1209.2,
+"k": "clip",
+"e": 1212.0,
+"file": "spr_2e00f0e9.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 12
+}
+},
+{
+"t": 1212.0,
+"k": "clip",
+"e": 1215.4,
+"file": "usgas_69a611fb.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "AQSH, 2026",
+"yt": {
+"id": "XenHOidRFq4",
+"at": 43
+}
+},
+{
+"t": 1215.4,
+"k": "title",
+"no": "3-nazariya",
+"txt": "Eksport iqtisodiyoti",
+"e": 1220.0,
+"file": "yang_058b7194.mp4",
+"label": "Manba: New China TV / YouTube",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 32.8
+}
+},
+{
+"t": 1220.0,
+"k": "clip",
+"e": 1222.2,
+"file": "su7_76bc95e4.mp4",
+"label": "Manba: OTOFOOTAGE / YouTube",
+"date": "Xiaomi SU7 zavodi",
+"yt": {
+"id": "FxVdWbPAl0I",
+"at": 90.8
+}
+},
+{
+"t": 1222.2,
+"k": "clip",
+"e": 1224.6,
+"file": "roro_46e9e087.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "2025",
+"yt": {
+"id": "r2wdl70LR8U",
+"at": 25.2
+}
+},
+{
+"t": 1224.6,
+"k": "clip",
+"e": 1226.9,
+"file": "nev_ca30bccf.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "KNKpnvTJEX8",
+"at": 70.2
+}
+},
+{
+"t": 1226.9,
+"k": "map",
+"view": [
+[
+60,
+25,
+300
+],
+[
+60,
+25,
+320
+]
+],
+"hi": [
+"India",
+"Japan",
+"South Korea",
+"Vietnam",
+"Thailand",
+"Philippines",
+"Indonesia",
+"Malaysia",
+"Pakistan",
+"Bangladesh",
+"Austria",
+"Belgium",
+"Bulgaria",
+"Croatia",
+"Cyprus",
+"Czechia",
+"Denmark",
+"Estonia",
+"Finland",
+"France",
+"Germany",
+"Greece",
+"Hungary",
+"Ireland",
+"Italy",
+"Latvia",
+"Lithuania",
+"Luxembourg",
+"Malta",
+"Netherlands",
+"Poland",
+"Portugal",
+"Romania",
+"Slovakia",
+"Slovenia",
+"Spain",
+"Sweden",
+"United Kingdom"
+],
+"hi2": [
+"China"
+],
+"title": "Neft shokida yiqiladigan bozorlar",
+"e": 1232.4
+},
+{
+"t": 1232.4,
+"k": "clip",
+"e": 1234.6,
+"file": "cnnq_ff32aa1d.mp4",
+"label": "Manba: CNN / YouTube",
+"date": "2026",
+"yt": {
+"id": "Uu5KHAMtBL0",
+"at": 31
+}
+},
+{
+"t": 1234.6,
+"k": "clip",
+"e": 1236.9,
+"file": "jpn_64ef51db.mp4",
+"label": "Manba: Al Jazeera English / YouTube",
+"date": "Yaponiya, 2026",
+"yt": {
+"id": "kXL3FoVKTVU",
+"at": 77
+}
+},
+{
+"t": 1236.9,
+"k": "clip",
+"e": 1239.0,
+"file": "frq_ecbc30b0.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "Fransiya, 2026",
+"yt": {
+"id": "nDD3__j5ZKI",
+"at": 108
+}
+},
+{
+"t": 1239.0,
+"k": "clip",
+"e": 1241.0,
+"file": "ning_9aa2f0b8.mp4",
+"label": "Manba: CGTN Global Watch / YouTube",
+"date": "Ningbo-Chjoushan porti",
+"yt": {
+"id": "z_PdOZZR6BE",
+"at": 5.2
+}
+},
+{
+"t": 1241.0,
+"k": "clip",
+"e": 1244.0,
+"file": "yang_be98f7e3.mp4",
+"label": "Manba: New China TV / YouTube",
+"date": "Yanshan porti",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 53.8
+}
+},
+{
+"t": 1244.0,
+"k": "clip",
+"e": 1247.2,
+"file": "yang_c1038123.mp4",
+"label": "Manba: New China TV / YouTube",
+"date": "Yanshan porti",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 61.5
+}
+},
+{
+"t": 1247.2,
+"k": "clip",
+"e": 1251.6,
+"file": "roro_f32ff04b.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "2025",
+"yt": {
+"id": "r2wdl70LR8U",
+"at": 35
+}
+},
+{
+"t": 1251.6,
+"k": "list",
+"title": "Mantiqiy to‘rtta nazariya",
+"items": [
+"Tayvan va Malakka",
+"Trampga bosim",
+"Eksport iqtisodiyoti",
+"Narx quroli"
+],
+"on": 2,
+"e": 1255.7
+},
+{
+"t": 1255.7,
+"k": "title",
+"no": "4-nazariya",
+"txt": "Narx quroli",
+"e": 1262.1,
+"file": "shan_6b92c5f6.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 118.9
+}
+},
+{
+"t": 1262.1,
+"k": "clip",
+"lt": {
+"name": "Xavier Blas",
+"role": "Bloomberg Opinion, energetika kolumnisti"
+},
+"e": 1265.3,
+"file": "blas_214e9fae.mp4",
+"label": "Arxiv: Bloomberg Television / YouTube",
+"yt": {
+"id": "3uDnR2yAZEw",
+"at": 89.2
+}
+},
+{
+"t": 1265.3,
+"k": "headline",
+"items": [
+{
+"pub": "Bloomberg / Zero",
+"date": "2026",
+"title": "The Iran war revealed that China has a new oil weapon",
+"uz": "Eron urushi Xitoyning yangi neft qurolini ko‘rsatdi"
+}
+],
+"e": 1270.2
+},
+{
+"t": 1270.2,
+"k": "clip",
+"big": "1973",
+"e": 1273.6,
+"file": "g73us_86f14181.mp4",
+"label": "Arxiv: King Rose Archives / YouTube",
+"date": "1973-1974",
+"yt": {
+"id": "4uO95f7G5sc",
+"at": 240.4
+}
+},
+{
+"t": 1273.6,
+"k": "clip",
+"e": 1276.0,
+"file": "g73ap_23c4eaab.mp4",
+"label": "Arxiv: AP Archive / YouTube",
+"date": "1973",
+"yt": {
+"id": "Va0DXdTbPQ8",
+"at": 0.4
+}
+},
+{
+"t": 1276.0,
+"k": "clip",
+"e": 1278.6,
+"file": "g73us_44138c60.mp4",
+"label": "Arxiv: King Rose Archives / YouTube",
+"date": "1973-1974",
+"yt": {
+"id": "4uO95f7G5sc",
+"at": 315.5
+}
+},
+{
+"t": 1278.6,
+"k": "clip",
+"e": 1281.2,
+"file": "g73uk_9a88527c.mp4",
+"label": "Arxiv: British Movietone / YouTube",
+"date": "1973",
+"yt": {
+"id": "a_ZwFpahxYE",
+"at": 20.6
+}
+},
+{
+"t": 1281.2,
+"k": "clip",
+"e": 1283.7,
+"file": "g73us_33eaa940.mp4",
+"label": "Arxiv: King Rose Archives / YouTube",
+"date": "1973-1974",
+"yt": {
+"id": "4uO95f7G5sc",
+"at": 460.7
+}
+},
+{
+"t": 1283.7,
+"k": "big",
+"num": 5,
+"txt": "dunyo talabining besh foizi: yoqib-o‘chirsa bo‘ladigan tugma",
+"suf": "%",
+"e": 1288.6
+},
+{
+"t": 1288.6,
+"k": "clip",
+"e": 1291.0,
+"file": "shan_a065980e.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 93.4
+}
+},
+{
+"t": 1291.0,
+"k": "map",
+"view": [
+[
+75,
+28,
+420
+],
+[
+78,
+28,
+460
+]
+],
+"hi2": [
+"Saudi Arabia",
+"China"
+],
+"title": "Saudiya darajasidagi ta’sir",
+"e": 1296.2
+},
+{
+"t": 1296.2,
+"k": "clip",
+"e": 1298.6,
+"file": "aram_4435de79.mp4",
+"label": "Manba: Aramco / YouTube",
+"yt": {
+"id": "3Rw8oc70Ow0",
+"at": 36.5
+}
+},
+{
+"t": 1298.6,
+"k": "clip",
+"e": 1301.4,
+"file": "ships_d2e6b043.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 33
+}
+},
+{
+"t": 1301.4,
+"k": "clip",
+"e": 1304.6,
+"file": "nbc_bda1ad78.mp4",
+"label": "Manba: NBC News / YouTube",
+"date": "2026",
+"yt": {
+"id": "0iMdSJPM6Y8",
+"at": 165
+}
+},
+{
+"t": 1304.6,
+"k": "list",
+"title": "Barchasida haqiqat bor",
+"items": [
+"Tayvan va Malakka",
+"Trampga bosim",
+"Eksport iqtisodiyoti",
+"Narx quroli"
+],
+"on": -1,
+"done": true,
+"e": 1309.9
+},
+{
+"t": 1309.9,
+"k": "clip",
+"e": 1314.0,
+"file": "npc_3a85a77f.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 5.2
+}
+},
+{
+"t": 1314.0,
+"k": "clip",
+"e": 1319.1,
+"file": "xp_955c8a3f.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 586.8
+}
+},
+{
+"t": 1319.1,
+"k": "title",
+"no": "3-bob",
+"txt": "Dunyoda nima o‘zgardi?",
+"e": 1323.9,
+"file": "bj_e94cbd26.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 8.5
+}
+},
+{
+"t": 1323.9,
+"k": "map",
+"view": [
+[
+104,
+8,
+900
+],
+[
+106,
+12,
+820
+]
+],
+"hi2": [
+"China"
+],
+"routes": [
+{
+"pts": [
+[
+93,
+5.9
+],
+[
+97.5,
+5.2
+],
+[
+100.5,
+3
+],
+[
+103.4,
+1.2
+],
+[
+104.6,
+1.8
+],
+[
+106.5,
+6
+],
+[
+112,
+15
+],
+[
+118,
+21.5
+]
+],
+"at": 0.2
+}
+],
+"pts": [
+{
+"ll": [
+100.5,
+3
+],
+"txt": "Malakka",
+"at": 0.5,
+"side": "l"
+}
+],
+"title": "Malakka tahdidi kuchsizlandi",
+"e": 1328.8
+},
+{
+"t": 1328.8,
+"k": "clip",
+"e": 1331.6,
+"file": "navy_8a37e529.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 37.6
+}
+},
+{
+"t": 1331.6,
+"k": "clip",
+"e": 1334.6,
+"file": "navy_665979cf.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 69.6
+}
+},
+{
+"t": 1334.6,
+"k": "clip",
+"e": 1338.0,
+"file": "pla2_5b7eb7e2.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "uLdZZ599nbs",
+"at": 48.4
+}
+},
+{
+"t": 1338.0,
+"k": "clip",
+"e": 1341.6,
+"file": "pla1_504c18f9.mp4",
+"label": "Manba: CCTV+ / YouTube",
+"date": "dekabr 2025",
+"yt": {
+"id": "a3C1x2TWD8o",
+"at": 66.8
+}
+},
+{
+"t": 1341.6,
+"k": "chart",
+"from": "2026-02-02",
+"to": "2026-08-14",
+"title": "Narx ustidan yangi nazorat",
+"e": 1346.6
+},
+{
+"t": 1346.6,
+"k": "clip",
+"e": 1349.0,
+"file": "f24_15b7d7ba.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 52
+}
+},
+{
+"t": 1349.0,
+"k": "clip",
+"e": 1351.6,
+"file": "nca_c1102ea3.mp4",
+"label": "Manba: news.com.au / YouTube",
+"date": "2026",
+"yt": {
+"id": "rZdUuTN7tzg",
+"at": 74.6
+}
+},
+{
+"t": 1351.6,
+"k": "clip",
+"e": 1356.2,
+"file": "xp_d2545b86.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 534
+}
+},
+{
+"t": 1356.2,
+"k": "clip",
+"e": 1359.2,
+"file": "wh1_88cb12af.mp4",
+"label": "Manba: The White House / YouTube",
+"date": "may 2026",
+"yt": {
+"id": "PmypsMDxbSA",
+"at": 30
+}
+},
+{
+"t": 1359.2,
+"k": "clip",
+"e": 1362.5,
+"file": "cbst_0b9fb07e.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"date": "2026",
+"yt": {
+"id": "-pF-1Rbnqlw",
+"at": 55
+}
+},
+{
+"t": 1362.5,
+"k": "clip",
+"e": 1365.3,
+"file": "ukr_f26edd75.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Kiyev, 2022",
+"yt": {
+"id": "mBaBrX1Tu0w",
+"at": 40.3
+}
+},
+{
+"t": 1365.3,
+"k": "clip",
+"e": 1369.6,
+"file": "xp_bf9be3f9.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 500
+}
+},
+{
+"t": 1369.6,
+"k": "headline",
+"items": [
+{
+"pub": "Columbia SIPA, CGEP",
+"date": "2026",
+"title": "How Xi Jinping Turned Oil From a Weakness Into a Geopolitical Weapon",
+"uz": "Si Szinpin neftni zaiflikdan qurolga aylantirdi"
+}
+],
+"e": 1374.1
+},
+{
+"t": 1374.1,
+"k": "clip",
+"e": 1377.3,
+"file": "irn_bacee334.mp4",
+"label": "Manba: DRM News / YouTube",
+"date": "Tehron, 2026",
+"yt": {
+"id": "EiAIScvPYl8",
+"at": 0.4
+}
+},
+{
+"t": 1377.3,
+"k": "clip",
+"e": 1381.1,
+"file": "npc_52d1921f.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 10
+}
+},
+{
+"t": 1381.1,
+"k": "map",
+"view": [
+[
+10,
+42,
+290
+],
+[
+10,
+42,
+310
+]
+],
+"hi2": [
+"United States of America",
+"Saudi Arabia",
+"Russia"
+],
+"pts": [
+{
+"ll": [
+-98,
+39
+],
+"txt": "AQSH",
+"at": 3.6
+},
+{
+"ll": [
+45,
+24
+],
+"txt": "Saudiya Arabistoni",
+"at": 4.4
+},
+{
+"ll": [
+95,
+62
+],
+"txt": "Rossiya",
+"at": 5.2,
+"side": "l"
+}
+],
+"title": "Eski neft qudratlari",
+"e": 1389.3
+},
+{
+"t": 1389.3,
+"k": "clip",
+"e": 1391.8,
+"file": "navy_35835b3e.mp4",
+"label": "Manba: U.S. Navy / YouTube",
+"yt": {
+"id": "D-1cV9wvJ_U",
+"at": 46.3
+}
+},
+{
+"t": 1391.8,
+"k": "clip",
+"e": 1394.4,
+"file": "usd_c86b1289.mp4",
+"label": "Manba: C-SPAN / YouTube",
+"yt": {
+"id": "Nj4Kk_ykJhU",
+"at": 178.3
+}
+},
+{
+"t": 1394.4,
+"k": "clip",
+"big": "OPEK",
+"e": 1397.2,
+"file": "opec_cf8fbd14.mp4",
+"label": "Manba: OPEC Secretariat / YouTube",
+"date": "Vena, 2026",
+"yt": {
+"id": "6CIao_IgKWE",
+"at": 16.2
+}
+},
+{
+"t": 1397.2,
+"k": "clip",
+"e": 1400.1,
+"file": "opec_69369e0e.mp4",
+"label": "Manba: OPEC Secretariat / YouTube",
+"date": "Vena, 2026",
+"yt": {
+"id": "6CIao_IgKWE",
+"at": 40.6
+}
+},
+{
+"t": 1400.1,
+"k": "clip",
+"e": 1403.0,
+"file": "f24t_cefb1568.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "WE-DkZb50-I",
+"at": 54
+}
+},
+{
+"t": 1403.0,
+"k": "clip",
+"e": 1406.9,
+"file": "druz_0cf5d541.mp4",
+"label": "Manba: DW News / YouTube",
+"yt": {
+"id": "ty_-VZLvDOQ",
+"at": 1
+}
+},
+{
+"t": 1406.9,
+"k": "big",
+"txt": "Bu davr tugayapti.",
+"e": 1409.6
+},
+{
+"t": 1409.6,
+"k": "clip",
+"e": 1412.3,
+"file": "spr_e2f90943.mp4",
+"label": "Manba: The Wall Street Journal / YouTube",
+"yt": {
+"id": "6mWeBUi44r0",
+"at": 250
+}
+},
+{
+"t": 1412.3,
+"k": "clip",
+"e": 1415.0,
+"file": "cent_1d97353d.mp4",
+"label": "Manba: AP / US CENTCOM / YouTube",
+"date": "2026",
+"yt": {
+"id": "_s_RB3JbQ2o",
+"at": 30.4
+}
+},
+{
+"t": 1415.0,
+"k": "clip",
+"e": 1417.4,
+"file": "f24_cbb98f7e.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 38.8
+}
+},
+{
+"t": 1417.4,
+"k": "clip",
+"e": 1419.8,
+"file": "dark_b3861cce.mp4",
+"label": "Manba: CBS Evening News / YouTube",
+"yt": {
+"id": "f5r05zAgQlg",
+"at": 96.5
+}
+},
+{
+"t": 1419.8,
+"k": "clip",
+"e": 1421.8,
+"file": "f24t_f27e4eee.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "WE-DkZb50-I",
+"at": 96
+}
+},
+{
+"t": 1421.8,
+"k": "clip",
+"e": 1425.4,
+"file": "xp_557e6577.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 651
+}
+},
+{
+"t": 1425.4,
+"k": "title",
+"no": "",
+"txt": "Ularning o‘rnini kim egalladi?",
+"e": 1427.8
+},
+{
+"t": 1427.8,
+"k": "map",
+"view": [
+[
+53,
+32,
+900
+],
+[
+53,
+31,
+1500
+]
+],
+"hi": [
+"Iran"
+],
+"title": "1. Eron",
+"e": 1432.4
+},
+{
+"t": 1432.4,
+"k": "clip",
+"e": 1434.1,
+"file": "f24_2ff1e2f8.mp4",
+"label": "Manba: France 24 / YouTube",
+"date": "2026",
+"yt": {
+"id": "AOIdkj7CQJg",
+"at": 25.4
+}
+},
+{
+"t": 1434.1,
+"k": "clip",
+"e": 1436.8,
+"file": "irn_02df143b.mp4",
+"label": "Manba: DRM News / YouTube",
+"date": "Tehron, 2026",
+"yt": {
+"id": "EiAIScvPYl8",
+"at": 4.2
+}
+},
+{
+"t": 1436.8,
+"k": "clip",
+"big": "20 % ni to‘xtata oladi",
+"e": 1439.6,
+"file": "ships_f9bc2a70.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 37.2
+}
+},
+{
+"t": 1439.6,
+"k": "clip",
+"e": 1442.5,
+"file": "irn_fc97412c.mp4",
+"label": "Manba: DRM News / YouTube",
+"date": "Tehron, 2026",
+"yt": {
+"id": "EiAIScvPYl8",
+"at": 51.4
+}
+},
+{
+"t": 1442.5,
+"k": "map",
+"view": [
+[
+104,
+33,
+480
+],
+[
+104,
+35,
+720
+]
+],
+"hi2": [
+"China"
+],
+"title": "2. Xitoy",
+"e": 1445.5
+},
+{
+"t": 1445.5,
+"k": "clip",
+"e": 1447.6,
+"file": "ref2_e84c6930.mp4",
+"label": "Manba: ShanghaiEye / YouTube",
+"date": "Szyansu",
+"yt": {
+"id": "gwDe24-gGEg",
+"at": 65.5
+}
+},
+{
+"t": 1447.6,
+"k": "clip",
+"big": "5 % ni yoqib-o‘chira oladi",
+"e": 1450.4,
+"file": "shan_e21521e3.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 2.4
+}
+},
+{
+"t": 1450.4,
+"k": "clip",
+"e": 1453.0,
+"file": "bj_afad4827.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 33
+}
+},
+{
+"t": 1453.0,
+"k": "clip",
+"e": 1455.8,
+"file": "ning_ba1b74dd.mp4",
+"label": "Manba: CGTN Global Watch / YouTube",
+"date": "Ningbo-Chjoushan porti",
+"yt": {
+"id": "z_PdOZZR6BE",
+"at": 15.2
+}
+},
+{
+"t": 1455.8,
+"k": "clip",
+"e": 1458.2,
+"file": "ships_914d4199.mp4",
+"label": "Manba: AP Archive / YouTube",
+"date": "2026",
+"yt": {
+"id": "yI8i_GD0SHU",
+"at": 59
+}
+},
+{
+"t": 1458.2,
+"k": "clip",
+"e": 1460.6,
+"file": "xp_9fb56918.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 875
+}
+},
+{
+"t": 1460.6,
+"k": "clip",
+"e": 1463.3,
+"file": "yang_6473b54a.mp4",
+"label": "Manba: New China TV / YouTube",
+"date": "Yanshan porti",
+"yt": {
+"id": "0xkaDbbPZp4",
+"at": 10
+}
+},
+{
+"t": 1463.3,
+"k": "clip",
+"e": 1465.0,
+"file": "sh_3964cb7f.mp4",
+"label": "Manba: DJI / YouTube",
+"date": "Shanxay",
+"yt": {
+"id": "n5cW4FpGvhI",
+"at": 10
+}
+},
+{
+"t": 1465.0,
+"k": "clip",
+"e": 1468.1,
+"file": "bj_6f69f380.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 13.4
+}
+},
+{
+"t": 1468.1,
+"k": "clip",
+"e": 1471.0,
+"file": "npc_3fb8ca28.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 33.4
+}
+},
+{
+"t": 1471.0,
+"k": "clip",
+"e": 1473.4,
+"file": "npc_f019a84b.mp4",
+"label": "Manba: CGTN / YouTube",
+"date": "mart 2026",
+"yt": {
+"id": "AMnit9Cyss0",
+"at": 43.5
+}
+},
+{
+"t": 1473.4,
+"k": "big",
+"txt": "Xitoy esa jim.",
+"e": 1476.3
+},
+{
+"t": 1476.3,
+"k": "clip",
+"e": 1479.0,
+"file": "bj_df70c529.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 5
+}
+},
+{
+"t": 1479.0,
+"k": "clip",
+"e": 1481.8,
+"file": "xp_835f094a.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 763
+}
+},
+{
+"t": 1481.8,
+"k": "clip",
+"e": 1484.2,
+"file": "daxie_7e6b4d06.mp4",
+"label": "Manba: Qieting Longyin / YouTube",
+"date": "Ningbo, Dase oroli",
+"yt": {
+"id": "8rv5Rihyjh4",
+"at": 224
+}
+},
+{
+"t": 1484.2,
+"k": "clip",
+"e": 1486.1,
+"file": "dong_a24229a3.mp4",
+"label": "Manba: CNS / TVOC Media / YouTube",
+"date": "Dongjyakou neft ombori",
+"yt": {
+"id": "d3j2Y80SwwM",
+"at": 8.2
+}
+},
+{
+"t": 1486.1,
+"k": "clip",
+"big": "Endi ularda bu qudrat bor",
+"e": 1488.8,
+"file": "shan_13e3bc26.mp4",
+"label": "Manba: CCTV Documentary / YouTube",
+"date": "Shinjon neft ombori",
+"yt": {
+"id": "v77_KlVrBvY",
+"at": 40.2
+}
+},
+{
+"t": 1488.8,
+"k": "clip",
+"e": 1491.6,
+"file": "xp_a17b1505.mp4",
+"label": "Manba: Associated Press / YouTube",
+"date": "Pekin, may 2026",
+"yt": {
+"id": "zdo2XQAknsY",
+"at": 485
+}
+},
+{
+"t": 1491.6,
+"k": "title",
+"no": "",
+"txt": "Buni yana ko‘ramiz.",
+"e": 1496.1,
+"file": "bj_7ff49d83.mp4",
+"label": "Manba: CGTN / YouTube",
+"yt": {
+"id": "RbZ7Hk80tpo",
+"at": 36
+}
+},
+{
+"t": 1496.1,
+"k": "credits",
+"e": 1510.1
+}
+]
