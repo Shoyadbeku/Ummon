@@ -1,5 +1,5 @@
-import React from 'react';
-import {AbsoluteFill, Audio, Easing, Freeze, OffthreadVideo, Sequence, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
+import {AbsoluteFill, Audio, Easing, Freeze, OffthreadVideo, Sequence, cancelRender, continueRender, delayRender, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, Finish, LightLeak, Pic, Tag, Words, inOut, lerp, out3, shake, useSpring, useT} from './lib';
 import {Chalk, DONE, Roller, Sketch, WallCam, names} from './Wall';
 import map from './data/map.json';
@@ -70,19 +70,27 @@ const Stamp: React.FC = () => { const t = useT(); const at = 29.62; if (t < at) 
       <div style={{fontSize: 108}}>OXIRGI</div>ISH KUNI</div></div>; };
 
 /* Bo'yoq ko'chib, tagidan ismlar chiqadi */
-const SH = (() => { const P: {pts: string; cx: number; cy: number; i: number}[] = []; const nx = 9, ny = 15; const v = (i: number, j: number) => [(-60 + (i * 1200) / nx) + (random(`px${i}-${j}`) - 0.5) * 100, (-60 + (j * 2040) / ny) + (random(`py${i}-${j}`) - 0.5) * 100];
-  for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const a = v(i, j), b = v(i + 1, j), c = v(i + 1, j + 1), d = v(i, j + 1); const f = random(`f${i}${j}`) > 0.5; for (const tr of f ? [[a, b, c], [a, c, d]] : [[a, b, d], [b, c, d]]) P.push({pts: tr.map((q) => q.join(',')).join(' '), cx: tr.reduce((s, q) => s + q[0], 0) / 3, cy: tr.reduce((s, q) => s + q[1], 0) / 3, i: P.length}); } return P; })();
+const SH = (() => { const P: {p: number[][]; cx: number; cy: number; i: number}[] = []; const nx = 9, ny = 15; const v = (i: number, j: number) => [(-60 + (i * 1200) / nx) + (random(`px${i}-${j}`) - 0.5) * 100, (-60 + (j * 2040) / ny) + (random(`py${i}-${j}`) - 0.5) * 100];
+  for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const a = v(i, j), b = v(i + 1, j), c = v(i + 1, j + 1), d = v(i, j + 1); const f = random(`f${i}${j}`) > 0.5; for (const tr of f ? [[a, b, c], [a, c, d]] : [[a, b, d], [b, c, d]]) P.push({p: tr, cx: tr.reduce((s, q) => s + q[0], 0) / 3, cy: tr.reduce((s, q) => s + q[1], 0) / 3, i: P.length}); } return P; })();
+/* Parchalar canvas'da chiziladi: SVG pattern + aylantirish Chrome xotirasini to'ldirib yuborgan edi */
+const PAD = 200;
+let paint: HTMLCanvasElement | null = null;
+const Shards: React.FC<{t: number; T0: number}> = ({t, T0}) => {
+  const ref = useRef<HTMLCanvasElement>(null); const [h] = useState(() => delayRender('paint.jpg')); const [ok, setOk] = useState(!!paint);
+  useEffect(() => { if (paint) { continueRender(h); return; } const im = new Image(); im.onload = () => { const c = document.createElement('canvas'); c.width = 1080 + 2 * PAD; c.height = 1920 + 2 * PAD; const x = c.getContext('2d')!; x.filter = 'brightness(1.12)'; const k = Math.max(c.width / im.width, c.height / im.height); x.drawImage(im, (c.width - im.width * k) / 2, (c.height - im.height * k) / 2, im.width * k, im.height * k); paint = c; setOk(true); continueRender(h); }; im.onerror = () => cancelRender(new Error('paint.jpg yuklanmadi')); im.src = staticFile('img/paint.jpg'); }, [h]);
+  useLayoutEffect(() => { const x = ref.current?.getContext('2d'); if (!x || !ok || !paint) return; x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, 1080 + 2 * PAD, 1920 + 2 * PAD); x.lineJoin = 'round';
+    for (const s of SH) { const d = Math.hypot(s.cx - 540, s.cy - 1000); const at = T0 + d / 1500 + random(`t${s.i}`) * 0.28; const q = Math.max(0, t - at); if (q > 1.3) continue; const vx = (s.cx - 540) * 0.5 + (random(`vx${s.i}`) - 0.5) * 240; const dy = -150 * q + 2300 * q * q; if (s.cy + dy > 2250) continue; const crack = t > T0 - 0.12 + d / 2600;
+      x.setTransform(1, 0, 0, 1, PAD + s.cx + vx * q, PAD + s.cy + dy); x.rotate(((random(`ro${s.i}`) - 0.5) * 520 * q * Math.PI) / 180); x.translate(-s.cx, -s.cy); x.globalAlpha = Math.max(0, 1 - Math.max(0, q - 0.9) * 2);
+      x.beginPath(); s.p.forEach((q2, k) => (k ? x.lineTo(q2[0], q2[1]) : x.moveTo(q2[0], q2[1]))); x.closePath(); x.save(); x.clip(); x.drawImage(paint, -PAD, -PAD); x.restore(); x.strokeStyle = crack ? 'rgba(40,26,14,.85)' : 'rgba(207,196,176,.9)'; x.lineWidth = crack ? 2.6 : 1.2; x.stroke(); } }, [t, T0, ok]);
+  return <canvas ref={ref} width={1080 + 2 * PAD} height={1920 + 2 * PAD} style={{position: 'absolute', left: -PAD, top: -PAD}} />;
+};
 const PeelWall: React.FC = () => { const t = useT(); const T0 = 32.42; const thread = 'M870 715 C1010 760 1000 930 860 960 C700 992 760 860 640 890 C500 925 560 1035 420 1045 C250 1057 100 1010 130 1120 C145 1175 185 1180 220 1165'; const tie = lerp(t, 33.75, 34.72, 0, 1); const pl = t > 34.72 ? Math.exp(-(t - 34.72) * 4) : 0;
   return <WallCam cam={[[32.2, 1.16, 0, 0], [34.6, 1.03, 0, 0], [35.6, 1.12, 0, 0]]} light={1.05}>
     <Chalk id="w7" items={DONE} tip={false} glow={lerp(t, 33.2, 34.2, 0, 0.7) + pl * 0.7} />
     <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, overflow: 'visible', filter: `drop-shadow(0 8px 10px rgba(0,0,0,.45))`}}>
       <g transform="rotate(-4 540 960)"><Sketch d={thread} a={33.7} b={34.7} w={13 + pl * 9} c={C.red} />
       {tie > 0.98 ? <g transform={`translate(640 893) scale(${1 + pl * 0.8})`}><circle r={26} fill={C.red} /><path d="M0 0 C-70 -80 -120 -20 0 0 C70 -80 120 -20 0 0" fill="none" stroke={C.red} strokeWidth={13} /></g> : null}</g></svg>
-    {t < 35 ? <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
-      <defs><pattern id="pp" patternUnits="userSpaceOnUse" width={1400} height={2100} x={-160} y={-80}><image href={staticFile('img/paint.jpg')} width={1400} height={2100} preserveAspectRatio="xMidYMid slice" style={{filter: 'brightness(1.12)'}} /></pattern></defs>
-      {SH.map((s) => { const d = Math.hypot(s.cx - 540, s.cy - 1000); const at = T0 + d / 1500 + random(`t${s.i}`) * 0.28; const q = Math.max(0, t - at); if (q > 1.3) return null; const vx = (s.cx - 540) * 0.5 + (random(`vx${s.i}`) - 0.5) * 240; const crack = t > T0 - 0.12 + d / 2600;
-        return <g key={s.i} transform={`translate(${vx * q} ${-150 * q + 2300 * q * q}) rotate(${(random(`ro${s.i}`) - 0.5) * 520 * q} ${s.cx} ${s.cy})`}><polygon points={s.pts} fill="url(#pp)" stroke={crack ? 'rgba(40,26,14,.85)' : '#cfc4b0'} strokeWidth={crack ? 2.6 : 0.8} strokeOpacity={crack ? 1 : 0.25} opacity={1 - Math.max(0, q - 0.9) * 2} /></g>; })}
-    </svg> : null}</WallCam>; };
+    {t < 35 ? <Shards t={t} T0={T0} /> : null}</WallCam>; };
 
 const Fan: React.FC = () => { const s = useSpring(37.3, 10, 160, 0.8); const t = useT(); if (t < 37.25) return null; return <div style={{position: 'absolute', left: 70, top: 285, width: 270, height: 270, borderRadius: 140, background: C.red, transform: `scale(${s}) rotate(${-12 + (1 - s) * 160}deg)`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Anton', color: C.cream, fontSize: 142, boxShadow: '0 20px 60px rgba(0,0,0,.5)', outline: `6px solid ${C.cream}`, outlineOffset: -20}}>№1</div>; };
 
