@@ -306,7 +306,7 @@ const Split: React.FC<P> = ({a, b, la, lb}) => {
     </AbsoluteFill>
   );
 };
-const RECAP = ['San\'atkorlar sulolasi', 'Diplomli aktyor', '«Bo\'rilar» yulduzi', 'Afsonaviy duetlar', 'YouTube rekordlari', 'Asr to\'yi — 2016', 'Ikki o\'g\'il otasi', 'Markaziy Osiyo TOP-10', 'Paxta dalasidagi konsert', 'Xizmat ko\'rsatgan artist'];
+const RECAP = ['San\'atkorlar sulolasi', 'Diplomli aktyor', '«Bo\'rilar» yulduzi', 'Afsonaviy duetlar', 'YouTube rekordlari', 'Shov-shuvli to\'y — 2016', 'Ikki o\'g\'il otasi', 'Markaziy Osiyo TOP-10', 'Paxta dalasidagi konsert', 'Xizmat ko\'rsatgan artist'];
 const Recap: React.FC<P> = ({bgClip, ask}) => (
   <Bg clip={bgClip} dim={0.72}>
     <Mid pb={110}>

@@ -199,7 +199,7 @@ T="""
 480.2 G Credits PEL 2480
 490 END
 """
-CH={1:["Asl ismi va","san'atkorlar sulolasi"],2:["Konservatoriya emas —","aktyorlik oliygohi"],3:["Katta ekrandagi","muvaffaqiyat"],4:["Ilk xitlar va","afsonaviy duetlar"],5:["Internetdagi","raqamlari"],6:["Asrning eng","yirik to'ylaridan biri"],7:["Ikki o'g'li va","samimiy maktub"],8:["Markaziy Osiyo va","Rossiyada e'tirof"],9:["Paxta dalasidagi","konsert"],10:["Davlat mukofotlari va","yuksak unvon"]}
+CH={1:["Asl ismi va","san'atkorlar sulolasi"],2:["Konservatoriya emas —","aktyorlik oliygohi"],3:["Katta ekrandagi","muvaffaqiyat"],4:["Ilk xitlar va","afsonaviy duetlar"],5:["Internetdagi","raqamlari"],6:["Shou-biznesning eng","yirik to'ylaridan biri"],7:["Ikki o'g'li va","samimiy maktub"],8:["Markaziy Osiyo va","Rossiyada e'tirof"],9:["Paxta dalasidagi","konsert"],10:["Davlat mukofotlari va","yuksak unvon"]}
 AS='Manba: Asia-Plus, asiaplus.news'
 V=dict(y03=dict(y='2003',sub='MAKTABNI BITIRDI'),y06=dict(y='2006',sub='KINOGA ILK QADAM'),y04=dict(y='2004',sub='XONANDALIK FAOLIYATI BOSHLANDI'),
  b44=dict(to=44000000,at=.1,dur=1.3,plus=True,kicker="«ZO'RSAN» · YOUTUBE",sub='MARTA TOMOSHA'),b300=dict(to=300000000,at=.1,dur=1.2,plus=True,kicker='RASMIY YOUTUBE KANALI',sub="MARTA KO'RISH"),b500=dict(to=500000000,at=.3,dur=1.6,kicker='BARCHA KANALLARDA · YAQIN',sub='YARIM MILLIARD TOMOSHA'),
