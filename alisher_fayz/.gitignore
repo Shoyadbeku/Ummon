@@ -1,0 +1,8 @@
+node_modules/
+out/
+*.mp4
+*.wav
+__pycache__/
+remotion/public/clips/
+remotion/public/img/bola.jpg
+remotion/public/img/ikkisi.jpg
