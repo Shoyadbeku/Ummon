@@ -1,0 +1,3947 @@
+{
+"shots": [
+{
+"id": "s000",
+"t0": 0.0,
+"why": "zal to'la chiroqlar qarshisida: birinchi soniyadan ushlaydi",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 19.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 1.6,
+"take": "ok"
+},
+{
+"id": "s001",
+"t0": 1.6,
+"why": "shovqinsiz, lekin katta sahna",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "KEG",
+"ss": 104.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 3.0,
+"take": "ok"
+},
+{
+"id": "s002",
+"t0": 3.0,
+"why": "yaqin plan",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 104.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 4.4,
+"take": "ok"
+},
+{
+"id": "s003",
+"t0": 4.4,
+"why": "'20 yildan ortiq': 2006-yildagi Shohruhxon",
+"tr": "flash",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SMS",
+"ss": 40.2,
+"fit": "cover",
+"crop": "298:166:44:57",
+"opt": "flash force",
+"t1": 5.9,
+"take": "forced"
+},
+{
+"id": "s004",
+"t0": 5.9,
+"why": "va bugungi Shohruhxon, 2026",
+"tr": "flash",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 46.1,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "flash",
+"t1": 7.4,
+"take": "ok"
+},
+{
+"id": "s005",
+"t0": 7.4,
+"why": "eng yuqori pog'ona",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "JHL",
+"ss": 14.5,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 8.82,
+"take": "ok"
+},
+{
+"id": "s006",
+"t0": 8.82,
+"why": "",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Title",
+"props": {},
+"fit": "cover",
+"bg": "LUV",
+"ss": 171.0,
+"crop": "1712:964:104:0",
+"t1": 11.4,
+"take": "ok"
+},
+{
+"id": "s007",
+"t0": 11.4,
+"why": "'kamgap, vazmin' — sokin suhbatda",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1579.6,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 14.0,
+"take": "ok"
+},
+{
+"id": "s008",
+"t0": 14.0,
+"why": "'sahnaga chiqishi bilan'",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "right",
+"kind": "video",
+"src": "LUV",
+"ss": 167.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 15.6,
+"take": "ok"
+},
+{
+"id": "s009",
+"t0": 15.6,
+"why": "'minglab odamlar'",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 148.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 17.5,
+"take": "ok"
+},
+{
+"id": "s010",
+"t0": 17.5,
+"why": "",
+"tr": "",
+"label": "Manba: YouTube, @ShohruhxonYuldashev",
+"fx": "in",
+"kind": "graphic",
+"src": "Doc",
+"props": {
+"img": "ytch",
+"w": 2220,
+"h": 920,
+"at": 9
+},
+"fit": "cover",
+"t1": 21.8,
+"take": null,
+"ss": null
+},
+{
+"id": "s011",
+"t0": 21.8,
+"why": "'mashhur kliplari'",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YUR",
+"ss": 102.0,
+"fit": "cover",
+"crop": "1528:860:260:0",
+"opt": "",
+"t1": 23.7,
+"take": "cut"
+},
+{
+"id": "s012",
+"t0": 23.7,
+"why": "Asal Shodiyeva bilan to'y kuni",
+"tr": "flash",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 93.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "flash",
+"t1": 25.5,
+"take": "ok"
+},
+{
+"id": "s013",
+"t0": 25.5,
+"why": "go'zal oila",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "KIN",
+"ss": 169.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 27.2,
+"take": "ok"
+},
+{
+"id": "s014",
+"t0": 27.2,
+"why": "anshlag",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 263.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 28.8,
+"take": "ok"
+},
+{
+"id": "s015",
+"t0": 28.8,
+"why": "yirik konsertlari",
+"tr": "",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PEL",
+"ss": 208.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 30.8,
+"take": "ok"
+},
+{
+"id": "s016",
+"t0": 30.8,
+"why": "'Biroq Shohruhxonning'",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1214.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 33.0,
+"take": "ok"
+},
+{
+"id": "s017",
+"t0": 33.0,
+"why": "hayoti va ijodi",
+"tr": "",
+"label": "Manba: Shohruhxon and Umidaxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "XAT",
+"ss": 110.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 35.2,
+"take": "ok"
+},
+{
+"id": "s018",
+"t0": 35.2,
+"why": "qiziqarli faktlar",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 224.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 37.6,
+"take": "cut"
+},
+{
+"id": "s019",
+"t0": 37.6,
+"why": "eshitganingizda",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 86.6,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 39.7,
+"take": "ok"
+},
+{
+"id": "s020",
+"t0": 39.7,
+"why": "tabassum: 'mehringiz ortishi'",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1397.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 41.9,
+"take": "ok"
+},
+{
+"id": "s021",
+"t0": 41.9,
+"why": "sevimli yulduz",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YUR",
+"ss": 34.0,
+"fit": "cover",
+"crop": "1528:860:260:0",
+"opt": "",
+"t1": 44.0,
+"take": "cut"
+},
+{
+"id": "s022",
+"t0": 44.0,
+"why": "sahnada, 2026",
+"tr": "",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "PEL",
+"ss": 254.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 46.1,
+"take": "ok"
+},
+{
+"id": "s023",
+"t0": 46.1,
+"why": "",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Ten",
+"props": {},
+"fit": "cover",
+"bg": "LUV",
+"ss": 142.0,
+"crop": "1712:964:104:0",
+"t1": 50.96,
+"take": "ok"
+},
+{
+"id": "s024",
+"t0": 50.96,
+"why": "",
+"tr": "whip",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 1,
+"title": [
+"Asl ismi va",
+"san'atkorlar sulolasi"
+]
+},
+"fit": "cover",
+"bg": "ONA",
+"ss": 135.0,
+"crop": "272:154:24:22",
+"t1": 54.4,
+"take": "cut"
+},
+{
+"id": "s025",
+"t0": 54.4,
+"why": "aka-ukalar bir sahnada: sulola",
+"tr": "",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ONA",
+"ss": 131.0,
+"fit": "cover",
+"crop": "272:154:24:22",
+"opt": "",
+"t1": 56.2,
+"take": "ok"
+},
+{
+"id": "s026",
+"t0": 56.2,
+"why": "'faqat Shohruxon nomi bilan'",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 231.3,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 58.5,
+"take": "cut"
+},
+{
+"id": "s027",
+"t0": 58.5,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "NameCard",
+"props": {
+"at": 1.55
+},
+"fit": "cover",
+"bg": "YUR",
+"ss": 130.0,
+"crop": "1528:860:260:0",
+"t1": 62.4,
+"take": "cut"
+},
+{
+"id": "s028",
+"t0": 62.4,
+"why": "",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Birth",
+"props": {
+"md": 2.5,
+"city": 3.6
+},
+"fit": "cover",
+"bg": "QOG",
+"ss": 23.0,
+"crop": "1026:578:126:0",
+"t1": 67.2,
+"take": "cut"
+},
+{
+"id": "s029",
+"t0": 67.2,
+"why": "onasi zalda: ijodkorlar oilasi",
+"tr": "",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ONA",
+"ss": 155.0,
+"fit": "cover",
+"crop": "272:154:24:22",
+"opt": "",
+"t1": 69.2,
+"take": "ok"
+},
+{
+"id": "s030",
+"t0": 69.2,
+"why": "otasi Alisher Yo'ldoshev",
+"tr": "",
+"label": "Manba: MEHMON TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "OTA",
+"ss": 540.0,
+"fit": "cover",
+"crop": "1274:716:2:2",
+"opt": "",
+"t1": 71.6,
+"take": "ok"
+},
+{
+"id": "s031",
+"t0": 71.6,
+"why": "onasi Zebo Navro'zova",
+"tr": "",
+"label": "Manba: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZEB",
+"ss": 40.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 74.6,
+"take": "ok"
+},
+{
+"id": "s032",
+"t0": 74.6,
+"why": "rejissyor va aktrisa",
+"tr": "",
+"label": "Manba: FATTOHHON. COM / YouTube",
+"fx": "right",
+"kind": "video",
+"src": "ZEB",
+"ss": 90.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 76.7,
+"take": "ok"
+},
+{
+"id": "s033",
+"t0": 76.7,
+"why": "oila sahnada",
+"tr": "",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ONA",
+"ss": 179.5,
+"fit": "cover",
+"crop": "272:154:24:22",
+"opt": "",
+"t1": 78.6,
+"take": "ok"
+},
+{
+"id": "s034",
+"t0": 78.6,
+"why": "onasini quchmoqda",
+"tr": "",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ONA",
+"ss": 223.5,
+"fit": "cover",
+"crop": "272:154:24:22",
+"opt": "",
+"t1": 80.4,
+"take": "ok"
+},
+{
+"id": "s035",
+"t0": 80.4,
+"why": "ikki ukasi: Shuhrat va Muhammad Ali",
+"tr": "",
+"label": "Arxiv: ZO'R TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "OSH",
+"ss": 1229.6,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 84.2,
+"take": "ok"
+},
+{
+"id": "s036",
+"t0": 84.2,
+"why": "Muhammad Ali Navro'zov",
+"tr": "",
+"label": "Manba: 23 TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MUH",
+"ss": 0.0,
+"fit": "blur",
+"crop": null,
+"opt": "blur force",
+"t1": 86.7,
+"take": "forced"
+},
+{
+"id": "s037",
+"t0": 86.7,
+"why": "",
+"tr": "",
+"label": "Arxiv: Ruslan Yangiberdiyev / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Family",
+"props": {
+"t": [
+0.1,
+0.5,
+0.9,
+1.3,
+1.7
+]
+},
+"fit": "cover",
+"bg": "ONA",
+"ss": 45.0,
+"crop": "272:154:24:22",
+"t1": 91.66,
+"take": "cut"
+},
+{
+"id": "s038",
+"t0": 91.66,
+"why": "",
+"tr": "whip",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 2,
+"title": [
+"Konservatoriya emas —",
+"aktyorlik oliygohi"
+]
+},
+"fit": "cover",
+"bg": "BR1",
+"ss": 2081.0,
+"crop": "970:546:154:0",
+"t1": 94.9,
+"take": "ok"
+},
+{
+"id": "s039",
+"t0": 94.9,
+"why": "'Shohruhxon aslida'",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIL",
+"ss": 17.7,
+"fit": "cover",
+"crop": "1422:800:248:0",
+"opt": "force",
+"t1": 95.9,
+"take": "forced"
+},
+{
+"id": "s040",
+"t0": 95.9,
+"why": "",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "graphic",
+"src": "Choice",
+"props": {
+"no": 0.9,
+"yes": 2.5
+},
+"fit": "cover",
+"bg": "BR1",
+"ss": 4894.0,
+"crop": "970:546:154:0",
+"t1": 100.4,
+"take": "ok"
+},
+{
+"id": "s041",
+"t0": 100.4,
+"why": "mashhur xonanda sifatida",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 121.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 102.6,
+"take": "ok"
+},
+{
+"id": "s042",
+"t0": 102.6,
+"why": "yoshlar biladigan",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 52.3,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 104.6,
+"take": "ok"
+},
+{
+"id": "s043",
+"t0": 104.6,
+"why": "aktyor sifatida",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Romeo va Julyetta»)",
+"fx": "in",
+"kind": "video",
+"src": "ROM",
+"ss": 1870.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 107.7,
+"take": "ok"
+},
+{
+"id": "s044",
+"t0": 107.7,
+"why": "",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "graphic",
+"src": "Year",
+"props": {
+"y": "2003",
+"sub": "MAKTABNI BITIRDI"
+},
+"fit": "cover",
+"bg": "BR1",
+"ss": 731.0,
+"crop": "970:546:154:0",
+"t1": 111.0,
+"take": "ok"
+},
+{
+"id": "s045",
+"t0": 111.0,
+"why": "",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar 2»)",
+"fx": "in",
+"kind": "graphic",
+"src": "Span",
+"props": {
+"a": 0.3,
+"b": 4.3,
+"ya": "2003",
+"yb": "2007",
+"la": "O'qishga kirdi",
+"lb": "Tamomladi",
+"head": "Toshkent davlat teatr va rassomchilik instituti"
+},
+"fit": "cover",
+"bg": "QUV",
+"ss": 2678.0,
+"crop": "970:546:154:0",
+"t1": 117.5,
+"take": "ok"
+},
+{
+"id": "s046",
+"t0": 117.5,
+"why": "klipda rol",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIL",
+"ss": 102.0,
+"fit": "cover",
+"crop": "1422:800:248:0",
+"opt": "",
+"t1": 119.7,
+"take": "cut"
+},
+{
+"id": "s047",
+"t0": 119.7,
+"why": "tabiiy rol",
+"tr": "",
+"label": "Manba: Shohruhxon and Umidaxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "XAT",
+"ss": 226.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 121.5,
+"take": "ok"
+},
+{
+"id": "s048",
+"t0": 121.5,
+"why": "sahnada",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 154.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 123.4,
+"take": "ok"
+},
+{
+"id": "s049",
+"t0": 123.4,
+"why": "tomoshabinni rom qilish",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 175.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 125.24,
+"take": "ok"
+},
+{
+"id": "s050",
+"t0": 125.24,
+"why": "",
+"tr": "whip",
+"label": "Manba: UzbekFilmsHD / YouTube («Romeo va Julyetta»)",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 3,
+"title": [
+"Katta ekrandagi",
+"muvaffaqiyat"
+]
+},
+"fit": "cover",
+"bg": "ROM",
+"ss": 4282.4,
+"crop": "1280:720:0:0",
+"t1": 128.6,
+"take": "ok"
+},
+{
+"id": "s051",
+"t0": 128.6,
+"why": "",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "graphic",
+"src": "Year",
+"props": {
+"y": "2006",
+"sub": "KINOGA ILK QADAM"
+},
+"fit": "cover",
+"bg": "BR1",
+"ss": 5231.0,
+"crop": "970:546:154:0",
+"t1": 131.6,
+"take": "ok"
+},
+{
+"id": "s052",
+"t0": 131.6,
+"why": "ilk kino roli",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "video",
+"src": "BR1",
+"ss": 5119.0,
+"fit": "cover",
+"crop": "970:546:154:0",
+"opt": "",
+"t1": 134.0,
+"take": "ok"
+},
+{
+"id": "s053",
+"t0": 134.0,
+"why": "«Bo'rilar»",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar», 2007)",
+"fx": "in",
+"kind": "video",
+"src": "BR1",
+"ss": 1631.1,
+"fit": "cover",
+"crop": "970:546:154:0",
+"opt": "force",
+"t1": 136.1,
+"take": "forced"
+},
+{
+"id": "s054",
+"t0": 136.1,
+"why": "«Bo'rilar 2 — Quvg'in» titri",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar 2»)",
+"fx": "in",
+"kind": "video",
+"src": "QUV",
+"ss": 186.2,
+"fit": "blur",
+"crop": null,
+"opt": "full",
+"t1": 138.3,
+"take": "ok"
+},
+{
+"id": "s055",
+"t0": 138.3,
+"why": "bosh rol",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar 2»)",
+"fx": "in",
+"kind": "video",
+"src": "QUV",
+"ss": 5169.7,
+"fit": "cover",
+"crop": "970:546:154:0",
+"opt": "",
+"t1": 141.0,
+"take": "ok"
+},
+{
+"id": "s056",
+"t0": 141.0,
+"why": "mashhur yosh aktyor",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "BRK",
+"ss": 170.0,
+"fit": "cover",
+"crop": "1434:806:242:138",
+"opt": "",
+"t1": 142.8,
+"take": "cut"
+},
+{
+"id": "s057",
+"t0": 142.8,
+"why": "«Bo'rilar» klipi",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "BRK",
+"ss": 97.8,
+"fit": "cover",
+"crop": "1434:806:242:138",
+"opt": "",
+"t1": 145.0,
+"take": "ok"
+},
+{
+"id": "s058",
+"t0": 145.0,
+"why": "«Romeo va Julyetta»",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Romeo va Julyetta»)",
+"fx": "in",
+"kind": "video",
+"src": "ROM",
+"ss": 2593.9,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 146.5,
+"take": "ok"
+},
+{
+"id": "s059",
+"t0": 146.5,
+"why": "«Yarim baxt»",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Yarim baxt»)",
+"fx": "in",
+"kind": "video",
+"src": "YAR",
+"ss": 5588.8,
+"fit": "cover",
+"crop": null,
+"opt": "",
+"t1": 147.5,
+"take": "ok"
+},
+{
+"id": "s060",
+"t0": 147.5,
+"why": "«Sen ketma» qo'shig'i ijrosi (film kadri emas)",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 95.1,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 149.0,
+"take": "ok"
+},
+{
+"id": "s061",
+"t0": 149.0,
+"why": "bosh rol",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Romeo va Julyetta»)",
+"fx": "in",
+"kind": "video",
+"src": "ROM",
+"ss": 5366.5,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 151.4,
+"take": "ok"
+},
+{
+"id": "s062",
+"t0": 151.4,
+"why": "tomoshabin xotirasida",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Yarim baxt»)",
+"fx": "in",
+"kind": "video",
+"src": "YAR",
+"ss": 3849.0,
+"fit": "cover",
+"crop": null,
+"opt": "",
+"t1": 153.8,
+"take": "ok"
+},
+{
+"id": "s063",
+"t0": 153.8,
+"why": "saundtrek",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIL",
+"ss": 140.0,
+"fit": "cover",
+"crop": "1422:800:248:0",
+"opt": "",
+"t1": 156.4,
+"take": "cut"
+},
+{
+"id": "s064",
+"t0": 156.4,
+"why": "«Yigitlar» filmi",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Yigitlar»)",
+"fx": "in",
+"kind": "video",
+"src": "YGT",
+"ss": 2232.0,
+"fit": "cover",
+"crop": null,
+"opt": "",
+"t1": 157.5,
+"take": "ok"
+},
+{
+"id": "s065",
+"t0": 157.5,
+"why": "«Vahshiy» filmidan lavhalar",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIL",
+"ss": 95.0,
+"fit": "cover",
+"crop": "1422:800:248:0",
+"opt": "",
+"t1": 159.0,
+"take": "cut"
+},
+{
+"id": "s066",
+"t0": 159.0,
+"why": "saundtrekni kuylamoqda",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIL",
+"ss": 154.5,
+"fit": "cover",
+"crop": "1422:800:248:0",
+"opt": "",
+"t1": 160.44,
+"take": "ok"
+},
+{
+"id": "s067",
+"t0": 160.44,
+"why": "",
+"tr": "whip",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 4,
+"title": [
+"Ilk xitlar va",
+"afsonaviy duetlar"
+]
+},
+"fit": "cover",
+"bg": "SMS",
+"ss": 121.0,
+"crop": "298:166:44:57",
+"t1": 164.0,
+"take": "cut"
+},
+{
+"id": "s068",
+"t0": 164.0,
+"why": "duet: Lola bilan",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIG",
+"ss": 266.0,
+"fit": "cover",
+"crop": "1102:620:88:52",
+"opt": "",
+"t1": 165.9,
+"take": "ok"
+},
+{
+"id": "s069",
+"t0": 165.9,
+"why": "",
+"tr": "",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Year",
+"props": {
+"y": "2004",
+"sub": "XONANDALIK FAOLIYATI BOSHLANDI"
+},
+"fit": "cover",
+"bg": "SMS",
+"ss": 45.0,
+"crop": "298:166:44:57",
+"t1": 169.6,
+"take": "cut"
+},
+{
+"id": "s070",
+"t0": 169.6,
+"why": "yulduzga aylangan yillar",
+"tr": "",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SMS",
+"ss": 83.7,
+"fit": "cover",
+"crop": "298:166:44:57",
+"opt": "",
+"t1": 171.7,
+"take": "ok"
+},
+{
+"id": "s071",
+"t0": 171.7,
+"why": "«SMS»",
+"tr": "",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SMS",
+"ss": 163.1,
+"fit": "cover",
+"crop": "298:166:44:57",
+"opt": "",
+"t1": 174.8,
+"take": "ok"
+},
+{
+"id": "s072",
+"t0": 174.8,
+"why": "«Moda»",
+"tr": "",
+"label": "Arxiv: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOD",
+"ss": 55.5,
+"fit": "cover",
+"crop": "1722:968:98:58",
+"opt": "",
+"t1": 176.3,
+"take": "ok"
+},
+{
+"id": "s073",
+"t0": 176.3,
+"why": "yoshlar telefonida",
+"tr": "",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SMS",
+"ss": 152.0,
+"fit": "cover",
+"crop": "298:166:44:57",
+"opt": "",
+"t1": 178.6,
+"take": "cut"
+},
+{
+"id": "s074",
+"t0": 178.6,
+"why": "mashina ustida",
+"tr": "",
+"label": "Arxiv: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOD",
+"ss": 47.0,
+"fit": "cover",
+"crop": "1722:968:98:58",
+"opt": "",
+"t1": 180.8,
+"take": "cut"
+},
+{
+"id": "s075",
+"t0": 180.8,
+"why": "duetlar",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SHO",
+"ss": 119.5,
+"fit": "cover",
+"crop": "1068:600:106:58",
+"opt": "",
+"t1": 183.4,
+"take": "cut"
+},
+{
+"id": "s076",
+"t0": 183.4,
+"why": "yorqin yulduzlar bilan",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIG",
+"ss": 240.0,
+"fit": "cover",
+"crop": "1102:620:88:52",
+"opt": "",
+"t1": 186.3,
+"take": "cut"
+},
+{
+"id": "s077",
+"t0": 186.3,
+"why": "Lola bilan «Yig'lar osmon»",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIG",
+"ss": 198.0,
+"fit": "cover",
+"crop": "1102:620:88:52",
+"opt": "",
+"t1": 187.9,
+"take": "cut"
+},
+{
+"id": "s078",
+"t0": 187.9,
+"why": "Shohruhxon va Lola",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YIG",
+"ss": 268.0,
+"fit": "cover",
+"crop": "1102:620:88:52",
+"opt": "",
+"t1": 189.1,
+"take": "ok"
+},
+{
+"id": "s079",
+"t0": 189.1,
+"why": "Shahzoda bilan «Shoshma»",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SHO",
+"ss": 142.75,
+"fit": "cover",
+"crop": "1068:600:106:58",
+"opt": "force",
+"t1": 190.3,
+"take": "forced"
+},
+{
+"id": "s079b",
+"t0": 190.3,
+"why": "Shahzoda",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SHO",
+"ss": 121.6,
+"fit": "cover",
+"crop": "1068:600:106:58",
+"opt": "force xtra",
+"t1": 192.0,
+"take": "forced"
+},
+{
+"id": "s080",
+"t0": 192.0,
+"why": "ikkalasi birga",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SHO",
+"ss": 184.95,
+"fit": "cover",
+"crop": "1068:600:106:58",
+"opt": "force",
+"t1": 193.5,
+"take": "forced"
+},
+{
+"id": "s081",
+"t0": 193.5,
+"why": "rafiqasi Asal bilan",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZOR",
+"ss": 178.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 196.0,
+"take": "cut"
+},
+{
+"id": "s082",
+"t0": 196.0,
+"why": "«Zo'rsan»",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZOR",
+"ss": 94.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 197.9,
+"take": "ok"
+},
+{
+"id": "s083",
+"t0": 197.9,
+"why": "",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Big",
+"props": {
+"to": 44000000,
+"at": 0.1,
+"dur": 1.3,
+"plus": true,
+"kicker": "«ZO'RSAN» · YOUTUBE",
+"sub": "MARTA TOMOSHA"
+},
+"fit": "cover",
+"bg": "ZOR",
+"ss": 39.4,
+"crop": "1712:964:104:0",
+"t1": 201.0,
+"take": "ok"
+},
+{
+"id": "s084",
+"t0": 201.0,
+"why": "eng ommabop duet",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZOR",
+"ss": 186.4,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 203.6,
+"take": "cut"
+},
+{
+"id": "s085",
+"t0": 203.6,
+"why": "",
+"tr": "whip",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 5,
+"title": [
+"Internetdagi",
+"raqamlari"
+]
+},
+"fit": "cover",
+"bg": "PEL",
+"ss": 1180.0,
+"crop": "1280:720:0:0",
+"t1": 207.0,
+"take": "ok"
+},
+{
+"id": "s086",
+"t0": 207.0,
+"why": "internet yulduzi",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "JHL",
+"ss": 12.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 208.7,
+"take": "ok"
+},
+{
+"id": "s087",
+"t0": 208.7,
+"why": "",
+"tr": "",
+"label": "Manba: YouTube, @ShohruhxonYuldashev",
+"fx": "in",
+"kind": "graphic",
+"src": "Doc",
+"props": {
+"img": "ytch",
+"w": 2220,
+"h": 920,
+"at": 0.8,
+"hi": [
+[
+17.5,
+41.5,
+24,
+9
+]
+]
+},
+"fit": "cover",
+"t1": 212.4,
+"take": null,
+"ss": null
+},
+{
+"id": "s088",
+"t0": 212.4,
+"why": "rasmiy kanaldagi 2026-yilgi klip",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 110.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 214.4,
+"take": "ok"
+},
+{
+"id": "s089",
+"t0": 214.4,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Big",
+"props": {
+"to": 300000000,
+"at": 0.1,
+"dur": 1.2,
+"plus": true,
+"kicker": "RASMIY YOUTUBE KANALI",
+"sub": "MARTA KO'RISH"
+},
+"fit": "cover",
+"bg": "LOL",
+"ss": 20.0,
+"crop": "1920:1080:0:0",
+"t1": 217.1,
+"take": "cut"
+},
+{
+"id": "s090",
+"t0": 217.1,
+"why": "RizaNova'dagi klip",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "QOG",
+"ss": 32.0,
+"fit": "cover",
+"crop": "1026:578:126:0",
+"opt": "",
+"t1": 219.0,
+"take": "cut"
+},
+{
+"id": "s091",
+"t0": 219.0,
+"why": "boshqa kanaldagi klip",
+"tr": "",
+"label": "Manba: Muhammed Ali / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ALL",
+"ss": 159.7,
+"fit": "cover",
+"crop": "1140:642:70:0",
+"opt": "",
+"t1": 221.0,
+"take": "ok"
+},
+{
+"id": "s092",
+"t0": 221.0,
+"why": "konsert yozuvi",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 205.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 223.0,
+"take": "ok"
+},
+{
+"id": "s093",
+"t0": 223.0,
+"why": "klip",
+"tr": "",
+"label": "Arxiv: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOD",
+"ss": 83.0,
+"fit": "cover",
+"crop": "1722:968:98:58",
+"opt": "",
+"t1": 224.7,
+"take": "ok"
+},
+{
+"id": "s094",
+"t0": 224.7,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Big",
+"props": {
+"to": 500000000,
+"at": 0.3,
+"dur": 1.6,
+"kicker": "BARCHA KANALLARDA · YAQIN",
+"sub": "YARIM MILLIARD TOMOSHA"
+},
+"fit": "cover",
+"bg": "KEG",
+"ss": 143.1,
+"crop": "1280:720:0:0",
+"t1": 228.4,
+"take": "ok"
+},
+{
+"id": "s095",
+"t0": 228.4,
+"why": "20 yil avval",
+"tr": "",
+"label": "Arxiv: Oypopu / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "SMS",
+"ss": 106.3,
+"fit": "cover",
+"crop": "298:166:44:57",
+"opt": "",
+"t1": 230.4,
+"take": "ok"
+},
+{
+"id": "s096",
+"t0": 230.4,
+"why": "bugun",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 168.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 232.0,
+"take": "ok"
+},
+{
+"id": "s097",
+"t0": 232.0,
+"why": "tinglovchilar mehri",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "LUV",
+"ss": 150.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 233.64,
+"take": "ok"
+},
+{
+"id": "s098",
+"t0": 233.64,
+"why": "",
+"tr": "whip",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 6,
+"title": [
+"Asrning eng",
+"yirik to'ylaridan biri"
+]
+},
+"fit": "cover",
+"bg": "KIN",
+"ss": 156.2,
+"crop": "1854:1042:32:18",
+"t1": 237.0,
+"take": "ok"
+},
+{
+"id": "s099",
+"t0": 237.0,
+"why": "to'y bo'lgan restoran",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 59.2,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 239.2,
+"take": "ok"
+},
+{
+"id": "s100",
+"t0": 239.2,
+"why": "taklifnoma: Shohruh va Asal",
+"tr": "",
+"label": "Arxiv: Klassika / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "TXC",
+"ss": 5.2,
+"fit": "blur",
+"crop": null,
+"opt": "blur",
+"t1": 241.2,
+"take": "ok"
+},
+{
+"id": "s101",
+"t0": 241.2,
+"why": "Asal Shodiyeva",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 9.0,
+"fit": "cover",
+"crop": "1426:802:247:139",
+"opt": "lb",
+"t1": 243.2,
+"take": "cut"
+},
+{
+"id": "s102",
+"t0": 243.2,
+"why": "kelin-kuyov",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 43.4,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 245.0,
+"take": "ok"
+},
+{
+"id": "s103",
+"t0": 245.0,
+"why": "telefonlarda: internet larzaga keldi",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 165.8,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 247.3,
+"take": "ok"
+},
+{
+"id": "s104",
+"t0": 247.3,
+"why": "ertakdagidek bezak",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 62.9,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 249.1,
+"take": "ok"
+},
+{
+"id": "s105",
+"t0": 249.1,
+"why": "zal",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 147.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 250.8,
+"take": "ok"
+},
+{
+"id": "s106",
+"t0": 250.8,
+"why": "oppoq gullar",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 50.7,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 252.9,
+"take": "ok"
+},
+{
+"id": "s107",
+"t0": 252.9,
+"why": "oppoq kostyumda",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 19.9,
+"fit": "cover",
+"crop": "1426:802:247:139",
+"opt": "lb",
+"t1": 254.7,
+"take": "ok"
+},
+{
+"id": "s108",
+"t0": 254.7,
+"why": "qora kostyum o'rniga",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 26.4,
+"fit": "cover",
+"crop": "1426:802:247:139",
+"opt": "lb",
+"t1": 256.9,
+"take": "ok"
+},
+{
+"id": "s109",
+"t0": 256.9,
+"why": "oppoq libosda",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 73.5,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "force",
+"t1": 259.6,
+"take": "forced"
+},
+{
+"id": "s110",
+"t0": 259.6,
+"why": "yulduz mehmonlar bilan",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 104.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 261.5,
+"take": "ok"
+},
+{
+"id": "s111",
+"t0": 261.5,
+"why": "mehmonlar bilan surat",
+"tr": "",
+"label": "Arxiv: Klassika / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "TXC",
+"ss": 57.0,
+"fit": "blur",
+"crop": null,
+"opt": "blur",
+"t1": 263.5,
+"take": "ok"
+},
+{
+"id": "s112",
+"t0": 263.5,
+"why": "hamma suratga olmoqda",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 85.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 265.4,
+"take": "ok"
+},
+{
+"id": "s113",
+"t0": 265.4,
+"why": "eng ko'p tarqalgan to'y suratlari",
+"tr": "",
+"label": "Arxiv: Klassika / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "TXC",
+"ss": 224.0,
+"fit": "blur",
+"crop": null,
+"opt": "blur",
+"t1": 268.07,
+"take": "ok"
+},
+{
+"id": "s114",
+"t0": 268.07,
+"why": "",
+"tr": "whip",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 7,
+"title": [
+"Ikki o'g'li va",
+"samimiy maktub"
+]
+},
+"fit": "cover",
+"bg": "KIN",
+"ss": 38.0,
+"crop": "1854:1042:32:18",
+"t1": 271.6,
+"take": "ok"
+},
+{
+"id": "s115",
+"t0": 271.6,
+"why": "Shohruhxon va Asal bugun",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 200.4,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 273.9,
+"take": "ok"
+},
+{
+"id": "s116",
+"t0": 273.9,
+"why": "er-xotin ko'rsatuvda",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 414.6,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 276.4,
+"take": "ok"
+},
+{
+"id": "s117",
+"t0": 276.4,
+"why": "baxtli oila",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 873.9,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 278.8,
+"take": "ok"
+},
+{
+"id": "s118",
+"t0": 278.8,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Sons",
+"props": {
+"a": 0.1,
+"a2": 2.4
+},
+"fit": "cover",
+"bg": "YUR",
+"ss": 20.0,
+"crop": "1528:860:260:0",
+"t1": 284.25,
+"take": "cut"
+},
+{
+"id": "s119",
+"t0": 284.25,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Sons",
+"props": {
+"a": -3,
+"a2": -3,
+"b": 0.1,
+"b2": 0.6
+},
+"fit": "cover",
+"bg": "YUR",
+"ss": 89.0,
+"crop": "1528:860:260:0",
+"t1": 290.5,
+"take": "cut"
+},
+{
+"id": "s120",
+"t0": 290.5,
+"why": "o'sha kun haqida",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1028.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 293.0,
+"take": "ok"
+},
+{
+"id": "s121",
+"t0": 293.0,
+"why": "samimiy",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 721.9,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 295.2,
+"take": "ok"
+},
+{
+"id": "s122",
+"t0": 295.2,
+"why": "",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Letter",
+"props": {
+"lines": [
+{
+"t": 1.4,
+"x": "«Endi sen birinchi bor"
+},
+{
+"t": 2.8,
+"x": "aka bo'lding,"
+},
+{
+"t": 4.0,
+"x": "doimo ahillikda va"
+},
+{
+"t": 5.2,
+"x": "mehr-muhabbatda yashanglar»"
+}
+]
+},
+"fit": "cover",
+"bg": "KIN",
+"ss": 73.0,
+"crop": "1854:1042:32:18",
+"t1": 302.9,
+"take": "cut"
+},
+{
+"id": "s123",
+"t0": 302.9,
+"why": "muxlislar ta'sirlandi",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1642.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 304.4,
+"take": "ok"
+},
+{
+"id": "s124",
+"t0": 304.4,
+"why": "ko'z yoshi (to'y kadri)",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 132.6,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 306.1,
+"take": "ok"
+},
+{
+"id": "s125",
+"t0": 306.1,
+"why": "O'zbekiston sahnasi",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 84.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 308.2,
+"take": "ok"
+},
+{
+"id": "s126",
+"t0": 308.2,
+"why": "",
+"tr": "",
+"label": "Original xarita (Natural Earth)",
+"fx": "in",
+"kind": "graphic",
+"src": "Tour",
+"props": {
+"region": [
+1.2,
+3.4
+]
+},
+"fit": "cover",
+"t1": 313.93,
+"take": null,
+"ss": null
+},
+{
+"id": "s127",
+"t0": 313.93,
+"why": "",
+"tr": "whip",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 7,
+"title": [
+"Ikki o'g'li va",
+"samimiy maktub"
+]
+},
+"fit": "cover",
+"bg": "IKK",
+"ss": 1551.8,
+"crop": "1280:720:0:0",
+"t1": 317.2,
+"take": "ok"
+},
+{
+"id": "s128",
+"t0": 317.2,
+"why": "Shohruhxon va Asal sahnada",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZOR",
+"ss": 125.1,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 319.6,
+"take": "ok"
+},
+{
+"id": "s129",
+"t0": 319.6,
+"why": "birga kuylamoqda",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "ZOR",
+"ss": 149.1,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 321.6,
+"take": "ok"
+},
+{
+"id": "s130",
+"t0": 321.6,
+"why": "oila boshlangan kun",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 153.7,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 323.5,
+"take": "ok"
+},
+{
+"id": "s131",
+"t0": 323.5,
+"why": "to'ng'ich farzand haqida",
+"tr": "",
+"label": "Manba: Shohruhxon and Umidaxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "XAT",
+"ss": 246.1,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 325.7,
+"take": "ok"
+},
+{
+"id": "s132",
+"t0": 325.7,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Sons",
+"props": {
+"a": -0.2,
+"a2": 0.8
+},
+"fit": "cover",
+"bg": "QOS",
+"ss": 34.0,
+"crop": "1030:580:124:0",
+"t1": 328.9,
+"take": "cut"
+},
+{
+"id": "s133",
+"t0": 328.9,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Sons",
+"props": {
+"a": -3,
+"a2": -3,
+"b": 0.1,
+"b2": 0.4
+},
+"fit": "cover",
+"bg": "QOS",
+"ss": 79.0,
+"crop": "1030:580:124:0",
+"t1": 334.9,
+"take": "cut"
+},
+{
+"id": "s134",
+"t0": 334.9,
+"why": "o'sha kuni",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "YUR",
+"ss": 281.0,
+"fit": "cover",
+"crop": "1528:860:260:0",
+"opt": "",
+"t1": 337.6,
+"take": "cut"
+},
+{
+"id": "s135",
+"t0": 337.6,
+"why": "samimiy suhbatda, 2026",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "FHV",
+"ss": 299.0,
+"fit": "blur",
+"crop": null,
+"opt": "blur",
+"t1": 340.9,
+"take": "ok"
+},
+{
+"id": "s136",
+"t0": 340.9,
+"why": "",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Letter",
+"props": {
+"lines": [
+{
+"t": 0.15,
+"x": "«Endi sen birinchi bor"
+},
+{
+"t": 1.6,
+"x": "aka bo'lding,"
+},
+{
+"t": 2.5,
+"x": "doimo ahillikda va"
+},
+{
+"t": 4.2,
+"x": "mehr-muhabbatda yashanglar»"
+}
+]
+},
+"fit": "cover",
+"bg": "IKK",
+"ss": 1581.0,
+"crop": "1280:720:0:0",
+"t1": 347.4,
+"take": "cut"
+},
+{
+"id": "s137",
+"t0": 347.4,
+"why": "muxlislar ta'sirlandi",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "FHV",
+"ss": 350.0,
+"fit": "blur",
+"crop": null,
+"opt": "blur",
+"t1": 349.0,
+"take": "ok"
+},
+{
+"id": "s138",
+"t0": 349.0,
+"why": "his-hayajon (to'y kadri)",
+"tr": "",
+"label": "Arxiv: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KIN",
+"ss": 157.0,
+"fit": "cover",
+"crop": "1854:1042:32:18",
+"opt": "",
+"t1": 350.39,
+"take": "ok"
+},
+{
+"id": "s139",
+"t0": 350.39,
+"why": "",
+"tr": "whip",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 8,
+"title": [
+"Markaziy Osiyo va",
+"Rossiyada e'tirof"
+]
+},
+"fit": "cover",
+"bg": "LUV",
+"ss": 63.0,
+"crop": "1712:964:104:0",
+"t1": 353.8,
+"take": "ok"
+},
+{
+"id": "s140",
+"t0": 353.8,
+"why": "butun mintaqada e'tirof",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 253.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 356.6,
+"take": "cut"
+},
+{
+"id": "s141",
+"t0": 356.6,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Top10",
+"props": {
+"y1": 0.9,
+"y2": 2.3
+},
+"fit": "cover",
+"bg": "KEG",
+"ss": 193.0,
+"crop": "1280:720:0:0",
+"t1": 361.0,
+"take": "cut"
+},
+{
+"id": "s142",
+"t0": 361.0,
+"why": "",
+"tr": "",
+"label": "Manba: Asia-Plus, asiaplus.news",
+"fx": "in",
+"kind": "graphic",
+"src": "Doc",
+"props": {
+"img": "ap_top",
+"w": 2560,
+"h": 665,
+"hi": [
+[
+4,
+66.5,
+92,
+13
+],
+[
+42,
+81.5,
+16,
+13
+]
+]
+},
+"fit": "cover",
+"t1": 365.4,
+"take": null,
+"ss": null
+},
+{
+"id": "s143",
+"t0": 365.4,
+"why": "",
+"tr": "",
+"label": "Manba: Asia-Plus, asiaplus.news",
+"fx": "in",
+"kind": "graphic",
+"src": "Doc",
+"props": {
+"img": "ap_sh",
+"w": 1320,
+"h": 1460,
+"hi": [
+[
+4,
+6.8,
+21,
+4.5
+]
+]
+},
+"fit": "cover",
+"t1": 370.0,
+"take": null,
+"ss": null
+},
+{
+"id": "s144",
+"t0": 370.0,
+"why": "Moskvadagi konsert",
+"tr": "",
+"label": "Arxiv: Хасан Восиев / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOS",
+"ss": 53.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 372.3,
+"take": "ok"
+},
+{
+"id": "s145",
+"t0": 372.3,
+"why": "rossiyalik tomoshabinlar",
+"tr": "",
+"label": "Arxiv: Хасан Восиев / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOS",
+"ss": 68.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 374.4,
+"take": "ok"
+},
+{
+"id": "s146",
+"t0": 374.4,
+"why": "Novosibirsk",
+"tr": "",
+"label": "Arxiv: Azik Vlogs / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "NOV",
+"ss": 20.0,
+"fit": "cover",
+"crop": "1894:1064:12:8",
+"opt": "",
+"t1": 376.8,
+"take": "ok"
+},
+{
+"id": "s147",
+"t0": 376.8,
+"why": "",
+"tr": "",
+"label": "Original xarita (Natural Earth)",
+"fx": "in",
+"kind": "graphic",
+"src": "Tour",
+"props": {
+"stops": [
+{
+"id": "moskva",
+"n": "Moskva",
+"t": 0.1,
+"dx": -26,
+"anchor": "end"
+},
+{
+"id": "novosibirsk",
+"n": "Novosibirsk",
+"t": 0.35
+},
+{
+"id": "yekaterinburg",
+"n": "Yekaterinburg",
+"t": 0.7,
+"dy": -24,
+"dx": 0,
+"anchor": "middle"
+},
+{
+"id": "samara",
+"n": "Samara",
+"t": 1.3,
+"dx": -26,
+"dy": 44,
+"anchor": "end"
+},
+{
+"id": "peterburg",
+"n": "Sankt-Peterburg",
+"t": 2.2,
+"dx": 26,
+"dy": 0
+}
+]
+},
+"fit": "cover",
+"t1": 381.6,
+"take": null,
+"ss": null
+},
+{
+"id": "s148",
+"t0": 381.6,
+"why": "gastrol sahnasi",
+"tr": "",
+"label": "Arxiv: Хасан Восиев / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "MOS",
+"ss": 118.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 383.19,
+"take": "ok"
+},
+{
+"id": "s149",
+"t0": 383.19,
+"why": "",
+"tr": "whip",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 9,
+"title": [
+"Paxta dalasidagi",
+"konsert"
+]
+},
+"fit": "cover",
+"bg": "PAX",
+"ss": 2.0,
+"crop": "852:480:0:0",
+"t1": 386.6,
+"take": "ok"
+},
+{
+"id": "s150",
+"t0": 386.6,
+"why": "xalq orasida",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PAX",
+"ss": 11.0,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "",
+"t1": 388.8,
+"take": "ok"
+},
+{
+"id": "s151",
+"t0": 388.8,
+"why": "dabdabali zallar",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "KEG",
+"ss": 163.5,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 391.7,
+"take": "ok"
+},
+{
+"id": "s152",
+"t0": 391.7,
+"why": "qimmat sahnalar",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 77.5,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 394.0,
+"take": "ok"
+},
+{
+"id": "s153",
+"t0": 394.0,
+"why": "paxta dalasidagi konsert",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PAX",
+"ss": 0.0,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "force",
+"t1": 397.2,
+"take": "forced"
+},
+{
+"id": "s154",
+"t0": 397.2,
+"why": "terimchilar qarshisida",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PAX",
+"ss": 3.2,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "force",
+"t1": 400.2,
+"take": "forced"
+},
+{
+"id": "s155",
+"t0": 400.2,
+"why": "jonli konsert",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PAX",
+"ss": 6.2,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "force",
+"t1": 403.2,
+"take": "forced"
+},
+{
+"id": "s156",
+"t0": 403.2,
+"why": "ochiq osmon ostida",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "right",
+"kind": "video",
+"src": "PAX",
+"ss": 9.0,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "force",
+"t1": 405.7,
+"take": "forced"
+},
+{
+"id": "s157",
+"t0": 405.7,
+"why": "xalq bilan birga",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PAX",
+"ss": 11.6,
+"fit": "cover",
+"crop": "852:480:0:0",
+"opt": "force",
+"t1": 408.4,
+"take": "forced"
+},
+{
+"id": "s158",
+"t0": 408.4,
+"why": "internetda tarqalgan video",
+"tr": "",
+"label": "Arxiv: FATTOHHON. COM / YouTube",
+"fx": "left",
+"kind": "video",
+"src": "PAX",
+"ss": 1.0,
+"fit": "cover",
+"crop": "427:240:210:120",
+"opt": "zoom force",
+"t1": 410.6,
+"take": "forced"
+},
+{
+"id": "s159",
+"t0": 410.6,
+"why": "katta hurmat",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 160.5,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 412.77,
+"take": "ok"
+},
+{
+"id": "s160",
+"t0": 412.77,
+"why": "",
+"tr": "whip",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Chapter",
+"props": {
+"n": 10,
+"title": [
+"Davlat mukofotlari va",
+"yuksak unvon"
+]
+},
+"fit": "cover",
+"bg": "JHL",
+"ss": 14.0,
+"crop": "1920:1080:0:0",
+"t1": 416.8,
+"take": "ok"
+},
+{
+"id": "s161",
+"t0": 416.8,
+"why": "yuksak unvon",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 173.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 419.4,
+"take": "ok"
+},
+{
+"id": "s162",
+"t0": 419.4,
+"why": "ijodining ilk yillari",
+"tr": "",
+"label": "Arxiv: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "MOD",
+"ss": 138.8,
+"fit": "cover",
+"crop": "1722:968:98:58",
+"opt": "",
+"t1": 422.0,
+"take": "ok"
+},
+{
+"id": "s163",
+"t0": 422.0,
+"why": "munosib baholangan",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "BRK",
+"ss": 74.3,
+"fit": "cover",
+"crop": "1434:806:242:138",
+"opt": "",
+"t1": 424.0,
+"take": "ok"
+},
+{
+"id": "s164",
+"t0": 424.0,
+"why": "«Nihol» davri",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "BRK",
+"ss": 211.0,
+"fit": "cover",
+"crop": "1434:806:242:138",
+"opt": "",
+"t1": 426.8,
+"take": "cut"
+},
+{
+"id": "s165",
+"t0": 426.8,
+"why": "M&TVA 2011 marosimi",
+"tr": "",
+"label": "Arxiv: Golib Rakhmatov / YouTube (M&TVA 2011)",
+"fx": "in",
+"kind": "video",
+"src": "MTV",
+"ss": 27.0,
+"fit": "cover",
+"crop": "596:334:10:80",
+"opt": "",
+"t1": 428.6,
+"take": "ok"
+},
+{
+"id": "s166",
+"t0": 428.6,
+"why": "2011-yil",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 46.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 430.3,
+"take": "ok"
+},
+{
+"id": "s167",
+"t0": 430.3,
+"why": "2017-yil «E'tirof»",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "KEG",
+"ss": 37.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 433.9,
+"take": "cut"
+},
+{
+"id": "s168",
+"t0": 433.9,
+"why": "2023-yil",
+"tr": "",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PEL",
+"ss": 2523.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 436.07,
+"take": "ok"
+},
+{
+"id": "s169",
+"t0": 436.07,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Medal",
+"props": {
+"y35": 1.9
+},
+"fit": "cover",
+"bg": "UZB",
+"ss": 180.0,
+"crop": "1920:1080:0:0",
+"t1": 441.8,
+"take": "cut"
+},
+{
+"id": "s170",
+"t0": 441.8,
+"why": "",
+"tr": "",
+"label": "Manba: afisha.uz, 24-avgust",
+"fx": "in",
+"kind": "graphic",
+"src": "Doc",
+"props": {
+"img": "afisha",
+"w": 2200,
+"h": 505,
+"at": 1.4,
+"hi": [
+[
+2.5,
+72,
+86,
+16
+]
+]
+},
+"fit": "cover",
+"t1": 445.8,
+"take": null,
+"ss": null
+},
+{
+"id": "s171",
+"t0": 445.8,
+"why": "kamtarligi",
+"tr": "",
+"label": "Manba: Milliy TV / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "IKK",
+"ss": 1765.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 447.7,
+"take": "ok"
+},
+{
+"id": "s172",
+"t0": 447.7,
+"why": "barqaror ijodi",
+"tr": "",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "PEL",
+"ss": 2569.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 449.4,
+"take": "ok"
+},
+{
+"id": "s173",
+"t0": 449.4,
+"why": "millionlab muxlislar",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LUV",
+"ss": 142.0,
+"fit": "cover",
+"crop": "1712:964:104:0",
+"opt": "",
+"t1": 451.2,
+"take": "ok"
+},
+{
+"id": "s174",
+"t0": 451.2,
+"why": "o'zbek san'atida o'z o'rni",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "UZB",
+"ss": 162.2,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "force",
+"t1": 453.6,
+"take": "forced"
+},
+{
+"id": "s175",
+"t0": 453.6,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Recap",
+"props": {
+"ask": false
+},
+"fit": "cover",
+"bg": "KEG",
+"ss": 114.0,
+"crop": "1280:720:0:0",
+"t1": 457.03,
+"take": "ok"
+},
+{
+"id": "s176",
+"t0": 457.03,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Recap",
+"props": {
+"ask": true
+},
+"fit": "cover",
+"bg": "KEG",
+"ss": 111.0,
+"crop": "1280:720:0:0",
+"t1": 461.1,
+"take": "cut"
+},
+{
+"id": "s177",
+"t0": 461.1,
+"why": "qaysi qo'shig'i",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "QOG",
+"ss": 14.0,
+"fit": "cover",
+"crop": "1026:578:126:0",
+"opt": "",
+"t1": 463.0,
+"take": "cut"
+},
+{
+"id": "s178",
+"t0": 463.0,
+"why": "yoki filmi",
+"tr": "",
+"label": "Manba: UzbekFilmsHD / YouTube («Bo'rilar 2»)",
+"fx": "in",
+"kind": "video",
+"src": "QUV",
+"ss": 3924.0,
+"fit": "cover",
+"crop": "970:546:154:0",
+"opt": "",
+"t1": 465.0,
+"take": "ok"
+},
+{
+"id": "s179",
+"t0": 465.0,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Comment",
+"props": {
+"head": "ENG SEVIMLI QO'SHIG'INGIZ?",
+"text": "Men eng ko'p yoqtirgan qo'shiq…"
+},
+"fit": "cover",
+"bg": "YUR",
+"ss": 267.4,
+"crop": "1528:860:260:0",
+"t1": 467.1,
+"take": "ok"
+},
+{
+"id": "s180",
+"t0": 467.1,
+"why": "keyingi videoda",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "video",
+"src": "LOL",
+"ss": 94.0,
+"fit": "cover",
+"crop": "1920:1080:0:0",
+"opt": "",
+"t1": 469.2,
+"take": "ok"
+},
+{
+"id": "s181",
+"t0": 469.2,
+"why": "",
+"tr": "",
+"label": "Manba: Shohruhxon / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Comment",
+"props": {
+"head": "KEYINGI VIDEO KIM HAQIDA?",
+"text": "San'atkor nomini yozing…"
+},
+"fit": "cover",
+"bg": "KEG",
+"ss": 285.0,
+"crop": "1280:720:0:0",
+"t1": 474.6,
+"take": "cut"
+},
+{
+"id": "s182",
+"t0": 474.6,
+"why": "",
+"tr": "",
+"label": "Manba: RizaNovaUZ / YouTube",
+"fx": "in",
+"kind": "graphic",
+"src": "Subscribe",
+"props": {
+"like": 1.4
+},
+"fit": "cover",
+"bg": "LUV",
+"ss": 132.5,
+"crop": "1712:964:104:0",
+"t1": 477.3,
+"take": "ok"
+},
+{
+"id": "s183",
+"t0": 477.3,
+"why": "xayrlashuv",
+"tr": "",
+"label": "Manba: Olovnur Media / YouTube",
+"fx": "out",
+"kind": "video",
+"src": "PEL",
+"ss": 2616.0,
+"fit": "cover",
+"crop": "1280:720:0:0",
+"opt": "",
+"t1": 480.2,
+"take": "ok"
+},
+{
+"id": "s184",
+"t0": 480.2,
+"why": "",
+"tr": "",
+"label": "",
+"fx": "in",
+"kind": "graphic",
+"src": "Credits",
+"props": {},
+"fit": "cover",
+"bg": "PEL",
+"ss": 2480.0,
+"crop": "1280:720:0:0",
+"t1": 490.0,
+"take": "ok"
+}
+],
+"extra": [],
+"overlays": [
+{
+"t0": 54.36,
+"t1": 91.66,
+"comp": "Counter",
+"props": {
+"n": 1
+}
+},
+{
+"t0": 95.06,
+"t1": 125.24,
+"comp": "Counter",
+"props": {
+"n": 2
+}
+},
+{
+"t0": 128.64,
+"t1": 160.44,
+"comp": "Counter",
+"props": {
+"n": 3
+}
+},
+{
+"t0": 163.84,
+"t1": 203.6,
+"comp": "Counter",
+"props": {
+"n": 4
+}
+},
+{
+"t0": 207.0,
+"t1": 233.64,
+"comp": "Counter",
+"props": {
+"n": 5
+}
+},
+{
+"t0": 237.04,
+"t1": 268.07,
+"comp": "Counter",
+"props": {
+"n": 6
+}
+},
+{
+"t0": 271.46999999999997,
+"t1": 306.1,
+"comp": "Counter",
+"props": {
+"n": 7
+}
+},
+{
+"t0": 317.33,
+"t1": 350.39,
+"comp": "Counter",
+"props": {
+"n": 7
+}
+},
+{
+"t0": 353.78999999999996,
+"t1": 383.19,
+"comp": "Counter",
+"props": {
+"n": 8
+}
+},
+{
+"t0": 386.59,
+"t1": 412.77,
+"comp": "Counter",
+"props": {
+"n": 9
+}
+},
+{
+"t0": 416.16999999999996,
+"t1": 445.8,
+"comp": "Counter",
+"props": {
+"n": 10
+}
+},
+{
+"t0": 4.45,
+"t1": 5.85,
+"comp": "Tag",
+"props": {
+"kicker": "KLIP «SMS»",
+"text": "2006"
+}
+},
+{
+"t0": 5.95,
+"t1": 7.35,
+"comp": "Tag",
+"props": {
+"kicker": "BUGUN",
+"text": "2026"
+}
+},
+{
+"t0": 54.6,
+"t1": 56.1,
+"comp": "LT",
+"props": {
+"name": "BIR SAHNADA",
+"role": "Shohruhxon va ukalari",
+"top": 690
+}
+},
+{
+"t0": 69.35,
+"t1": 71.5,
+"comp": "LT",
+"props": {
+"name": "ALISHER YO'LDOSHEV",
+"role": "Otasi, aktyor",
+"top": 690
+}
+},
+{
+"t0": 71.8,
+"t1": 74.5,
+"comp": "LT",
+"props": {
+"name": "ZEBO NAVRO'ZOVA",
+"role": "Onasi, rejissyor va aktrisa",
+"top": 690
+}
+},
+{
+"t0": 80.9,
+"t1": 83.8,
+"comp": "LT",
+"props": {
+"name": "SHUHRAT VA MUHAMMAD ALI",
+"role": "Shohruhxonning ukalari",
+"top": 690
+}
+},
+{
+"t0": 84.4,
+"t1": 86.6,
+"comp": "LT",
+"props": {
+"name": "MUHAMMAD ALI NAVRO'ZOV",
+"role": "Aktyor va xonanda",
+"top": 690
+}
+},
+{
+"t0": 104.8,
+"t1": 107.6,
+"comp": "Tag",
+"props": {
+"kicker": "DIPLOMI",
+"text": "TEATR VA KINO AKTYORI"
+}
+},
+{
+"t0": 134.3,
+"t1": 136.05,
+"comp": "Tag",
+"props": {
+"kicker": "FILM · 2007",
+"text": "«BO'RILAR»"
+}
+},
+{
+"t0": 138.4,
+"t1": 140.9,
+"comp": "Tag",
+"props": {
+"kicker": "FILM · 2008",
+"text": "«BO'RILAR 2»"
+}
+},
+{
+"t0": 145,
+"t1": 146.5,
+"comp": "Tag",
+"props": {
+"kicker": "FILM",
+"text": "«ROMEO VA JULYETTA»"
+}
+},
+{
+"t0": 146.5,
+"t1": 147.45,
+"comp": "Tag",
+"props": {
+"kicker": "FILM",
+"text": "«YARIM BAXT»"
+}
+},
+{
+"t0": 147.5,
+"t1": 148.95,
+"comp": "Tag",
+"props": {
+"kicker": "KADRDA QO'SHIQ IJROSI",
+"text": "«SEN KETMA»"
+}
+},
+{
+"t0": 156.4,
+"t1": 157.45,
+"comp": "Tag",
+"props": {
+"kicker": "SAUNDTREK",
+"text": "«YIGITLAR»"
+}
+},
+{
+"t0": 157.5,
+"t1": 160.3,
+"comp": "Tag",
+"props": {
+"kicker": "SAUNDTREK",
+"text": "«VAHSHIY»"
+}
+},
+{
+"t0": 172.9,
+"t1": 174.75,
+"comp": "Tag",
+"props": {
+"kicker": "2006 · XIT",
+"text": "«SMS»"
+}
+},
+{
+"t0": 174.85,
+"t1": 176.25,
+"comp": "Tag",
+"props": {
+"kicker": "2006 · XIT",
+"text": "«MODA»"
+}
+},
+{
+"t0": 186.4,
+"t1": 189.0,
+"comp": "LT",
+"props": {
+"name": "LOLA",
+"role": "«Yig'lar osmon»",
+"top": 690
+}
+},
+{
+"t0": 189.2,
+"t1": 193.4,
+"comp": "LT",
+"props": {
+"name": "SHAHZODA",
+"role": "«Shoshma»",
+"top": 690
+}
+},
+{
+"t0": 194,
+"t1": 197.8,
+"comp": "LT",
+"props": {
+"name": "ASAL SHODIYEVA",
+"role": "«Zo'rsan»",
+"top": 690
+}
+},
+{
+"t0": 209.2,
+"t1": 212.3,
+"comp": "Tag",
+"props": {
+"kicker": "KANAL OCHILGAN",
+"text": "2013-YIL IYUL"
+}
+},
+{
+"t0": 217.3,
+"t1": 218.9,
+"comp": "LT",
+"props": {
+"name": "«QO'G'IRCHOQ»",
+"role": "RizaNova kanalida",
+"top": 690
+}
+},
+{
+"t0": 219.1,
+"t1": 220.9,
+"comp": "LT",
+"props": {
+"name": "«ALLO»",
+"role": "Shahzoda bilan",
+"top": 690
+}
+},
+{
+"t0": 239.4,
+"t1": 241.1,
+"comp": "Tag",
+"props": {
+"kicker": "TO'Y",
+"text": "2016-YIL IYUN"
+}
+},
+{
+"t0": 241.4,
+"t1": 243.1,
+"comp": "LT",
+"props": {
+"name": "ASAL SHODIYEVA",
+"role": "Kino aktrisasi",
+"top": 690
+}
+},
+{
+"t0": 271.8,
+"t1": 276.3,
+"comp": "LT",
+"props": {
+"name": "SHOHRUHXON VA ASAL",
+"role": "«Ikkalamiz» ko'rsatuvida",
+"top": 690
+}
+},
+{
+"t0": 306.4,
+"t1": 308.1,
+"comp": "Tag",
+"props": {
+"kicker": "E'TIROF",
+"text": "O'ZBEKISTONDA"
+}
+},
+{
+"t0": 370.2,
+"t1": 374.3,
+"comp": "Tag",
+"props": {
+"kicker": "GASTROL",
+"text": "MOSKVA"
+}
+},
+{
+"t0": 374.5,
+"t1": 376.7,
+"comp": "Tag",
+"props": {
+"kicker": "GASTROL",
+"text": "NOVOSIBIRSK"
+}
+},
+{
+"t0": 394.4,
+"t1": 400.1,
+"comp": "Badge",
+"props": {
+"kicker": "2017-YIL",
+"text": "Paxta dalasida",
+"sub": "Terimchilar uchun jonli konsert"
+}
+},
+{
+"t0": 424,
+"t1": 436,
+"comp": "Awards",
+"props": {
+"items": [
+{
+"t": 0.4,
+"y": "2008",
+"x": "«Nihol» davlat mukofoti"
+},
+{
+"t": 3.0,
+"y": "2011",
+"x": "Yilning eng yaxshi xonandasi"
+},
+{
+"t": 6.3,
+"y": "2017",
+"x": "«E'tirof» mukofoti"
+},
+{
+"t": 10.1,
+"y": "2023",
+"x": "«Do'stlik» ordeni"
+}
+]
+}
+}
+],
+"credits": [
+"RizaNovaUZ",
+"Shohruhxon",
+"Oypopu",
+"Milliy TV",
+"Olovnur Media",
+"Shohruhxon and Umidaxon",
+"Ruslan Yangiberdiyev",
+"MEHMON TV",
+"FATTOHHON. COM",
+"ZO'R TV",
+"23 TV",
+"UzbekFilmsHD",
+"Muhammed Ali",
+"Klassika",
+"Хасан Восиев",
+"Azik Vlogs",
+"Golib Rakhmatov",
+"Asia-Plus (sayt)",
+"afisha.uz (sayt)"
+],
+"sources": {
+"LUV": [
+"LuvGv8IMeTo",
+"RizaNovaUZ",
+"Shohruhxon - Sen ketma | Шохруххон - Сен кетма (VIDEO)",
+"Shohruhxon konserti, rasmiy «Sen ketma» videosi"
+],
+"KEG": [
+"KeG9_yCRsbc",
+"Shohruhxon",
+"Shohruhxon - Popuri 2 // Шохруххон - Попури 2 (Official Video)",
+"Shohruhxon konserti, «Popuri 2» rasmiy videosi"
+],
+"SMS": [
+"2Z5ugE12NgU",
+"Oypopu",
+"SHOHRUHXOH-SMS",
+"«SMS» klipining o'zi"
+],
+"LOL": [
+"DolIUDGAHcc",
+"Shohruhxon",
+"Shohruhxon - Lola (Official Music Video)",
+"Shohruhxon, «Lola» klipi"
+],
+"JHL": [
+"JHLNziHTDnk",
+"Shohruhxon",
+"Biz sizlarni kutamiz! Shohruhxon Konsert 2027",
+"Shohruhxonning o'zi, rasmiy konsert treyleri"
+],
+"IKK": [
+"n80sBYAf1L4",
+"Milliy TV",
+"«Асалга ошиқ бўлганман» Ikkalamiz",
+"Shohruhxon va Asal Shodiyeva «Ikkalamiz» ko'rsatuvida"
+],
+"YUR": [
+"6vdk8Xzir3Q",
+"Shohruhxon",
+"Shohruhxon -  Yurak | Шохруххон - Юрак (Official Music Video)",
+"Shohruhxon, «Yurak» klipi"
+],
+"KIN": [
+"7vELjltcWvc",
+"Shohruhxon",
+"Shohruhxon - Kino | Шохруххон - Кино (Official Video)",
+"Aynan Shohruhxon va Asal Shodiyeva to'yi kadrlari («Kino» rasmiy klipi)"
+],
+"PEL": [
+"PelJKmsVwfc",
+"Olovnur Media",
+"SHOHRUHXON KONSERT 2026/ SHOHRUHXON & SHAXRIYOR REPPER DUET",
+"Shohruhxonning 2026-yilgi konserti"
+],
+"XAT": [
+"j4hTIRyRnnw",
+"Shohruhxon and Umidaxon",
+"Shohruhxon va Umidaxon - Xatlar (Official Music Video)",
+"Shohruhxon, «Xatlar» klipi"
+],
+"ONA": [
+"x76NINuad7g",
+"Ruslan Yangiberdiyev",
+"Shohruhxon, Shuxrat va Muhammad Ali - Onam",
+"Shohruhxon ukalari va onasi bilan, «Onam» konsert videosi"
+],
+"QOG": [
+"uJ2raEnG6GQ",
+"RizaNovaUZ",
+"Shohruhxon - Qo'g'irchoq | Шохруххон - Кугирчок",
+"Shohruhxon, «Qo'g'irchoq» klipi; Toshkent manzarasi"
+],
+"OTA": [
+"jngZzMDRjhk",
+"MEHMON TV",
+"Taniqli san'atkorning otasi, aktyor Alisher Yo'ldoshev hayoti va ijodiy faoliyati haqida",
+"Otasi Alisher Yo'ldoshevning o'zi"
+],
+"ZEB": [
+"JJO-ackep9I",
+"FATTOHHON. COM",
+"SHOHRUHHONNING VOLIDASI ZEBO NAVRO'ZOVA:KONSERT BOSHIDAN OHIRIGA QADAR DUODA BO'LAMAN!",
+"Onasi Zebo Navro'zovaning o'zi"
+],
+"OSH": [
+"2qYMuySgW9M",
+"ZO'R TV",
+"Oshxona qirollari 12-son (Zebo Navro'zova, Asal Shodiyeva, Muhammad Ali, Shuhrat 14.06.2017)",
+"Ukalari Shuhrat va Muhammad Ali ko'rsatuvda"
+],
+"MUH": [
+"Xyx9MkWp6II",
+"23 TV",
+"Oshxona Yulduzlari 🧑🏽‍🍳👩‍🍳Kordilarmi?23 Tv  #shohruhxon #oshxonayulduzlari #MuhammadAliNavruzov",
+"Muhammad Ali Navro'zovning o'zi"
+],
+"BR1": [
+"VWNbZRyrqWg",
+"UzbekFilmsHD",
+"BO'RILAR (2007) | O'zbek film | Drama | Full HD",
+"«Bo'rilar» filmining o'zi"
+],
+"YIL": [
+"gWlP8woIUc0",
+"RizaNovaUZ",
+"Shohruhxon - Yig'lama | Шохруххон - Йиглама (Vaxshiy filmiga soundtrack)",
+"«Yig'lama» — «Vahshiy» filmiga saundtrek klipi"
+],
+"ROM": [
+"2mn9Am7L4sA",
+"UzbekFilmsHD",
+"Romeo va Julietta (o'zbek film) | Ромео ва Джульетта (узбекфильм)",
+"«Romeo va Julyetta» filmining o'zi"
+],
+"QUV": [
+"kzTOyuHWEUM",
+"UzbekFilmsHD",
+"BO'RILAR 2 – QUVG'IN (2008) | O'zbek film | Drama | Full HD",
+"«Bo'rilar 2 — Quvg'in» filmining o'zi"
+],
+"BRK": [
+"RGrxRbRvBeQ",
+"RizaNovaUZ",
+"Shohruhxon va Shaxriyor - Bo'rilar | Шохруххо ва Шахриёр - Бурилар",
+"Shohruhxon, «Bo'rilar» klipi"
+],
+"YAR": [
+"TyMxTDNcPQs",
+"UzbekFilmsHD",
+"Yarim baxt (o'zbek film) | Ярим бахт (узбекфильм)",
+"«Yarim baxt» filmining o'zi"
+],
+"YGT": [
+"1M_zz0KBhiE",
+"UzbekFilmsHD",
+"Yigitlar (o'zbek film) | Йигитлар (узбекфильм)",
+"«Yigitlar» filmining o'zi"
+],
+"YIG": [
+"LKsCk4St7Hw",
+"Shohruhxon",
+"Shohruhxon va Lola - Yig'lar osmon | Шохруххон ва Лола - Йиглар осмон (Official Music Video)",
+"«Yig'lar osmon» klipining o'zi (Lola bilan)"
+],
+"MOD": [
+"-USRi1AROrc",
+"RizaNovaUZ",
+"Shohruhxon - Moda (Avtobus bekatda) | Шоруххон - Мода (Автобус бекатда)",
+"«Moda» klipining o'zi"
+],
+"SHO": [
+"6WAWXgngXmA",
+"Shohruhxon",
+"Shohruhxon va Shahzoda - Shoshma | Шохруххон ва Шахзода - Шошма (Official Music Video)",
+"«Shoshma» klipining o'zi (Shahzoda bilan)"
+],
+"ZOR": [
+"H50sTceUgeg",
+"RizaNovaUZ",
+"Shohruhxon va Asal Shodiyeva - Zo'rsan | Шохруххон ва Асал - Зурсан (VIDEO)",
+"«Zo'rsan» videosining o'zi (Asal bilan)"
+],
+"ALL": [
+"coQBZHEa7VE",
+"Muhammed Ali",
+"Shohruhxon va Shahzoda - Allo | Шохруххон ва Шахзода - Алло (concert version 2016",
+"Shohruhxon va Shahzoda, «Allo»"
+],
+"TXC": [
+"txCiUfyiqe4",
+"Klassika",
+"SHOHRUHHON VA ASAL SHODIEVA NIKOH KECHASI 05 06 16",
+"To'y suratlari, 05.06.2016"
+],
+"QOS": [
+"BKfZP4_1x-I",
+"Shohruhxon",
+"Shohruhxon - Mening qo'shig'im | Шохруххон - Менинг кушигим (Official Music Video)",
+"Shohruhxon, «Mening qo'shig'im» klipi"
+],
+"FHV": [
+"F0Hfgsygdss",
+"Shohruhxon",
+"Shohruhxon – Intervyu (2026-yilgi konsert oldidan)",
+"Shohruhxonning 2026-yilgi intervyusi"
+],
+"MOS": [
+"_AbDk-2fza8",
+"Хасан Восиев",
+"Shohruhhon v Moskve",
+"Aynan Moskvadagi konsert (aniq sanasi tasdiqlanmagan)"
+],
+"NOV": [
+"Ys0xSOtxsW4",
+"Azik Vlogs",
+"SHOHRUHXON KONSERT NOVOSIBIRSK 06.06.2019",
+"Aynan Novosibirskda, 2019"
+],
+"PAX": [
+"tQG0S7Nu0OU",
+"FATTOHHON. COM",
+"ШОХРУХХОН ПАХТА ДАЛАСИДА...",
+"Aynan paxta dalasidagi konsert, 2017"
+],
+"MTV": [
+"gB81LLmg7gQ",
+"Golib Rakhmatov",
+"M&TV Awards 2011",
+"Aynan M&TVA 2011 marosimi"
+],
+"UZB": [
+"n4E78TO0p-I",
+"Shohruhxon",
+"Shohruhxon - O'zbekiston | Шохруххон - Узбекистон (Official Video)",
+"Shohruhxon, «O'zbekiston» klipi"
+]
+}
+}

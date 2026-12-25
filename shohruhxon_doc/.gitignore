@@ -1,0 +1,13 @@
+*.mp4
+*.mp3
+*.wav
+Remotion_Project/node_modules/
+Remotion_Project/build*/
+Remotion_Project/out/
+Remotion_Project/public/clips/
+dl
+Remotion_Project/public/img/
+*.log
+__pycache__/
+qc/
+Remotion_Project/qc_out/

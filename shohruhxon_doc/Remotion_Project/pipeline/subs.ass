@@ -1,0 +1,181 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Inter,48,&H00FFFFFF,&H00FFFFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0,0,1,3.4,1.5,2,200,200,84,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.70,D,,0,0,0,,{\fad(100,60)}O'zbek shou-biznesida\Nshov-shuvli janjallarsiz,
+Dialogue: 0,0:00:02.72,0:00:05.92,D,,0,0,0,,{\fad(100,60)}ortiqcha maqtanchoqliklarsiz\Nham 20 yildan ortiq vaqt
+Dialogue: 0,0:00:05.94,0:00:08.77,D,,0,0,0,,{\fad(100,60)}davomida eng yuqori\Npog'onada qolish mumkinmi?
+Dialogue: 0,0:00:08.82,0:00:11.40,D,,0,0,0,,{\fad(100,60)}Shohruhxon buning yaqqol isboti.
+Dialogue: 0,0:00:11.42,0:00:15.48,D,,0,0,0,,{\fad(100,60)}U kamgap, vazmin, lekin\Nsahnaga chiqishi bilan minglab
+Dialogue: 0,0:00:15.50,0:00:17.46,D,,0,0,0,,{\fad(100,60)}odamlarning qalbini zabt etadigan,
+Dialogue: 0,0:00:17.48,0:00:20.14,D,,0,0,0,,{\fad(100,60)}qo'shiqlari YouTube'da 100\Nmillionlab marta tomosha
+Dialogue: 0,0:00:20.16,0:00:21.80,D,,0,0,0,,{\fad(100,60)}qilinadigan kamyob san'atkor.
+Dialogue: 0,0:00:21.82,0:00:25.02,D,,0,0,0,,{\fad(100,60)}Biz uni mashhur kliplari,\NAsal Shodiyeva bilan qurgan
+Dialogue: 0,0:00:25.04,0:00:28.98,D,,0,0,0,,{\fad(100,60)}go'zal oilasi va har yili\Nanshlag bilan o'tadigan yirik
+Dialogue: 0,0:00:29.00,0:00:30.74,D,,0,0,0,,{\fad(100,60)}konsertlari orqali yaxshi taniymiz.
+Dialogue: 0,0:00:30.76,0:00:34.50,D,,0,0,0,,{\fad(100,60)}Biroq Shohruhxonning hayoti va\Nijodida ko'pchilik muxlislar
+Dialogue: 0,0:00:34.52,0:00:37.37,D,,0,0,0,,{\fad(100,60)}ham bilmaydigan shunday\Nqiziqarli faktlar borki,
+Dialogue: 0,0:00:37.42,0:00:40.40,D,,0,0,0,,{\fad(100,60)}ularni eshitganingizda bu\Nxonandaga bo'lgan mehringiz
+Dialogue: 0,0:00:40.42,0:00:41.84,D,,0,0,0,,{\fad(100,60)}yanada ortishi aniq.
+Dialogue: 0,0:00:41.86,0:00:44.90,D,,0,0,0,,{\fad(100,60)}Agar o'zbek estradasining\Neng sevimli yulduzlaridan
+Dialogue: 0,0:00:44.92,0:00:48.48,D,,0,0,0,,{\fad(100,60)}biri Shohruhxon haqidagi eng\Nhayratlanarli 10 ta faktni
+Dialogue: 0,0:00:48.50,0:00:50.94,D,,0,0,0,,{\fad(100,60)}bilishga tayyor bo'lsangiz, unda boshladik.
+Dialogue: 0,0:00:50.96,0:00:54.56,D,,0,0,0,,{\fad(100,60)}Birinchi fakt, uning asl\Nismi va to'liq san'atkorlar
+Dialogue: 0,0:00:54.58,0:00:55.60,D,,0,0,0,,{\fad(100,60)}sulolasi haqida.
+Dialogue: 0,0:00:55.62,0:00:58.50,D,,0,0,0,,{\fad(100,60)}Ko'pchilik uni faqat\NShohruhxon nomi bilan taniydi.
+Dialogue: 0,0:00:58.52,0:01:02.40,D,,0,0,0,,{\fad(100,60)}Ammo pasportdagi asl ismi\NShohrux Alisherovich Yo'ldoshev.
+Dialogue: 0,0:01:02.42,0:01:08.12,D,,0,0,0,,{\fad(100,60)}U 1985-yil 29-mayda Toshkent\Nshahrida haqiqiy ijodkorlar
+Dialogue: 0,0:01:08.14,0:01:09.18,D,,0,0,0,,{\fad(100,60)}oilasida tug'ilgan.
+Dialogue: 0,0:01:09.20,0:01:11.42,D,,0,0,0,,{\fad(100,60)}Uning otasi Alisher Yo'ldoshev aktyor,
+Dialogue: 0,0:01:11.44,0:01:14.72,D,,0,0,0,,{\fad(100,60)}onasi Zebo Navro'zova esa\No'zbek kinosining taniqli
+Dialogue: 0,0:01:14.74,0:01:16.63,D,,0,0,0,,{\fad(100,60)}rejissyori va aktrisasidir.
+Dialogue: 0,0:01:16.66,0:01:19.44,D,,0,0,0,,{\fad(100,60)}Qizig'i shundaki, san'at\Nbu oilada faqat Shohruhxon
+Dialogue: 0,0:01:19.46,0:01:20.40,D,,0,0,0,,{\fad(100,60)}bilan cheklanib qolmagan.
+Dialogue: 0,0:01:20.42,0:01:23.88,D,,0,0,0,,{\fad(100,60)}Uning ikki ukasi bor: Shuhrat\NYo'ldoshev hamda ko'pchilikka
+Dialogue: 0,0:01:23.90,0:01:26.70,D,,0,0,0,,{\fad(100,60)}mashhur aktyor va xonanda\NMuhammad Ali Navro'zov.
+Dialogue: 0,0:01:26.72,0:01:28.81,D,,0,0,0,,{\fad(100,60)}Ya'ni Shohruhxon bolaligidanoq sahna,
+Dialogue: 0,0:01:29.36,0:01:31.64,D,,0,0,0,,{\fad(100,60)}kamera va musiqa muhitida ulg'aygan.
+Dialogue: 0,0:01:31.66,0:01:34.80,D,,0,0,0,,{\fad(100,60)}Ikkinchi fakt ko'pchilikni\Nchindan ham hayron qoldiradi.
+Dialogue: 0,0:01:34.82,0:01:37.82,D,,0,0,0,,{\fad(100,60)}Shohruhxon aslida musiqa\Nkonservatoriyasini emas,
+Dialogue: 0,0:01:37.84,0:01:40.38,D,,0,0,0,,{\fad(100,60)}balki aktyorlik oliygohini tamomlagan.
+Dialogue: 0,0:01:40.40,0:01:42.98,D,,0,0,0,,{\fad(100,60)}Bugun uni asosan mashhur\Nxonanda sifatida biladigan
+Dialogue: 0,0:01:43.00,0:01:46.40,D,,0,0,0,,{\fad(100,60)}yoshlar uning kasbiy ma'lumoti\Nteatr va kino aktyorligi
+Dialogue: 0,0:01:46.42,0:01:47.70,D,,0,0,0,,{\fad(100,60)}ekanini bilavermaydi.
+Dialogue: 0,0:01:47.72,0:01:51.00,D,,0,0,0,,{\fad(100,60)}U 2003-yilda maktabni bitirgach,
+Dialogue: 0,0:01:51.02,0:01:53.82,D,,0,0,0,,{\fad(100,60)}Toshkent davlat teatr va\Nrassomchilik institutiga o'qishga
+Dialogue: 0,0:01:53.84,0:01:57.44,D,,0,0,0,,{\fad(100,60)}kirib, 2007-yilda uni\Nmuvaffaqiyatli tamomlagan.
+Dialogue: 0,0:01:57.46,0:02:00.30,D,,0,0,0,,{\fad(100,60)}Aynan shu aktyorlik maktabi\Nuning kliplarda tabiiy
+Dialogue: 0,0:02:00.32,0:02:03.44,D,,0,0,0,,{\fad(100,60)}rol ijro etishida va sahnada\Ntomoshabinni o'ziga rom
+Dialogue: 0,0:02:03.46,0:02:05.05,D,,0,0,0,,{\fad(100,60)}qilishida katta rol o'ynagan.
+Dialogue: 0,0:02:05.24,0:02:08.60,D,,0,0,0,,{\fad(100,60)}Uchinchi fakt, uning katta ekrandagi\Nunutilmas muvaffaqiyati haqida.
+Dialogue: 0,0:02:08.62,0:02:12.32,D,,0,0,0,,{\fad(100,60)}Shohruhxon 2006-yildan boshlab\No'zbek kinosida suratga
+Dialogue: 0,0:02:12.34,0:02:13.24,D,,0,0,0,,{\fad(100,60)}tusha boshlagan.
+Dialogue: 0,0:02:14.04,0:02:17.57,D,,0,0,0,,{\fad(100,60)}2007-yilda ekranlarga chiqqan\N«Bo'rilar» va 2008-yildagi
+Dialogue: 0,0:02:17.70,0:02:20.58,D,,0,0,0,,{\fad(100,60)}«Bo'rilar 2» filmlaridagi\Nbosh rollar uni bir zumda
+Dialogue: 0,0:02:20.60,0:02:24.16,D,,0,0,0,,{\fad(100,60)}butun mamlakatning eng mashhur yosh\Naktyorlaridan biriga aylantirdi.
+Dialogue: 0,0:02:24.18,0:02:26.26,D,,0,0,0,,{\fad(100,60)}Keyinchalik u «Romeo va Julyetta»,
+Dialogue: 0,0:02:26.28,0:02:29.58,D,,0,0,0,,{\fad(100,60)}«Yarim baxt» va «Sen ketma»\Nkabi ko'plab mashhur filmlarda
+Dialogue: 0,0:02:29.60,0:02:32.42,D,,0,0,0,,{\fad(100,60)}ham bosh rollarni ijro etib,\Ntomoshabinlar xotirasida
+Dialogue: 0,0:02:32.44,0:02:33.80,D,,0,0,0,,{\fad(100,60)}abadiy muhrlanib qoldi.
+Dialogue: 0,0:02:33.82,0:02:36.40,D,,0,0,0,,{\fad(100,60)}Hatto ba'zi filmlarda rol\No'ynamagan bo'lsa ham,
+Dialogue: 0,0:02:36.42,0:02:39.16,D,,0,0,0,,{\fad(100,60)}«Yigitlar» va «Vahshiy» kabi\Nkartinalar uchun ta'sirli
+Dialogue: 0,0:02:39.18,0:02:40.42,D,,0,0,0,,{\fad(100,60)}saundtreklar kuylab bergan.
+Dialogue: 0,0:02:40.44,0:02:43.64,D,,0,0,0,,{\fad(100,60)}To'rtinchi fakt, uning\Nqo'shiqchilikdagi ilk qadamlari
+Dialogue: 0,0:02:43.66,0:02:45.65,D,,0,0,0,,{\fad(100,60)}va afsonaviy duetlari haqida.
+Dialogue: 0,0:02:45.92,0:02:49.58,D,,0,0,0,,{\fad(100,60)}Shohruhxon xonandalik\Nfaoliyatini 2004-yilda boshlagan,
+Dialogue: 0,0:02:49.60,0:02:53.33,D,,0,0,0,,{\fad(100,60)}ammo uni haqiqiy yulduzga\Naylantirgan ilk xitlari 2006-yilda
+Dialogue: 0,0:02:53.84,0:02:56.28,D,,0,0,0,,{\fad(100,60)}chiqqan «SMS» va «Moda» qo'shiqlari bo'lgan.
+Dialogue: 0,0:02:56.30,0:02:59.40,D,,0,0,0,,{\fad(100,60)}O'shanda bu taronalar deyarli\Nhar bir yoshning telefonida
+Dialogue: 0,0:02:59.42,0:03:00.80,D,,0,0,0,,{\fad(100,60)}va mashinasida yangrardi.
+Dialogue: 0,0:03:00.82,0:03:04.22,D,,0,0,0,,{\fad(100,60)}Keyinchalik u o'zbek estradasining\Neng yorqin yulduzlari
+Dialogue: 0,0:03:04.24,0:03:06.24,D,,0,0,0,,{\fad(100,60)}bilan unutilmas duetlar yaratdi.
+Dialogue: 0,0:03:06.26,0:03:08.75,D,,0,0,0,,{\fad(100,60)}Lola bilan kuylagan «Yig'lar osmon»,
+Dialogue: 0,0:03:08.82,0:03:11.94,D,,0,0,0,,{\fad(100,60)}Shahzoda bilan ijro etgan\N«Shoshma» qo'shiqlari yillar
+Dialogue: 0,0:03:11.96,0:03:13.44,D,,0,0,0,,{\fad(100,60)}davomida xit bo'lib turdi.
+Dialogue: 0,0:03:13.46,0:03:16.60,D,,0,0,0,,{\fad(100,60)}Rafiqasi Asal Shodiyeva bilan\Nkuylagan «Zo'rsan» klipi
+Dialogue: 0,0:03:16.62,0:03:19.72,D,,0,0,0,,{\fad(100,60)}esa YouTube'da 44 milliondan\Nortiq tomosha qilinib,
+Dialogue: 0,0:03:19.74,0:03:23.58,D,,0,0,0,,{\fad(100,60)}o'zbek estradasidagi eng ommabop\Nduetlardan biriga aylandi.
+Dialogue: 0,0:03:23.60,0:03:26.84,D,,0,0,0,,{\fad(100,60)}Beshinchi fakt, uning\Ninternetdagi aql bovar qilmas
+Dialogue: 0,0:03:26.86,0:03:28.13,D,,0,0,0,,{\fad(100,60)}raqamlari haqida.
+Dialogue: 0,0:03:28.66,0:03:31.46,D,,0,0,0,,{\fad(100,60)}Shohruhxonning 2013-yil\Niyulida ochilgan rasmiy YouTube
+Dialogue: 0,0:03:31.48,0:03:35.94,D,,0,0,0,,{\fad(100,60)}kanalining o'zida 2026-yil\Nholatiga ko'ra 300 milliondan
+Dialogue: 0,0:03:35.96,0:03:37.08,D,,0,0,0,,{\fad(100,60)}ortiq ko'rish to'plangan.
+Dialogue: 0,0:03:37.10,0:03:40.54,D,,0,0,0,,{\fad(100,60)}Agar bunga RizaNova va boshqa\Nyirik media kanallardagi
+Dialogue: 0,0:03:40.56,0:03:43.06,D,,0,0,0,,{\fad(100,60)}kliplari va konsert\Nyozuvlarini ham qo'shsak,
+Dialogue: 0,0:03:43.08,0:03:45.59,D,,0,0,0,,{\fad(100,60)}uning ijodi internetda 100 millionlab,
+Dialogue: 0,0:03:45.64,0:03:48.36,D,,0,0,0,,{\fad(100,60)}hatto yarim milliardga yaqin\Nmarta tomosha qilingan.
+Dialogue: 0,0:03:48.38,0:03:51.70,D,,0,0,0,,{\fad(100,60)}Bu esa 20 yil davomida\Ntinglovchilar mehrini yo'qotmaslik
+Dialogue: 0,0:03:51.72,0:03:53.62,D,,0,0,0,,{\fad(100,60)}naqadar katta mehnat ekanini ko'rsatadi.
+Dialogue: 0,0:03:53.64,0:03:56.90,D,,0,0,0,,{\fad(100,60)}Oltinchi fakt, o'zbek\Nshou-biznesi tarixidagi eng yirik
+Dialogue: 0,0:03:56.92,0:03:58.21,D,,0,0,0,,{\fad(100,60)}to'yning biri haqida.
+Dialogue: 0,0:03:59.23,0:04:01.73,D,,0,0,0,,{\fad(100,60)}2016-yilning iyun oyida\NShohruhxon va o'zbek kinosining
+Dialogue: 0,0:04:01.75,0:04:04.83,D,,0,0,0,,{\fad(100,60)}eng go'zal aktrisalaridan\Nbiri Asal Shodiyevaning to'yi
+Dialogue: 0,0:04:04.85,0:04:07.25,D,,0,0,0,,{\fad(100,60)}butun internetni larzaga solgan edi.
+Dialogue: 0,0:04:07.27,0:04:10.81,D,,0,0,0,,{\fad(100,60)}O'sha kecha hamma narsa xuddi\Nertakdagidek bezatilgan.
+Dialogue: 0,0:04:10.83,0:04:13.45,D,,0,0,0,,{\fad(100,60)}Restoran butunlay oppoq gullarga burkangan,
+Dialogue: 0,0:04:13.47,0:04:16.54,D,,0,0,0,,{\fad(100,60)}Shohruhxon esa odatiy qora\Nkostyum o'rniga o'ziga xos
+Dialogue: 0,0:04:16.56,0:04:19.61,D,,0,0,0,,{\fad(100,60)}did bilan tikdirilgan oppoq\Nlibosda namoyon bo'lgan.
+Dialogue: 0,0:04:19.63,0:04:22.45,D,,0,0,0,,{\fad(100,60)}O'zbek shou-biznesining\Ndeyarli barcha yulduzlari jam
+Dialogue: 0,0:04:22.47,0:04:25.13,D,,0,0,0,,{\fad(100,60)}bo'lgan bu to'y suratlari\No'sha yili ijtimoiy tarmoqlarda
+Dialogue: 0,0:04:25.15,0:04:28.05,D,,0,0,0,,{\fad(100,60)}eng ko'p tarqalgan va muhokama\Nqilingan voqeaga aylangan.
+Dialogue: 0,0:04:28.07,0:04:32.43,D,,0,0,0,,{\fad(100,60)}Yettinchi fakt, uning ikki\No'g'li va kamchilik biladigan
+Dialogue: 0,0:04:32.45,0:04:33.54,D,,0,0,0,,{\fad(100,60)}tafsilot haqida.
+Dialogue: 0,0:04:33.89,0:04:36.91,D,,0,0,0,,{\fad(100,60)}Shohruhxon va Asal Shodiyeva\Nbugun ikki nafar shirin
+Dialogue: 0,0:04:36.93,0:04:38.79,D,,0,0,0,,{\fad(100,60)}o'g'il farzandni tarbiyalab kelishmoqda.
+Dialogue: 0,0:04:38.81,0:04:42.30,D,,0,0,0,,{\fad(100,60)}Ularning to'ng'ich farzandi\NMuhammad Yusuf 2020-yil
+Dialogue: 0,0:04:42.65,0:04:44.27,D,,0,0,0,,{\fad(100,60)}sentabr oyida dunyoga kelgan.
+Dialogue: 0,0:04:44.29,0:04:49.31,D,,0,0,0,,{\fad(100,60)}2022-yil 12-yanvarda esa\Nularning ikkinchi o'g'li Baxtiyor
+Dialogue: 0,0:04:49.33,0:04:50.45,D,,0,0,0,,{\fad(100,60)}Turkiyada tug'ilgan.
+Dialogue: 0,0:04:50.47,0:04:53.57,D,,0,0,0,,{\fad(100,60)}O'sha kuni Shohruhxon\Nijtimoiy tarmoqlarda to'ng'ich
+Dialogue: 0,0:04:53.59,0:04:56.09,D,,0,0,0,,{\fad(100,60)}o'g'liga qarata yozgan samimiy maktubi,
+Dialogue: 0,0:04:56.11,0:04:59.19,D,,0,0,0,,{\fad(100,60)}ya'ni endi sen birinchi bor aka bo'lding,
+Dialogue: 0,0:04:59.21,0:05:02.87,D,,0,0,0,,{\fad(100,60)}doimo ahillikda va\Nmehr-muhabbatda yashanglar degan
+Dialogue: 0,0:05:02.89,0:05:05.76,D,,0,0,0,,{\fad(100,60)}so'zlari muxlislarni\Nko'ziga yosh keltirgan edi.
+Dialogue: 0,0:05:06.11,0:05:08.89,D,,0,0,0,,{\fad(100,60)}Sakkizinchi fakt, uning\Nnafaqat O'zbekistonda,
+Dialogue: 0,0:05:08.91,0:05:12.49,D,,0,0,0,,{\fad(100,60)}balki butun Markaziy Osiyo\Nva Rossiyada e'tirof etilishi
+Dialogue: 0,0:05:12.51,0:05:13.52,D,,0,0,0,,{\fad(100,60)}bilan bog'liq.
+Dialogue: 0,0:05:13.93,0:05:17.31,D,,0,0,0,,{\fad(100,60)}Yettinchi fakt, uning ikki\No'g'li va kamchilik biladigan
+Dialogue: 0,0:05:17.33,0:05:18.13,D,,0,0,0,,{\fad(100,60)}tafsilot haqida.
+Dialogue: 0,0:05:18.15,0:05:21.75,D,,0,0,0,,{\fad(100,60)}Shohruhxon va Asal Shodiyeva\Nbugun ikki nafar shirin
+Dialogue: 0,0:05:21.77,0:05:23.49,D,,0,0,0,,{\fad(100,60)}o'g'il farzandni tarbiyalab kelishmoqda.
+Dialogue: 0,0:05:23.51,0:05:26.94,D,,0,0,0,,{\fad(100,60)}Ularning to'ng'ich farzandi\NMuhammad Yusuf 2020-yil
+Dialogue: 0,0:05:27.33,0:05:28.87,D,,0,0,0,,{\fad(100,60)}sentabr oyida dunyoga kelgan.
+Dialogue: 0,0:05:28.89,0:05:33.63,D,,0,0,0,,{\fad(100,60)}2022-yil 12-yanvarda esa\Nularning ikkinchi o'g'li Baxtiyor
+Dialogue: 0,0:05:33.65,0:05:34.85,D,,0,0,0,,{\fad(100,60)}Turkiyada tug'ilgan.
+Dialogue: 0,0:05:34.87,0:05:37.91,D,,0,0,0,,{\fad(100,60)}O'sha kuni Shohruhxon\Nijtimoiy tarmoqlarda to'ng'ich
+Dialogue: 0,0:05:37.93,0:05:40.43,D,,0,0,0,,{\fad(100,60)}o'g'liga qarata yozgan samimiy maktubi,
+Dialogue: 0,0:05:40.45,0:05:43.41,D,,0,0,0,,{\fad(100,60)}ya'ni endi sen birinchi bor aka bo'lding,
+Dialogue: 0,0:05:43.43,0:05:47.37,D,,0,0,0,,{\fad(100,60)}doimo ahillikda va\Nmehr-muhabbatda yashanglar degan
+Dialogue: 0,0:05:47.39,0:05:50.34,D,,0,0,0,,{\fad(100,60)}so'zlari muxlislarning\Nko'ziga yosh keltirgan edi.
+Dialogue: 0,0:05:50.39,0:05:52.79,D,,0,0,0,,{\fad(100,60)}Sakkizinchi fakt, uning\Nnafaqat O'zbekistonda,
+Dialogue: 0,0:05:52.81,0:05:55.91,D,,0,0,0,,{\fad(100,60)}balki butun Markaziy Osiyo\Nva Rossiyada e'tirof etilishi
+Dialogue: 0,0:05:55.93,0:05:56.59,D,,0,0,0,,{\fad(100,60)}bilan bog'liq.
+Dialogue: 0,0:05:56.61,0:06:01.19,D,,0,0,0,,{\fad(100,60)}Shohruhxon 2018-yil va\N2021-yillarda nufuzli xalqaro
+Dialogue: 0,0:06:01.21,0:06:05.19,D,,0,0,0,,{\fad(100,60)}nashrlar tomonidan Markaziy\NOsiyoning nafaqat o'z vatanida,
+Dialogue: 0,0:06:05.21,0:06:08.55,D,,0,0,0,,{\fad(100,60)}balki xorijda ham tanilgan\Neng yaxshi 10 nafar xonandasi
+Dialogue: 0,0:06:08.57,0:06:09.80,D,,0,0,0,,{\fad(100,60)}ro'yxatiga kiritilgan.
+Dialogue: 0,0:06:09.98,0:06:13.89,D,,0,0,0,,{\fad(100,60)}U 2017-yilda ilk bor Moskvada\Nrossiyalik tomoshabinlar
+Dialogue: 0,0:06:13.91,0:06:16.81,D,,0,0,0,,{\fad(100,60)}qarshisida konsert bergach,\Nkeyinchalik Novosibirsk,
+Dialogue: 0,0:06:16.83,0:06:19.81,D,,0,0,0,,{\fad(100,60)}Yekaterinburg, Samara va\NSankt-Peterburg kabi yirik
+Dialogue: 0,0:06:19.83,0:06:23.10,D,,0,0,0,,{\fad(100,60)}shaharlarda ham gastrol safarlarini\Nmuvaffaqiyatli o'tkazgan.
+Dialogue: 0,0:06:23.19,0:06:26.77,D,,0,0,0,,{\fad(100,60)}To'qqizinchi fakt, uning\Noddiyligi va xalqqa yaqinligini
+Dialogue: 0,0:06:26.79,0:06:28.77,D,,0,0,0,,{\fad(100,60)}ko'rsatgan unutilmas voqea haqida.
+Dialogue: 0,0:06:28.79,0:06:32.11,D,,0,0,0,,{\fad(100,60)}Ko'pchilik yulduzlar faqat\Ndabdabali zallar va qimmat
+Dialogue: 0,0:06:32.13,0:06:33.99,D,,0,0,0,,{\fad(100,60)}sahnalarda chiqish\Nqilishni ma'qul ko'rishsa,
+Dialogue: 0,0:06:34.01,0:06:37.99,D,,0,0,0,,{\fad(100,60)}Shohruhxon 2017-yilda paxta\Nterimchilarining kayfiyatini
+Dialogue: 0,0:06:38.01,0:06:41.09,D,,0,0,0,,{\fad(100,60)}ko'tarish uchun oddiy paxta\Ndalasining o'zida jonli
+Dialogue: 0,0:06:41.11,0:06:41.71,D,,0,0,0,,{\fad(100,60)}konsert bergan.
+Dialogue: 0,0:06:41.73,0:06:45.51,D,,0,0,0,,{\fad(100,60)}Dalada, ochiq osmon ostida,\Nhech qanday dabdabasiz
+Dialogue: 0,0:06:45.53,0:06:48.10,D,,0,0,0,,{\fad(100,60)}xalq bilan birga qo'shiq\Nkuylagani aks etgan videolar
+Dialogue: 0,0:06:48.29,0:06:50.39,D,,0,0,0,,{\fad(100,60)}o'shanda internetda\Nmillionlab marta ko'rilib,
+Dialogue: 0,0:06:50.41,0:06:52.75,D,,0,0,0,,{\fad(100,60)}xonandaga katta hurmat olib kelgan edi.
+Dialogue: 0,0:06:52.77,0:06:55.99,D,,0,0,0,,{\fad(100,60)}Va nihoyat, o'ninchi fakt,\Nuning davlat mukofotlari
+Dialogue: 0,0:06:56.01,0:06:59.24,D,,0,0,0,,{\fad(100,60)}va 2026-yildagi eng yuksak unvoni haqida.
+Dialogue: 0,0:06:59.37,0:07:03.22,D,,0,0,0,,{\fad(100,60)}Shohruhxon ijodining ilk yillaridanoq\Nmunosib baholanib kelgan.
+Dialogue: 0,0:07:04.03,0:07:05.78,D,,0,0,0,,{\fad(100,60)}2008-yilda «Nihol» davlat mukofoti,
+Dialogue: 0,0:07:06.67,0:07:09.38,D,,0,0,0,,{\fad(100,60)}2011-yilda «Yilning eng\Nyaxshi xonandasi» mukofoti,
+Dialogue: 0,0:07:10.33,0:07:12.84,D,,0,0,0,,{\fad(100,60)}2017-yilda «E'tirof»\Nmukofoti sovrindori bo'lgan.
+Dialogue: 0,0:07:13.89,0:07:16.05,D,,0,0,0,,{\fad(100,60)}2023-yilda unga «Do'stlik»\Nordeni topshirilgan.
+Dialogue: 0,0:07:16.07,0:07:20.21,D,,0,0,0,,{\fad(100,60)}2026-yil avgust oyida esa\Nmustaqilligimizning 35 yilligi
+Dialogue: 0,0:07:20.23,0:07:23.27,D,,0,0,0,,{\fad(100,60)}munosabati bilan Shohruhxonga\NO'zbekiston Respublikasida
+Dialogue: 0,0:07:23.29,0:07:25.79,D,,0,0,0,,{\fad(100,60)}xizmat ko'rsatgan artist\Nfaxriy unvoni berildi.
+Dialogue: 0,0:07:25.81,0:07:30.13,D,,0,0,0,,{\fad(100,60)}Mana, kamtarligi, barqaror\Nijodi va millionlab muxlislar
+Dialogue: 0,0:07:30.15,0:07:33.01,D,,0,0,0,,{\fad(100,60)}muhabbati bilan o'zbek\Nsan'atida o'z o'rnini topgan
+Dialogue: 0,0:07:33.03,0:07:36.94,D,,0,0,0,,{\fad(100,60)}Shohruhxon haqidagi eng qiziqarli\N10 ta fakt shulardan iborat edi.
+Dialogue: 0,0:07:37.03,0:07:41.13,D,,0,0,0,,{\fad(100,60)}Xo'sh, bu faktlardan qaysi biri\Nsizni eng ko'p hayron qoldirdi?
+Dialogue: 0,0:07:41.15,0:07:43.81,D,,0,0,0,,{\fad(100,60)}Va Shohruhxonning qaysi\Nqo'shig'i yoki filmini eng
+Dialogue: 0,0:07:43.83,0:07:44.95,D,,0,0,0,,{\fad(100,60)}ko'p yaxshi ko'rasiz?
+Dialogue: 0,0:07:44.97,0:07:47.07,D,,0,0,0,,{\fad(100,60)}Fikringizni albatta\Nizohlarda yozib qoldiring.
+Dialogue: 0,0:07:47.09,0:07:50.65,D,,0,0,0,,{\fad(100,60)}Agar keyingi videoda yana qaysi\Nsevimli o'zbek san'atkorimiz
+Dialogue: 0,0:07:50.67,0:07:53.29,D,,0,0,0,,{\fad(100,60)}haqida shunday 10 ta fakt\Ntayyorlashimizni istasangiz,
+Dialogue: 0,0:07:53.31,0:07:56.19,D,,0,0,0,,{\fad(100,60)}nomini izohda yozing,\Nkanalga obuna bo'ling va layk
+Dialogue: 0,0:07:56.21,0:07:57.25,D,,0,0,0,,{\fad(100,60)}bosishni unutmang.
+Dialogue: 0,0:07:57.27,0:08:00.07,D,,0,0,0,,{\fad(100,60)}Keyingi qiziqarli videolarda\Nko'rishguncha, xayr!
