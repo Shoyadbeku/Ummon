@@ -154,6 +154,7 @@ const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `va
       if (card && ds > 0.) continue;
       if (card) ds = 1e4;
       vec3 ns = s.rgb*2.-1.;
+      if (!card && d > 9. && dot(n, ns) > .995) continue; // uzoqdagi tekis yer: ufqda qora chiziq bo'lmasin
       e = max(e, smoothstep(.006, .02, (ds - d)/d));
       if (!card && abs(ds-d)/d < .06) e = max(e, smoothstep(.88, .72, dot(n, ns)) * .9);
     }
