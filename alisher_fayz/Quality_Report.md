@@ -11,7 +11,7 @@
 | Balans (nutq paytida) | ovoz −20.6 dB, musiqa −33.7 dB, effektlar −32.2 dB |
 | Nutq | yakuniy miks avtomatik qayta transkripsiya qilindi: hamma gap bor, vaqtlari asl ovoz bilan mos |
 | Tasvir | sekundiga 1 kadr va hook alohida ko‘zdan kechirildi |
-| Takror | 40 ta lavha, har biri bir marta. Devor (bo‘r yozuv) – ataylab takrorlanadigan motiv |
+| Takror | 36 ta lavha, har biri bir marta. Devor (bo‘r yozuv) – ataylab takrorlanadigan motiv |
 | Subtitr | videoga yozilmagan, alohida Subtitles.srt |
 
 ## Bajarilmagan yoki cheklangan
