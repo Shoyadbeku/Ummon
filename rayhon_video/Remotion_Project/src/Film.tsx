@@ -29,7 +29,7 @@ const Hook: React.FC = () => {
           {cell(2, <P src="nabi" style={{filter: 'sepia(.35) contrast(1.12)', transform: `scale(${1.05 + fr * 0.002})`}} />)}
         </div>
       </AbsoluteFill>
-      {fr < 5 ? <AbsoluteFill style={{background: '#fff', opacity: lerp(fr, 0, 5, 0.85, 0)}} /> : null}
+      {fr < 5 ? <AbsoluteFill style={{background: '#fff', opacity: lerp(fr, 0, 5, 0.3, 0)}} /> : null}
     </AbsoluteFill>
   );
 };
@@ -137,7 +137,10 @@ const Print: React.FC<{src: string; w: number; h: number; from: [number, number]
     </div>
   );
 };
-const Desk: React.FC<{c?: string}> = ({c = '#5a2018'}) => <AbsoluteFill style={{background: `radial-gradient(900px 1200px at 50% 42%, ${c}, #0c0605 78%)`}} />;
+const Desk: React.FC<{src: string}> = ({src}) => {
+  const fr = useCurrentFrame();
+  return <AbsoluteFill style={{background: '#140806'}}><P src={src} style={{filter: 'blur(26px) brightness(.55) sepia(.45) saturate(1.3)', transform: `scale(${1.25 + fr * 0.003})`}} /></AbsoluteFill>;
+};
 
 /* ---------- 6. Title seal ---------- */
 const Seal: React.FC = () => {
@@ -217,7 +220,7 @@ const Plaque: React.FC = () => {
       <AbsoluteFill style={{opacity: 0.32, filter: 'blur(14px)'}}><V src="uni_a" trim={12} /></AbsoluteFill>
       <div style={{position: 'absolute', left: 0, top: 640, width: 1080, height: 590, transform: `scale(${1.02 + fr * 0.003})`, boxShadow: '0 40px 120px #000'}}>
         <V src="uni_b" />
-        <svg viewBox="0 0 1080 590" style={{position: 'absolute', inset: 0}}><rect x={54} y={106} width={972} height={176} rx={16} fill="none" stroke={RED} strokeWidth={13} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - k} /></svg>
+        <svg viewBox="0 0 1080 590" style={{position: 'absolute', inset: 0}}><rect x={128} y={146} width={892} height={160} rx={16} fill="none" stroke={RED} strokeWidth={13} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - k} /></svg>
       </div>
     </AbsoluteFill>
   );
@@ -407,13 +410,13 @@ export const Film: React.FC = () => (
     <T s={10.85} e={12.95}><DateCard /></T>
     <T s={12.9} e={14.55}><MapView mode="tash" /></T>
     <Big text="TOSHKENT" s={13.3} e={14.4} y={1240} size={220} align="center" />
-    <T s={14.4} e={16.05}><Desk /><Print src="mch" w={900} h={920} from={[0, 1500]} to={[0, -60]} r={-4} /></T>
+    <T s={14.4} e={16.05}><Desk src="mch" /><Print src="mch" w={990} h={1010} from={[0, 1500]} to={[0, -60]} r={-4} /></T>
 
     <Shot s={15.85} e={17.95} src="tam_b" enter="whipL" z={[1.04, 1.13]} filter="brightness(1.08) saturate(1.12)" />
     <Plate s={16.15} e={17.9} role="Onasi" a="TAMARA" b="SHOKIROVA" />
     <Shot s={17.95} e={20.3} src="tam_c" enter="whipR" z={[1.18, 1.05]} filter="brightness(1.45) contrast(1.05)" />
     <T s={18.65} e={20.35}><Seal /></T>
-    <T s={20.3} e={21.85}><Desk />
+    <T s={20.3} e={21.85}><Desk src="mom1" />
       <Print src="mom2" w={700} h={860} from={[-1200, 200]} to={[-120, -330]} r={-8} />
       <Print src="mom3" w={700} h={860} from={[1200, 0]} to={[130, 60]} r={7} d={8} />
       <Print src="mom1" w={780} h={960} from={[0, 1700]} to={[0, 40]} r={-2} d={17} />
@@ -432,6 +435,7 @@ export const Film: React.FC = () => (
     <Big text="KINOSI" s={27.88} e={29.15} y={1310} size={230} color={GOLD} />
     <T s={29.2} e={30.7}><Strip><Cam dur={1.5} enter="cut" z={[1.02, 1.12]}><V src="hor2" /></Cam></Strip></T>
     <T s={30.6} e={32.45}><Strip><Cam dur={1.7} enter="flash" z={[1.12, 1.02]}><V src="zuh2" /></Cam></Strip></T>
+    <T s={29.2} e={32.45}><div style={{position: 'absolute', left: 0, right: 0, top: 1160, height: 475, background: 'linear-gradient(180deg,transparent,rgba(8,6,4,.88) 62%)'}} /></T>
     <Big text="«TOHIR VA ZUHRA»" s={29.4} e={32.2} y={1385} size={118} align="center" step={0.6} />
     <Big text="1945" s={29.8} e={32.2} y={1520} size={118} align="center" color={GOLD} />
 
@@ -460,7 +464,7 @@ export const Film: React.FC = () => (
     <Big text="FILOLOGIYASI" s={49.92} e={52.0} y={1385} size={180} color={GOLD} step={0.6} />
 
     <T s={52.1} e={54.35}><Cover /></T>
-    <Year to={1999} s={52.3} e={54.2} y={1130} size={400} roll={20} />
+    <Year to={1999} s={52.3} e={54.2} y={1165} size={400} roll={20} />
     <Shot s={54.15} e={56.6} src="s99" enter="iris" z={[1.0, 1.32]} y={[0, 90]} filter="contrast(1.06)" />
     <Big text="ILK QADAM" s={55.1} e={56.5} y={1310} size={236} align="center" />
 

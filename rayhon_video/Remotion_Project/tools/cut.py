@@ -16,7 +16,7 @@ C=[ # name,src,start,dur,size,fx,fy,zoom,speed
 ('rain','stock/drops-of-rain-falling-on-the-street-48004.mp4',3,2.2,F,.4,.5,1,1),('cand','stock/candle-flame-on-black-background-closeup-48919.mp4',1,2.6,F,.7,.5,1,1),
 ('ray_c','sNeHM2Uv6n4',1463.2,3.7,F,.78,1,1.1,1),
 ('doimo','CzIfBfgXIZ4',207.05,1.4,F,.32,.5,1,1),
-('uni_a','fp8Ew4UWGJE',2.2,1.7,F,.62,.5,1,1),('uni_b','fp8Ew4UWGJE',5.7,1.9,(1080,590),.5,.5,1,1),('uni_c','fp8Ew4UWGJE',51.64,1.2,F,.35,.5,1,.6),('uni_d','fp8Ew4UWGJE',23.1,1.6,F,.6,.5,1,1),
+('uni_a','fp8Ew4UWGJE',2.2,1.7,F,.62,.5,1,1),('uni_b','fp8Ew4UWGJE',6.3,1.3,(1080,590),.5,.5,1,1),('uni_c','fp8Ew4UWGJE',51.64,1.2,F,.35,.5,1,.6),('uni_d','fp8Ew4UWGJE',23.1,1.6,F,.6,.5,1,1),
 ('s99','JJLZ2vviozw',556,2.6,F,.42,.5,1,1),('s02','JJLZ2vviozw',1931.2,4.2,F,.5,.5,1,1),
 ('g1','QNb0MBQLwwM',4930.6,1.6,F,.6,.5,1,1),('g2','QNb0MBQLwwM',1190.2,1.4,F,.5,.5,1,1),('g3','stock/crowd-clapping-at-a-concert-17447.mp4',1,1.4,F,.5,.5,1,1),
 ('y07','Exr0811vDc4',1060.2,1.2,F,.5,.5,1,1),('y05','JJLZ2vviozw',809,1.2,F,.45,.5,1,1),('y08','QNb0MBQLwwM',683.2,1.2,F,.5,.5,1,1),('y09','vQxIcaN3T6w',1817,1.2,F,.5,.5,1,1),('y10','DgsUO9y_9hc',980.4,1.2,F,.45,.5,1,1),('y11','rIKtHLYriJY',2195.45,2.2,F,.5,.5,1,1),
