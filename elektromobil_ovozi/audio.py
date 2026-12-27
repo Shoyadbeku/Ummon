@@ -203,10 +203,14 @@ place(sfx, hum(1.6, 200, 620), F(1075), 1.0); place(sfx, hum(1.45, 240, 480), F(
 voice = load_voice()  # the narration is never processed, only the bed is ducked under it
 ve = np.abs(voice); k = int(0.05 * SR); ve = np.convolve(ve, np.ones(k) / k, "same"); lvl = np.clip(ve / max(ve.max() * 0.25, 1e-6), 0, 1)
 vr = np.sqrt(np.mean(voice[np.abs(voice) > 0.02] ** 2)) / 0.17; bed = np.tanh((music * (1 - 0.55 * lvl) * 1.05 + sfx * (1 - 0.35 * lvl) * 0.5) * vr * 0.95) * 0.42
+# hard rule: while the narrator speaks the bed stays at least ~9 dB below the local speech level
+hop = 480; rms = lambda x: np.sqrt(np.array([np.mean(x[i:i + 2 * hop] ** 2) for i in range(0, N, hop)]) + 1e-10)
+rv, rb = rms(voice), rms(bed); near = np.array([np.median(rv[max(0, i - 15):i + 16]) for i in range(len(rv))]); g = np.where(near > 0.02, np.minimum(1, 0.30 * near / rb), 1)
+g = np.array([g[max(0, i - 3):i + 4].min() for i in range(len(g))]); bed = bed * np.interp(np.arange(N), np.arange(len(g)) * hop, np.convolve(np.pad(g, 2, "edge"), np.ones(5) / 5, "valid"))
 fade = int(0.05 * SR); bed[-fade:] *= np.linspace(1, 0, fade); mix = voice + bed
 r = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); print("voice", round(r(voice), 1), "dB  bed", round(r(bed), 1), "dB  peak", round(float(np.abs(mix).max()), 2))
 mix *= 10 ** (-1.5 / 20) / np.abs(mix).max()
 pcm = (mix * 32767).astype(np.int16)
 with wave.open(sys.argv[2], "wb") as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(np.repeat(pcm, 2).tobytes())
 print("ok", len(pcm) / SR)

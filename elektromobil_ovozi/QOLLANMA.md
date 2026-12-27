@@ -13,7 +13,7 @@ Bu papka: "Elektromobil ovozi" (38.9 s, 1167 kadr). Joylar `web/ev.js` da: zavod
 1. `ffmpeg -i ovoz.wav -ar 16000 -ac 1 g16.wav`, keyin `python3 transcribe.py g16.wav words.json` (pip: faster-whisper). U so'zlarning boshlanish kadrini chiqaradi. Uzun ovozda oxiri tushib qolsa, qolgan qismini alohida o'tkazing.
 2. `web/story.js`: `TOTAL`, `SHOTS`, `CAMS`, `actorsAt`, `fxAt` ni yangi hikoyaga yozing. Joy va buyumlar: `web/ev.js` (yangi hikoyaga yangi fayl), umumiy buyumlar `kit` (`web/room.js`). Restoran, ko'cha, ofis, miya, soat sahnalari: `../qattiq_stullar/web/sets.js`.
 3. Avval bir marta `ln -s $(npm root -g) node_modules` (playwright shu orqali topiladi, repoga qo'shmang). Tez ko'rik: `HASH="#s0.3" node render.mjs st 0,30,60 1 0.9`. Har sahnaning boshi, o'rtasi, oxirini ko'ring: kamera devor yoki javon ichiga kirmasin, yuzlar to'silmasin.
-4. `python3 audio.py ovoz.wav mix_raw.wav`. `DUR` va effekt kadrlarini yangilang. Ovoz ishlov berilmay qo'shiladi, musiqa va effektlar taxminan 11 dB pastda.
+4. `python3 audio.py ovoz.wav mix_raw.wav`. `DUR` va effekt kadrlarini yangilang. Ovoz ishlov berilmay qo'shiladi, musiqa va effektlar gap paytida ovozdan kamida 9 dB past turadi.
 5. To'liq render, 4 ta parallel jarayon (k = 0..3): `RESUME=1 node render.mjs out/frames k-1166 4 0.96`. 39 soniyalik video taxminan 1 soat.
 6. `bash yakunla.sh out/frames mix.wav video` ikkita fayl chiqaradi: `video_4k.mp4` va `video_telefon.mp4` (1080x1920). Fayl 100 MB dan kichik bo'lsin (GitHub chegarasi).
 
