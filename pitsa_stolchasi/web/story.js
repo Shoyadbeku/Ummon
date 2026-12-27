@@ -149,8 +149,6 @@ export const fxAt = (f, T) => { const S = shotAt(f), out = [], ox = OX[S.set];
   const burst = (a, x, y, z, s, n = 10) => { if (f <= a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('b' + t, (p) => { p.g.translate(50, 450); T.fxBurst(p, t, '#ffe45c', 12, 60, 240); }, [x + ox, y, z], s)); };
   if (S.id === 'stick') burst(212, 0, 0.45, 1.25, 0.7, 9);
   if (S.id === 'each') for (let i = 0; i < 9; i++) burst(chefStep0 + i * 8, i, 0.6, 1.15, 0.45, 7);
-  if (S.id === 'lab') burst(47, -0.3, 1.55, 0.1, 0.75, 9);
-  if (S.id === 'cost') burst(426, 0.42, 0.72, 1.55, 0.8, 10);
   if (S.id === 'stack') for (let i = 0; i < 10; i++) if (i % 2 === 0) puff(533 + i * 5, 3.77, 0.95, 0.5, 9, 0.8 + i * 0.106);
   return out; };
 const chefStep0 = 344;
