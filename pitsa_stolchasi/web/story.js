@@ -146,7 +146,7 @@ const q2 = (x) => Math.round(x * 100) / 100;
 const FX = (key, draw, pos, s, extra = {}) => ({ key, draw, x: pos[0], y: pos[1], z: pos[2], s, blob: false, shadow: false, order: 5, ...extra });
 export const fxAt = (f, T) => { const S = shotAt(f), out = [], ox = OX[S.set];
   const puff = (a, x, z, s = 1, n = 16, y = 0) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('puff' + t, (p) => { p.g.translate(150, 560); p.g.scale(1.4, 1.4); T.fxPuff(p, t); }, [x + ox, y, z], s)); };
-  const burst = (a, x, y, z, s, n = 10) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('b' + t, (p) => { p.g.translate(50, 450); T.fxBurst(p, t, '#ffe45c', 12, 60, 240); }, [x + ox, y, z], s)); };
+  const burst = (a, x, y, z, s, n = 10) => { if (f <= a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('b' + t, (p) => { p.g.translate(50, 450); T.fxBurst(p, t, '#ffe45c', 12, 60, 240); }, [x + ox, y, z], s)); };
   if (S.id === 'stick') burst(212, 0, 0.45, 1.25, 0.7, 9);
   if (S.id === 'each') for (let i = 0; i < 9; i++) burst(chefStep0 + i * 8, i, 0.6, 1.15, 0.45, 7);
   if (S.id === 'lab') burst(47, -0.3, 1.55, 0.1, 0.75, 9);
