@@ -1,0 +1,5 @@
+# Uchinchi tomon kadrlari va ovozli fayllar ochiq repozitoriyga qo'yilmaydi
+*.mp4
+*.zip
+Remotion_Project/public/
+Remotion_Project/node_modules/
