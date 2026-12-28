@@ -141,6 +141,6 @@ export const fxAt = (f, T) => { const S = shotAt(f), X = SETX[S.set], out = [];
   if (S.id === 'open') { puff(14, 0.0, 2.0, 0.9); puff(15, 0.95, 2.0, 0.8); }
   if (S.id === 'trash') { puff(412, 0.55, 2.7, 0.7); }
   if (S.id === 'care') puff(541, 0, 1.2, 1.6, 18);
-  if (S.id === 'swap') { burst(984, -0.88, 0.3, 1.3, 0.7); burst(991, 0.5, 1.3, 1.0, 1.0); }
+  if (S.id === 'swap') { burst(984, -0.88, 0.3, 1.3, 0.7); burst(991, 0.41, 1.3, 1.0, 1.0); }
   if (S.id === 'timer') burst(1056, 0.35, 0.3, -0.5, 2.3);
   return out; };
