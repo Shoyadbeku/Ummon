@@ -11,7 +11,7 @@
 | 3 | Qora / qotgan kadr | ffmpeg blackdetect, freezedetect | topilmadi |
 | 4 | Ovoz–tasvir mosligi | asl ovoz bilan korrelyatsiya, 1/30/70-soniyalar | siljish 0,1 ms dan kam |
 | 5 | Balandlik | EBU R128 | −14,0 LUFS, cho‘qqi −2,9 dBFS, kesilish yo‘q |
-| 6 | Musiqa ovozni bosmaydimi | RMS farqi | musiqa ovozdan o‘rtacha ~12 dB past (gap paytidagi pasaytirishgacha) |
+| 6 | Musiqa ovozni bosmaydimi | RMS farqi | musiqa ovozdan o‘rtacha ~12 dB past |
 | 7 | Matnlar | 0,33 s qadamli kadr varaqasi | kesilgan yoki imlo xatoli yozuv topilmadi |
 | 8 | Subtitr | — | videoga yozilmagan, alohida SRT |
 
