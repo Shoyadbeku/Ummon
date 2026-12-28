@@ -36,14 +36,14 @@ export const Main=()=>{const t=useCurrentFrame();const[x,y]=shake(t,HITS);
    <At a={70.4} b={73.84}><Rain/><Tears val={q=>Math.floor(Math.min(99,q*q/100+1))}/></At>
    {W(74.4,75.16,1160,240,'YO‘Q',C.red)}
    <At a={77.32} b={78.7}><Pinch/></At>
-   {W(81.3,83.5,1130,150,'ENG ZO‘R')}{W(82.56,83.5,1300,104,'RAQQOSAMI?',C.gold)}
+   {W(81.3,83.5,1130,150,'ENG ZO‘R')}<At a={82.56} b={83.5}><Center top={1300}><Word size={104} d={28} color={C.gold}>RAQQOSAMI?</Word></Center></At>
    <At a={83.52} b={85.1}><Shade/><Comment/></At>
    {[3.18,5.3,29.32,30.44,52.58,54.46,77.32,83.52].map(a=><Flash key={a} at={a}/>)}{[36.78,42.7,49.06,50.26].map(a=><Flash key={a} at={a} c={C.red} o={.6}/>)}
    {[8.72,18.84,24.7,57.4,60.04,78.7].map(a=><Leak key={a} at={a}/>)}
   </AbsoluteFill><Finish/></AbsoluteFill>};
-const SpineScene=()=>{const t=useCurrentFrame();const h=f(36.78)-f(34.88);const o=interpolate(t,[0,6],[0,1],cl);const p=interpolate(t,[h,h+7],[1,0],cl);
- return <AbsoluteFill style={{background:'radial-gradient(circle at 50% 48%,#0b2136,#03060c 72%)',opacity:o}}><Grid/><Spine mode="crack" hit={36.78-34.88}/>
+const SpineScene=()=>{const t=useCurrentFrame();const h=f(36.78)-f(34.88);const p=interpolate(t,[h,h+7],[1,0],cl);
+ return <AbsoluteFill style={{background:'radial-gradient(circle at 50% 48%,#0b2136,#03060c 72%)'}}><Grid/><Spine mode="crack" hit={36.78-34.88}/>
   {t>=h&&<svg viewBox="0 0 1080 1920" style={{position:'absolute',inset:0,filter:`drop-shadow(0 0 22px ${C.red})`}}>{['M770 900L690 930L640 905L575 965L520 940L455 985L390 965L300 1010','M640 905L620 850L655 815','M520 940L505 1010L540 1050'].map((d,i)=><path key={i} d={d} pathLength={1} strokeDasharray="1 1" strokeDashoffset={p} stroke="#fff" strokeWidth={i?6:11} fill="none" strokeLinejoin="round"/>)}</svg>}
-  <Center top={300}><Word size={66} d={91} delay={5} color="#BfE6ff">UMURTQA POG‘ONASI</Word></Center>{t>=h&&<Center top={1330}><Word size={156} d={91} delay={h} color={C.red}>DARZ</Word></Center>}</AbsoluteFill>};
+  <Center top={300}><Word size={66} d={91} delay={5} color="#BfE6ff">UMURTQA POG‘ONASI</Word></Center>{t>=h&&<Center top={1330}><Word size={156} d={91} delay={h}>DARZ</Word></Center>}</AbsoluteFill>};
 const Rods=()=><AbsoluteFill style={{background:'radial-gradient(circle at 50% 48%,#10202f,#03060c 72%)'}}><Grid/><Spine mode="rods" hit={45.3-44.32}/><Center top={270}><Word size={170} d={95} delay={f(45.46)-f(44.32)}>TEMIR</Word></Center></AbsoluteFill>;
 const Grid=()=>{const t=useCurrentFrame();return <><AbsoluteFill style={{opacity:.16,backgroundImage:'linear-gradient(#58b7ff 2px,transparent 2px),linear-gradient(90deg,#58b7ff 2px,transparent 2px)',backgroundSize:'108px 108px',maskImage:'radial-gradient(circle,#000,transparent 72%)'}}/><div style={{position:'absolute',left:0,right:0,height:5,top:(t*31)%1920,background:'#8fd6ff',boxShadow:'0 0 46px 14px rgba(88,183,255,.5)',opacity:.55}}/></>};
