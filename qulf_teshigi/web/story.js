@@ -51,7 +51,7 @@ const CAMS = {
   out: [ { f: 935, pos: [100.25, 0.9, 4.3], look: [100, 0.85, 0.4], fov: 50, roll: -5 }, { f: 968, pos: [100.02, 1.0, 4.6], look: [100, 1.1, 0.3], fov: 52, roll: 2 } ],
   stuck: [ { f: 969, pos: [99.4, 1.3, 4.8], look: [99.8, 1.3, 0.4], fov: 50, roll: 4 }, { f: 1006, pos: [99.85, 1.4, 4.4], look: [99.72, 1.35, 0.4], fov: 50, roll: -2 } ],
   oil: [ { f: 1007, pos: [100.3, 1.9, 5.4], look: [100, 1.85, 0.4], fov: 52, roll: -3 }, { f: 1026, pos: [100.15, 2.95, 5.3], look: [100.02, 2.35, 0.4], fov: 48, roll: 0 }, { f: 1050, pos: [100.03, 3.25, 4.95], look: [100, 2.42, 0.4], fov: 47, roll: 2 } ],
-  end: [ { f: 1051, pos: [100.2, 1.5, 4.2], look: [100, 1.5, 0.4], fov: 50, roll: 3 }, { f: 1074, pos: [100, 1.35, 4.9], look: [100, 1.5, 0.4], fov: 50, roll: -2 } ] };
+  end: [ { f: 1051, pos: [99.98, 1.5, 5.0], look: [99.95, 1.5, 0.4], fov: 50, roll: 3 }, { f: 1074, pos: [99.98, 1.35, 5.2], look: [100, 1.5, 0.4], fov: 50, roll: -2 } ] };
 const FOCUS = { [Z]: [0, 1.9, 0.6], [Y]: [100, 1.3, 0.6], [N]: [200, 1.8, 0.3], [D]: [0, 1.2, 2.2] };
 for (const id of ['wet', 'strong', 'under', 'crew', 'rain', 'snow', 'rust', 'save', 'out', 'stuck', 'end', 'buyers']) for (const k of CAMS[id]) { k.pos[2] = k.look[2] + (k.pos[2] - k.look[2]) * 1.13; k.fov += 3; }
 CAMS.buyers.forEach((k) => { k.pos[0] += 300; k.look[0] += 300; }); FOCUS[D][0] = 300;
