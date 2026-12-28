@@ -67,7 +67,7 @@ const CAST = {
   josus: { outfit: 'lab', shirt: '#ffcf4a', hat: 'fedora', hatCol: '#3a3560', band: '#ff5a4d', glasses: 'aviator', goatee: '#7a4a2a' },
 };
 CAST.odam1 = { ...CAST.odam, goatee: '#7a4526' }; CAST.odam2 = { ...CAST.odam, beard: '#8a5230' }; CAST.odam3 = { ...CAST.odam, beard: '#b9a898', moustache: '#b9a898', hair: '#a08a7a' };
-const blinkAt = (f, seed) => ((f + seed * 13) % (38 + (seed * 17) % 31) < 4 ? 1 : 0);
+const blinkAt = (f, seed) => (f > 9 && (f + seed * 13) % (38 + (seed * 17) % 31) < 4 ? 1 : 0);
 const CS = 1.25, SEAT = 975 - 255 * 0.6 * CS - 18;
 const talk = (f, a, b) => (f >= a && f <= b && Math.floor(f / 3) % 2 ? 1 : 0);
 // ---------- Mixamo motions (Linzhan/Mixamo-Animations-Characters, motions only) driving our 2D cards ----------
