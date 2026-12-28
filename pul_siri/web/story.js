@@ -40,8 +40,8 @@ export const worldAt = (f) => ({ });
 const RXW = RING.x, BY = V1.by;
 const CAMS = {
   open: [ { f: 0, pos: [0.25, 1.5, 2.55], look: [0.02, 1.62, 0.3], fov: 42, roll: -7 }, { f: 16, pos: [0.1, 1.45, 3.7], look: [0, 1.75, 0], fov: 50, roll: 3 }, { f: 54, pos: [-0.2, 1.4, 5.0], look: [0, 1.95, -0.6], fov: 53, roll: -1 } ],
-  sneak: [ { f: 179, pos: [0.75, 1.55, 3.3], look: [0.55, 1.45, 0], fov: 48, roll: 4 }, { f: 210, pos: [0.6, 1.5, 2.35], look: [0.55, 1.47, 0], fov: 47, roll: -2 } ],
-  people: [ { f: 211, pos: [0.9, 1.3, 4.9], look: [0.05, 1.45, 0], fov: 52, roll: 4 }, { f: 247, pos: [-0.35, 1.45, 4.3], look: [0.0, 1.45, 0], fov: 52, roll: -2 } ],
+  sneak: [ { f: 179, pos: [0.75, 1.55, 3.3], look: [0.55, 1.45, 0], fov: 48, roll: 4 }, { f: 210, pos: [0.5, 1.5, 2.65], look: [0.46, 1.47, 0], fov: 47, roll: -2 } ],
+  people: [ { f: 211, pos: [0.9, 1.3, 4.9], look: [0.05, 1.45, 0], fov: 52, roll: 4 }, { f: 247, pos: [-0.2, 1.45, 4.4], look: [0.17, 1.45, 0], fov: 52, roll: -2 } ],
   tellers: [ { f: 248, pos: [-1.5, 1.45, 3.0], look: [-1.15, 1.62, -0.4], fov: 52, roll: -4 }, { f: 310, pos: [1.2, 1.6, 3.5], look: [0.75, 1.68, -0.4], fov: 52, roll: 3 } ],
   years: [ { f: 311, pos: [0.35, 1.6, 3.5], look: [0, 1.85, -0.6], fov: 52, roll: 3 }, { f: 338, pos: [-0.15, 1.6, 2.7], look: [0, 1.78, -0.6], fov: 52, roll: -2 } ],
   ignore: [ { f: 339, pos: [0.5, 1.2, 4.6], look: [0.3, 1.8, -1], fov: 54, roll: -4 }, { f: 385, pos: [0.65, 1.5, 3.4], look: [0.6, 1.95, -1.4], fov: 54, roll: 2 } ],
@@ -158,7 +158,7 @@ export const fxAt = (f, T) => { const S = shotAt(f), out = [];
   if (S.id === 'rings') for (let i = 0; i < 5; i++) { const [x, y] = ringXY(i); burst(144 + i * 8, x, BY + y - 0.13, -0.84, 0.18, 7); }
   if (S.id === 'people') { burst(234, -0.1, 1.05, 0.7, 0.7, 9); }
   if (S.id === 'years') { puff(319, 0, -0.55, 1.7, 9, 0.5); puff(328, 0, -0.55, 1.7, 9, 0.5); }
-  if (S.id === 'print') for (let i = 0; i < 4; i++) burst(592 + i * 5, -0.6 + i * 0.4, 1.3, 0.3, 0.7, 8);
+  if (S.id === 'print') for (let i = 0; i < 4; i++) burst(592 + i * 5, -0.6 + i * 0.4, 2.45, 0.1, 0.5, 8);
   if (S.id === 'scan') { puff(655, -0.45, 0.6, 0.7, 12, 0.75); puff(656, 0.5, 0.6, 0.7, 12, 0.75); burst(679, 0.6, 0.72, 0.6, 0.5, 8); }
   if (S.id === 'stop') { burst(716, 0.3, 0.9, 0.55, 1.0, 9); }
   if (S.id === 'app') burst(896, 0.12, 1.4, 0.1, 1.5, 9);
