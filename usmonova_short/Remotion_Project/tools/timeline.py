@@ -37,7 +37,7 @@ S=[
 (44.75,'b3','vHhNULeTvVg',47.4,0.42,0.5,1.0,'whipL','in','fresh'),
 (45.70,'b4','y5_xWIjJWUU',58.4,.50,.5,1.0,'whipR','pan','fresh'),
 (46.75,'b5','OL4NMxevabU',57.2,.50,.5,1.0,'zoom','out','fresh'),
-(47.72,'b6','OL4NMxevabU',6.9,0.36,0.5,1.0,'whipL','in','fresh'),
+(47.72,'b6','OL4NMxevabU',6.56,0.36,0.5,1.0,'whipL','in','fresh'),
 (49.10,'b7','uDdWh9WSB9c',120.0,0.5,0.5,1.0,'leak','in','cine'),
 # QATTIQQO'L
 (50.35,'q1','W5CZw-345Pg',90.6,0.58,0.5,1.0,'flash','in','cine'),

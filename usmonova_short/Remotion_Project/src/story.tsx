@@ -175,7 +175,7 @@ export const Ticket: React.FC<{len: number}> = ({len}) => {
 /** Britaniya mini-xaritasi: Vinehall → Sherborne */
 export const UkMini: React.FC<{at: number; mid: number; to: number}> = ({at, mid, to}) => {
   const fr = useCurrentFrame(); if (fr < at || fr > to) return null; const s = pop(fr - at, 13), k = L(fr, mid - 5, mid + 12, 0, 1, io);
-  const pr = geoMercator().center([-2.6, 53.2]).scale(1500).translate([170, 190]); const p = geoPath(pr); const uk = land.features.find((x: any) => x.properties.name === 'United Kingdom');
+  const pr = geoMercator().center([-3.6, 54.6]).scale(1080).translate([170, 190]); const p = geoPath(pr); const uk = land.features.find((x: any) => x.properties.name === 'United Kingdom');
   const A = pr([0.5, 50.96])!, B = pr([-2.52, 50.95])!; const x = A[0] + (B[0] - A[0]) * k;
   return <div style={{position: 'absolute', left: 56, top: 240, width: 340, height: 400, borderRadius: 34, overflow: 'hidden', background: '#0e3a66', border: `7px solid ${PAPER}`, transform: `scale(${s}) rotate(${-3 * s}deg)`, boxShadow: sh}}><svg viewBox="0 0 340 400" width="100%" height="100%"><path d={p(uk) || ''} fill="#e8d3a2" stroke="#fff" strokeWidth={3} /><path d={`M${A[0]} ${A[1]} H${x}`} stroke={RED} strokeWidth={7} strokeDasharray="10 8" /><circle cx={x} cy={A[1]} r={12 + (fr % 16) * 2} fill="none" stroke={RED} strokeWidth={4} opacity={1 - (fr % 16) / 16} /><g transform={`translate(${x} ${A[1]}) scale(.62)`}><path d="M0 0 C-60 -70 -46 -140 0 -140 C46 -140 60 -70 0 0Z" fill={RED} stroke="#fff" strokeWidth={8} /><circle cy={-88} r={20} fill="#fff" /></g></svg></div>;
 };

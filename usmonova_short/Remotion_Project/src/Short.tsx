@@ -121,6 +121,7 @@ export const Short: React.FC = () => {
         <Slam t="ILK QO‘SHIG‘I" at={f(26.2)} to={f(27.1)} y={1330} size={215} step={0.5} />
         <Credit t="Asl duet klipidan" at={f(23.4)} to={f(27.0)} />
         <Shade at={f(35.5)} to={f(38.6)} a={0.5} />
+        <Slam t="BOLALIGIDA" at={f(35.55)} to={f(37.05)} y={1360} size={215} color={GOLD} step={0.7} />
         <Slam t="QO‘SHNILARNIKIDA" at={f(37.45)} to={f(38.52)} y={1400} size={165} step={0.4} />
         <Credit t="«Onam» klipidan sahna" at={f(37.45)} to={f(38.5)} />
         {/* BRITANIYA */}

@@ -10,9 +10,9 @@
 | 2 | Kadr almashinuvi | timeline | 45 kadr, o‘rtacha 1,75 s; kadr ichida qo‘shimcha matn/grafika harakati |
 | 3 | Qora / qotgan kadr | ffmpeg blackdetect, freezedetect | topilmadi |
 | 4 | Ovoz–tasvir mosligi | asl ovoz bilan korrelyatsiya, 1/30/70-soniyalar | siljish 0,1 ms dan kam |
-| 5 | Balandlik | EBU R128 | −14,1 LUFS, cho‘qqi −3,5 dBFS, kesilish yo‘q |
-| 6 | Musiqa ovozni bosmaydimi | RMS farqi | musiqa ovozdan ~14 dB past |
-| 7 | Matnlar | 0,5 s qadamli kadr varaqasi | kesilgan yoki imlo xatoli yozuv topilmadi |
+| 5 | Balandlik | EBU R128 | −14,0 LUFS, cho‘qqi −2,9 dBFS, kesilish yo‘q |
+| 6 | Musiqa ovozni bosmaydimi | RMS farqi | musiqa ovozdan o‘rtacha ~12 dB past (gap paytidagi pasaytirishgacha) |
+| 7 | Matnlar | 0,33 s qadamli kadr varaqasi | kesilgan yoki imlo xatoli yozuv topilmadi |
 | 8 | Subtitr | — | videoga yozilmagan, alohida SRT |
 
 Tekshiruv o‘lchov va kadr varaqalari orqali bajarildi; video real telefonda va quloq bilan **sinab ko‘rilmagan**.

@@ -72,7 +72,7 @@ export const Kaseta: React.FC<{len: number}> = ({len}) => {
   const s = pop(fr - 3, 12, 150);
   const reel = (cx: number) => <g transform={`translate(${cx} 150) rotate(${fr * 9})`}><circle r={54} fill="#f4ead6" /><circle r={30} fill="#1b1622" />{[0, 60, 120, 180, 240, 300].map((a) => <rect key={a} x={-6} y={-54} width={12} height={24} fill="#1b1622" transform={`rotate(${a})`} />)}</g>;
   return (
-    <AbsoluteFill style={{background: INK}}>
+    <AbsoluteFill style={{background: INK, transformOrigin: '50% 50%', transform: `scale(${interpolate(fr, [0, 20, 52, 66, len + 6], [2.3, 1, 1.02, 1.11, 1.13], {...cl, easing: Easing.inOut(Easing.cubic)})}) rotate(${interpolate(fr, [0, 20, 52, 66], [-9, 0, 0, 1.5], {...cl, easing: Easing.inOut(Easing.cubic)})}deg)`}}>
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 960, overflow: 'hidden', transform: `translateX(${(1 - ease(Math.min(1, fr / 12))) * -100}%)`}}><Clip id="G_kaset" style={{height: 1920, top: -190, transform: `scale(${1.02 + fr * 0.0012})`}} /></div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 960, height: 960, overflow: 'hidden', transform: `translateX(${(1 - ease(Math.min(1, fr / 12))) * 100}%)`}}><Clip id="x_kas2" style={{height: 1920, top: -420, transform: `scale(${1.02 + fr * 0.0012})`}} /></div>
       <svg viewBox="0 0 900 560" style={{position: 'absolute', left: 90, top: 680, width: 900, transform: `scale(${s}) rotate(${(1 - s) * -30 - 3 + Math.sin(fr / 9) * 0.8}deg)`, filter: 'drop-shadow(0 30px 50px rgba(0,0,0,.65))'}}>
