@@ -1,0 +1,15 @@
+const {chromium}=require('playwright');const {spawnSync,spawn}=require('child_process');const fs=require('fs');
+const D=process.argv[2];const q=process.argv.slice(3).map(x=>x.split(':'));
+(async()=>{const b=await chromium.launch();
+const run=async()=>{while(q.length){const [id,f]=q.shift();const out=`${D}/${id}.mp4`;if(fs.existsSync(out))continue;
+ for(let a=0;a<2;a++){const c=await b.newContext();try{const p=await c.newPage();let url='',h='',last='';
+ p.on('response',async r=>{if(/savenow\.to\/api|lbserver/.test(r.url())){try{const j=await r.json();last=j.text||j.message||last;if(j.download_url){url=j.download_url;h=j.delivered_height}}catch{}}});
+ await p.goto('https://en.loader.to/1/1080p-video-downloader.html',{waitUntil:'domcontentloaded',timeout:30000});await p.waitForTimeout(1500);
+ await p.fill('#link','https://www.youtube.com/watch?v='+id);await p.selectOption('#format',f);await p.click('#load',{timeout:8000});
+ for(let i=0;i<150&&!url;i++)await p.waitForTimeout(1000);
+ if(!url)throw Error('no url: '+last);
+ const code=await new Promise(r=>spawn('curl',['-sSL','--fail','-m','900','-o',out+'.part',url],{stdio:'inherit'}).on('close',r));
+ if(code)throw Error('curl '+code);fs.renameSync(out+'.part',out);
+ const m=spawnSync('ffprobe',['-v','error','-select_streams','v','-show_entries','stream=width,height,r_frame_rate:format=duration','-of','csv=p=0',out]).stdout.toString().replace(/\n/g,' ');
+ console.log('OK',id,h,(fs.statSync(out).size/1e6|0)+'MB',m);await c.close();break}catch(e){console.log('ERR',id,e.message.slice(0,150));await c.close()}}}};
+await Promise.all([run(),run(),run(),run()]);await b.close();console.log('DONE')})();

@@ -1,0 +1,27 @@
+{
+  "name": "remo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "^4.0.552",
+    "@remotion/google-fonts": "^4.0.552",
+    "@remotion/motion-blur": "^4.0.552",
+    "@remotion/three": "^4.0.552",
+    "@remotion/transitions": "^4.0.552",
+    "@types/react": "^18.3.33",
+    "@types/three": "^0.170.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.552",
+    "three": "^0.170.0",
+    "typescript": "^5.9.3"
+  }
+}
