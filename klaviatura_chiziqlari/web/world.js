@@ -1,4 +1,4 @@
-import { OX, shotAt, handsAt, hookAt, touchAt, pressAt, glowAt, ridgeAt, typed, STAMPS, smooth, ramp } from './story.js';
+import { OX, shotAt, handsAt, hookAt, touchAt, pressAt, glowAt, ridgeAt, typed, typists, STAMPS, smooth, ramp } from './story.js';
 // "Klaviatura chiziqlari" sets: giant keyboard desk (0), keyboard factory (100), blueprint room (200), office (300), night room (400), ray backdrop (500)
 export function buildWorld({ THREE, P, scene, cv, toon }) {
   const tex = (c, x = 1, y = 1) => P.tex(c, x, y), B = (m) => new THREE.MeshBasicMaterial(m), V = (x, y, z) => new THREE.Vector3(x, y, z), INK = '#2a1a20';
@@ -140,11 +140,19 @@ vec4 mv = modelViewMatrix*im*vec4(position,1.); vD = -mv.z; gl_Position = projec
     key3 = G(0, 2.3, 0, nr); const kk = G(0, 0, 0, key3); add(rbox(1.7, 1.05, 1.65, 0.2, 0.16, 12), yel, 0, 0, 0, kk); add(rbox(1.12, 0.09, 1.0, 0.04, 0, 8), col('#ffe15a'), 0, 0.53, -0.03, kk, false); add(rbox(0.68, 0.17, 0.17, 0.08, 0, 8), red, 0, 0.61, 0.3, kk); key3.rotation.x = 0.75;
     watch = G(0, 2.45, 0, nr); const bd = add(cyl(1.12, 1.12, 0.3, 64), col('#35c7b6'), 0, 0, 0, watch); bd.rotation.x = Math.PI / 2; add(new THREE.CircleGeometry(0.95, 64), glow('#fffdf2'), 0, 0, 0.16, watch, false); add(cyl(0.14, 0.14, 0.26, 20), steel, 0, 1.22, 0, watch); add(cyl(0.22, 0.22, 0.16, 24), red, 0, 1.4, 0, watch); for (const s of [-1, 1]) { const b = add(cyl(0.1, 0.1, 0.2, 18), steel, s * 0.82, 0.86, 0, watch); b.rotation.z = -s * 0.76; } for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6, t = add(box(i % 3 ? 0.035 : 0.07, i % 3 ? 0.12 : 0.2, 0.02), dark, Math.sin(a) * 0.8, Math.cos(a) * 0.8, 0.175, watch, false); t.rotation.z = -a; } watch.userData.arc = add(new THREE.CircleGeometry(0.68, 48, 0, 0.001), glow('#ffd23a'), 0, 0, 0.17, watch, false); needle = G(0, 0, 0.2, watch); add(box(0.06, 0.78, 0.03), red, 0, 0.32, 0, needle, false); const c0 = add(cyl(0.09, 0.09, 0.06, 20), dark, 0, 0, 0.02, needle, false); c0.rotation.x = Math.PI / 2; }
 
+  // ---------- typing arms: shoulder on the card -> hand tapping the small keyboard ----------
+  const armM = toon({ color: '#2b1f1c' }), arms = Array.from({ length: 12 }, () => ({ t: add(new THREE.BufferGeometry(), armM, 0, 0, 0, scene), h: add(sph(0.036, 18, 14), armM, 0, 0, 0, scene) }));
+  const setArms = (f, ox) => arms.forEach((a, n) => { const p = typists[n >> 1], s = n % 2 ? 1 : -1; a.t.visible = a.h.visible = !!p; if (!p) return;
+    const q = Math.floor((f + p.k) / 2), up = [0, 1, 0.25, 0.8][(q + (s > 0 ? 1 : 0)) % 4], dx = [0, 0.05, -0.02, 0.07, 0.02][(q * 3 + n) % 5], dz = [0, -0.05, 0.03, -0.02][(q + n) % 4], z0 = p.z + 0.08, X = ox + p.x;
+    const S0 = new THREE.Vector3(X + s * 0.16, p.y + 0.955, p.z + 0.03), E = new THREE.Vector3(X - 0.04 + s * 0.44, 0.92, z0 + 0.2), H = new THREE.Vector3(ox + p.x - 0.12 + s * (0.12 + dx), 0.895 + 0.05 * up, z0 + 0.58 + dz);
+    a.t.geometry.dispose(); a.t.geometry = new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(S0, E, H), 20, 0.0165, 10); a.h.position.copy(H); });
+
   // ---------- per frame ----------
   const M = new THREE.Object3D(), c1 = new THREE.Color(), cl = (t) => Math.max(0, Math.min(1, t));
   const type = (kb, f, on, k = 0) => { for (let i = 15; i < 62; i++) { const h = (i * 7919 + Math.floor((f + k) / 2) * 104729) % 97; kb.userData.press(i, on && h < 9 ? 0.32 : 0); } };
   return { update(W, f, S, C) {
     for (const k in root) root[k].visible = k === S.set;
+    setArms(f, OX[S.set]);
     if (S.set === 'giant') {
       const pr = pressAt(f), gl = glowAt(f), rg = ridgeAt(f); caps.forEach((c, i) => { const p = pr(c.t, i, IF, IJ); c.g.position.y = -p; const q = i === IF ? gl[0] : i === IJ ? gl[1] : 0; c1.copy(c.base); if (gl[2] && !q) c1.multiplyScalar(1 - 0.38 * gl[2]); c1.lerp(YEL, q); c.m1.color.copy(c1); c.m2.color.copy(c1).lerp(WHT, q ? 0.2 : 0.45); });
       ridges.forEach((r, k) => { const v = rg[k]; r.visible = v.s > 0.01; r.position.y = 0.05 + v.y; r.scale.set(Math.max(0.01, v.s), Math.max(0.01, v.s), Math.max(0.01, v.s)); r.rotation.y = v.r || 0; r.material.emissiveIntensity = 0.25 + (rg.e || 0); });

@@ -130,12 +130,14 @@ const mo = (clip, t, o = {}) => {
 
 const tilt = (f, a, w, k = 0) => r1(a * Math.sin(f * w + k)), flap = (f, k = 0) => ((Math.floor(f / 3) + k) % 2 ? { L: 'up', R: 'wave' } : { L: 'wave', R: 'up' });
 const run = (f, dir, k = 0) => { const w = mo('Walking', f * 2.0 + k * 9, { amp: 1.7 }); w.mo.lean = 9 * dir; return w; };
-const typing = (f, k = 0) => { const n = Math.floor((f + k) / 2) % 4; return { L: { a: 'type', b: 'typeB', t: [0, 1, 0.2, 0.8][n] }, R: { a: 'type', b: 'typeB', t: [1, 0, 0.8, 0.1][n] } }; };
+const typing = (f, k = 0) => ({ L: 'none', R: 'none', k });  // the arms are 3D (world.js) so the hands really reach the keys
+export const typists = [];
 export const actorsAt = (f, T) => {
   const S = shotAt(f), out = [], ox = OX[S.set], dk = darkAt(f) ? '#b9bdf2' : undefined;
+  typists.length = 0;
   const A = (who, opts, pos, extra = {}) => { const o = { blink: blinkAt(f, who.length * 7 + who.charCodeAt(0)), ...opts }, cy = extra.cy ?? 975;
     out.push({ key: who + JSON.stringify(o) + cy + (extra.pk || ''), draw: (p) => { const g = p.g; g.save(); g.translate(300, cy); g.scale(CS, CS); T.rick(g, CAST[who], o); g.restore(); }, y: pos[1], z: pos[2], ground: extra.g0 ?? 0, tint: dk, ...extra, x: ox + pos[0] }); };
-  const sit = (who, opts, x, z, dy = 0, extra = {}) => A(who, { pose: 'sit', ...opts }, [x, 0.06 + dy, z], { cy: SEAT, ...extra });
+  const sit = (who, { k, ...opts }, x, z, dy = 0, extra = {}) => { if (opts.L === 'none') typists.push({ x, y: 0.06 + dy, z, k }); A(who, { pose: 'sit', ...opts }, [x, 0.06 + dy, z], { cy: SEAT, ...extra }); };
   const bob = (k = 0) => Math.abs(Math.sin(f * 0.4 + k)), osc = (w, k = 0) => r1(0.5 + 0.5 * Math.sin(f * w + k)), hop = (a, n, h) => (f >= a && f < a + n ? h * Math.sin((f - a) / n * Math.PI) : 0);
   switch (S.id) {
     case 'hook': { const fly = f >= 7 && f < 22, r = f >= 22; const x = f < 22 ? lerp(-0.55, -0.85, ramp(f, 7, 20)) : lerp(-0.85, 1.15, smooth(ramp(f, 22, 36))); A('temur', { expr: f < 22 ? 'panic' : f < 38 ? 'pain' : 'shock', ...(fly ? { L: 'up', R: 'up' } : r && f < 37 ? run(f, 1) : {}), L: 'up', R: 'up', headTilt: tilt(f, 8, 0.7) }, [x, hop(7, 15, 0.95) + hop(34, 9, 0.45), 1.35], { roll: fly ? 0.28 * Math.sin((f - 7) / 15 * Math.PI) : 0 }); break; }

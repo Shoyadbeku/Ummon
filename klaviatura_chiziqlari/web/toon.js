@@ -2677,7 +2677,7 @@ const rickBody = (g, o, opts = {}) => {
   const armPts = (s, pose) => { if (pose && pose.mo) { const a = sh(s), k = [a[0] + pose.mo[0][0], a[1] + pose.mo[0][1]], h = [k[0] + pose.mo[1][0], k[1] + pose.mo[1][1]]; return [a, [2 * k[0] - (a[0] + h[0]) / 2, 2 * k[1] - (a[1] + h[1]) / 2], h]; }
     if (pose && typeof pose === 'object') { const A = (ARM[pose.a] ?? ARM.hang)(s), B = (ARM[pose.b] ?? ARM.hang)(s), t = pose.t; return A.map((p, i) => [p[0] + (B[i][0] - p[0]) * t, p[1] + (B[i][1] - p[1]) * t]); } return (ARM[pose] ?? ARM.hang)(s); };
   const pname = (p) => (p && p.mo ? (p.front ? 'hold' : 'mo') : p && typeof p === 'object' ? (p.t < 0.5 ? p.a : p.b) : p);
-  const drawArm = (s, pose0, prop) => {
+  const drawArm = (s, pose0, prop) => { if (pose0 === "none") return;
     const [a, k, h] = armPts(s, pose0), pose = pname(pose0);
     limbStroke(g, qc(a, k, h, 10), limb, limb * 0.9);
     if (prop && PROPS[prop] && prop !== "pipe") PROPS[prop](g, h[0], h[1]);
