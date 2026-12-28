@@ -7,7 +7,7 @@
 | # | Nima | Usul | Natija |
 |---|---|---|---|
 | 1 | Hook | 0–3 s kadrlari | «ONASI» birinchi kadrdayoq ko‘rinadi; 3,3 s ichida 3 ta kadr |
-| 2 | Kadr almashinuvi | timeline | 47 kadr, o‘rtacha 1,7 s; kadr ichida qo‘shimcha matn/grafika harakati |
+| 2 | Kadr almashinuvi | timeline | 45 kadr, o‘rtacha 1,75 s; kadr ichida qo‘shimcha matn/grafika harakati |
 | 3 | Qora / qotgan kadr | ffmpeg blackdetect, freezedetect | topilmadi |
 | 4 | Ovoz–tasvir mosligi | asl ovoz bilan korrelyatsiya, 1/30/70-soniyalar | siljish 0,1 ms dan kam |
 | 5 | Balandlik | EBU R128 | −14,1 LUFS, cho‘qqi −3,5 dBFS, kesilish yo‘q |
@@ -17,16 +17,18 @@
 
 Tekshiruv o‘lchov va kadr varaqalari orqali bajarildi; video real telefonda va quloq bilan **sinab ko‘rilmagan**.
 
-## Topilib tuzatilgan
-1. ~10,5 s: yuz ustidan uchgan konfetti xatoga o‘xshardi, filtr bilan olib tashlandi.
-2. «YAGONA» → «YOLG‘IZ FARZANDI» (ovozdagi so‘z), SRT ham.
-3. Telefon maketidagi ovozda bo‘lmagan izoh va tasdiqlanmagan «1990-yillar» yozuvi olib tashlandi.
-4. Kengligi sig‘magan sarlavhalar avtomatik moslashadigan qilindi.
-5. Ovoz filtrlari bergan 25 ms kechikish olib tashlandi.
+## 2-versiyada nima o‘zgardi
+Birinchi versiya «lavha + katta so‘z» shaklida edi va promptga to‘liq mos emasdi. Qayta qurildi:
+- 14 ta yangi original sahna va lavhalar ustida 6 ta yangi grafika (taqvim, to‘lqin, mini-xarita, tablo, oyna yorig‘i, imzo).
+- Motiv: «Yulduz» (ona) va uning soyasidagi qiz; shajara boshida 1 farzand, oxirida 5 farzand.
+- Qahramonlar kadrdan kesib olinib, 2.5D qatlamlarga joylandi.
+- Yulduz va eshik shaklidagi niqobli o‘tishlar; uchta lavhada speed ramp.
+- Musiqa ikki joyda ataylab to‘xtaydi («Qizi esa…», «qattiqqo‘l»); har sahnaning o‘z tovushi bor.
 
 ## Ma’lum kamchiliklar
 - 1988–1995-yilgi arxivlar past sifatli; kattalashtirilgani uchun yumshoq ko‘rinadi.
 - Bolalikdagi ovqatlanish sahnalari hujjatli emas, «Onam» klipidan (ekranda yozilgan).
+- Shajaradagi besh doira ramziy belgi, bolalarning o‘zi emas. Bilet, tablo va ism kartasi haqiqiy hujjat emas, grafika.
 - Navo TV ko‘rsatuvining asl lavhasi topilmadi, o‘rniga grafika ishlatildi.
 - Sherborne kadrlari zamonaviy, 1990-yillar emas; Vinehall ham.
 - 70,7 s atrofidagi bir so‘z («estrada») noaniq eshitiladi, SRT’da taxmin qilingan.

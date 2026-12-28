@@ -98,25 +98,73 @@ sw=1
 for s in sh:
     t=s['s']/30;k=s['tr'];sw=-sw
     if k.startswith('whip'):add(sfx,whoosh(.36),t-.17,.42,sw*.45)
-    elif k=='zoom':add(sfx,whoosh(.5,3600),t-.26,.44)
+    elif k in('zoom','star','door'):add(sfx,whoosh(.5,3600),t-.26,.44)
     elif k=='flash':add(sfx,impact(1.2),t,.40,0,.25);add(sfx,shutter(),t-.01,.22)
     elif k=='leak':add(sfx,whoosh(.8,2300),t-.3,.26,sw*.3,.4)
     elif k=='glitch':add(sfx,glitch(),t-.03,.16)
-add(sfx,impact(1.8,40),0,.75,0,.3);add(sfx,crowd(3.5),0,.20,0,.2)
-for t,d in((3.35,1.0),(8.05,1.1),(21.0,.9),(39.75,1.1),(57.6,1.0),(73.95,1.3)):add(sfx,riser(d),t-d,.20,0,.2)
-for t in(2.34,3.55,31.86,32.3,52.62,59.28,74.8):add(sfx,impact(1.0,50),t,.46,0,.2)
-for st,n,g in((14.2,18,.045),(21.5,12,.04),(47.8,14,.045),(64.8,10,.045)):
-    for i in range(n):add(sfx,tick(2000+i*45),st+(i/n)**1.5*.95,g*2,.1)
-for i in range(4):add(sfx,popp(520+i*110),5.85+(17+i*11)/30,.24,(-.3+.2*i))
+
+def scratch():  # plastinka "tirnalishi": hamma narsa to'xtaydi
+    t=tt(.45);f=900*np.sin(np.pi*t/.45)**2+120;return flt(R.normal(size=len(t))*.5+np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*.4,[300,4000],'band')*np.minimum(1,(.45-t)/.05)
+def hum(d):
+    t=tt(d);return(np.sin(2*np.pi*100*t)+.4*np.sin(2*np.pi*300*t)+flt(R.normal(size=len(t)),[90,500],'band')*.6)*np.minimum(1,t/.05)*np.minimum(1,(d-t)/.1)
+def clink(f=2900):
+    t=tt(.5);return sum(np.sin(2*np.pi*f*k*t)*np.exp(-t*(9+6*k)) for k in(1,1.48,2.31))
+def glass():
+    x=impact(.9,70)[:int(.9*SR)]*.6
+    for i in range(16):
+        c=clink(2200+R.random()*5200)*R.random()*.35;a=int(R.random()**2*.3*SR);n=min(len(c),len(x)-a);x[a:a+n]+=c[:n]
+    return x
+def paper():
+    t=tt(.13);return flt(R.normal(size=len(t)),[1500,9000],'band')*np.exp(-((t-.05)/.03)**2)
+def stamp():
+    t=tt(.3);return np.sin(2*np.pi*95*t)*np.exp(-t*22)+flt(R.normal(size=len(t)),2600,'low')*np.exp(-t*60)
+def flame():
+    t=tt(.3);return flt(R.normal(size=len(t)),[500,3500],'band')*np.sin(np.pi*t/.3)**2
+def spark(d=.8):
+    x=np.zeros(int((d+.6)*SR))
+    for i in range(14):
+        c=ding(84+int(R.integers(0,5))*3)[:int(.5*SR)]*.2;a=int(i/14*d*SR);n=min(len(c),len(x)-a);x[a:a+n]+=c[:n]*(1-i/18)
+    return x
+add(sfx,impact(1.8,40),0,.8,0,.3);add(sfx,crowd(3.3),0,.24,0,.2);add(sfx,riser(.8),.1,.14)
+for t in(4,9,14,18):add(sfx,shutter(),t/30,.3,(-.5 if t%2 else .5))
+add(sfx,impact(1,46),.93,.4);add(sfx,impact(1,50),2.34,.5,0,.3);add(sfx,spark(),2.4,.35,.2,.4)
+add(sfx,scratch(),3.2,.45);add(sfx,hum(1.5),3.4,.05);add(sfx,impact(1.6,36),3.4,.5,0,.6)
+add(sfx,clink(),4.95,.22,-.4,.3);add(sfx,clink(3400),5.02,.2,.4,.3);add(sfx,stamp(),5.2,.4)
+for i in range(4):add(sfx,popp(520+i*110),5.85+(17+i*11)/30,.24,(-.3+.2*i));add(sfx,clink(2500+i*250),5.87+(17+i*11)/30,.07,.2)
+add(sfx,riser(1.1),6.95,.2,0,.2)
+add(sfx,stamp(),9.98,.6);add(sfx,ding(),10.0,.16,-.4,.5);add(sfx,crowd(1.3),9.7,.14)
+for i in range(4):add(sfx,stamp(),12.2+(20+i*3)/30,.26,-.5+i*.33)
+add(sfx,ding(81),12.95,.18,0,.5);add(sfx,popp(),12.93,.3)
+for i in range(18):add(sfx,tick(2000+i*45),14.2+(i/18)**1.5*.95,.09,.1)
+for i in range(6):add(sfx,paper(),15.0+i/6,.42,.2)
+add(sfx,stamp(),15.93,.6);add(sfx,impact(.9,55),15.93,.3)
 for i in range(7):add(sfx,tick(1500+R.random()*600),18.55+.62+i/.55/30,.09)
 for i in range(8):add(sfx,tick(1500+R.random()*600),18.55+1.4+i/.7/30,.09)
-for i in range(5):add(sfx,popp(600+i*90),65.3+i*4/30,.24,-.4+.2*i)
+for i in range(8):q=21+(9+i*3.2)/30;add(sfx,flame(),q,.22,-.5+i/7);add(sfx,ding(74+[0,2,3,5,7,8,10,12][i]),q,.10,-.5+i/7,.4)
+add(sfx,riser(1.7),23.4,.16,0,.3);add(sfx,impact(1.2,48),25.12,.5,0,.4);add(sfx,spark(.6),25.15,.25,0,.4)
+add(sfx,impact(2,34),30.12,.5,0,.4);add(sfx,crowd(1.5),30.1,.14);add(sfx,riser(.6),31.2,.2);add(sfx,impact(1.8,38),31.82,.9,0,.4);add(sfx,glass(),31.84,.28)
+add(sfx,glitch(),33.3,.12);add(sfx,whoosh(.7,2600),34.9,.4)
+add(sfx,whoosh(.6,1500),37.0,.35)
+add(sfx,paper(),39.8,.5);add(sfx,stamp(),40.33,.9);add(sfx,impact(.8,60),40.33,.35)
+add(sfx,plane(2.7),41.1,.34);add(sfx,ding(),42.75,.16,0,.5);add(sfx,popp(500),42.75,.3)
+for t in(43.95,45.74):add(sfx,ding(81),t+.1,.08,0,.5);add(sfx,popp(560),t,.25,-.5)
+for i in range(22):add(sfx,tick(900+R.random()*500),47.78+i*.037,.16,R.random()-.5)
+add(sfx,stamp(),48.72,.4);add(sfx,plane(1.5),49.0,.25)
+add(sfx,glass(),52.6,.75,0,.3);add(sfx,impact(1.8,38),52.6,.8,0,.3)
+for i in range(5):add(sfx,whoosh(.26,2500+i*500),53.85+i*.26,.2,(-.7 if i%2 else .7))
+add(sfx,glass(),55.28,.5);add(sfx,impact(1.4,44),55.3,.7,0,.4)
+add(sfx,flt(R.normal(size=int(.8*SR)),[2500,7000],'band')*(np.abs(np.sin(np.arange(int(.8*SR))/SR*26))**2),56.5,.05)
+for t in(59.28,):add(sfx,stamp(),t,1.0,0,.5);add(sfx,impact(1.2,52),t,.6,0,.5)
+add(sfx,whoosh(.5,1800),60.75,.4,.4);add(sfx,stamp(),61.0,.4,.4)
+for i in range(9):add(sfx,stamp(),61.35+(12+i*2.6)/30,.2,(-.3 if i%2 else .3))
+add(sfx,spark(),61.45,.25,0,.4);add(sfx,impact(1.6,42),62.64,.7,0,.4);add(sfx,crowd(1.7),62.6,.2)
+for i in range(5):add(sfx,popp(560+i*90),65.15+i*4/30,.32,-.5+.25*i);add(sfx,ding(74+i*3),65.15+i*4/30,.09,0,.4)
 for i in range(16):add(sfx,popp(800+R.random()*500),67.1+(10+i*3)/30,.09,.5)
-for i in range(15):add(sfx,tick(1700+R.random()*500),77.65+i/1.1/30,.10)
-add(sfx,glitch(),33.3,.10);add(sfx,plane(2.7),41.1,.30);add(sfx,ding(),42.75,.16,0,.5);add(sfx,popp(500),42.75,.3)
-add(sfx,crowd(1.2),30.1,.16);add(sfx,crowd(1.7),62.6,.14);add(sfx,whoosh(.3,6500),55.45,.3)
-for t in(43.95,45.74,72.94):add(sfx,ding(81),t+.1,.08,0,.5)
-for t in(75.66,76.72):add(sfx,popp(420),t,.42);add(sfx,impact(.6,60),t,.25)
+for i in range(4):add(sfx,whoosh(.34,4200),71.85+(14+i*3)/30,.26,-.6+i*.4)
+add(sfx,stamp(),72.92,.6);add(sfx,spark(),72.98,.4,0,.5)
+add(sfx,impact(1.8,38),73.95,.7,0,.3);add(sfx,impact(1.2,46),74.76,.6)
+for t in(75.62,76.72):add(sfx,popp(420),t,.42);add(sfx,impact(.8,56),t,.4);add(sfx,whoosh(.3,3500),t-.1,.25)
+for i in range(15):add(sfx,tick(1700+R.random()*500),77.72+i/1.1/30,.10)
 # reverb
 ir=R.normal(size=(int(1.9*SR),2))*np.exp(-tt(1.9)*3.4)[:,None];ir=np.stack([flt(ir[:,i],[250,5200],'band')for i in(0,1)],1);ir/=np.sqrt((ir**2).sum(0))
 wet=np.stack([fftconvolve(rev[:,i],ir[:,i])[:N]for i in(0,1)],1)
@@ -127,12 +175,15 @@ v=v[1200:] # filtr kechikishi 25 ms
 v=np.pad(v,(0,max(0,N-len(v))))[:N]
 env=np.sqrt(np.maximum(1e-9,sosfilt(butter(1,5/(SR/2),output='sos'),v**2)));duck=1-.56*np.clip(env/.07,0,1);duck=sosfilt(butter(1,4/(SR/2),output='sos'),duck-1)+1
 mus*=.62/np.abs(mus).max();bed=mus+wet*.26
+T=np.arange(N)/SR;stop=np.ones(N)
+for a,b in((3.2,4.85),(52.5,53.7),(74.6,74.8)):stop*=1-np.clip((T-a)/.05,0,1)*np.clip((b-T)/.25,0,1)*.94
+bed=bed*stop[:,None]
 fade=np.minimum(1,(D-np.arange(N)/SR)/.7)[:,None]
 # ovoz diapazonida musiqaga joy ochish
 bed=bed-.35*np.stack([flt(bed[:,i],[1500,4200],'band')for i in(0,1)],1)
 sfd=(1-.28*np.clip(env/.07,0,1))[:,None]
-m=(bed*duck[:,None]*.78+sfx*.55*sfd)*fade+np.stack([v,v],1)
+m=(bed*duck[:,None]*.95+sfx*.55*sfd)*fade+np.stack([v,v],1)
 m=np.tanh(m*1.02)/np.tanh(1.02)*.98
-for n,x in(('m_only',bed*duck[:,None]*.78),('s_only',sfx*.55*sfd),('v_only',np.stack([v,v],1))):print(n,'RMS dB',round(20*np.log10(np.sqrt((x**2).mean())),1),'peak',round(np.abs(x).max(),2))
+for n,x in(('m_only',bed*duck[:,None]*.95),('s_only',sfx*.55*sfd),('v_only',np.stack([v,v],1))):print(n,'RMS dB',round(20*np.log10(np.sqrt((x**2).mean())),1),'peak',round(np.abs(x).max(),2))
 wavfile.write('/tmp/_mix.wav' if len(sys.argv)<3 else sys.argv[2]+'.raw.wav',SR,(m*32767/max(1,np.abs(m).max())).astype(np.int16))
 subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[2]+'.raw.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=8:print_format=summary','-ar',str(SR),sys.argv[2]],check=True);os.remove(sys.argv[2]+'.raw.wav')

@@ -31,6 +31,8 @@ export const camera = (mv: string, fr: number, len: number, seed: string) => {
 };
 
 const T = 7;
+export const tlen = (tr?: string) => (tr === 'star' || tr === 'door' ? 13 : T);
+const starClip = (k: number) => 'polygon(' + Array.from({length: 10}, (_, i) => {const a = -Math.PI / 2 + (i * Math.PI) / 5 + (1 - k) * 0.9; const r = (i % 2 ? 0.45 : 1) * 2700 * k * k; return `${540 + Math.cos(a) * r}px ${860 + Math.sin(a) * r}px`;}).join(',') + ')';
 /** Kirish/chiqish o‘tishlari. k: 0→1 */
 const trStyle = (tr: string, k: number, out: boolean): React.CSSProperties => {
   if (tr === 'whipL' || tr === 'whipR') {
@@ -44,6 +46,8 @@ const trStyle = (tr: string, k: number, out: boolean): React.CSSProperties => {
       ? {transform: `scale(${1 + 1.1 * k * k})`, filter: `blur(${k * 18}px)`, opacity: 1 - Math.max(0, k - 0.45) * 1.8}
       : {transform: `scale(${1.45 - 0.45 * ease(k)})`, filter: k < 0.75 ? `blur(${(1 - k) * 14}px)` : undefined, opacity: Math.min(1, k * 2.4)};
   }
+  if (tr === 'star') return out ? {transform: `scale(${1 + 0.12 * k})`} : {clipPath: starClip(k)};
+  if (tr === 'door') return out ? {} : {transform: `scale(${1.35 - 0.35 * ease(k)})`, clipPath: `inset(0 ${50 * (1 - Easing.bezier(0.6, 0, 0.2, 1)(k))}%)`};
   if (tr === 'leak') return out ? {} : {opacity: Math.min(1, k * 1.25)};
   return {};
 };
@@ -58,8 +62,8 @@ export const Defs = () => (
 
 export const Layer: React.FC<{tr: string; next?: string; len: number; children: React.ReactNode}> = ({tr, next, len, children}) => {
   const fr = useCurrentFrame();
-  const kin = Math.min(1, (fr + 1) / T);
-  const kout = Math.max(0, Math.min(1, (fr - len + 1) / T));
+  const kin = Math.min(1, (fr + 1) / tlen(tr));
+  const kout = Math.max(0, Math.min(1, (fr - len + 1) / tlen(next)));
   if (next && fr >= len && ['flash', 'none', 'glitch'].includes(next)) return null;
   const a = tr !== 'none' && kin < 1 ? trStyle(tr, kin, false) : {};
   const b = next && kout > 0 ? trStyle(next, kout, true) : {};

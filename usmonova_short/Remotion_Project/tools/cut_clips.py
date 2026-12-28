@@ -10,6 +10,7 @@ G={'dark':'curves=all=0/0 0.25/0.36 0.6/0.74 1/1,eq=saturation=1.1,colorbalance=
 'warm':'eq=contrast=1.07:saturation=1.08,colorbalance=rm=.05:bm=-.04','cine':'eq=contrast=1.09:saturation=1.05,colorbalance=rs=-.05:bs=.06:rh=.05:bh=-.04',
 'vhs':'colorchannelmixer=.45:.45:.10:0:.38:.45:.10:0:.30:.40:.15,eq=contrast=1.12:brightness=-.02',
 'cold':'eq=contrast=1.12:saturation=.62:brightness=-.02,colorbalance=rs=-.06:bs=.08:bm=.04','fresh':'eq=contrast=1.08:saturation=1.12,colorbalance=rh=.04:bh=-.03','':'null'}
+RAMP={'h3','k3','b7'}
 J=[(s[1],s[2],s[3],(S[i+1][0] if i+1<len(S) else END)-s[0],s[4],s[5],s[6],s[9]) for i,s in enumerate(S) if s[2]]+list(X)
 def go(j):
     id,src,t,d,fx,fy,z,g=j
@@ -24,7 +25,8 @@ def go(j):
     up=1080/w
     sharp=',unsharp=5:5:0.7' if up>1.4 else ''
     vf=f'crop={W}:{H}:{px}:{py},crop={int(w)//2*2}:{int(h)//2*2}:{int(x)}:{int(y)},{"hqdn3d=2:2:4:4," if up>1.7 else ""}scale=1080:1920:flags=lanczos{sharp},{G.get(g,"null") or "null"},setpts=N/30/TB,setsar=1,format=yuv420p'
-    if id=='k2':vf+=',tmedian=radius=5,unsharp=5:5:0.5,tpad=stop_mode=clone:stop=10'  # yuzdan o'tgan konfettini olib tashlaydi
+    # speed ramp: kadr 2.4x tez kiradi, keyin normal tezlikka tushadi
+    if id in RAMP:vf=vf.replace('setpts=N/30/TB',"setpts='if(lt(N,19),N/2.4,8+(N-19)*0.92)/30/TB'")+',fps=30'
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',f,'-an','-vf',vf,'-r','30','-frames:v',str(n),'-c:v','libx264','-crf','12','-preset','ultrafast','-g','15',f'{OUT}/{id}.mp4'],check=True)
     return id
 with ThreadPoolExecutor(3) as p:print(len([r for r in p.map(go,J) if r]),'klip')

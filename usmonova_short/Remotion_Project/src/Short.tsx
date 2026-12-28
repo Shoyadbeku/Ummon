@@ -2,9 +2,10 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, getStaticFiles} from 'remotion';
 import shots from './data/shots.json';
 import {Clip, Credit, Defs, Flash, GOLD, INK, Layer, Odo, PAPER, RED, Shade, Slam, Tag, camera, cl, ease, f, pop} from './fx';
-import {Behind, Comment, Globe, Kaseta, Mahalla, Phone, Split, Tv, Versus} from './scenes';
+import {Behind, Comment, Globe, Kaseta, Mahalla, Phone, Tv} from './scenes';
+import {Alone, Asia, Cake, Calendar, Cracks, Dresses, Duel, Flap, HookFx, Loop, Medal, Plate, Quote, Scales, Sign, Steps, Ticket, Tree1, Tree5, UkMini, Waves, Weight} from './story';
 
-const G: Record<string, React.FC<{len: number}>> = {G_mahalla: Mahalla, G_kaset: Kaseta, G_tv: Tv, G_map: Globe, G_split: Split, G_phone: Phone, G_vs: Versus};
+const G: Record<string, React.FC<{len: number}>> = {G_mahalla: Mahalla, G_kaset: Kaseta, G_tv: Tv, G_map: Globe, G_phone: Phone, V_asia: Asia, V_alone: Alone, V_plate: Plate, V_medal: Medal, V_tree1: Tree1, V_cake: Cake, V_weight: Weight, V_ticket: Ticket, V_loop: Loop, V_scales: Scales, V_steps: Steps, V_tree5: Tree5, V_dresses: Dresses, V_duel: Duel};
 
 const Shot: React.FC<{s: (typeof shots)[0]; len: number}> = ({s, len}) => {
   const fr = useCurrentFrame();
@@ -91,99 +92,64 @@ export const Short: React.FC = () => {
       <Defs />
       <AbsoluteFill style={{transform: `translate(${sx}px,${sy}px) scale(${sx ? 1.025 : 1})`}}>
         {shots.map((s, i) => Math.abs(i - cur) > 1 ? null : (
-          <Sequence key={s.id} from={s.s} durationInFrames={s.e - s.s + (i < shots.length - 1 ? 7 : 0)}>
+          <Sequence key={s.id} from={s.s} durationInFrames={s.e - s.s + (i < shots.length - 1 ? 14 : 0)}>
             <Layer tr={s.tr} next={shots[i + 1]?.tr} len={s.e - s.s}><Shot s={s} len={s.e - s.s} /></Layer>
           </Sequence>
         ))}
 
         {/* HOOK */}
-        <Shade at={f(0.95)} to={f(3.32)} />
-        <Slam t="O‘RTA OSIYO" at={f(0.95)} to={f(1.82)} y={1230} size={225} from="left" step={0.6} />
-        <Tag t="MASHHUR" at={f(1.86)} to={f(3.33)} y={1130} size={70} rot={-3} />
+        <HookFx />
+        <Shade at={f(1.88)} to={f(3.33)} />
+        <Tag t="MASHHUR" at={f(1.9)} to={f(3.33)} y={1130} size={70} rot={-3} />
         <Slam t="YULDUZ" at={f(2.34)} to={f(3.33)} y={1240} size={340} color={GOLD} from="big" step={0.8} />
         <Star at={f(2.44)} to={f(3.33)} />
-        <Shade at={f(3.37)} to={f(5.8)} />
-        <Slam t="QIZI ESA…" at={f(3.55)} to={f(4.9)} y={1230} size={290} color={RED} from="big" step={0.6} />
-        <Slam t="OVQATLANISH" at={f(4.95)} to={f(5.84)} y={1270} size={225} from="left" step={0.5} />
-        <Tag t="UCHUN" at={f(5.4)} to={f(5.84)} y={1530} size={62} />
-        <Credit t="«Onam» klipidan sahna" at={f(4.95)} to={f(5.84)} />
-
         {/* KIM */}
-        <Shade at={f(8.1)} to={f(14.1)} a={0.55} />
+        <Shade at={f(8.1)} to={f(9.6)} />
         <Slam t="USMONOVA" at={f(8.72)} to={f(9.55)} y={1330} size={250} step={0.7} />
-        <Tag t="O‘ZBEKISTON XALQ ARTISTI" at={f(9.62)} to={f(11.98)} y={1240} size={52} />
-        <Slam t="YULDUZ" at={f(10.95)} to={f(12.18)} y={1330} size={190} step={0.7} />
-        <Slam t="USMONOVA" at={f(11.45)} to={f(12.18)} y={1515} size={190} step={0.7} />
-        <Slam t="YOLG‘IZ" at={f(12.28)} to={f(14.08)} y={1270} size={230} color={GOLD} />
-        <Slam t="FARZANDI" at={f(12.84)} to={f(14.08)} y={1500} size={190} />
-
+        <Shade at={f(11.1)} to={f(12.2)} />
+        <Slam t="YULDUZ USMONOVA" at={f(11.08)} to={f(12.2)} y={1400} size={170} step={0.5} />
         {/* 1987 */}
-        <Shade at={f(14.15)} to={f(17.7)} pos="all" a={0.3} />
-        <Odo n="1987" at={f(14.2)} to={f(17.0)} y={560} size={470} />
-        <Tag t="6-APREL" at={f(15.95)} to={f(17.0)} y={1110} size={120} rot={-3} />
+        <Shade at={f(14.15)} to={f(16.95)} pos="all" a={0.3} />
+        <Odo n="1987" at={f(14.2)} to={f(16.95)} y={420} size={470} />
+        <Calendar at={f(15.0)} to={f(16.98)} />
         <Slam t="TUG‘ILGAN" at={f(17.02)} to={f(17.74)} y={1330} size={250} step={0.5} />
         <NameCard at={f(18.55)} to={f(20.98)} />
-
-        {/* 8 YOSH */}
-        <Shade at={f(21)} to={f(27.1)} a={0.55} />
-        <Odo n="8" at={f(21.5)} to={f(23.2)} y={980} size={560} color={GOLD} dur={16} />
-        <Tag t="YOSHIDA" at={f(22.55)} to={f(23.2)} y={1590} size={76} bg={RED} color="#fff" rot={-3} />
-        <Slam t="DUET" at={f(25.18)} to={f(25.72)} y={1260} size={380} color={GOLD} from="big" />
+        {/* DUET */}
+        <Shade at={f(23.25)} to={f(27.1)} />
+        <Waves at={f(23.35)} mid={f(25.1)} to={f(25.72)} />
+        <Slam t="DUET" at={f(25.14)} to={f(25.72)} y={1130} size={400} from="big" step={0.5} />
         <Slam t="ILK QO‘SHIG‘I" at={f(26.2)} to={f(27.1)} y={1330} size={215} step={0.5} />
-        <Credit t="Asl duet klipidan" at={f(23.3)} to={f(27.0)} />
-
-        {/* OSON EMAS */}
-        <Shade at={f(30.15)} to={f(33.05)} />
-        <Slam t="MASHHUR ONANING QIZI" at={f(30.32)} to={f(31.72)} y={1330} size={128} step={0.5} />
-        <Slam t="OSON" at={f(31.86)} to={f(33.03)} y={1130} size={330} from="big" />
-        <Slam t="EMASDI" at={f(32.3)} to={f(33.03)} y={1440} size={330} color={RED} from="big" step={0.7} />
-        <Shade at={f(35.5)} to={f(39.7)} a={0.55} />
-        <Slam t="BOLALIGIDA" at={f(35.55)} to={f(37.08)} y={1360} size={215} color={GOLD} step={0.7} />
-        <Slam t="QO‘SHNILARNIKIDA" at={f(37.15)} to={f(38.52)} y={1380} size={165} step={0.5} />
-        <Credit t="«Onam» klipidan sahna" at={f(37.15)} to={f(38.5)} />
-
+        <Credit t="Asl duet klipidan" at={f(23.4)} to={f(27.0)} />
+        <Shade at={f(35.5)} to={f(38.6)} a={0.5} />
+        <Slam t="QO‘SHNILARNIKIDA" at={f(37.45)} to={f(38.52)} y={1400} size={165} step={0.4} />
+        <Credit t="«Onam» klipidan sahna" at={f(37.45)} to={f(38.5)} />
         {/* BRITANIYA */}
-        <Shade at={f(39.78)} to={f(41.05)} a={0.6} />
-        <Odo n="10" at={f(39.78)} to={f(41.05)} y={940} size={560} color={GOLD} dur={10} />
-        <Tag t="YOSHIDA" at={f(40.05)} to={f(41.05)} y={1560} size={76} bg={RED} color="#fff" rot={-3} />
         <Shade at={f(43.8)} to={f(47.7)} a={0.55} />
-        <Pin t="VINEHALL" sub="MAKTABI" at={f(43.95)} to={f(45.68)} x={520} y={940} />
-        <Pin t="SHERBORNE" sub="XALQARO KOLLEJI" at={f(45.74)} to={f(47.7)} x={640} y={860} />
-        <Shade at={f(47.75)} to={f(50.3)} a={0.55} />
-        <Odo n="2001" at={f(47.8)} to={f(49.15)} y={1080} size={460} dur={18} />
-        <Slam t="O‘ZBEKISTONGA" at={f(49.24)} to={f(50.33)} y={1200} size={195} step={0.4} />
-        <Slam t="QAYTDI" at={f(49.88)} to={f(50.33)} y={1410} size={260} color={GOLD} from="big" step={0.4} />
-
+        <UkMini at={f(43.95)} mid={f(45.7)} to={f(47.7)} />
+        <Pin t="VINEHALL" sub="MAKTABI" at={f(43.95)} to={f(45.68)} x={620} y={940} />
+        <Pin t="SHERBORNE" sub="XALQARO KOLLEJI" at={f(45.74)} to={f(47.7)} x={640} y={900} />
+        <Flap at={f(47.72)} to={f(49.2)} />
+        <Shade at={f(49.2)} to={f(50.33)} />
+        <Slam t="QAYTDI" at={f(49.84)} to={f(50.35)} y={1330} size={330} color={GOLD} from="big" step={0.3} />
         {/* QATTIQQO‘L */}
-        <Shade at={f(50.4)} to={f(57.55)} a={0.55} />
-        <Slam t="ONASI JUDA" at={f(51.76)} to={f(53.8)} y={1130} size={170} />
-        <Slam t="QATTIQQO‘L" at={f(52.62)} to={f(53.8)} y={1320} size={270} color={RED} from="big" step={0.4} />
-        <Strike at={f(54.86)} to={f(56.0)} />
-        <Slam t="SO‘Z" at={f(56.45)} to={f(57.58)} y={1130} size={300} color={GOLD} />
-        <Slam t="BERGAN" at={f(56.76)} to={f(57.58)} y={1420} size={300} />
-
+        <Shade at={f(50.4)} to={f(53.85)} />
+        <Quote at={f(50.42)} to={f(51.72)} />
+        <Cracks at={f(52.64)} to={f(53.95)} y={1330} />
+        <Slam t="QATTIQQO‘L" at={f(52.6)} to={f(53.85)} y={1200} size={270} color={RED} from="big" step={0.25} />
+        <Shade at={f(56.1)} to={f(57.58)} />
+        <Slam t="SO‘Z BERGAN" at={f(56.42)} to={f(57.58)} y={1130} size={240} />
+        <Sign at={f(56.5)} to={f(57.58)} />
         {/* HUQUQ */}
-        <Shade at={f(57.65)} to={f(64.15)} a={0.55} />
-        <Tag t="KASBI BO‘YICHA" at={f(58.5)} to={f(60.2)} y={1180} size={60} />
+        <Shade at={f(57.65)} to={f(60.25)} />
         <Slam t="HUQUQSHUNOS" at={f(59.28)} to={f(60.24)} y={1290} size={245} from="big" step={0.3} />
-        <Slam t="SAN’AT" at={f(62.66)} to={f(64.18)} y={1130} size={340} color={GOLD} />
-        <Slam t="YO‘LINI TANLADI" at={f(63.18)} to={f(64.18)} y={1470} size={165} step={0.5} />
-
-        {/* BUGUN */}
-        <Shade at={f(64.25)} to={f(67.08)} a={0.7} />
-        <Tag t="BUGUN" at={f(64.28)} to={f(67.05)} y={900} size={60} bg={RED} color="#fff" x={-300} />
-        <Odo n="5" at={f(64.8)} to={f(67.05)} y={930} size={420} color={GOLD} dur={12} />
-        <Slam t="FARZAND ONASI" at={f(65.6)} to={f(67.05)} y={1385} size={165} step={0.5} />
-        <Kids at={f(65.3)} to={f(67.05)} />
-        <Shade at={f(70)} to={f(73.95)} a={0.55} />
-        <Slam t="YOSH" at={f(70.3)} to={f(71.84)} y={1190} size={210} />
-        <Slam t="XONANDALARGA" at={f(71.05)} to={f(71.84)} y={1400} size={200} color={GOLD} step={0.4} />
-        <Slam t="LIBOSLARINI" at={f(71.95)} to={f(72.92)} y={1360} size={220} from="left" step={0.4} />
-        <Slam t="SOVG‘A QILGAN" at={f(72.94)} to={f(73.93)} y={1360} size={205} color={GOLD} from="big" step={0.3} />
-
+        <Shade at={f(62.6)} to={f(64.2)} />
+        <Star at={f(62.68)} to={f(63.8)} />
+        <Slam t="SAN’AT" at={f(62.66)} to={f(64.18)} y={1130} size={380} color={GOLD} from="big" step={0.6} />
+        <Shade at={f(70)} to={f(71.85)} />
+        <Slam t="YOSH XONANDALARGA" at={f(70.6)} to={f(71.84)} y={1400} size={150} step={0.5} />
         {/* CTA */}
-        <Shade at={f(77.5)} to={f(79)} a={0.55} />
-        <Comment at={f(77.55)} />
+        <Shade at={f(77.6)} to={f(79)} a={0.5} />
+        <Comment at={f(77.62)} />
       </AbsoluteFill>
       {shots.map((s) => (s.tr === 'flash' || s.tr === 'leak') ? <Flash key={s.id} at={s.s} kind={s.tr} /> : null)}
       <Look />

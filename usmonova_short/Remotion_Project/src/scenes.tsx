@@ -96,7 +96,7 @@ export const Tv: React.FC<{len: number}> = ({len}) => {
   const s = pop(fr - 1, 13, 140);
   const on = interpolate(fr, [6, 13], [0, 1], {...cl, easing: ease});
   return (
-    <AbsoluteFill style={{background: INK}}>
+    <AbsoluteFill style={{background: INK, transformOrigin: '40% 68%', transform: `scale(${1 + 2.6 * interpolate(fr, [len - 13, len + 1], [0, 1], {...cl, easing: Easing.in(Easing.cubic)})})`}}>
       <Clip id="G_tv" style={{transform: `scale(${1.08 + fr * 0.0014})`, filter: 'brightness(.8)'}} />
       <AbsoluteFill style={{background: 'linear-gradient(to top, rgba(10,6,20,.96) 30%, rgba(10,6,20,.25) 62%, transparent)'}} />
       <div style={{position: 'absolute', left: 130, top: 1010, width: 820, height: 600, transform: `translateY(${(1 - s) * 700}px) rotate(${(1 - s) * 14 - 1.5}deg)`}}>
