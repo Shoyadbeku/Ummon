@@ -39,9 +39,9 @@ export const Split=()=>{const t=useCurrentFrame();const a=sp(t,18,130),b=sp(t-f(
     <div style={{position:'absolute',left:w/2-170,top:760}}><Cross at={x1} size={340} w={24}/></div>
     <div style={{position:'absolute',left:w,top:0,width:540,height:1920,overflow:'hidden',borderLeft:`${10*b}px solid ${C.gold}`,filter:`grayscale(${interpolate(t,[x2+8,x2+16],[0,.85],cl)})`}}><Bar/></div>
     <div style={{position:'absolute',left:640,top:760}}><Cross at={x2+4} size={340} w={24}/></div>
-    <div style={{position:'absolute',top:480,left:0,width:w,textAlign:'center'}}><Word size={92} max={430} d={153} delay={4}>RAQS</Word></div>
-    {b>.02&&<div style={{position:'absolute',top:480,left:550,width:530}}><Word size={92} d={153} delay={f(2.4)}>YUK</Word></div>}
-    {t>=s&&<Center top={1210}><div style={{transform:`rotate(-5deg) scale(${st})`,border:`12px solid ${C.red}`,background:'rgba(12,3,5,.88)',borderRadius:26,padding:'26px 48px',fontFamily:'U',fontWeight:800,fontSize:84,lineHeight:1.12,textAlign:'center',color:C.red,opacity:interpolate(t,[s,s+3],[0,1],cl)}}>MUTLAQO<br/>MUMKIN EMAS</div></Center>}</AbsoluteFill>};
+    <div style={{position:'absolute',top:380,left:0,width:w,textAlign:'center'}}><Word font="A" track={0} size={190} max={430} d={153} delay={4}>RAQS</Word></div>
+    {b>.02&&<div style={{position:'absolute',top:380,left:550,width:530}}><Word font="A" track={0} size={190} d={153} delay={f(2.4)}>YUK</Word></div>}
+</AbsoluteFill>};
 // 57.40 – 60.04 : giant word sits BEHIND the dancer (matte)
 export const Depth=()=>{const t=useCurrentFrame();const s=1+.07*(t/80);const p=sp(t,17,110);const n=String(Math.min(87,t+1)).padStart(3,'0');
   return <AbsoluteFill><AbsoluteFill style={{background:'linear-gradient(180deg,rgba(60,0,40,.5),transparent 60%)'}}/><Center top={250}><div style={{fontFamily:'U',fontWeight:800,fontSize:268,letterSpacing:'-.05em',color:C.gold,lineHeight:1,transform:`scale(${1.25-.25*p}) scaleY(1.7)`,opacity:p,textShadow:'0 0 90px rgba(255,170,40,.55)'}}>RAQS</div></Center>
