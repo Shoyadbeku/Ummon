@@ -114,7 +114,7 @@ export const Short: React.FC = () => {
         <Tag t="O‘ZBEKISTON XALQ ARTISTI" at={f(9.62)} to={f(11.98)} y={1240} size={52} />
         <Slam t="YULDUZ" at={f(10.95)} to={f(12.18)} y={1330} size={190} step={0.7} />
         <Slam t="USMONOVA" at={f(11.45)} to={f(12.18)} y={1515} size={190} step={0.7} />
-        <Slam t="YAGONA" at={f(12.28)} to={f(14.08)} y={1270} size={230} color={GOLD} />
+        <Slam t="YOLG‘IZ" at={f(12.28)} to={f(14.08)} y={1270} size={230} color={GOLD} />
         <Slam t="FARZANDI" at={f(12.84)} to={f(14.08)} y={1500} size={190} />
 
         {/* 1987 */}
@@ -130,7 +130,7 @@ export const Short: React.FC = () => {
         <Tag t="YOSHIDA" at={f(22.55)} to={f(23.2)} y={1590} size={76} bg={RED} color="#fff" rot={-3} />
         <Slam t="DUET" at={f(25.18)} to={f(25.72)} y={1260} size={380} color={GOLD} from="big" />
         <Slam t="ILK QO‘SHIG‘I" at={f(26.2)} to={f(27.1)} y={1330} size={215} step={0.5} />
-        <Credit t="Asl klip, 1990-yillar" at={f(23.3)} to={f(27.0)} />
+        <Credit t="Asl duet klipidan" at={f(23.3)} to={f(27.0)} />
 
         {/* OSON EMAS */}
         <Shade at={f(30.15)} to={f(33.05)} />

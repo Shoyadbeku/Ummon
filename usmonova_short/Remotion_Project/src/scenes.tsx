@@ -185,7 +185,7 @@ export const Phone: React.FC<{len: number}> = ({len}) => {
           <Clip id="G_phone" style={{transform: 'scale(1.16) translateY(4%)'}} />
           <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,.85) 9%, transparent 38%)'}} />
           <div style={{position: 'absolute', left: 215, top: 18, width: 184, height: 46, borderRadius: 30, background: '#000'}} />
-          <div style={{position: 'absolute', left: 34, bottom: 62, fontFamily: 'Montserrat', color: '#fff'}}><div style={{fontWeight: 900, fontSize: 40}}>Nilufar Usmonova</div><div style={{fontWeight: 800, fontSize: 28, opacity: 0.8, marginTop: 6}}>Ayol muxlislar uchun</div></div>
+          <div style={{position: 'absolute', left: 34, bottom: 62, fontFamily: 'Montserrat', color: '#fff'}}><div style={{fontWeight: 900, fontSize: 40}}>Nilufar Usmonova</div></div>
           <div style={{position: 'absolute', left: 34, right: 34, bottom: 34, height: 7, borderRadius: 5, background: '#ffffff44'}}><div style={{width: `${likes}%`, height: 7, borderRadius: 5, background: '#fff'}} /></div>
         </div>
       </div>

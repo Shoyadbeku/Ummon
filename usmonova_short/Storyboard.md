@@ -11,7 +11,7 @@
 | 7 | 0:08.05–0:09.55 | «NILUFAR» bosh ortida, «USMONOVA» oldinda | W5CZw-345Pg | flash |
 | 8 | 0:09.55–0:11.00 | Yulduz Usmonova sahnada, «O‘zbekiston xalq artisti» | fvyP1o2sKDo | whipL |
 | 9 | 0:11.00–0:12.20 | Ona-qiz birga sahnada | 7Kamt60JObQ | whipR |
-| 10 | 0:12.20–0:14.10 | Asl klip: ona-qiz, «YAGONA FARZANDI» | dWs0SeUp1T0 | leak |
+| 10 | 0:12.20–0:14.10 | Asl klip: ona-qiz, «YOLG‘IZ FARZANDI» | dWs0SeUp1T0 | leak |
 | 11 | 0:14.10–0:16.95 | 1988-yilgi Toshkent arxivi, 1987 odometr, «6-APREL» | 0Hi8IWVNk28 | zoom |
 | 12 | 0:16.95–0:17.75 | Chaqaloq qo‘li, «TUG‘ILGAN» | CwkAau-PVBA | leak |
 | 13 | 0:17.75–0:21.00 | Ism kartasi: Nilufar Hakimova | dWs0SeUp1T0 | zoom |
