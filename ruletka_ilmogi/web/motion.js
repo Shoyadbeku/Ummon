@@ -47,3 +47,8 @@ export const blinkAt = (f, seed) => { const per = 38 + (seed * 17) % 31, ph = (f
 export const walk = (f, f0, speed = 1.1, stride = 0.8) => { const t = Math.max(0, f - f0) / 30; return { dist: t * speed, phase: (t * speed / (2 * stride)) % 1 }; };
 /** Round values used in card keys so canvas redraws happen only when the pose visibly changes. */
 export const q = (x, n = 2) => Math.round(x * 10 ** n) / 10 ** n;
+
+/** 'bolga' shot: grip point, angle of the hammer; the 3D hammer and the drawn hand both follow it. up: 1 raised, 0 on the hook */
+export const smith = (f) => { const hs = [517, 534], h = hs.filter((k) => k <= f).pop(), n = hs.find((k) => f <= k) ?? 552;
+  let up = 1 - ramp(f, n - 5, n) ** 2; if (h && f < h + 7) { const t = ramp(f, h + 1, h + 7); up = t * t * (3 - 2 * t); }
+  return { up, x: lerp(-0.046, 0.53, up), y: lerp(1.19, 1.2, up) + 0.12 * Math.sin(up * Math.PI), z: -0.1, rz: lerp(-1.55, -0.1 + 0.03 * Math.sin(f * 0.2), up) }; };
