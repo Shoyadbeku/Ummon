@@ -227,7 +227,7 @@ export const SeaGlow = () => {
   const T = useT(), k = pr(T, 95.3, 0.8), f = useCurrentFrame();
   return <Bleed src="img/s35-27-016.jpg" from={1.05} to={1.2} dur={90} fx={0.55} fy={0.5} filter="brightness(.62) contrast(1.15) saturate(.85)"><Vig k={0.9} /><Svg><g transform="translate(1120,430)" opacity={k}>{[1, 2, 3].map((i) => <ellipse key={i} rx={90 * i + (f % 30) * 3} ry={55 * i + (f % 30) * 2} fill="none" stroke={C.gas} strokeWidth={4} opacity={0.75 - i * 0.18} />)}<ellipse rx={130} ry={80} fill={C.gas} opacity={0.35} /></g></Svg><H T={T} a={95.3} size={130} x={90} y={700} align="left">HAQIQIY XAZINA</H><H T={T} a={96.0} size={70} x={96} y={840} align="left" color={C.gas}>HALI OLDINDA</H><Src>Fors ko‘rfazi kosmosdan: NASA</Src></Bleed>;
 };
-const NF: [number, number][] = [[51.55, 26.42], [51.6, 26.75], [51.85, 27.0], [52.2, 27.12], [52.6, 27.05], [52.85, 26.8], [52.75, 26.5], [52.45, 26.28], [52.05, 26.2], [51.7, 26.25]];
+const NF: [number, number][] = [[51.42, 26.28], [51.45, 26.62], [51.62, 26.96], [51.95, 27.08], [52.35, 27.02], [52.7, 26.78], [52.82, 26.45], [52.66, 26.14], [52.4, 25.92], [52.05, 25.84], [51.68, 25.98]];
 export const NorthField: React.FC<{mode: 'find' | 'idle'}> = ({mode}) => {
   const T = useT(), find = mode === 'find', a = find ? 101.3 : 112.0, k = pr(T, a, 0.9), yr = Math.min(1991, Math.floor(mix(1971, 1991, pr(T, 112.6, 3.4, (x) => x)))), idle = find ? 0 : 1;
   const Rig = () => { const [x, y] = useXY()(52.1, 26.68); const q = pop(T, a - 0.8); return <g transform={`translate(${x},${y}) scale(${1.5 * q})`}><path d="M-46,0H46V10H-46ZM-34,10V62M34,10V62M-34,10L34,62M34,10L-34,62M-14,0L0,-86L14,0M-9,-30H9M-6,-54H6" stroke="#fff" strokeWidth={5} fill="none" /></g>; };

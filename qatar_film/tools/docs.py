@@ -17,6 +17,7 @@ NOTE={ # haqiqiylik izohi, tur, xavf
 'qhgv4jAexaE':('Harrods binosi va yozuvi kadrda koʻrinadi','sayohat videosi','oʻrta'),
 'QGOlDFEWl4U':('2010-yilgi Harrods sotuvi haqidagi Bloomberg syujeti','yangilik arxivi','yuqori'),
 'cTjfQEu6U4I':('AFP: Ras Laffan, 2026-yil mart zarbasidan keyingi yongʻin','yangilik','yuqori'),
+'G7X4E82DcWQ':('Sobiq amir Hamad dafni haqidagi Al Jazeera reportaji. 7:27 dagi raketa kadri: diktor matni boʻyicha Eronning Qatardagi AQSh nishonlariga hujumi, amir vafoti eʼlonidan bir necha soat oldin','yangilik','yuqori'),
 'YROLcyT_A7k':('AP: Tramp, 2017-yil 9-iyun — aynan audioda aytilgan bayonot','yangilik arxivi','yuqori'),
 'QPaGtOLkUt8':('400–500 raqami aytilgan suhbatning oʻzi (H. at-Tavadiy, 2022-yil noyabr)','suhbat','yuqori'),
 'EQsvaQ5fe_M':('PSJ jamoasi Park de Prens stadionida (Le Figaro)','sport yangiligi','yuqori'),
