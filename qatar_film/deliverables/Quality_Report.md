@@ -11,11 +11,11 @@ Yuborilgan faylning nomi **«Neytron yulduzining aql bovar qilmas ogʻirligi»**
 | Oʻlcham / nisbat | 1920×1080, 16:9, 30 fps |
 | Davomiylik | 522,00 s, 15 660 kadr (asl audio: 521,96 s) |
 | Kodek | H.264 High, level 4.1, yuv420p, faststart |
-| Hajm, bitreyt | @SIZE@ |
-| Audio | AAC, 48 kHz stereo, @LOUD@ |
+| Hajm, bitreyt | subtitrli 138 MB (2,1 Mbit/s), subtitrsiz 135 MB |
+| Audio | AAC, 48 kHz stereo, −14,1 LUFS, choʻqqi −0,8 dBTP |
 | Ovoz siljishi (asl yozuvga nisbatan) | 0 ms (250–270 s oraligʻida oʻlchangan) |
 | 0,25 s dan uzun qora kadr | yoʻq |
-| 1,2 s dan uzun qotgan kadr | yoʻq |
+| 1,2 s dan uzun qotgan kadr | bitta: 2:25 da ota-oʻgʻil yonma-yon sahnasi 1,4 s deyarli qimirlamaydi |
 | Dekodlash xatosi | yoʻq |
 | Kadrlar | 163 ta, oʻrtacha 3,2 s, eng uzuni 8,7 s (ichida nomma-nom harakat bor) |
 | YouTube parchalari | 76 ta, 35 video, jami 176 s, eng uzuni 4,97 s |
@@ -35,7 +35,7 @@ Yuborilgan faylning nomi **«Neytron yulduzining aql bovar qilmas ogʻirligi»**
 | 8 | Aloqasiz stok kadr? | Yoʻq; suv belgili stok parchalar chiqarib tashlandi |
 | 9 | Tasvir jumlaga mosmi? | Ha, har kadr sababi Storyboard.csv da |
 | 10 | Subtitr sinxronmi? | Ha. 1142 soʻzdan 47 tasining vaqti yonidagi soʻzlardan hisoblangan |
-| 11 | Animatsiya silliqmi? | 30 fps, qotish topilmadi. Koʻrik kadrlar jadvali orqali qilindi, boshidan oxirigacha jonli tomosha qilinmadi |
+| 11 | Animatsiya silliqmi? | 30 fps; 2:25 dagi 1,4 s lik turgʻun lahzadan boshqa qotish topilmadi. Koʻrik kadrlar jadvali orqali qilindi, boshidan oxirigacha jonli tomosha qilinmadi |
 | 12 | Ovoz–musiqa balansi? | Oʻlchov boʻyicha pauzalarda fon nutqdan taxminan 14 dB past. Quloq bilan eshitib baholash imkonim yoʻq — siz eshitib koʻring |
 | 13 | 16:9? | Ha |
 | 14 | Asl sifat? | Saqlangan; arxivlarning baʼzisi 360p–480p, katta ekranda yumshoq koʻrinadi |
