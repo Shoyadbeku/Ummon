@@ -1,0 +1,2289 @@
+{
+"fps": 30,
+"frames": 15660,
+"shots": [
+{
+"i": 0,
+"s": 0,
+"e": 81,
+"kind": "gfx",
+"name": "HookThrone",
+"p": {},
+"tr": "cut",
+"why": "Birinchi jumla: o'g'il otani taxtdan ag'daradi — ota (AP arxivi) kartasi yiqiladi, o'g'il oldinga chiqadi"
+},
+{
+"i": 1,
+"s": 81,
+"e": 158,
+"kind": "gfx",
+"name": "HookArcs",
+"p": {},
+"tr": "zoom",
+"why": "'Dunyoni o'ziga qaram qildi' — Qatardan dunyo poytaxtlariga cho'zilgan iplar"
+},
+{
+"i": 2,
+"s": 158,
+"e": 176,
+"kind": "clip",
+"name": "fW2GpdE2fLw",
+"p": {
+"in": 196
+},
+"tr": "serr",
+"why": "Hook-montaj: Qatarga tegishli Shard",
+"file": "c002",
+"label": "Manba: Mind Travels / YouTube"
+},
+{
+"i": 3,
+"s": 176,
+"e": 192,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 326,
+"crop": [
+0.3,
+0.1,
+0.656,
+0.7
+]
+},
+"tr": "cut",
+"why": "Hook-montaj: Qatar LNG tankeri",
+"file": "c003",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 4,
+"s": 192,
+"e": 208,
+"kind": "clip",
+"name": "PPmQITmkvnc",
+"p": {
+"in": 52,
+"crop": [
+0,
+0,
+0.8,
+0.8
+]
+},
+"tr": "cut",
+"why": "Hook-montaj: Qatar sovg'a qilgan Boeing 747",
+"file": "c004",
+"label": "Manba: ABC News / YouTube"
+},
+{
+"i": 5,
+"s": 208,
+"e": 224,
+"kind": "clip",
+"name": "cTjfQEu6U4I",
+"p": {
+"in": 4
+},
+"tr": "cut",
+"why": "Hook-montaj: 2026-yil martida yonayotgan Ras Laffan",
+"file": "c005",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 6,
+"s": 224,
+"e": 273,
+"kind": "gfx",
+"name": "DateCard",
+"p": {
+"y": "1995",
+"d": "27-IYUN",
+"sub": "SHVEYSARIYA"
+},
+"tr": "flash",
+"why": "Aytilgan sana"
+},
+{
+"i": 7,
+"s": 273,
+"e": 332,
+"kind": "gfx",
+"name": "SatZoom",
+"p": {
+"img": "geneva",
+"label": "JENEVA",
+"sub": "Shveysariya",
+"from": 1.0,
+"to": 1.7,
+"fx": 0.5,
+"fy": 0.62
+},
+"tr": "zoom",
+"why": "Aytilgan shahar: Jenevaning haqiqiy sun'iy yo'ldosh surati"
+},
+{
+"i": 8,
+"s": 332,
+"e": 398,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 180.3,
+"crop": [
+0.17,
+0.1,
+0.638,
+0.68
+]
+},
+"tr": "serr",
+"why": "'Eng gazga boy davlat' — Qatarning haqiqiy gaz zavodi",
+"file": "c008",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 9,
+"s": 398,
+"e": 454,
+"kind": "clip",
+"name": "M08hrBELgCM",
+"p": {
+"in": 0.2,
+"crop": [
+0.125,
+0.02,
+0.75,
+0.75
+],
+"bw": 1
+},
+"tr": "cut",
+"why": "'Hukmdori' — amir Xalifaning o'zi, AP arxivi",
+"file": "c009",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 10,
+"s": 454,
+"e": 608,
+"kind": "gfx",
+"name": "Telegram",
+"p": {},
+"tr": "serr",
+"why": "'Unga xabar keladi' — grafik telegramma (hujjat emas, belgi qo'yilgan)"
+},
+{
+"i": 11,
+"s": 608,
+"e": 680,
+"kind": "gfx",
+"name": "SonReveal",
+"p": {},
+"tr": "dark",
+"why": "'O'z o'g'lingiz' — Hamadning haqiqiy portreti soyadan chiqadi"
+},
+{
+"i": 12,
+"s": 680,
+"e": 740,
+"kind": "gfx",
+"name": "ZeroBullet",
+"p": {},
+"tr": "flash",
+"why": "'Bitta ham o'q uzilmadi'"
+},
+{
+"i": 13,
+"s": 740,
+"e": 794,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 146
+},
+"tr": "serr",
+"why": "O'sha kuni boshlangan voqea — Doha",
+"file": "c013",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 14,
+"s": 794,
+"e": 866,
+"kind": "clip",
+"name": "fW2GpdE2fLw",
+"p": {
+"in": 28,
+"tag": "LONDON"
+},
+"tr": "whip",
+"why": "'Londonning eng baland binosi' — Shard",
+"file": "c014",
+"label": "Manba: Mind Travels / YouTube"
+},
+{
+"i": 15,
+"s": 866,
+"e": 939,
+"kind": "clip",
+"name": "PPmQITmkvnc",
+"p": {
+"in": 6,
+"crop": [
+0,
+0,
+0.8,
+0.8
+],
+"tag": "BOEING 747"
+},
+"tr": "whip",
+"why": "'Amerika prezidentining samolyoti'",
+"file": "c015",
+"label": "Manba: ABC News / YouTube"
+},
+{
+"i": 16,
+"s": 939,
+"e": 1023,
+"kind": "gfx",
+"name": "MainTitle",
+"p": {},
+"tr": "serr",
+"why": "'Bu Qatar haqidagi hikoya' — film sarlavhasi, orqada ISS'dan tungi Doha"
+},
+{
+"i": 17,
+"s": 1023,
+"e": 1110,
+"kind": "gfx",
+"name": "Fingertip",
+"p": {},
+"tr": "zoom",
+"why": "'Barmog'ingiz bilan yopib qo'ysa bo'ladigan davlat'"
+},
+{
+"i": 18,
+"s": 1110,
+"e": 1208,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 140.7
+},
+"tr": "serr",
+"why": "'Jahon siyosatining eng katta stoli' — amir Hamad Kemeron va Sarkozi bilan bir stolda",
+"file": "c018",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 19,
+"s": 1208,
+"e": 1308,
+"kind": "clip",
+"name": "cTjfQEu6U4I",
+"p": {
+"in": 5.5,
+"push": 1.12
+},
+"tr": "cut",
+"why": "'Xavf ostiga qo'ydi' — Ras Laffandagi yong'in",
+"file": "c019",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 20,
+"s": 1308,
+"e": 1478,
+"kind": "gfx",
+"name": "AreaCompare",
+"p": {},
+"tr": "serr",
+"why": "Qatar va Toshkent viloyatining haqiqiy konturlari bir masshtabda"
+},
+{
+"i": 21,
+"s": 1478,
+"e": 1653,
+"kind": "gfx",
+"name": "PeopleGrid",
+"p": {},
+"tr": "zoom",
+"why": "3 million aholi / 300 ming fuqaro nisbati"
+},
+{
+"i": 22,
+"s": 1653,
+"e": 1722,
+"kind": "clip",
+"name": "hakxph3_ikE",
+"p": {
+"in": 110.2,
+"crop": [
+0.31,
+0.08,
+0.6,
+0.6
+]
+},
+"tr": "cut",
+"why": "'Ishlash uchun kelgan xorijliklar' — Qatardagi muhojir ishchilar",
+"file": "c022",
+"label": "Manba: FRANCE 24 English / YouTube"
+},
+{
+"i": 23,
+"s": 1722,
+"e": 1782,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 148.7,
+"tag": "BUGUN"
+},
+"tr": "serr",
+"why": "Bugungi Doha — 100 yil oldingi bilan qiyos",
+"file": "c023",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 24,
+"s": 1782,
+"e": 1872,
+"kind": "clip",
+"name": "w91JRmn_Elg",
+"p": {
+"in": 62,
+"crop": [
+0.125,
+0.12,
+0.75,
+0.75
+],
+"tag": "DOHA, 1960-YILLAR",
+"sepia": 1
+},
+"tr": "flash",
+"why": "Osmono'par binolarsiz Doha: topilgan eng eski haqiqiy kadrlar (1960-yillar, sanasi ko'rsatilgan)",
+"file": "c024",
+"label": "Arxiv: glasney / YouTube"
+},
+{
+"i": 25,
+"s": 1872,
+"e": 2007,
+"kind": "gfx",
+"name": "Pop27",
+"p": {},
+"tr": "serr",
+"why": "27 ming kishi — hisoblagich"
+},
+{
+"i": 26,
+"s": 2007,
+"e": 2109,
+"kind": "gfx",
+"name": "PearlMen",
+"p": {},
+"tr": "dark",
+"why": "'Hammasi bitta ish bilan band' — marvarid ovi"
+},
+{
+"i": 27,
+"s": 2109,
+"e": 2200,
+"kind": "gfx",
+"name": "PearlDive",
+"p": {},
+"tr": "cut",
+"why": "'Dengiz tubiga sho'ng'ib marvarid qidirardi'"
+},
+{
+"i": 28,
+"s": 2200,
+"e": 2307,
+"kind": "gfx",
+"name": "JapanPearl",
+"p": {},
+"tr": "zoom",
+"why": "Yaponiya: madaniy marvarid xaritasi"
+},
+{
+"i": 29,
+"s": 2307,
+"e": 2403,
+"kind": "gfx",
+"name": "Crash29",
+"p": {},
+"tr": "serr",
+"why": "Jahon iqtisodiy inqirozi"
+},
+{
+"i": 30,
+"s": 2403,
+"e": 2498,
+"kind": "gfx",
+"name": "PearlPrice",
+"p": {},
+"tr": "cut",
+"why": "Yagona boylik qadrini yo'qotadi"
+},
+{
+"i": 31,
+"s": 2498,
+"e": 2583,
+"kind": "gfx",
+"name": "Exodus",
+"p": {},
+"tr": "zoom",
+"why": "Odamlar yurtini tashlab ketmoqda — xarita"
+},
+{
+"i": 32,
+"s": 2583,
+"e": 2691,
+"kind": "gfx",
+"name": "PopDrop",
+"p": {},
+"tr": "serr",
+"why": "27 mingdan 16 mingga"
+},
+{
+"i": 33,
+"s": 2691,
+"e": 2787,
+"kind": "gfx",
+"name": "Vanish",
+"p": {},
+"tr": "cut",
+"why": "'Mamlakat yo'qolib ketish arafasida'"
+},
+{
+"i": 34,
+"s": 2787,
+"e": 2836,
+"kind": "clip",
+"name": "ZNSrCoqjV7w",
+"p": {
+"in": 63.5
+},
+"tr": "flash",
+"why": "'Neft qutqardi' — Qatarning dengizdagi platformasi",
+"file": "c034",
+"label": "Manba: QatarEnergy / YouTube"
+},
+{
+"i": 35,
+"s": 2836,
+"e": 2924,
+"kind": "gfx",
+"name": "SeaGlow",
+"p": {},
+"tr": "dark",
+"why": "'Haqiqiy xazina hali oldinda' — Fors ko'rfazining NASA surati"
+},
+{
+"i": 36,
+"s": 2924,
+"e": 3078,
+"kind": "gfx",
+"name": "NorthField",
+"p": {
+"mode": "find"
+},
+"tr": "zoom",
+"why": "1971: Shell Shimoliy konni topadi — joylashuvi xaritada"
+},
+{
+"i": 37,
+"s": 3078,
+"e": 3136,
+"kind": "clip",
+"name": "ZNSrCoqjV7w",
+"p": {
+"in": 71,
+"tag": "BITTA MUAMMO…"
+},
+"tr": "cut",
+"why": "Kon ustidagi haqiqiy platforma",
+"file": "c037",
+"label": "Manba: QatarEnergy / YouTube"
+},
+{
+"i": 38,
+"s": 3136,
+"e": 3204,
+"kind": "gfx",
+"name": "OilNotGas",
+"p": {},
+"tr": "flash",
+"why": "'Bu neft emas, gaz edi'"
+},
+{
+"i": 39,
+"s": 3204,
+"e": 3358,
+"kind": "gfx",
+"name": "GasBarrier",
+"p": {},
+"tr": "serr",
+"why": "Gazni dengiz ortiga sotish nega qiyin — sxema"
+},
+{
+"i": 40,
+"s": 3358,
+"e": 3507,
+"kind": "gfx",
+"name": "NorthField",
+"p": {
+"mode": "idle"
+},
+"tr": "zoom",
+"why": "'20 yilcha tegilmay yotdi' — yillar hisoblagichi"
+},
+{
+"i": 41,
+"s": 3507,
+"e": 3670,
+"kind": "gfx",
+"name": "UnderFeet",
+"p": {},
+"tr": "serr",
+"why": "'Oyog'ingiz ostida trillionlab dollar'"
+},
+{
+"i": 42,
+"s": 3670,
+"e": 3746,
+"kind": "gfx",
+"name": "ThroneGame",
+"p": {},
+"tr": "dark",
+"why": "'Taxt atrofida boshqa o'yin'"
+},
+{
+"i": 43,
+"s": 3746,
+"e": 3816,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 1.5,
+"crop": [
+0.1,
+0.05,
+0.72,
+0.72
+],
+"tag": "OL SONIY SULOLASI"
+},
+"tr": "serr",
+"why": "Sulola — Dohadagi Amiriy devon",
+"file": "c043",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 44,
+"s": 3816,
+"e": 3908,
+"kind": "gfx",
+"name": "Dynasty",
+"p": {},
+"tr": "cut",
+"why": "Hokimiyat almashinuvi shajarasi"
+},
+{
+"i": 45,
+"s": 3908,
+"e": 4041,
+"kind": "gfx",
+"name": "Falcon72",
+"p": {},
+"tr": "zoom",
+"why": "1972: Ahmad Eronda ovda — xarita"
+},
+{
+"i": 46,
+"s": 4041,
+"e": 4101,
+"kind": "clip",
+"name": "M08hrBELgCM",
+"p": {
+"in": 18,
+"crop": [
+0.2,
+0.1,
+0.6,
+0.6
+],
+"bw": 1,
+"tag": "XALIFA, 1972-YILDAN AMIR"
+},
+"tr": "serr",
+"why": "Taxtni egallagan Xalifaning o'zi",
+"file": "c046",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 47,
+"s": 4101,
+"e": 4170,
+"kind": "gfx",
+"name": "Repeat23",
+"p": {},
+"tr": "zoom",
+"why": "23 yil o'tib tarix takrorlandi: 1972 → 1995"
+},
+{
+"i": 48,
+"s": 4170,
+"e": 4228,
+"kind": "clip",
+"name": "M08hrBELgCM",
+"p": {
+"in": 2.2,
+"crop": [
+0.125,
+0.02,
+0.75,
+0.75
+],
+"bw": 1
+},
+"tr": "cut",
+"why": "'Bu safar Xalifaning o'zi'",
+"file": "c048",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 49,
+"s": 4228,
+"e": 4288,
+"kind": "clip",
+"name": "ktRekf6V-Mo",
+"p": {
+"in": 29,
+"crop": [
+0.475,
+0.02,
+0.525,
+0.525
+],
+"push": 1.08
+},
+"tr": "whip",
+"why": "'Taxtni o'g'li Hamad egalladi' — Hamad portreti",
+"file": "c049",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 50,
+"s": 4288,
+"e": 4419,
+"kind": "gfx",
+"name": "WarOfWords",
+"p": {},
+"tr": "serr",
+"why": "Ota va o'g'il so'z jangi"
+},
+{
+"i": 51,
+"s": 4419,
+"e": 4533,
+"kind": "gfx",
+"name": "Frozen",
+"p": {},
+"tr": "cut",
+"why": "Xorijdagi hisoblar muzlatiladi"
+},
+{
+"i": 52,
+"s": 4533,
+"e": 4665,
+"kind": "gfx",
+"name": "Billions",
+"p": {},
+"tr": "serr",
+"why": "Milliardlab dollarlik da'vo"
+},
+{
+"i": 53,
+"s": 4665,
+"e": 4724,
+"kind": "gfx",
+"name": "SatZoom",
+"p": {
+"img": "london",
+"label": "LONDON SUDI",
+"sub": "Buyuk Britaniya",
+"from": 1.0,
+"to": 1.6,
+"fx": 0.5,
+"fy": 0.5
+},
+"tr": "zoom",
+"why": "Ish London sudiga yetdi — Londonning sun'iy yo'ldosh surati"
+},
+{
+"i": 54,
+"s": 4724,
+"e": 4974,
+"kind": "gfx",
+"name": "Counter96",
+"p": {},
+"tr": "serr",
+"why": "1996-yil fevral: barbod bo'lgan urinish va ayblangan qo'shnilar"
+},
+{
+"i": 55,
+"s": 4974,
+"e": 5046,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 135.9
+},
+"tr": "serr",
+"why": "Yangi amir Hamad",
+"file": "c055",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 56,
+"s": 5046,
+"e": 5154,
+"kind": "gfx",
+"name": "Giants",
+"p": {},
+"tr": "zoom",
+"why": "Kichkina davlat yirik qo'shnilar orasida — haqiqiy konturlar"
+},
+{
+"i": 57,
+"s": 5154,
+"e": 5202,
+"kind": "clip",
+"name": "ZNSrCoqjV7w",
+"p": {
+"in": 260.9
+},
+"tr": "cut",
+"why": "'Hamad katta tavakkal qildi' — Hamad Ras Laffan tadbirida",
+"file": "c057",
+"label": "Manba: QatarEnergy / YouTube"
+},
+{
+"i": 58,
+"s": 5202,
+"e": 5283,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 52.6,
+"crop": [
+0.17,
+0.1,
+0.638,
+0.68
+]
+},
+"tr": "serr",
+"why": "Zavodlar qurilishi",
+"file": "c058",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 59,
+"s": 5283,
+"e": 5368,
+"kind": "clip",
+"name": "ZNSrCoqjV7w",
+"p": {
+"in": 91.2
+},
+"tr": "cut",
+"why": "Ras Laffan zavodlari havodan",
+"file": "c059",
+"label": "Manba: QatarEnergy / YouTube"
+},
+{
+"i": 60,
+"s": 5368,
+"e": 5528,
+"kind": "gfx",
+"name": "Freeze160",
+"p": {},
+"tr": "serr",
+"why": "Gaz −160 °C da suyuqlikka aylanadi — termometr"
+},
+{
+"i": 61,
+"s": 5528,
+"e": 5598,
+"kind": "gfx",
+"name": "Cube600",
+"p": {},
+"tr": "cut",
+"why": "Hajmi 600 barobar kichrayadi"
+},
+{
+"i": 62,
+"s": 5598,
+"e": 5650,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 325.8,
+"crop": [
+0.3,
+0.1,
+0.656,
+0.7
+]
+},
+"tr": "serr",
+"why": "LNG tankeri",
+"file": "c062",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 63,
+"s": 5650,
+"e": 5702,
+"kind": "gfx",
+"name": "Routes",
+"p": {},
+"tr": "zoom",
+"why": "'Dunyoning istalgan nuqtasiga'"
+},
+{
+"i": 64,
+"s": 5702,
+"e": 5800,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 109.2,
+"crop": [
+0.2,
+0.1,
+0.638,
+0.68
+],
+"tag": "«AZ-ZUBARA» — BIRINCHI YUK"
+},
+"tr": "flash",
+"why": "Aynan birinchi yuk kemasi (Al Zubarah) kadri",
+"file": "c064",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 65,
+"s": 5800,
+"e": 5936,
+"kind": "gfx",
+"name": "Growth77",
+"p": {},
+"tr": "serr",
+"why": "77 million tonna quvvat"
+},
+{
+"i": 66,
+"s": 5936,
+"e": 5994,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 558,
+"crop": [
+0.17,
+0.1,
+0.638,
+0.68
+]
+},
+"tr": "cut",
+"why": "Pul keltirgan LNG terminali",
+"file": "c066",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 67,
+"s": 5994,
+"e": 6064,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 41,
+"crop": [
+0.17,
+0.1,
+0.638,
+0.68
+]
+},
+"tr": "cut",
+"why": "Boyigan Doha",
+"file": "c067",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 68,
+"s": 6064,
+"e": 6158,
+"kind": "gfx",
+"name": "Influence",
+"p": {},
+"tr": "zoom",
+"why": "'Ta'sir sotib ola boshladi' — Yevropadagi aktivlar xaritasi"
+},
+{
+"i": 69,
+"s": 6158,
+"e": 6202,
+"kind": "clip",
+"name": "qhgv4jAexaE",
+"p": {
+"in": 16.6,
+"tag": "HARRODS"
+},
+"tr": "serr",
+"why": "Harrods binosi",
+"file": "c069",
+"label": "Manba: Julian Heald / YouTube"
+},
+{
+"i": 70,
+"s": 6202,
+"e": 6237,
+"kind": "clip",
+"name": "QGOlDFEWl4U",
+"p": {
+"in": 124,
+"crop": [
+0.125,
+0.08,
+0.75,
+0.75
+]
+},
+"tr": "cut",
+"why": "Harrods sotuvi — bitim qo'l siqishi",
+"file": "c070",
+"label": "Arxiv: Bloomberg Originals / YouTube"
+},
+{
+"i": 71,
+"s": 6237,
+"e": 6356,
+"kind": "clip",
+"name": "fW2GpdE2fLw",
+"p": {
+"in": 362,
+"big": "95%",
+"bigsub": "SHARD — QATARNIKI"
+},
+"tr": "serr",
+"why": "Shard, 95 foiz",
+"file": "c071",
+"label": "Manba: Mind Travels / YouTube"
+},
+{
+"i": 72,
+"s": 6356,
+"e": 6429,
+"kind": "gfx",
+"name": "SatZoom",
+"p": {
+"img": "heathrow",
+"label": "1/5 ULUSH",
+"sub": "Hitrou aeroporti",
+"from": 1.05,
+"to": 1.35,
+"fx": 0.5,
+"fy": 0.5
+},
+"tr": "zoom",
+"why": "Hitrou aeroporti — sun'iy yo'ldosh surati"
+},
+{
+"i": 73,
+"s": 6429,
+"e": 6528,
+"kind": "clip",
+"name": "EQsvaQ5fe_M",
+"p": {
+"in": 39.5,
+"tag": "PARIJ SEN-JERMEN"
+},
+"tr": "serr",
+"why": "PSJ «Park de Prens» stadionida, 2025-yil iyun",
+"file": "c073",
+"label": "Manba: Le Figaro / YouTube"
+},
+{
+"i": 74,
+"s": 6528,
+"e": 6756,
+"kind": "gfx",
+"name": "CrownVs",
+"p": {},
+"tr": "serr",
+"why": "2017: Qatar va Britaniya toji mulki"
+},
+{
+"i": 75,
+"s": 6756,
+"e": 6900,
+"kind": "gfx",
+"name": "Fund580",
+"p": {},
+"tr": "zoom",
+"why": "580 milliard dollarlik jamg'arma"
+},
+{
+"i": 76,
+"s": 6900,
+"e": 7150,
+"kind": "gfx",
+"name": "Divide",
+"p": {},
+"tr": "serr",
+"why": "580 mlrd / 300 ming fuqaro hisobi"
+},
+{
+"i": 77,
+"s": 7150,
+"e": 7252,
+"kind": "gfx",
+"name": "ShieldQ",
+"p": {},
+"tr": "dark",
+"why": "'Pulning o'zi himoya qila oladimi?'"
+},
+{
+"i": 78,
+"s": 7252,
+"e": 7317,
+"kind": "clip",
+"name": "xbJ15VVOG_c",
+"p": {
+"in": 160.6
+},
+"tr": "cut",
+"why": "Hamad",
+"file": "c078",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 79,
+"s": 7317,
+"e": 7449,
+"kind": "gfx",
+"name": "Hub",
+"p": {},
+"tr": "serr",
+"why": "'Hammaga kerakli bo'lish' — strategiya sxemasi"
+},
+{
+"i": 80,
+"s": 7449,
+"e": 7528,
+"kind": "gfx",
+"name": "SatZoom",
+"p": {
+"img": "udeid",
+"label": "AL-UDAYD",
+"sub": "AQSh harbiy bazasi, Qatar",
+"from": 1.0,
+"to": 1.75,
+"fx": 0.5,
+"fy": 0.5
+},
+"tr": "zoom",
+"why": "Bazaning haqiqiy sun'iy yo'ldosh surati"
+},
+{
+"i": 81,
+"s": 7528,
+"e": 7612,
+"kind": "clip",
+"name": "ndLvxG1voRk",
+"p": {
+"in": 100.5
+},
+"tr": "serr",
+"why": "Aynan Al-Udayd bazasidagi AQSh B-52 samolyotlari",
+"file": "c081",
+"label": "Manba: AimPoint / YouTube"
+},
+{
+"i": 82,
+"s": 7612,
+"e": 7699,
+"kind": "clip",
+"name": "R9OakNHc6jg",
+"p": {
+"in": 56.6
+},
+"tr": "serr",
+"why": "Eron bilan aloqa — Tamim Tehronda, Hamanaiy va Ruhoniy bilan",
+"file": "c082",
+"label": "Manba: FRANCE 24 English / YouTube"
+},
+{
+"i": 83,
+"s": 7699,
+"e": 7770,
+"kind": "clip",
+"name": "f7E7zdVKE5Y",
+"p": {
+"in": 7.2,
+"crop": [
+0.13,
+0.0,
+0.74,
+0.74
+],
+"tag": "TOLIBON IDORASI, DOHA"
+},
+"tr": "serr",
+"why": "Tolibonning Dohadagi idorasi binosi",
+"file": "c083",
+"label": "Manba: TOLOnews / YouTube"
+},
+{
+"i": 84,
+"s": 7770,
+"e": 7845,
+"kind": "clip",
+"name": "IcDVesvQhH4",
+"p": {
+"in": 40.5,
+"crop": [
+0.05,
+0.12,
+0.8,
+0.8
+],
+"tag": "HAMAS RAHBARLARI, DOHA"
+},
+"tr": "serr",
+"why": "Hamas rahbarlari Dohada",
+"file": "c084",
+"label": "Manba: Roya News English / YouTube"
+},
+{
+"i": 85,
+"s": 7845,
+"e": 7917,
+"kind": "clip",
+"name": "X67OMp-KvDE",
+"p": {
+"in": 15
+},
+"tr": "serr",
+"why": "Al Jazira tahririyati",
+"file": "c085",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 86,
+"s": 7917,
+"e": 7991,
+"kind": "clip",
+"name": "X67OMp-KvDE",
+"p": {
+"in": 88
+},
+"tr": "cut",
+"why": "Al Jazira efiri",
+"file": "c086",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 87,
+"s": 7991,
+"e": 8158,
+"kind": "gfx",
+"name": "TwoFaces",
+"p": {},
+"tr": "serr",
+"why": "Tanqidchilarning ayblovi"
+},
+{
+"i": 88,
+"s": 8158,
+"e": 8242,
+"kind": "clip",
+"name": "OJ2WcYb22-4",
+"p": {
+"in": 3,
+"crop": [
+0.15,
+0,
+0.7,
+0.7
+],
+"tag": "AQSH — TOLIBON BITIMI, DOHA, 2020"
+},
+"tr": "serr",
+"why": "Qatarning javobi: vositachilik — Dohadagi haqiqiy bitim",
+"file": "c088",
+"label": "Manba: South China Morning Post / YouTube"
+},
+{
+"i": 89,
+"s": 8242,
+"e": 8325,
+"kind": "clip",
+"name": "OJ2WcYb22-4",
+"p": {
+"in": 11,
+"crop": [
+0.15,
+0,
+0.7,
+0.7
+],
+"quote": "«Kimdir hamma bilan gaplasha olishi kerak»"
+},
+"tr": "cut",
+"why": "Qatar pozitsiyasi iqtibosi",
+"file": "c089",
+"label": "Manba: South China Morning Post / YouTube"
+},
+{
+"i": 90,
+"s": 8325,
+"e": 8380,
+"kind": "clip",
+"name": "OJ2WcYb22-4",
+"p": {
+"in": 48,
+"crop": [
+0.15,
+0,
+0.7,
+0.7
+]
+},
+"tr": "cut",
+"why": "'Urushlarni kim to'xtatadi?'",
+"file": "c090",
+"label": "Manba: South China Morning Post / YouTube"
+},
+{
+"i": 91,
+"s": 8380,
+"e": 8458,
+"kind": "gfx",
+"name": "DateCard",
+"p": {
+"y": "2017",
+"d": "5-IYUN",
+"sub": "SIYOSATNING NARXI"
+},
+"tr": "flash",
+"why": "Aytilgan sana"
+},
+{
+"i": 92,
+"s": 8458,
+"e": 8720,
+"kind": "gfx",
+"name": "Blockade",
+"p": {},
+"tr": "zoom",
+"why": "To'rt davlat aloqani uzadi — nomlar bilan sinxron"
+},
+{
+"i": 93,
+"s": 8720,
+"e": 8792,
+"kind": "clip",
+"name": "Zjk5TfWVJXE",
+"p": {
+"in": 27
+},
+"tr": "serr",
+"why": "Qatar–Saudiya chegarasidagi tikanli sim",
+"file": "c093",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 94,
+"s": 8792,
+"e": 8913,
+"kind": "gfx",
+"name": "Food40",
+"p": {},
+"tr": "serr",
+"why": "Oziq-ovqatning 40 foizi shu yo'ldan — Salva chegarasining sun'iy yo'ldosh surati"
+},
+{
+"i": 95,
+"s": 8913,
+"e": 8955,
+"kind": "clip",
+"name": "pgZqnIyDkx4",
+"p": {
+"in": 2
+},
+"tr": "serr",
+"why": "2017: Dohadagi bo'shagan do'kon javonlari",
+"file": "c095",
+"label": "Manba: Associated Press / YouTube"
+},
+{
+"i": 96,
+"s": 8955,
+"e": 8991,
+"kind": "clip",
+"name": "pgZqnIyDkx4",
+"p": {
+"in": 11
+},
+"tr": "cut",
+"why": "Bo'shagan javonlar",
+"file": "c096",
+"label": "Manba: Associated Press / YouTube"
+},
+{
+"i": 97,
+"s": 8991,
+"e": 9134,
+"kind": "gfx",
+"name": "Demands13",
+"p": {},
+"tr": "serr",
+"why": "13 ta talab, Al Jazira alohida"
+},
+{
+"i": 98,
+"s": 9134,
+"e": 9213,
+"kind": "clip",
+"name": "YROLcyT_A7k",
+"p": {
+"in": 29,
+"tag": "TRAMP, 2017-YIL 9-IYUN"
+},
+"tr": "serr",
+"why": "Aynan o'sha bayonot payti",
+"file": "c098",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 99,
+"s": 9213,
+"e": 9294,
+"kind": "clip",
+"name": "YROLcyT_A7k",
+"p": {
+"in": 64,
+"crop": [
+0.15,
+0.02,
+0.75,
+0.75
+],
+"low": 1,
+"big": "«JUDA YUQORI»",
+"bigsub": "DARAJADA MOLIYALASHTIRISHDA AYBLADI"
+},
+"tr": "cut",
+"why": "Ayblovning o'zi",
+"file": "c099",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 100,
+"s": 9294,
+"e": 9374,
+"kind": "gfx",
+"name": "Pinned",
+"p": {
+"ret": 0
+},
+"tr": "cut",
+"why": "'Eslab qoling' — kadr doskaga qadaladi"
+},
+{
+"i": 101,
+"s": 9374,
+"e": 9438,
+"kind": "clip",
+"name": "Zjk5TfWVJXE",
+"p": {
+"in": 33
+},
+"tr": "serr",
+"why": "Bo'm-bo'sh chegara yo'li",
+"file": "c101",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 102,
+"s": 9438,
+"e": 9524,
+"kind": "gfx",
+"name": "CowPlane",
+"p": {},
+"tr": "zoom",
+"why": "'Sigirlarni samolyotga chiqardi'"
+},
+{
+"i": 103,
+"s": 9524,
+"e": 9573,
+"kind": "clip",
+"name": "uIUOMrQ8eYI",
+"p": {
+"in": 14.3,
+"crop": [
+0,
+0,
+0.79,
+0.79
+]
+},
+"tr": "serr",
+"why": "Qatarga kelgan haqiqiy sigirlar",
+"file": "c103",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 104,
+"s": 9573,
+"e": 9660,
+"kind": "gfx",
+"name": "CowRoutes",
+"p": {},
+"tr": "zoom",
+"why": "Yevropa va Amerikadan Dohaga"
+},
+{
+"i": 105,
+"s": 9660,
+"e": 9730,
+"kind": "clip",
+"name": "uIUOMrQ8eYI",
+"p": {
+"in": 34,
+"crop": [
+0.1,
+0,
+0.79,
+0.79
+]
+},
+"tr": "serr",
+"why": "Sigirlar fermada",
+"file": "c105",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 106,
+"s": 9730,
+"e": 9891,
+"kind": "gfx",
+"name": "Reserve38",
+"p": {},
+"tr": "serr",
+"why": "38,5 milliard dollar zaxiradan"
+},
+{
+"i": 107,
+"s": 9891,
+"e": 9984,
+"kind": "gfx",
+"name": "Siege",
+"p": {},
+"tr": "cut",
+"why": "3,5 yillik qamal vaqt chizig'i"
+},
+{
+"i": 108,
+"s": 9984,
+"e": 10030,
+"kind": "clip",
+"name": "R9OakNHc6jg",
+"p": {
+"in": 8,
+"tag": "AL-ULO, 2021-YIL YANVAR"
+},
+"tr": "serr",
+"why": "Yarashuv sammiti",
+"file": "c108",
+"label": "Manba: FRANCE 24 English / YouTube"
+},
+{
+"i": 109,
+"s": 10030,
+"e": 10089,
+"kind": "clip",
+"name": "X67OMp-KvDE",
+"p": {
+"in": 40
+},
+"tr": "cut",
+"why": "Al Jazira yopilmadi",
+"file": "c109",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 110,
+"s": 10089,
+"e": 10168,
+"kind": "clip",
+"name": "9gKOHP5bB-g",
+"p": {
+"in": 47.8,
+"tag": "JAHON CHEMPIONATI, 2022"
+},
+"tr": "flash",
+"why": "Final kuni Lusayl stadioni oldida",
+"file": "c110",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 111,
+"s": 10168,
+"e": 10334,
+"kind": "gfx",
+"name": "Infra300",
+"p": {},
+"tr": "zoom",
+"why": "300 milliard dollarlik infratuzilma — Lusaylning sun'iy yo'ldosh surati"
+},
+{
+"i": 112,
+"s": 10334,
+"e": 10434,
+"kind": "clip",
+"name": "hakxph3_ikE",
+"p": {
+"in": 129,
+"crop": [
+0.31,
+0.08,
+0.6,
+0.6
+],
+"dim": 1
+},
+"tr": "dark",
+"why": "Qorong'i tomoni — muhojir ishchilar",
+"file": "c112",
+"label": "Manba: FRANCE 24 English / YouTube"
+},
+{
+"i": 113,
+"s": 10434,
+"e": 10557,
+"kind": "gfx",
+"name": "GuardianDoc",
+"p": {},
+"tr": "serr",
+"why": "Guardian maqolasining o'zi (2021-yil 23-fevral)"
+},
+{
+"i": 114,
+"s": 10557,
+"e": 10644,
+"kind": "gfx",
+"name": "Dots6500",
+"p": {},
+"tr": "cut",
+"why": "6 500 nuqta"
+},
+{
+"i": 115,
+"s": 10644,
+"e": 10770,
+"kind": "gfx",
+"name": "Causes",
+"p": {},
+"tr": "cut",
+"why": "Raqam barcha sabablarni qamraydi"
+},
+{
+"i": 116,
+"s": 10770,
+"e": 10876,
+"kind": "gfx",
+"name": "Forty",
+"p": {},
+"tr": "serr",
+"why": "Rasmiy raqam: 40"
+},
+{
+"i": 117,
+"s": 10876,
+"e": 11025,
+"kind": "clip",
+"name": "QPaGtOLkUt8",
+"p": {
+"in": 183,
+"crop": [
+0.1,
+0,
+0.78,
+0.78
+],
+"low": 1,
+"big": "400–500",
+"bigsub": "HASAN AT-TAVADIY, 2022-YIL NOYABR"
+},
+"tr": "serr",
+"why": "Chempionat rahbarining o'zi — shu suhbat",
+"file": "c117",
+"label": "Manba: Piers Morgan Uncensored / YouTube"
+},
+{
+"i": 118,
+"s": 11025,
+"e": 11080,
+"kind": "gfx",
+"name": "Disputed",
+"p": {},
+"tr": "cut",
+"why": "Aniq son bahsli"
+},
+{
+"i": 119,
+"s": 11080,
+"e": 11148,
+"kind": "gfx",
+"name": "Pinned",
+"p": {
+"ret": 1
+},
+"tr": "serr",
+"why": "'Endi Trampga qaytamiz' — qadalgan kadr qaytadi"
+},
+{
+"i": 120,
+"s": 11148,
+"e": 11253,
+"kind": "clip",
+"name": "YROLcyT_A7k",
+"p": {
+"in": 92
+},
+"tr": "zoom",
+"why": "Bir paytlar Qatarni qoralagan prezident",
+"file": "c120",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 121,
+"s": 11253,
+"e": 11337,
+"kind": "clip",
+"name": "PPmQITmkvnc",
+"p": {
+"in": 53.5,
+"crop": [
+0,
+0,
+0.8,
+0.8
+],
+"big": "$400 MLN",
+"bigsub": "BOEING 747-8"
+},
+"tr": "serr",
+"why": "Aynan o'sha samolyot",
+"file": "c121",
+"label": "Manba: ABC News / YouTube"
+},
+{
+"i": 122,
+"s": 11337,
+"e": 11402,
+"kind": "clip",
+"name": "PPmQITmkvnc",
+"p": {
+"in": 107.3,
+"crop": [
+0,
+0,
+0.8,
+0.8
+]
+},
+"tr": "cut",
+"why": "Samolyot",
+"file": "c122",
+"label": "Manba: ABC News / YouTube"
+},
+{
+"i": 123,
+"s": 11402,
+"e": 11564,
+"kind": "gfx",
+"name": "Stamps",
+"p": {},
+"tr": "cut",
+"why": "'Pora' va 'oddiy hol' — ikki muhr"
+},
+{
+"i": 124,
+"s": 11564,
+"e": 11668,
+"kind": "clip",
+"name": "PPmQITmkvnc",
+"p": {
+"in": 120.1,
+"crop": [
+0,
+0,
+0.78,
+0.78
+]
+},
+"tr": "serr",
+"why": "Tramp samolyot zinasida",
+"file": "c124",
+"label": "Manba: ABC News / YouTube"
+},
+{
+"i": 125,
+"s": 11668,
+"e": 11733,
+"kind": "clip",
+"name": "@strike",
+"p": {
+"in": 17.8,
+"crop": [
+0.1,
+0.17,
+0.8,
+0.8
+],
+"tag": "DOHA, 2025-YIL 9-SENTYABR"
+},
+"tr": "flash",
+"why": "Dohadagi zarba kadri (Wikimedia Commons)",
+"file": "c125",
+"label": "Manba: Wikimedia Commons"
+},
+{
+"i": 126,
+"s": 11733,
+"e": 11804,
+"kind": "clip",
+"name": "D-nL3HMRZEM",
+"p": {
+"in": 10
+},
+"tr": "cut",
+"why": "Zarbadan keyingi tutun, Doha",
+"file": "c126",
+"label": "Manba: Guardian News / YouTube"
+},
+{
+"i": 127,
+"s": 11804,
+"e": 11961,
+"kind": "gfx",
+"name": "OrderDoc",
+"p": {},
+"tr": "serr",
+"why": "14353-farmonning haqiqiy matni (govinfo.gov)"
+},
+{
+"i": 128,
+"s": 11961,
+"e": 12057,
+"kind": "clip",
+"name": "tNF_5b459zs",
+"p": {
+"in": 63.5
+},
+"tr": "serr",
+"why": "Tramp va Tamim",
+"file": "c128",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 129,
+"s": 12057,
+"e": 12141,
+"kind": "gfx",
+"name": "Triple",
+"p": {},
+"tr": "cut",
+"why": "Baza, pul, do'st — so'z bilan sinxron"
+},
+{
+"i": 130,
+"s": 12141,
+"e": 12236,
+"kind": "gfx",
+"name": "DateCard",
+"p": {
+"y": "2026",
+"d": "28-FEVRAL",
+"sub": "",
+"red": 1
+},
+"tr": "dark",
+"why": "Aytilgan sana"
+},
+{
+"i": 131,
+"s": 12236,
+"e": 12308,
+"kind": "clip",
+"name": "ychI5JNRDhg",
+"p": {
+"in": 5.3
+},
+"tr": "flash",
+"why": "Zarbadan keyin Tehron",
+"file": "c131",
+"label": "Manba: Associated Press / YouTube"
+},
+{
+"i": 132,
+"s": 12308,
+"e": 12426,
+"kind": "gfx",
+"name": "Missiles",
+"p": {},
+"tr": "zoom",
+"why": "Eronning javobi — xarita"
+},
+{
+"i": 133,
+"s": 12426,
+"e": 12483,
+"kind": "clip",
+"name": "xWzglKoQp50",
+"p": {
+"in": 0.3
+},
+"tr": "flash",
+"why": "Doha osmonida tutib qolingan raketa",
+"file": "c133",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 134,
+"s": 12483,
+"e": 12584,
+"kind": "gfx",
+"name": "RasTarget",
+"p": {},
+"tr": "zoom",
+"why": "18-mart: Ras Laffanning zarbadan 4 kun oldingi sun'iy yo'ldosh surati"
+},
+{
+"i": 135,
+"s": 12584,
+"e": 12640,
+"kind": "clip",
+"name": "cTjfQEu6U4I",
+"p": {
+"in": 8
+},
+"tr": "flash",
+"why": "Ras Laffan yong'ini, AFP",
+"file": "c135",
+"label": "Manba: AFP News Agency / YouTube"
+},
+{
+"i": 136,
+"s": 12640,
+"e": 12756,
+"kind": "gfx",
+"name": "Trains14",
+"p": {},
+"tr": "serr",
+"why": "14 liniyadan 2 tasi"
+},
+{
+"i": 137,
+"s": 12756,
+"e": 12844,
+"kind": "gfx",
+"name": "Export17",
+"p": {},
+"tr": "cut",
+"why": "17 foiz"
+},
+{
+"i": 138,
+"s": 12844,
+"e": 12964,
+"kind": "clip",
+"name": "tZS9IHdXZLg",
+"p": {
+"in": 26,
+"crop": [
+0.05,
+0.0,
+0.78,
+0.78
+],
+"low": 1,
+"big": "$20 MLRD",
+"bigsub": "YILLIK YO‘QOTISH — SAAD AL-KAABIY"
+},
+"tr": "serr",
+"why": "Energetika vaziri (2022-yilgi arxiv kadr, belgilangan)",
+"file": "c138",
+"label": "Arxiv 2022: moneycontrol / YouTube"
+},
+{
+"i": 139,
+"s": 12964,
+"e": 13062,
+"kind": "gfx",
+"name": "Repair",
+"p": {},
+"tr": "serr",
+"why": "3–5 yil"
+},
+{
+"i": 140,
+"s": 13062,
+"e": 13311,
+"kind": "gfx",
+"name": "SharedField",
+"p": {},
+"tr": "zoom",
+"why": "Kon chegarani kesib o'tadi, uchdan biri Eronga tegishli"
+},
+{
+"i": 141,
+"s": 13311,
+"e": 13408,
+"kind": "gfx",
+"name": "TwoStraws",
+"p": {},
+"tr": "serr",
+"why": "'Bitta xazinadan suv ichadi'"
+},
+{
+"i": 142,
+"s": 13408,
+"e": 13512,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 90
+},
+"tr": "serr",
+"why": "Urush hali tinchimagan",
+"file": "c142",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 143,
+"s": 13512,
+"e": 13569,
+"kind": "clip",
+"name": "ktRekf6V-Mo",
+"p": {
+"in": 61,
+"crop": [
+0.475,
+0.02,
+0.525,
+0.525
+],
+"push": 1.1,
+"tag": "1952 — 2026"
+},
+"tr": "dark",
+"why": "Sobiq amir Hamad",
+"file": "c143",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 144,
+"s": 13569,
+"e": 13638,
+"kind": "clip",
+"name": "u5JLjyh5390",
+"p": {
+"in": 2
+},
+"tr": "cut",
+"why": "Hamadning dafn marosimi, 2026-yil iyul",
+"file": "c144",
+"label": "Manba: Associated Press / YouTube"
+},
+{
+"i": 145,
+"s": 13638,
+"e": 13882,
+"kind": "gfx",
+"name": "Inherit",
+"p": {},
+"tr": "serr",
+"why": "Nima olgan edi, nima qoldirdi"
+},
+{
+"i": 146,
+"s": 13882,
+"e": 14024,
+"kind": "gfx",
+"name": "Enemies",
+"p": {},
+"tr": "dark",
+"why": "Dushmanliklar ham meros"
+},
+{
+"i": 147,
+"s": 14024,
+"e": 14244,
+"kind": "gfx",
+"name": "SatDec",
+"p": {},
+"tr": "zoom",
+"why": "14-dekabr 2026: Ras Laffanning Sentinel-2 surati va infraqizil issiq nuqtalari"
+},
+{
+"i": 148,
+"s": 14244,
+"e": 14301,
+"kind": "clip",
+"name": "nwtsmARvNe8",
+"p": {
+"in": 586.5,
+"crop": [
+0.17,
+0.1,
+0.638,
+0.68
+]
+},
+"tr": "serr",
+"why": "Gaz tankeri",
+"file": "c148",
+"label": "Manba: QatarEnergy LNG / YouTube"
+},
+{
+"i": 149,
+"s": 14301,
+"e": 14382,
+"kind": "gfx",
+"name": "HormuzGate",
+"p": {},
+"tr": "zoom",
+"why": "Yagona chiqish — Hormuz bo'g'ozi"
+},
+{
+"i": 150,
+"s": 14382,
+"e": 14427,
+"kind": "clip",
+"name": "lnBNqFRGmDs",
+"p": {
+"in": 50,
+"crop": [
+0.03,
+0.1,
+0.62,
+0.62
+]
+},
+"tr": "flash",
+"why": "Hormuzda yonayotgan tanker, 2026",
+"file": "c150",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 151,
+"s": 14427,
+"e": 14472,
+"kind": "clip",
+"name": "mESomL7jmec",
+"p": {
+"in": 21,
+"crop": [
+0.0,
+0.0,
+0.8,
+0.74
+]
+},
+"tr": "cut",
+"why": "Hormuzdagi tanker",
+"file": "c151",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 152,
+"s": 14472,
+"e": 14571,
+"kind": "clip",
+"name": "e-hhMMsCBQ4",
+"p": {
+"in": 6,
+"crop": [
+0.05,
+0,
+0.82,
+0.82
+],
+"tag": "QATAR BOSH VAZIRI, VASHINGTON"
+},
+"tr": "serr",
+"why": "Qatar vositachiligi, 2026-yil kuzi",
+"file": "c152",
+"label": "Manba: TRT World / YouTube"
+},
+{
+"i": 153,
+"s": 14571,
+"e": 14658,
+"kind": "gfx",
+"name": "Letter",
+"p": {},
+"tr": "zoom",
+"why": "'Tomonlar orasida xat tashiyapti'"
+},
+{
+"i": 154,
+"s": 14658,
+"e": 14766,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 153.5,
+"crop": [
+0,
+0.05,
+0.72,
+0.72
+]
+},
+"tr": "dark",
+"why": "Doha — xulosa",
+"file": "c154",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 155,
+"s": 14766,
+"e": 14834,
+"kind": "clip",
+"name": "G7X4E82DcWQ",
+"p": {
+"in": 125.6
+},
+"tr": "serr",
+"why": "Osmono'par binolar",
+"file": "c155",
+"label": "Manba: Al Jazeera English / YouTube"
+},
+{
+"i": 156,
+"s": 14834,
+"e": 14868,
+"kind": "clip",
+"name": "EQsvaQ5fe_M",
+"p": {
+"in": 93.5
+},
+"tr": "whip",
+"why": "Futbol klubi",
+"file": "c156",
+"label": "Manba: Le Figaro / YouTube"
+},
+{
+"i": 157,
+"s": 14868,
+"e": 14942,
+"kind": "clip",
+"name": "tNF_5b459zs",
+"p": {
+"in": 112
+},
+"tr": "whip",
+"why": "Qudratli do'stlar",
+"file": "c157",
+"label": "Arxiv: AP Archive / YouTube"
+},
+{
+"i": 158,
+"s": 14942,
+"e": 15048,
+"kind": "gfx",
+"name": "CannotMove",
+"p": {},
+"tr": "zoom",
+"why": "'Xaritadagi o'rningizdan ko'chira olmaydi'"
+},
+{
+"i": 159,
+"s": 15048,
+"e": 15224,
+"kind": "gfx",
+"name": "YourChoice",
+"p": {},
+"tr": "dark",
+"why": "Tomoshabinga savol"
+},
+{
+"i": 160,
+"s": 15224,
+"e": 15429,
+"kind": "gfx",
+"name": "TwoDoors",
+"p": {},
+"tr": "serr",
+"why": "Tinch hayot yoki butun dunyo nishoni"
+},
+{
+"i": 161,
+"s": 15429,
+"e": 15486,
+"kind": "gfx",
+"name": "CommentBox",
+"p": {},
+"tr": "zoom",
+"why": "Izohlarga chaqiriq"
+},
+{
+"i": 162,
+"s": 15486,
+"e": 15660,
+"kind": "gfx",
+"name": "EndScene",
+"p": {},
+"tr": "dark",
+"why": "1995-yil 27-iyunga qaytish va video manbalari"
+}
+],
+"sources": [
+"ABC News / YouTube",
+"AFP News Agency / YouTube",
+"AP Archive / YouTube",
+"AimPoint / YouTube",
+"Al Jazeera English / YouTube",
+"Associated Press / YouTube",
+"Bloomberg Originals / YouTube",
+"FRANCE 24 English / YouTube",
+"Guardian News / YouTube",
+"Julian Heald / YouTube",
+"Le Figaro / YouTube",
+"Mind Travels / YouTube",
+"Piers Morgan Uncensored / YouTube",
+"QatarEnergy / YouTube",
+"QatarEnergy LNG / YouTube",
+"Roya News English / YouTube",
+"South China Morning Post / YouTube",
+"TOLOnews / YouTube",
+"TRT World / YouTube",
+"glasney / YouTube",
+"moneycontrol / YouTube"
+]
+}

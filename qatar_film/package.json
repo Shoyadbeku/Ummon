@@ -1,0 +1,22 @@
+{
+  "name": "neytron-yulduz",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Film out/film.mp4"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "@remotion/cli": "4.0.549",
+    "@types/react": "^19.3.3",
+    "d3-geo": "^3.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.9.0",
+    "world-atlas": "^2.0.2"
+  }
+}
