@@ -5,11 +5,12 @@ PlayResY: 1080
 WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: D,Barlow Condensed,56,&H00F2FAFF,&H00FFFFFF,&H00100810,&H96000000,-1,0,0,0,100,100,0.6,0,1,4,2,2,60,60,46,1
+Style: D,Barlow Condensed,70,&H00F2FAFF,&H00FFFFFF,&H00100810,&H96000000,-1,0,0,0,100,100,0.6,0,1,4,2,2,60,60,40,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:02.49,D,,0,0,0,,{\fad(60,40)}Otasini taxtdan ag‘dargan shahzoda.
-Dialogue: 0,0:00:02.65,0:00:05.41,D,,0,0,0,,{\fad(60,40)}Qatar qanday qilib dunyoni o‘ziga qaram qildi?
+Dialogue: 0,0:00:02.65,0:00:04.11,D,,0,0,0,,{\fad(60,40)}Qatar qanday qilib dunyoni
+Dialogue: 0,0:00:04.11,0:00:05.41,D,,0,0,0,,{\fad(60,40)}o‘ziga qaram qildi?
 Dialogue: 0,0:00:07.43,0:00:09.01,D,,0,0,0,,{\fad(60,40)}1995-yil 27-iyun.
 Dialogue: 0,0:00:09.11,0:00:10.89,D,,0,0,0,,{\fad(60,40)}Shveysariyaning Jeneva shahri.
 Dialogue: 0,0:00:11.03,0:00:13.01,D,,0,0,0,,{\fad(60,40)}Dunyodagi eng gazga boy davlatlardan
@@ -20,138 +21,153 @@ Dialogue: 0,0:00:18.65,0:00:20.23,D,,0,0,0,,{\fad(60,40)}Taxtingizni tortib olis
 Dialogue: 0,0:00:20.39,0:00:21.41,D,,0,0,0,,{\fad(60,40)}Kim deysizmi?
 Dialogue: 0,0:00:21.55,0:00:22.55,D,,0,0,0,,{\fad(60,40)}O‘z o‘g‘lingiz.
 Dialogue: 0,0:00:22.62,0:00:24.60,D,,0,0,0,,{\fad(60,40)}Bitta ham o‘q uzilmadi.
-Dialogue: 0,0:00:24.64,0:00:27.10,D,,0,0,0,,{\fad(60,40)}Lekin o‘sha kuni boshlangan voqea Londonning
-Dialogue: 0,0:00:27.10,0:00:28.90,D,,0,0,0,,{\fad(60,40)}eng baland binosidan tortib,
-Dialogue: 0,0:00:28.90,0:00:31.38,D,,0,0,0,,{\fad(60,40)}Amerika prezidentining samolyotigacha yetib bordi.
+Dialogue: 0,0:00:24.64,0:00:26.48,D,,0,0,0,,{\fad(60,40)}Lekin o‘sha kuni boshlangan voqea
+Dialogue: 0,0:00:26.48,0:00:28.90,D,,0,0,0,,{\fad(60,40)}Londonning eng baland binosidan tortib,
+Dialogue: 0,0:00:28.90,0:00:29.80,D,,0,0,0,,{\fad(60,40)}Amerika prezidentining
+Dialogue: 0,0:00:29.80,0:00:31.38,D,,0,0,0,,{\fad(60,40)}samolyotigacha yetib bordi.
 Dialogue: 0,0:00:31.40,0:00:33.56,D,,0,0,0,,{\fad(60,40)}Bu Qatar haqidagi hikoya.
 Dialogue: 0,0:00:34.16,0:00:36.04,D,,0,0,0,,{\fad(60,40)}Xaritada barmog‘ingiz bilan yopib qo‘ysa
-Dialogue: 0,0:00:36.04,0:00:38.28,D,,0,0,0,,{\fad(60,40)}bo‘ladigan bu davlat jahon siyosatining eng
-Dialogue: 0,0:00:38.28,0:00:40.24,D,,0,0,0,,{\fad(60,40)}katta stoliga qanday o‘tirib oldi?
-Dialogue: 0,0:00:40.24,0:00:42.78,D,,0,0,0,,{\fad(60,40)}Va nega bugun aynan shu boylik uni xavf
-Dialogue: 0,0:00:42.78,0:00:43.58,D,,0,0,0,,{\fad(60,40)}ostiga qo‘ydi?
+Dialogue: 0,0:00:36.04,0:00:37.94,D,,0,0,0,,{\fad(60,40)}bo‘ladigan bu davlat jahon siyosatining
+Dialogue: 0,0:00:37.94,0:00:40.24,D,,0,0,0,,{\fad(60,40)}eng katta stoliga qanday o‘tirib oldi?
+Dialogue: 0,0:00:40.24,0:00:42.18,D,,0,0,0,,{\fad(60,40)}Va nega bugun aynan shu boylik
+Dialogue: 0,0:00:42.18,0:00:43.56,D,,0,0,0,,{\fad(60,40)}uni xavf ostiga qo‘ydi?
 Dialogue: 0,0:00:43.58,0:00:46.18,D,,0,0,0,,{\fad(60,40)}Avval bir narsani tasavvur qiling.
-Dialogue: 0,0:00:46.32,0:00:49.26,D,,0,0,0,,{\fad(60,40)}Qatarning maydoni Toshkent viloyatidan ham kichik.
+Dialogue: 0,0:00:46.32,0:00:47.80,D,,0,0,0,,{\fad(60,40)}Qatarning maydoni Toshkent
+Dialogue: 0,0:00:47.80,0:00:49.26,D,,0,0,0,,{\fad(60,40)}viloyatidan ham kichik.
 Dialogue: 0,0:00:49.26,0:00:51.60,D,,0,0,0,,{\fad(60,40)}U yerda 3 millionga yaqin odam yashaydi.
-Dialogue: 0,0:00:51.60,0:00:54.86,D,,0,0,0,,{\fad(60,40)}Ammo fuqarolari taxminan 300 ming atrofida xolos.
-Dialogue: 0,0:00:55.20,0:00:57.42,D,,0,0,0,,{\fad(60,40)}Qolganlari ishlash uchun kelgan xorijliklar.
+Dialogue: 0,0:00:51.60,0:00:53.26,D,,0,0,0,,{\fad(60,40)}Ammo fuqarolari taxminan
+Dialogue: 0,0:00:53.26,0:00:54.86,D,,0,0,0,,{\fad(60,40)}300 ming atrofida xolos.
+Dialogue: 0,0:00:55.20,0:00:56.46,D,,0,0,0,,{\fad(60,40)}Qolganlari ishlash uchun
+Dialogue: 0,0:00:56.46,0:00:57.42,D,,0,0,0,,{\fad(60,40)}kelgan xorijliklar.
 Dialogue: 0,0:00:57.42,0:01:00.26,D,,0,0,0,,{\fad(60,40)}100 yil oldin esa bu yerda na osmono‘par
 Dialogue: 0,0:01:00.26,0:01:02.48,D,,0,0,0,,{\fad(60,40)}binolar, na katta pul bor edi.
-Dialogue: 0,0:01:03.13,0:01:05.85,D,,0,0,0,,{\fad(60,40)}20-asr boshida butun Qatarda taxminan 27
-Dialogue: 0,0:01:05.85,0:01:06.85,D,,0,0,0,,{\fad(60,40)}ming kishi yashagan.
-Dialogue: 0,0:01:07.05,0:01:09.63,D,,0,0,0,,{\fad(60,40)}Erkaklarning deyarli hammasi bitta ish bilan
-Dialogue: 0,0:01:09.63,0:01:10.39,D,,0,0,0,,{\fad(60,40)}band edi.
-Dialogue: 0,0:01:10.39,0:01:13.21,D,,0,0,0,,{\fad(60,40)}Ular dengiz tubiga sho‘ng‘ib marvarid qidirardi.
-Dialogue: 0,0:01:13.45,0:01:15.51,D,,0,0,0,,{\fad(60,40)}Keyin Yaponiya marvaridni sun’iy
-Dialogue: 0,0:01:15.51,0:01:16.77,D,,0,0,0,,{\fad(60,40)}yetishtirishni o‘rgandi.
+Dialogue: 0,0:01:03.13,0:01:04.53,D,,0,0,0,,{\fad(60,40)}20-asr boshida butun Qatarda
+Dialogue: 0,0:01:04.53,0:01:06.85,D,,0,0,0,,{\fad(60,40)}taxminan 27 ming kishi yashagan.
+Dialogue: 0,0:01:07.05,0:01:08.81,D,,0,0,0,,{\fad(60,40)}Erkaklarning deyarli hammasi
+Dialogue: 0,0:01:08.81,0:01:10.39,D,,0,0,0,,{\fad(60,40)}bitta ish bilan band edi.
+Dialogue: 0,0:01:10.39,0:01:12.03,D,,0,0,0,,{\fad(60,40)}Ular dengiz tubiga sho‘ng‘ib
+Dialogue: 0,0:01:12.03,0:01:13.21,D,,0,0,0,,{\fad(60,40)}marvarid qidirardi.
+Dialogue: 0,0:01:13.45,0:01:15.11,D,,0,0,0,,{\fad(60,40)}Keyin Yaponiya marvaridni
+Dialogue: 0,0:01:15.11,0:01:16.77,D,,0,0,0,,{\fad(60,40)}sun’iy yetishtirishni o‘rgandi.
 Dialogue: 0,0:01:16.93,0:01:17.93,D,,0,0,0,,{\fad(60,40)}Ustiga-ustak,
 Dialogue: 0,0:01:17.99,0:01:20.01,D,,0,0,0,,{\fad(60,40)}jahon iqtisodiy inqirozi boshlandi.
-Dialogue: 0,0:01:20.11,0:01:22.01,D,,0,0,0,,{\fad(60,40)}Qatarning yagona boyligi bir necha yil
-Dialogue: 0,0:01:22.01,0:01:23.30,D,,0,0,0,,{\fad(60,40)}ichida qadrini yo‘qotdi.
+Dialogue: 0,0:01:20.11,0:01:21.91,D,,0,0,0,,{\fad(60,40)}Qatarning yagona boyligi bir necha
+Dialogue: 0,0:01:21.91,0:01:23.30,D,,0,0,0,,{\fad(60,40)}yil ichida qadrini yo‘qotdi.
 Dialogue: 0,0:01:23.30,0:01:25.62,D,,0,0,0,,{\fad(60,40)}Odamlar yurtini tashlab keta boshladi.
 Dialogue: 0,0:01:26.14,0:01:27.46,D,,0,0,0,,{\fad(60,40)}40-yillarning o‘rtasiga kelib,
 Dialogue: 0,0:01:27.46,0:01:29.62,D,,0,0,0,,{\fad(60,40)}aholi 16 ming atrofida qoldi.
-Dialogue: 0,0:01:29.74,0:01:32.72,D,,0,0,0,,{\fad(60,40)}Butun bir mamlakat yo‘qolib ketish arafasida edi.
+Dialogue: 0,0:01:29.74,0:01:31.42,D,,0,0,0,,{\fad(60,40)}Butun bir mamlakat yo‘qolib
+Dialogue: 0,0:01:31.42,0:01:32.72,D,,0,0,0,,{\fad(60,40)}ketish arafasida edi.
 Dialogue: 0,0:01:32.96,0:01:34.44,D,,0,0,0,,{\fad(60,40)}Uni neft qutqardi.
 Dialogue: 0,0:01:34.54,0:01:37.08,D,,0,0,0,,{\fad(60,40)}Ammo haqiqiy xazina hali oldinda edi.
 Dialogue: 0,0:01:38.58,0:01:39.34,D,,0,0,0,,{\fad(60,40)}1971-yil.
-Dialogue: 0,0:01:39.34,0:01:41.34,D,,0,0,0,,{\fad(60,40)}Shell kompaniyasi Qatar qirg‘oqlari yaqinida
-Dialogue: 0,0:01:41.34,0:01:42.76,D,,0,0,0,,{\fad(60,40)}ulkan kon topdi.
+Dialogue: 0,0:01:39.34,0:01:41.00,D,,0,0,0,,{\fad(60,40)}Shell kompaniyasi Qatar qirg‘oqlari
+Dialogue: 0,0:01:41.00,0:01:42.76,D,,0,0,0,,{\fad(60,40)}yaqinida ulkan kon topdi.
 Dialogue: 0,0:01:42.98,0:01:44.56,D,,0,0,0,,{\fad(60,40)}Faqat bitta muammo bor edi.
 Dialogue: 0,0:01:44.56,0:01:46.70,D,,0,0,0,,{\fad(60,40)}Bu neft emas, gaz edi.
-Dialogue: 0,0:01:46.84,0:01:49.12,D,,0,0,0,,{\fad(60,40)}O‘sha paytda gazni dengiz ortiga sotish juda
-Dialogue: 0,0:01:49.12,0:01:51.66,D,,0,0,0,,{\fad(60,40)}qiyin va juda qimmat ish hisoblanardi.
-Dialogue: 0,0:01:51.90,0:01:54.82,D,,0,0,0,,{\fad(60,40)}Natijada dunyodagi eng katta gaz koni 20
-Dialogue: 0,0:01:54.82,0:01:56.54,D,,0,0,0,,{\fad(60,40)}yilcha deyarli tegilmay yotdi.
-Dialogue: 0,0:01:56.98,0:01:58.72,D,,0,0,0,,{\fad(60,40)}O‘ylab ko‘ring, oyog‘ingiz ostida
-Dialogue: 0,0:01:58.72,0:02:00.68,D,,0,0,0,,{\fad(60,40)}trillionlab dollarlik boylik bor,
-Dialogue: 0,0:02:00.68,0:02:02.28,D,,0,0,0,,{\fad(60,40)}lekin uni sota olmaysiz.
-Dialogue: 0,0:02:02.48,0:02:04.89,D,,0,0,0,,{\fad(60,40)}Taxt atrofida esa boshqa o‘yin ketayotgan edi.
+Dialogue: 0,0:01:46.84,0:01:48.78,D,,0,0,0,,{\fad(60,40)}O‘sha paytda gazni dengiz ortiga sotish
+Dialogue: 0,0:01:48.78,0:01:51.66,D,,0,0,0,,{\fad(60,40)}juda qiyin va juda qimmat ish hisoblanardi.
+Dialogue: 0,0:01:51.90,0:01:54.48,D,,0,0,0,,{\fad(60,40)}Natijada dunyodagi eng katta gaz koni
+Dialogue: 0,0:01:54.48,0:01:56.54,D,,0,0,0,,{\fad(60,40)}20 yilcha deyarli tegilmay yotdi.
+Dialogue: 0,0:01:56.98,0:01:57.98,D,,0,0,0,,{\fad(60,40)}O‘ylab ko‘ring,
+Dialogue: 0,0:01:58.06,0:01:59.98,D,,0,0,0,,{\fad(60,40)}oyog‘ingiz ostida trillionlab dollarlik
+Dialogue: 0,0:01:59.98,0:02:02.28,D,,0,0,0,,{\fad(60,40)}boylik bor, lekin uni sota olmaysiz.
+Dialogue: 0,0:02:02.48,0:02:03.92,D,,0,0,0,,{\fad(60,40)}Taxt atrofida esa boshqa
+Dialogue: 0,0:02:03.92,0:02:04.89,D,,0,0,0,,{\fad(60,40)}o‘yin ketayotgan edi.
 Dialogue: 0,0:02:04.89,0:02:07.25,D,,0,0,0,,{\fad(60,40)}Qatarni Ol Soniy sulolasi boshqaradi.
-Dialogue: 0,0:02:07.25,0:02:09.49,D,,0,0,0,,{\fad(60,40)}Bu oilada hokimiyat har doim ham tinch yo‘l
-Dialogue: 0,0:02:09.49,0:02:10.49,D,,0,0,0,,{\fad(60,40)}bilan o‘tmagan.
-Dialogue: 0,0:02:11.73,0:02:13.71,D,,0,0,0,,{\fad(60,40)}1972-yilda amir Ahmad Eronda lochin bilan ov
-Dialogue: 0,0:02:13.71,0:02:15.71,D,,0,0,0,,{\fad(60,40)}qilib yurganida, taxtni amakivachchasi
-Dialogue: 0,0:02:15.71,0:02:16.69,D,,0,0,0,,{\fad(60,40)}Xalifa egallab oldi.
+Dialogue: 0,0:02:07.25,0:02:08.85,D,,0,0,0,,{\fad(60,40)}Bu oilada hokimiyat har doim
+Dialogue: 0,0:02:08.85,0:02:10.31,D,,0,0,0,,{\fad(60,40)}ham tinch yo‘l bilan o‘tmagan.
+Dialogue: 0,0:02:11.73,0:02:12.99,D,,0,0,0,,{\fad(60,40)}1972-yilda amir Ahmad Eronda
+Dialogue: 0,0:02:12.99,0:02:14.73,D,,0,0,0,,{\fad(60,40)}lochin bilan ov qilib yurganida,
+Dialogue: 0,0:02:14.73,0:02:16.69,D,,0,0,0,,{\fad(60,40)}taxtni amakivachchasi Xalifa egallab oldi.
 Dialogue: 0,0:02:16.69,0:02:18.99,D,,0,0,0,,{\fad(60,40)}23 yil o‘tib, tarix takrorlandi.
 Dialogue: 0,0:02:18.99,0:02:20.93,D,,0,0,0,,{\fad(60,40)}Bu safar Xalifaning o‘zi xorijda edi.
 Dialogue: 0,0:02:20.93,0:02:22.89,D,,0,0,0,,{\fad(60,40)}Taxtni esa o‘g‘li Hamad egalladi.
-Dialogue: 0,0:02:22.99,0:02:25.25,D,,0,0,0,,{\fad(60,40)}Ota o‘g‘lini johil odam deb atadi va o‘zini
-Dialogue: 0,0:02:25.25,0:02:27.19,D,,0,0,0,,{\fad(60,40)}qonuniy hukmdor deb e’lon qildi.
-Dialogue: 0,0:02:27.37,0:02:28.62,D,,0,0,0,,{\fad(60,40)}O‘g‘il esa advokatlar yo‘llab,
-Dialogue: 0,0:02:28.62,0:02:30.49,D,,0,0,0,,{\fad(60,40)}otasining xorijdagi hisoblarini muzlatishga
-Dialogue: 0,0:02:30.49,0:02:31.15,D,,0,0,0,,{\fad(60,40)}kirishdi.
-Dialogue: 0,0:02:31.15,0:02:33.30,D,,0,0,0,,{\fad(60,40)}Yangi hukumat milliardlab dollar davlat puli
-Dialogue: 0,0:02:33.30,0:02:35.18,D,,0,0,0,,{\fad(60,40)}sobiq amirning qo‘lida qolgan deb da’vo
-Dialogue: 0,0:02:35.18,0:02:37.73,D,,0,0,0,,{\fad(60,40)}qildi va ish London sudigacha bordi.
+Dialogue: 0,0:02:22.99,0:02:24.69,D,,0,0,0,,{\fad(60,40)}Ota o‘g‘lini johil odam deb atadi
+Dialogue: 0,0:02:24.69,0:02:27.19,D,,0,0,0,,{\fad(60,40)}va o‘zini qonuniy hukmdor deb e’lon qildi.
+Dialogue: 0,0:02:27.37,0:02:28.94,D,,0,0,0,,{\fad(60,40)}O‘g‘il esa advokatlar yo‘llab, otasining
+Dialogue: 0,0:02:28.94,0:02:31.08,D,,0,0,0,,{\fad(60,40)}xorijdagi hisoblarini muzlatishga kirishdi.
+Dialogue: 0,0:02:31.15,0:02:33.00,D,,0,0,0,,{\fad(60,40)}Yangi hukumat milliardlab dollar davlat
+Dialogue: 0,0:02:33.00,0:02:35.05,D,,0,0,0,,{\fad(60,40)}puli sobiq amirning qo‘lida qolgan deb
+Dialogue: 0,0:02:35.05,0:02:37.73,D,,0,0,0,,{\fad(60,40)}da’vo qildi va ish London sudigacha bordi.
 Dialogue: 0,0:02:38.94,0:02:40.40,D,,0,0,0,,{\fad(60,40)}1996-yil fevralida taxtni qaytarishga
 Dialogue: 0,0:02:40.40,0:02:42.88,D,,0,0,0,,{\fad(60,40)}urinish ham bo‘ldi, ammo u barbod qilindi.
-Dialogue: 0,0:02:42.88,0:02:44.43,D,,0,0,0,,{\fad(60,40)}Keyinchalik Qatar bu fitnada qo‘shni
-Dialogue: 0,0:02:44.43,0:02:45.58,D,,0,0,0,,{\fad(60,40)}davlatlarni aybladi.
-Dialogue: 0,0:02:45.81,0:02:48.27,D,,0,0,0,,{\fad(60,40)}Endi yangi amirning oldida bitta savol turardi.
-Dialogue: 0,0:02:48.27,0:02:50.35,D,,0,0,0,,{\fad(60,40)}Kichkina davlat yirik qo‘shnilar orasida
-Dialogue: 0,0:02:50.35,0:02:51.75,D,,0,0,0,,{\fad(60,40)}qanday omon qoladi?
+Dialogue: 0,0:02:42.88,0:02:44.04,D,,0,0,0,,{\fad(60,40)}Keyinchalik Qatar bu fitnada
+Dialogue: 0,0:02:44.04,0:02:45.58,D,,0,0,0,,{\fad(60,40)}qo‘shni davlatlarni aybladi.
+Dialogue: 0,0:02:45.81,0:02:47.28,D,,0,0,0,,{\fad(60,40)}Endi yangi amirning oldida
+Dialogue: 0,0:02:47.28,0:02:48.27,D,,0,0,0,,{\fad(60,40)}bitta savol turardi.
+Dialogue: 0,0:02:48.27,0:02:49.93,D,,0,0,0,,{\fad(60,40)}Kichkina davlat yirik qo‘shnilar
+Dialogue: 0,0:02:49.93,0:02:51.75,D,,0,0,0,,{\fad(60,40)}orasida qanday omon qoladi?
 Dialogue: 0,0:02:51.81,0:02:53.49,D,,0,0,0,,{\fad(60,40)}Hamad katta tavakkal qildi.
-Dialogue: 0,0:02:53.49,0:02:55.83,D,,0,0,0,,{\fad(60,40)}Qatar milliardlab dollar qarz va xorijiy
-Dialogue: 0,0:02:55.83,0:02:58.07,D,,0,0,0,,{\fad(60,40)}sarmoya evaziga gazni suyultiradigan ulkan
-Dialogue: 0,0:02:58.07,0:02:59.07,D,,0,0,0,,{\fad(60,40)}zavodlar qurdi.
+Dialogue: 0,0:02:53.49,0:02:55.09,D,,0,0,0,,{\fad(60,40)}Qatar milliardlab dollar qarz
+Dialogue: 0,0:02:55.09,0:02:56.97,D,,0,0,0,,{\fad(60,40)}va xorijiy sarmoya evaziga gazni
+Dialogue: 0,0:02:56.97,0:02:59.05,D,,0,0,0,,{\fad(60,40)}suyultiradigan ulkan zavodlar qurdi.
 Dialogue: 0,0:02:59.07,0:03:00.33,D,,0,0,0,,{\fad(60,40)}Bu qanday ishlaydi?
-Dialogue: 0,0:03:00.33,0:03:03.19,D,,0,0,0,,{\fad(60,40)}Gaz minus 160 darajagacha sovitiladi va
-Dialogue: 0,0:03:03.19,0:03:04.35,D,,0,0,0,,{\fad(60,40)}suyuqlikka aylanadi.
+Dialogue: 0,0:03:00.33,0:03:02.47,D,,0,0,0,,{\fad(60,40)}Gaz minus 160 darajagacha
+Dialogue: 0,0:03:02.47,0:03:04.35,D,,0,0,0,,{\fad(60,40)}sovitiladi va suyuqlikka aylanadi.
 Dialogue: 0,0:03:04.35,0:03:06.53,D,,0,0,0,,{\fad(60,40)}Hajmi 600 barobar kichrayadi.
-Dialogue: 0,0:03:06.69,0:03:08.77,D,,0,0,0,,{\fad(60,40)}Keyin uni kemaga yuklab dunyoning istalgan
-Dialogue: 0,0:03:08.77,0:03:10.02,D,,0,0,0,,{\fad(60,40)}nuqtasiga jo‘natish mumkin.
+Dialogue: 0,0:03:06.69,0:03:08.29,D,,0,0,0,,{\fad(60,40)}Keyin uni kemaga yuklab dunyoning
+Dialogue: 0,0:03:08.29,0:03:10.02,D,,0,0,0,,{\fad(60,40)}istalgan nuqtasiga jo‘natish mumkin.
 Dialogue: 0,0:03:10.02,0:03:11.36,D,,0,0,0,,{\fad(60,40)}Birinchi kemalar
 Dialogue: 0,0:03:12.14,0:03:13.36,D,,0,0,0,,{\fad(60,40)}1996-yil oxirida yo‘lga chiqdi.
-Dialogue: 0,0:03:13.36,0:03:16.28,D,,0,0,0,,{\fad(60,40)}15 yil o‘tib, Qatar yiliga 77 million tonna
-Dialogue: 0,0:03:16.28,0:03:17.94,D,,0,0,0,,{\fad(60,40)}gaz sotish quvvatiga ega bo‘ldi.
+Dialogue: 0,0:03:13.36,0:03:16.00,D,,0,0,0,,{\fad(60,40)}15 yil o‘tib, Qatar yiliga 77 million
+Dialogue: 0,0:03:16.00,0:03:17.94,D,,0,0,0,,{\fad(60,40)}tonna gaz sotish quvvatiga ega bo‘ldi.
 Dialogue: 0,0:03:17.94,0:03:19.84,D,,0,0,0,,{\fad(60,40)}Pul daryodek oqib keldi.
-Dialogue: 0,0:03:19.92,0:03:21.66,D,,0,0,0,,{\fad(60,40)}Ko‘pchilik bunday pulni shunchaki sarflab
-Dialogue: 0,0:03:21.66,0:03:22.28,D,,0,0,0,,{\fad(60,40)}yuborardi.
-Dialogue: 0,0:03:22.28,0:03:24.90,D,,0,0,0,,{\fad(60,40)}Qatar esa u bilan ta’sir sotib ola boshladi.
-Dialogue: 0,0:03:25.36,0:03:27.81,D,,0,0,0,,{\fad(60,40)}Londondagi mashhur Harrods do‘koni Qatarniki.
+Dialogue: 0,0:03:19.92,0:03:20.78,D,,0,0,0,,{\fad(60,40)}Ko‘pchilik bunday pulni
+Dialogue: 0,0:03:20.78,0:03:22.28,D,,0,0,0,,{\fad(60,40)}shunchaki sarflab yuborardi.
+Dialogue: 0,0:03:22.28,0:03:23.80,D,,0,0,0,,{\fad(60,40)}Qatar esa u bilan ta’sir
+Dialogue: 0,0:03:23.80,0:03:24.90,D,,0,0,0,,{\fad(60,40)}sotib ola boshladi.
+Dialogue: 0,0:03:25.36,0:03:26.94,D,,0,0,0,,{\fad(60,40)}Londondagi mashhur Harrods
+Dialogue: 0,0:03:26.94,0:03:27.81,D,,0,0,0,,{\fad(60,40)}do‘koni Qatarniki.
 Dialogue: 0,0:03:27.81,0:03:29.59,D,,0,0,0,,{\fad(60,40)}Shahar osmonini kesib turgan Shard
 Dialogue: 0,0:03:29.59,0:03:31.91,D,,0,0,0,,{\fad(60,40)}binosining 95 foizi ham Qatarniki,
 Dialogue: 0,0:03:31.95,0:03:34.37,D,,0,0,0,,{\fad(60,40)}Hitrou aeroportining beshdan bir ulushi,
-Dialogue: 0,0:03:34.37,0:03:36.27,D,,0,0,0,,{\fad(60,40)}Parijning Parij Sen-Jermen klubi ham shu
-Dialogue: 0,0:03:36.27,0:03:37.27,D,,0,0,0,,{\fad(60,40)}ro‘yxatda.
+Dialogue: 0,0:03:34.37,0:03:35.47,D,,0,0,0,,{\fad(60,40)}Parijning Parij Sen-Jermen
+Dialogue: 0,0:03:35.55,0:03:36.91,D,,0,0,0,,{\fad(60,40)}klubi ham shu ro‘yxatda.
 Dialogue: 0,0:03:38.13,0:03:39.47,D,,0,0,0,,{\fad(60,40)}2017-yilgi hisob-kitobga ko‘ra,
-Dialogue: 0,0:03:39.47,0:03:41.69,D,,0,0,0,,{\fad(60,40)}Qatar bilan bog‘liq kompaniyalar Londonda
-Dialogue: 0,0:03:41.69,0:03:44.15,D,,0,0,0,,{\fad(60,40)}Britaniya tojiga qaraganda ko‘proq mulkni
-Dialogue: 0,0:03:44.15,0:03:45.23,D,,0,0,0,,{\fad(60,40)}nazorat qilgan.
-Dialogue: 0,0:03:45.49,0:03:47.81,D,,0,0,0,,{\fad(60,40)}Bugun Qatar davlat jamg‘armasida taxminan
-Dialogue: 0,0:03:47.81,0:03:49.97,D,,0,0,0,,{\fad(60,40)}580 milliard dollar bor.
-Dialogue: 0,0:03:49.97,0:03:52.91,D,,0,0,0,,{\fad(60,40)}Agar bu pul fuqarolarga teng bo‘lib berilsa,
-Dialogue: 0,0:03:52.91,0:03:55.67,D,,0,0,0,,{\fad(60,40)}har biriga, hatto beshikdagi chaqaloqqa ham
+Dialogue: 0,0:03:39.47,0:03:41.19,D,,0,0,0,,{\fad(60,40)}Qatar bilan bog‘liq kompaniyalar
+Dialogue: 0,0:03:41.19,0:03:43.43,D,,0,0,0,,{\fad(60,40)}Londonda Britaniya tojiga qaraganda
+Dialogue: 0,0:03:43.43,0:03:45.23,D,,0,0,0,,{\fad(60,40)}ko‘proq mulkni nazorat qilgan.
+Dialogue: 0,0:03:45.49,0:03:47.21,D,,0,0,0,,{\fad(60,40)}Bugun Qatar davlat jamg‘armasida
+Dialogue: 0,0:03:47.21,0:03:49.97,D,,0,0,0,,{\fad(60,40)}taxminan 580 milliard dollar bor.
+Dialogue: 0,0:03:49.97,0:03:51.99,D,,0,0,0,,{\fad(60,40)}Agar bu pul fuqarolarga teng
+Dialogue: 0,0:03:51.99,0:03:53.81,D,,0,0,0,,{\fad(60,40)}bo‘lib berilsa, har biriga,
+Dialogue: 0,0:03:53.81,0:03:55.67,D,,0,0,0,,{\fad(60,40)}hatto beshikdagi chaqaloqqa ham
 Dialogue: 0,0:03:55.67,0:03:58.49,D,,0,0,0,,{\fad(60,40)}1,5 million dollardan ko‘proq tegardi.
 Dialogue: 0,0:03:58.69,0:04:01.55,D,,0,0,0,,{\fad(60,40)}Lekin pulning o‘zi himoya qila oladimi?
 Dialogue: 0,0:04:02.03,0:04:03.79,D,,0,0,0,,{\fad(60,40)}Hamad bunga ishonmasdi.
-Dialogue: 0,0:04:04.05,0:04:06.63,D,,0,0,0,,{\fad(60,40)}Shuning uchun u g‘alati bir strategiya tanladi.
+Dialogue: 0,0:04:04.05,0:04:05.29,D,,0,0,0,,{\fad(60,40)}Shuning uchun u g‘alati
+Dialogue: 0,0:04:05.29,0:04:06.63,D,,0,0,0,,{\fad(60,40)}bir strategiya tanladi.
 Dialogue: 0,0:04:06.71,0:04:08.25,D,,0,0,0,,{\fad(60,40)}Hammaga kerakli bo‘lish.
-Dialogue: 0,0:04:08.39,0:04:10.99,D,,0,0,0,,{\fad(60,40)}Qatar o‘z hududida Amerikaning Yaqin
-Dialogue: 0,0:04:10.99,0:04:12.95,D,,0,0,0,,{\fad(60,40)}Sharqdagi eng yirik harbiy bazasini
-Dialogue: 0,0:04:12.95,0:04:13.81,D,,0,0,0,,{\fad(60,40)}joylashtirdi.
-Dialogue: 0,0:04:13.81,0:04:16.55,D,,0,0,0,,{\fad(60,40)}Shu bilan birga Eron bilan ham aloqani uzmadi.
+Dialogue: 0,0:04:08.39,0:04:10.59,D,,0,0,0,,{\fad(60,40)}Qatar o‘z hududida Amerikaning
+Dialogue: 0,0:04:10.59,0:04:12.17,D,,0,0,0,,{\fad(60,40)}Yaqin Sharqdagi eng yirik
+Dialogue: 0,0:04:12.17,0:04:13.77,D,,0,0,0,,{\fad(60,40)}harbiy bazasini joylashtirdi.
+Dialogue: 0,0:04:13.81,0:04:15.03,D,,0,0,0,,{\fad(60,40)}Shu bilan birga Eron
+Dialogue: 0,0:04:15.03,0:04:16.55,D,,0,0,0,,{\fad(60,40)}bilan ham aloqani uzmadi.
 Dialogue: 0,0:04:16.73,0:04:19.03,D,,0,0,0,,{\fad(60,40)}Tolibon vakillari Dohada idora ochdi.
 Dialogue: 0,0:04:19.13,0:04:21.51,D,,0,0,0,,{\fad(60,40)}Hamas rahbarlari ham shu shaharda yashadi.
 Dialogue: 0,0:04:21.63,0:04:24.35,D,,0,0,0,,{\fad(60,40)}Al Jazira telekanali esa arab hukumatlarini
 Dialogue: 0,0:04:24.35,0:04:26.39,D,,0,0,0,,{\fad(60,40)}efirda ochiq tanqid qila boshladi.
-Dialogue: 0,0:04:26.39,0:04:28.81,D,,0,0,0,,{\fad(60,40)}Tanqidchilar buni ikkiyuzlamachilik deb
-Dialogue: 0,0:04:28.81,0:04:30.85,D,,0,0,0,,{\fad(60,40)}ataydi va Qatarni radikal guruhlarni
-Dialogue: 0,0:04:30.85,0:04:32.17,D,,0,0,0,,{\fad(60,40)}qo‘llashda ayblaydi.
-Dialogue: 0,0:04:32.35,0:04:34.83,D,,0,0,0,,{\fad(60,40)}Qatar esa bu ayblovlarni rad etib shunday deydi:
+Dialogue: 0,0:04:26.39,0:04:28.63,D,,0,0,0,,{\fad(60,40)}Tanqidchilar buni ikkiyuzlamachilik
+Dialogue: 0,0:04:28.63,0:04:30.41,D,,0,0,0,,{\fad(60,40)}deb ataydi va Qatarni radikal
+Dialogue: 0,0:04:30.41,0:04:32.17,D,,0,0,0,,{\fad(60,40)}guruhlarni qo‘llashda ayblaydi.
+Dialogue: 0,0:04:32.35,0:04:33.97,D,,0,0,0,,{\fad(60,40)}Qatar esa bu ayblovlarni
+Dialogue: 0,0:04:33.97,0:04:34.83,D,,0,0,0,,{\fad(60,40)}rad etib shunday deydi:
 Dialogue: 0,0:04:34.83,0:04:37.69,D,,0,0,0,,{\fad(60,40)}kimdir hamma bilan gaplasha olishi kerak.
 Dialogue: 0,0:04:37.69,0:04:39.33,D,,0,0,0,,{\fad(60,40)}Aks holda urushlarni kim to‘xtatadi?
-Dialogue: 0,0:04:39.33,0:04:41.33,D,,0,0,0,,{\fad(60,40)}2017-yil 5-iyunda bu siyosatning narxi
-Dialogue: 0,0:04:41.33,0:04:42.43,D,,0,0,0,,{\fad(60,40)}ma’lum bo‘ldi.
-Dialogue: 0,0:04:43.84,0:04:46.28,D,,0,0,0,,{\fad(60,40)}Saudiya Arabistoni, Birlashgan Arab
-Dialogue: 0,0:04:46.28,0:04:49.10,D,,0,0,0,,{\fad(60,40)}Amirliklari, Bahrayn va Misr bir kunda Qatar
-Dialogue: 0,0:04:49.10,0:04:50.46,D,,0,0,0,,{\fad(60,40)}bilan aloqalarni uzdi.
+Dialogue: 0,0:04:39.33,0:04:40.93,D,,0,0,0,,{\fad(60,40)}2017-yil 5-iyunda bu siyosatning
+Dialogue: 0,0:04:40.93,0:04:42.43,D,,0,0,0,,{\fad(60,40)}narxi ma’lum bo‘ldi.
+Dialogue: 0,0:04:43.84,0:04:45.50,D,,0,0,0,,{\fad(60,40)}Saudiya Arabistoni,
+Dialogue: 0,0:04:45.50,0:04:47.22,D,,0,0,0,,{\fad(60,40)}Birlashgan Arab Amirliklari,
+Dialogue: 0,0:04:47.22,0:04:48.80,D,,0,0,0,,{\fad(60,40)}Bahrayn va Misr bir kunda
+Dialogue: 0,0:04:48.80,0:04:50.46,D,,0,0,0,,{\fad(60,40)}Qatar bilan aloqalarni uzdi.
 Dialogue: 0,0:04:50.70,0:04:52.90,D,,0,0,0,,{\fad(60,40)}Yagona quruqlik chegarasi yopildi.
-Dialogue: 0,0:04:53.20,0:04:55.20,D,,0,0,0,,{\fad(60,40)}Oziq-ovqat importining 40 foizga yaqini
-Dialogue: 0,0:04:55.20,0:04:56.96,D,,0,0,0,,{\fad(60,40)}aynan shu chegaradan o‘tardi.
+Dialogue: 0,0:04:53.20,0:04:54.72,D,,0,0,0,,{\fad(60,40)}Oziq-ovqat importining 40 foizga
+Dialogue: 0,0:04:54.72,0:04:56.96,D,,0,0,0,,{\fad(60,40)}yaqini aynan shu chegaradan o‘tardi.
 Dialogue: 0,0:04:57.28,0:04:59.64,D,,0,0,0,,{\fad(60,40)}Do‘konlarda odamlar sut va non talashdi.
 Dialogue: 0,0:04:59.80,0:05:01.80,D,,0,0,0,,{\fad(60,40)}Qo‘shnilar 13 ta talab qo‘ydi.
-Dialogue: 0,0:05:01.84,0:05:04.41,D,,0,0,0,,{\fad(60,40)}Ular orasida Al Jazirani yopish ham bor edi.
+Dialogue: 0,0:05:01.84,0:05:03.26,D,,0,0,0,,{\fad(60,40)}Ular orasida Al Jazirani
+Dialogue: 0,0:05:03.26,0:05:04.41,D,,0,0,0,,{\fad(60,40)}yopish ham bor edi.
 Dialogue: 0,0:05:04.41,0:05:06.81,D,,0,0,0,,{\fad(60,40)}Donald Tramp o‘sha kunlarda Qatarni
 Dialogue: 0,0:05:06.81,0:05:08.49,D,,0,0,0,,{\fad(60,40)}terrorizmni juda yuqori darajada
 Dialogue: 0,0:05:08.49,0:05:09.89,D,,0,0,0,,{\fad(60,40)}moliyalashtirishda aybladi.
@@ -159,97 +175,104 @@ Dialogue: 0,0:05:09.91,0:05:12.37,D,,0,0,0,,{\fad(60,40)}Bu gapni eslab qoling, 
 Dialogue: 0,0:05:12.65,0:05:14.75,D,,0,0,0,,{\fad(60,40)}Hamma Qatar taslim bo‘lishini kutdi.
 Dialogue: 0,0:05:14.79,0:05:17.27,D,,0,0,0,,{\fad(60,40)}U esa sigirlarni samolyotga chiqardi.
 Dialogue: 0,0:05:17.55,0:05:19.07,D,,0,0,0,,{\fad(60,40)}Ha, to‘g‘ri eshitdingiz.
-Dialogue: 0,0:05:19.11,0:05:21.03,D,,0,0,0,,{\fad(60,40)}Cho‘l o‘rtasidagi davlat Yevropa va
-Dialogue: 0,0:05:21.03,0:05:22.95,D,,0,0,0,,{\fad(60,40)}Amerikadan minglab sog‘in sigirlarni
-Dialogue: 0,0:05:22.95,0:05:24.34,D,,0,0,0,,{\fad(60,40)}samolyotlarda olib keldi.
+Dialogue: 0,0:05:19.11,0:05:20.89,D,,0,0,0,,{\fad(60,40)}Cho‘l o‘rtasidagi davlat Yevropa
+Dialogue: 0,0:05:20.89,0:05:22.35,D,,0,0,0,,{\fad(60,40)}va Amerikadan minglab sog‘in
+Dialogue: 0,0:05:22.35,0:05:24.34,D,,0,0,0,,{\fad(60,40)}sigirlarni samolyotlarda olib keldi.
 Dialogue: 0,0:05:24.34,0:05:26.24,D,,0,0,0,,{\fad(60,40)}Iqtisodiyotni ushlab turish uchun esa
 Dialogue: 0,0:05:26.24,0:05:29.78,D,,0,0,0,,{\fad(60,40)}zaxiradan 38,5 milliard dollar sarfladi.
 Dialogue: 0,0:05:29.92,0:05:32.10,D,,0,0,0,,{\fad(60,40)}Qamal 3,5 yil davom etdi.
 Dialogue: 0,0:05:33.12,0:05:34.78,D,,0,0,0,,{\fad(60,40)}2021-yil boshida chegaralar ochildi.
 Dialogue: 0,0:05:34.78,0:05:36.54,D,,0,0,0,,{\fad(60,40)}Al Jazira esa yopilmadi.
-Dialogue: 0,0:05:36.60,0:05:38.99,D,,0,0,0,,{\fad(60,40)}Keyingi yili Qatar jahon chempionatini o‘tkazdi.
+Dialogue: 0,0:05:36.60,0:05:37.88,D,,0,0,0,,{\fad(60,40)}Keyingi yili Qatar jahon
+Dialogue: 0,0:05:37.88,0:05:38.99,D,,0,0,0,,{\fad(60,40)}chempionatini o‘tkazdi.
 Dialogue: 0,0:05:38.99,0:05:40.99,D,,0,0,0,,{\fad(60,40)}Tayyorgarlik davrida butun mamlakat
 Dialogue: 0,0:05:40.99,0:05:43.25,D,,0,0,0,,{\fad(60,40)}infratuzilmasiga 300 milliard dollargacha
 Dialogue: 0,0:05:43.25,0:05:44.49,D,,0,0,0,,{\fad(60,40)}pul ketgani aytiladi.
-Dialogue: 0,0:05:44.67,0:05:46.93,D,,0,0,0,,{\fad(60,40)}Ammo bu yorqin bayramning qorong‘i tomoni
-Dialogue: 0,0:05:46.93,0:05:47.93,D,,0,0,0,,{\fad(60,40)}ham bor edi.
+Dialogue: 0,0:05:44.67,0:05:46.15,D,,0,0,0,,{\fad(60,40)}Ammo bu yorqin bayramning
+Dialogue: 0,0:05:46.15,0:05:47.81,D,,0,0,0,,{\fad(60,40)}qorong‘i tomoni ham bor edi.
 Dialogue: 0,0:05:48.07,0:05:50.19,D,,0,0,0,,{\fad(60,40)}Britaniyaning Guardian gazetasi 10 yil
 Dialogue: 0,0:05:50.19,0:05:52.85,D,,0,0,0,,{\fad(60,40)}ichida Janubiy Osiyodan kelgan 6,5 mingdan
 Dialogue: 0,0:05:52.85,0:05:54.83,D,,0,0,0,,{\fad(60,40)}ortiq muhojir vafot etganini yozdi.
 Dialogue: 0,0:05:54.83,0:05:57.41,D,,0,0,0,,{\fad(60,40)}Bu raqam barcha sabablarni qamrab oladi.
 Dialogue: 0,0:05:57.41,0:05:58.95,D,,0,0,0,,{\fad(60,40)}Faqat stadion qurilishini emas.
-Dialogue: 0,0:05:59.19,0:06:01.59,D,,0,0,0,,{\fad(60,40)}Rasmiylar avval stadionlarda 40 ta o‘lim
-Dialogue: 0,0:06:01.59,0:06:02.63,D,,0,0,0,,{\fad(60,40)}bo‘lganini aytgan edi.
-Dialogue: 0,0:06:02.63,0:06:05.15,D,,0,0,0,,{\fad(60,40)}Keyin esa chempionat rahbarining o‘zi 400
-Dialogue: 0,0:06:05.15,0:06:07.65,D,,0,0,0,,{\fad(60,40)}dan 500 tagacha degan raqamni tilga oldi.
+Dialogue: 0,0:05:59.19,0:06:01.33,D,,0,0,0,,{\fad(60,40)}Rasmiylar avval stadionlarda 40 ta
+Dialogue: 0,0:06:01.33,0:06:02.63,D,,0,0,0,,{\fad(60,40)}o‘lim bo‘lganini aytgan edi.
+Dialogue: 0,0:06:02.63,0:06:04.47,D,,0,0,0,,{\fad(60,40)}Keyin esa chempionat rahbarining
+Dialogue: 0,0:06:04.47,0:06:06.09,D,,0,0,0,,{\fad(60,40)}o‘zi 400 dan 500 tagacha
+Dialogue: 0,0:06:06.09,0:06:07.65,D,,0,0,0,,{\fad(60,40)}degan raqamni tilga oldi.
 Dialogue: 0,0:06:07.65,0:06:09.33,D,,0,0,0,,{\fad(60,40)}Aniq son bugungacha bahsli.
 Dialogue: 0,0:06:09.33,0:06:11.55,D,,0,0,0,,{\fad(60,40)}Endi Trampga qaytamiz.
-Dialogue: 0,0:06:12.59,0:06:14.51,D,,0,0,0,,{\fad(60,40)}2025-yilda bir paytlar Qatarni qoralagan
-Dialogue: 0,0:06:14.51,0:06:16.83,D,,0,0,0,,{\fad(60,40)}o‘sha prezident hukumati Qatardan 400
-Dialogue: 0,0:06:16.83,0:06:18.93,D,,0,0,0,,{\fad(60,40)}million dollarlik Boeing samolyotini sovg‘a
-Dialogue: 0,0:06:18.93,0:06:20.23,D,,0,0,0,,{\fad(60,40)}sifatida qabul qildi.
+Dialogue: 0,0:06:12.59,0:06:14.05,D,,0,0,0,,{\fad(60,40)}2025-yilda bir paytlar Qatarni
+Dialogue: 0,0:06:14.05,0:06:15.77,D,,0,0,0,,{\fad(60,40)}qoralagan o‘sha prezident hukumati
+Dialogue: 0,0:06:15.77,0:06:18.17,D,,0,0,0,,{\fad(60,40)}Qatardan 400 million dollarlik Boeing
+Dialogue: 0,0:06:18.17,0:06:20.23,D,,0,0,0,,{\fad(60,40)}samolyotini sovg‘a sifatida qabul qildi.
 Dialogue: 0,0:06:20.39,0:06:22.05,D,,0,0,0,,{\fad(60,40)}Raqiblari buni pora deb atadi.
-Dialogue: 0,0:06:22.09,0:06:24.61,D,,0,0,0,,{\fad(60,40)}Qatar esa bu ittifoqchilar o‘rtasidagi oddiy
-Dialogue: 0,0:06:24.61,0:06:25.53,D,,0,0,0,,{\fad(60,40)}hol dedi.
+Dialogue: 0,0:06:22.09,0:06:23.71,D,,0,0,0,,{\fad(60,40)}Qatar esa bu ittifoqchilar
+Dialogue: 0,0:06:23.71,0:06:25.25,D,,0,0,0,,{\fad(60,40)}o‘rtasidagi oddiy hol dedi.
 Dialogue: 0,0:06:25.53,0:06:27.47,D,,0,0,0,,{\fad(60,40)}Tramp samolyot shaxsan unga emas,
 Dialogue: 0,0:06:27.47,0:06:29.06,D,,0,0,0,,{\fad(60,40)}davlatga berilganini ta’kidladi.
-Dialogue: 0,0:06:29.06,0:06:31.76,D,,0,0,0,,{\fad(60,40)}O‘sha yilning sentyabrida Isroil Dohadagi
-Dialogue: 0,0:06:31.76,0:06:33.52,D,,0,0,0,,{\fad(60,40)}Hamas vakillariga zarba berdi.
-Dialogue: 0,0:06:33.58,0:06:35.28,D,,0,0,0,,{\fad(60,40)}Oradan ko‘p o‘tmay, Tramp Qatar
-Dialogue: 0,0:06:35.28,0:06:37.46,D,,0,0,0,,{\fad(60,40)}xavfsizligini himoya qilishga va’da beruvchi
-Dialogue: 0,0:06:37.46,0:06:38.66,D,,0,0,0,,{\fad(60,40)}farmonni imzoladi.
-Dialogue: 0,0:06:39.06,0:06:41.00,D,,0,0,0,,{\fad(60,40)}Go‘yo Qatar o‘zining eng katta orzusiga
-Dialogue: 0,0:06:41.00,0:06:42.04,D,,0,0,0,,{\fad(60,40)}yetgandek edi.
+Dialogue: 0,0:06:29.06,0:06:31.28,D,,0,0,0,,{\fad(60,40)}O‘sha yilning sentyabrida Isroil
+Dialogue: 0,0:06:31.28,0:06:33.52,D,,0,0,0,,{\fad(60,40)}Dohadagi Hamas vakillariga zarba berdi.
+Dialogue: 0,0:06:33.58,0:06:34.78,D,,0,0,0,,{\fad(60,40)}Oradan ko‘p o‘tmay,
+Dialogue: 0,0:06:34.78,0:06:36.58,D,,0,0,0,,{\fad(60,40)}Tramp Qatar xavfsizligini himoya qilishga
+Dialogue: 0,0:06:36.58,0:06:38.66,D,,0,0,0,,{\fad(60,40)}va’da beruvchi farmonni imzoladi.
+Dialogue: 0,0:06:39.06,0:06:40.54,D,,0,0,0,,{\fad(60,40)}Go‘yo Qatar o‘zining eng katta
+Dialogue: 0,0:06:40.54,0:06:42.04,D,,0,0,0,,{\fad(60,40)}orzusiga yetgandek edi.
 Dialogue: 0,0:06:42.04,0:06:44.60,D,,0,0,0,,{\fad(60,40)}Baza bor, pul bor, kuchli do‘st bor.
-Dialogue: 0,0:06:44.84,0:06:46.76,D,,0,0,0,,{\fad(60,40)}Ammo 2026-yil
-Dialogue: 0,0:06:47.18,0:06:50.28,D,,0,0,0,,{\fad(60,40)}28-fevralda Amerika va Isroil Eronga zarba berdi.
+Dialogue: 0,0:06:44.84,0:06:48.48,D,,0,0,0,,{\fad(60,40)}Ammo 2026-yil 28-fevralda Amerika
+Dialogue: 0,0:06:48.48,0:06:50.28,D,,0,0,0,,{\fad(60,40)}va Isroil Eronga zarba berdi.
 Dialogue: 0,0:06:50.28,0:06:52.40,D,,0,0,0,,{\fad(60,40)}Eron esa javoban Fors ko‘rfazidagi
 Dialogue: 0,0:06:52.40,0:06:54.10,D,,0,0,0,,{\fad(60,40)}davlatlarga raketa uchirdi.
 Dialogue: 0,0:06:54.30,0:06:56.10,D,,0,0,0,,{\fad(60,40)}Qatar ham nishonga aylandi.
-Dialogue: 0,0:06:56.72,0:06:58.62,D,,0,0,0,,{\fad(60,40)}18-mart kuni raketalar mamlakatning
-Dialogue: 0,0:06:58.62,0:07:01.36,D,,0,0,0,,{\fad(60,40)}yuragiga, Ras Laffan gaz majmuasiga tushdi.
+Dialogue: 0,0:06:56.72,0:06:57.98,D,,0,0,0,,{\fad(60,40)}18-mart kuni raketalar
+Dialogue: 0,0:06:57.98,0:06:59.52,D,,0,0,0,,{\fad(60,40)}mamlakatning yuragiga,
+Dialogue: 0,0:06:59.68,0:07:01.36,D,,0,0,0,,{\fad(60,40)}Ras Laffan gaz majmuasiga tushdi.
 Dialogue: 0,0:07:01.36,0:07:04.18,D,,0,0,0,,{\fad(60,40)}14 ta ishlab chiqarish liniyasidan 2 tasi
 Dialogue: 0,0:07:04.26,0:07:05.24,D,,0,0,0,,{\fad(60,40)}og‘ir shikastlandi.
 Dialogue: 0,0:07:05.24,0:07:08.12,D,,0,0,0,,{\fad(60,40)}Bu eksport quvvatining 17 foizi degani.
-Dialogue: 0,0:07:08.28,0:07:10.84,D,,0,0,0,,{\fad(60,40)}Energetika vaziri yillik yo‘qotishni 20
-Dialogue: 0,0:07:10.84,0:07:12.15,D,,0,0,0,,{\fad(60,40)}milliard dollar deb baholadi.
-Dialogue: 0,0:07:12.15,0:07:15.39,D,,0,0,0,,{\fad(60,40)}Ta’mirlash 3 yildan 5 yilgacha cho‘zilishi mumkin.
+Dialogue: 0,0:07:08.28,0:07:10.28,D,,0,0,0,,{\fad(60,40)}Energetika vaziri yillik yo‘qotishni
+Dialogue: 0,0:07:10.28,0:07:12.15,D,,0,0,0,,{\fad(60,40)}20 milliard dollar deb baholadi.
+Dialogue: 0,0:07:12.15,0:07:14.57,D,,0,0,0,,{\fad(60,40)}Ta’mirlash 3 yildan 5 yilgacha
+Dialogue: 0,0:07:14.57,0:07:15.57,D,,0,0,0,,{\fad(60,40)}cho‘zilishi mumkin.
 Dialogue: 0,0:07:15.59,0:07:17.25,D,,0,0,0,,{\fad(60,40)}Eng achchiq kinoya shundaki,
 Dialogue: 0,0:07:17.37,0:07:19.59,D,,0,0,0,,{\fad(60,40)}Qatarni boy qilgan o‘sha ulkan gaz koni
 Dialogue: 0,0:07:19.59,0:07:21.57,D,,0,0,0,,{\fad(60,40)}dengiz ostida chegarani kesib o‘tadi.
 Dialogue: 0,0:07:21.69,0:07:23.83,D,,0,0,0,,{\fad(60,40)}Uning uchdan bir qismi Eronga tegishli.
-Dialogue: 0,0:07:23.83,0:07:26.96,D,,0,0,0,,{\fad(60,40)}Ya’ni bu ikki davlat bitta xazinadan suv ichadi.
-Dialogue: 0,0:07:26.96,0:07:29.74,D,,0,0,0,,{\fad(60,40)}Iyul oyida, urush hali tinchimagan bir
-Dialogue: 0,0:07:29.74,0:07:32.36,D,,0,0,0,,{\fad(60,40)}paytda, hammasini boshlagan odam,
+Dialogue: 0,0:07:23.83,0:07:25.51,D,,0,0,0,,{\fad(60,40)}Ya’ni bu ikki davlat bitta
+Dialogue: 0,0:07:25.51,0:07:26.96,D,,0,0,0,,{\fad(60,40)}xazinadan suv ichadi.
+Dialogue: 0,0:07:26.96,0:07:28.06,D,,0,0,0,,{\fad(60,40)}Iyul oyida,
+Dialogue: 0,0:07:28.06,0:07:30.48,D,,0,0,0,,{\fad(60,40)}urush hali tinchimagan bir paytda,
+Dialogue: 0,0:07:30.48,0:07:32.36,D,,0,0,0,,{\fad(60,40)}hammasini boshlagan odam,
 Dialogue: 0,0:07:32.36,0:07:34.58,D,,0,0,0,,{\fad(60,40)}sobiq amir Hamad vafot etdi.
-Dialogue: 0,0:07:34.62,0:07:37.64,D,,0,0,0,,{\fad(60,40)}U otasidan qashshoqroq va zaif bir davlatni
-Dialogue: 0,0:07:37.64,0:07:38.72,D,,0,0,0,,{\fad(60,40)}tortib olgan edi.
-Dialogue: 0,0:07:39.10,0:07:41.42,D,,0,0,0,,{\fad(60,40)}O‘g‘li Tamimga esa dunyo hisoblashadigan
-Dialogue: 0,0:07:41.42,0:07:42.68,D,,0,0,0,,{\fad(60,40)}davlatni qoldirdi.
+Dialogue: 0,0:07:34.62,0:07:36.82,D,,0,0,0,,{\fad(60,40)}U otasidan qashshoqroq va zaif
+Dialogue: 0,0:07:36.82,0:07:38.72,D,,0,0,0,,{\fad(60,40)}bir davlatni tortib olgan edi.
+Dialogue: 0,0:07:39.10,0:07:40.58,D,,0,0,0,,{\fad(60,40)}O‘g‘li Tamimga esa dunyo
+Dialogue: 0,0:07:40.58,0:07:42.68,D,,0,0,0,,{\fad(60,40)}hisoblashadigan davlatni qoldirdi.
 Dialogue: 0,0:07:42.82,0:07:45.24,D,,0,0,0,,{\fad(60,40)}Lekin u bilan birga dunyoning barcha
 Dialogue: 0,0:07:45.24,0:07:47.46,D,,0,0,0,,{\fad(60,40)}dushmanliklarini ham meros qoldirdi.
 Dialogue: 0,0:07:47.46,0:07:50.24,D,,0,0,0,,{\fad(60,40)}Dekabr oyida sun’iy yo‘ldosh tasvirlari
 Dialogue: 0,0:07:50.24,0:07:52.96,D,,0,0,0,,{\fad(60,40)}zavodning omon qolgan liniyalari deyarli
 Dialogue: 0,0:07:52.96,0:07:54.70,D,,0,0,0,,{\fad(60,40)}to‘liq ishga tushganini ko‘rsatdi.
-Dialogue: 0,0:07:54.88,0:07:58.18,D,,0,0,0,,{\fad(60,40)}Ammo gaz ortilgan kemalar hamon Hormuz
-Dialogue: 0,0:07:58.18,0:07:59.36,D,,0,0,0,,{\fad(60,40)}bo‘g‘ozidan o‘tishi kerak.
-Dialogue: 0,0:07:59.42,0:08:02.42,D,,0,0,0,,{\fad(60,40)}U yerda esa kemalarga hujumlar davom etyapti.
-Dialogue: 0,0:08:02.48,0:08:04.80,D,,0,0,0,,{\fad(60,40)}Qatar vositachilari bo‘lsa yana o‘sha eski
-Dialogue: 0,0:08:04.80,0:08:05.88,D,,0,0,0,,{\fad(60,40)}ishini qilyapti.
-Dialogue: 0,0:08:05.88,0:08:07.90,D,,0,0,0,,{\fad(60,40)}Urushayotgan tomonlar orasida xat
-Dialogue: 0,0:08:07.90,0:08:08.61,D,,0,0,0,,{\fad(60,40)}tashiyapti.
-Dialogue: 0,0:08:08.61,0:08:11.17,D,,0,0,0,,{\fad(60,40)}Balki Qatar hikoyasining asl saboqlari ham
-Dialogue: 0,0:08:11.17,0:08:12.17,D,,0,0,0,,{\fad(60,40)}shundadir.
+Dialogue: 0,0:07:54.88,0:07:57.52,D,,0,0,0,,{\fad(60,40)}Ammo gaz ortilgan kemalar hamon
+Dialogue: 0,0:07:57.52,0:07:59.36,D,,0,0,0,,{\fad(60,40)}Hormuz bo‘g‘ozidan o‘tishi kerak.
+Dialogue: 0,0:07:59.42,0:08:00.74,D,,0,0,0,,{\fad(60,40)}U yerda esa kemalarga
+Dialogue: 0,0:08:00.74,0:08:02.42,D,,0,0,0,,{\fad(60,40)}hujumlar davom etyapti.
+Dialogue: 0,0:08:02.48,0:08:04.14,D,,0,0,0,,{\fad(60,40)}Qatar vositachilari bo‘lsa yana
+Dialogue: 0,0:08:04.14,0:08:05.88,D,,0,0,0,,{\fad(60,40)}o‘sha eski ishini qilyapti.
+Dialogue: 0,0:08:05.88,0:08:06.90,D,,0,0,0,,{\fad(60,40)}Urushayotgan tomonlar
+Dialogue: 0,0:08:06.90,0:08:08.61,D,,0,0,0,,{\fad(60,40)}orasida xat tashiyapti.
+Dialogue: 0,0:08:08.61,0:08:10.59,D,,0,0,0,,{\fad(60,40)}Balki Qatar hikoyasining asl
+Dialogue: 0,0:08:10.59,0:08:11.99,D,,0,0,0,,{\fad(60,40)}saboqlari ham shundadir.
 Dialogue: 0,0:08:12.27,0:08:14.55,D,,0,0,0,,{\fad(60,40)}Boylik sizga osmono‘par binolar,
-Dialogue: 0,0:08:14.55,0:08:16.91,D,,0,0,0,,{\fad(60,40)}futbol klublari va qudratli do‘stlar sotib
-Dialogue: 0,0:08:16.91,0:08:18.03,D,,0,0,0,,{\fad(60,40)}olib berishi mumkin.
+Dialogue: 0,0:08:14.55,0:08:16.17,D,,0,0,0,,{\fad(60,40)}futbol klublari va qudratli
+Dialogue: 0,0:08:16.17,0:08:18.03,D,,0,0,0,,{\fad(60,40)}do‘stlar sotib olib berishi mumkin.
 Dialogue: 0,0:08:18.15,0:08:20.67,D,,0,0,0,,{\fad(60,40)}Lekin u sizni xaritadagi o‘rningizdan
 Dialogue: 0,0:08:20.67,0:08:21.67,D,,0,0,0,,{\fad(60,40)}ko‘chirib qo‘ya olmaydi.
 Dialogue: 0,0:08:21.67,0:08:23.42,D,,0,0,0,,{\fad(60,40)}Endi o‘zingiz ayting.
 Dialogue: 0,0:08:23.44,0:08:25.41,D,,0,0,0,,{\fad(60,40)}Agar kichkina bir davlatning rahbari
 Dialogue: 0,0:08:25.41,0:08:27.48,D,,0,0,0,,{\fad(60,40)}bo‘lganingizda, nimani tanlardingiz?
-Dialogue: 0,0:08:27.50,0:08:30.17,D,,0,0,0,,{\fad(60,40)}Hech kim sezmaydigan tinch hayotnimi yoki
-Dialogue: 0,0:08:30.17,0:08:31.97,D,,0,0,0,,{\fad(60,40)}butun dunyoga kerakli bo‘lib,
+Dialogue: 0,0:08:27.50,0:08:29.49,D,,0,0,0,,{\fad(60,40)}Hech kim sezmaydigan tinch hayotnimi
+Dialogue: 0,0:08:29.49,0:08:31.97,D,,0,0,0,,{\fad(60,40)}yoki butun dunyoga kerakli bo‘lib,
 Dialogue: 0,0:08:31.99,0:08:33.80,D,,0,0,0,,{\fad(60,40)}butun dunyoning nishoniga aylanishnimi?
 Dialogue: 0,0:08:34.45,0:08:36.18,D,,0,0,0,,{\fad(60,40)}Javobingizni izohlarda yozing.
 Dialogue: 0,0:08:36.26,0:08:38.54,D,,0,0,0,,{\fad(60,40)}Chunki Qatar o‘z tanlovini 1995-yilning

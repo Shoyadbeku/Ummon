@@ -3,981 +3,1073 @@
 Otasini taxtdan ag‘dargan shahzoda.
 
 2
-00:00:02,650 --> 00:00:05,410
-Qatar qanday qilib dunyoni o‘ziga qaram qildi?
+00:00:02,650 --> 00:00:04,110
+Qatar qanday qilib dunyoni
 
 3
+00:00:04,110 --> 00:00:05,410
+o‘ziga qaram qildi?
+
+4
 00:00:07,430 --> 00:00:09,010
 1995-yil 27-iyun.
 
-4
+5
 00:00:09,110 --> 00:00:10,890
 Shveysariyaning Jeneva shahri.
 
-5
+6
 00:00:11,030 --> 00:00:13,010
 Dunyodagi eng gazga boy davlatlardan
 
-6
+7
 00:00:13,010 --> 00:00:15,230
 birining hukmdori safarda dam olyapti.
 
-7
+8
 00:00:15,230 --> 00:00:16,850
 Shu payt unga xabar keladi.
 
-8
+9
 00:00:16,930 --> 00:00:18,630
 Siz endi hukmdor emassiz.
 
-9
+10
 00:00:18,650 --> 00:00:20,230
 Taxtingizni tortib olishdi.
 
-10
+11
 00:00:20,390 --> 00:00:21,410
 Kim deysizmi?
 
-11
+12
 00:00:21,550 --> 00:00:22,550
 O‘z o‘g‘lingiz.
 
-12
+13
 00:00:22,620 --> 00:00:24,600
 Bitta ham o‘q uzilmadi.
 
-13
-00:00:24,640 --> 00:00:27,100
-Lekin o‘sha kuni boshlangan voqea Londonning
-
 14
-00:00:27,100 --> 00:00:28,900
-eng baland binosidan tortib,
+00:00:24,640 --> 00:00:26,480
+Lekin o‘sha kuni boshlangan voqea
 
 15
-00:00:28,900 --> 00:00:31,380
-Amerika prezidentining samolyotigacha yetib bordi.
+00:00:26,480 --> 00:00:28,900
+Londonning eng baland binosidan tortib,
 
 16
+00:00:28,900 --> 00:00:29,800
+Amerika prezidentining
+
+17
+00:00:29,800 --> 00:00:31,380
+samolyotigacha yetib bordi.
+
+18
 00:00:31,400 --> 00:00:33,560
 Bu Qatar haqidagi hikoya.
 
-17
+19
 00:00:34,160 --> 00:00:36,040
 Xaritada barmog‘ingiz bilan yopib qo‘ysa
 
-18
-00:00:36,040 --> 00:00:38,280
-bo‘ladigan bu davlat jahon siyosatining eng
-
-19
-00:00:38,280 --> 00:00:40,240
-katta stoliga qanday o‘tirib oldi?
-
 20
-00:00:40,240 --> 00:00:42,780
-Va nega bugun aynan shu boylik uni xavf
+00:00:36,040 --> 00:00:37,940
+bo‘ladigan bu davlat jahon siyosatining
 
 21
-00:00:42,780 --> 00:00:43,580
-ostiga qo‘ydi?
+00:00:37,940 --> 00:00:40,240
+eng katta stoliga qanday o‘tirib oldi?
 
 22
+00:00:40,240 --> 00:00:42,180
+Va nega bugun aynan shu boylik
+
+23
+00:00:42,180 --> 00:00:43,560
+uni xavf ostiga qo‘ydi?
+
+24
 00:00:43,580 --> 00:00:46,180
 Avval bir narsani tasavvur qiling.
 
-23
-00:00:46,320 --> 00:00:49,260
-Qatarning maydoni Toshkent viloyatidan ham kichik.
+25
+00:00:46,320 --> 00:00:47,800
+Qatarning maydoni Toshkent
 
-24
+26
+00:00:47,800 --> 00:00:49,260
+viloyatidan ham kichik.
+
+27
 00:00:49,260 --> 00:00:51,600
 U yerda 3 millionga yaqin odam yashaydi.
 
-25
-00:00:51,600 --> 00:00:54,860
-Ammo fuqarolari taxminan 300 ming atrofida xolos.
+28
+00:00:51,600 --> 00:00:53,260
+Ammo fuqarolari taxminan
 
-26
-00:00:55,200 --> 00:00:57,420
-Qolganlari ishlash uchun kelgan xorijliklar.
+29
+00:00:53,260 --> 00:00:54,860
+300 ming atrofida xolos.
 
-27
+30
+00:00:55,200 --> 00:00:56,460
+Qolganlari ishlash uchun
+
+31
+00:00:56,460 --> 00:00:57,420
+kelgan xorijliklar.
+
+32
 00:00:57,420 --> 00:01:00,260
 100 yil oldin esa bu yerda na osmono‘par
 
-28
+33
 00:01:00,260 --> 00:01:02,480
 binolar, na katta pul bor edi.
 
-29
-00:01:03,130 --> 00:01:05,850
-20-asr boshida butun Qatarda taxminan 27
-
-30
-00:01:05,850 --> 00:01:06,850
-ming kishi yashagan.
-
-31
-00:01:07,050 --> 00:01:09,630
-Erkaklarning deyarli hammasi bitta ish bilan
-
-32
-00:01:09,630 --> 00:01:10,390
-band edi.
-
-33
-00:01:10,390 --> 00:01:13,210
-Ular dengiz tubiga sho‘ng‘ib marvarid qidirardi.
-
 34
-00:01:13,450 --> 00:01:15,510
-Keyin Yaponiya marvaridni sun’iy
+00:01:03,130 --> 00:01:04,530
+20-asr boshida butun Qatarda
 
 35
-00:01:15,510 --> 00:01:16,770
-yetishtirishni o‘rgandi.
+00:01:04,530 --> 00:01:06,850
+taxminan 27 ming kishi yashagan.
 
 36
+00:01:07,050 --> 00:01:08,810
+Erkaklarning deyarli hammasi
+
+37
+00:01:08,810 --> 00:01:10,390
+bitta ish bilan band edi.
+
+38
+00:01:10,390 --> 00:01:12,030
+Ular dengiz tubiga sho‘ng‘ib
+
+39
+00:01:12,030 --> 00:01:13,210
+marvarid qidirardi.
+
+40
+00:01:13,450 --> 00:01:15,110
+Keyin Yaponiya marvaridni
+
+41
+00:01:15,110 --> 00:01:16,770
+sun’iy yetishtirishni o‘rgandi.
+
+42
 00:01:16,930 --> 00:01:17,930
 Ustiga-ustak,
 
-37
+43
 00:01:17,990 --> 00:01:20,010
 jahon iqtisodiy inqirozi boshlandi.
 
-38
-00:01:20,110 --> 00:01:22,010
-Qatarning yagona boyligi bir necha yil
+44
+00:01:20,110 --> 00:01:21,910
+Qatarning yagona boyligi bir necha
 
-39
-00:01:22,010 --> 00:01:23,300
-ichida qadrini yo‘qotdi.
+45
+00:01:21,910 --> 00:01:23,300
+yil ichida qadrini yo‘qotdi.
 
-40
+46
 00:01:23,300 --> 00:01:25,620
 Odamlar yurtini tashlab keta boshladi.
 
-41
+47
 00:01:26,140 --> 00:01:27,460
 40-yillarning o‘rtasiga kelib,
 
-42
+48
 00:01:27,460 --> 00:01:29,620
 aholi 16 ming atrofida qoldi.
 
-43
-00:01:29,740 --> 00:01:32,720
-Butun bir mamlakat yo‘qolib ketish arafasida edi.
+49
+00:01:29,740 --> 00:01:31,420
+Butun bir mamlakat yo‘qolib
 
-44
+50
+00:01:31,420 --> 00:01:32,720
+ketish arafasida edi.
+
+51
 00:01:32,960 --> 00:01:34,440
 Uni neft qutqardi.
 
-45
+52
 00:01:34,540 --> 00:01:37,080
 Ammo haqiqiy xazina hali oldinda edi.
 
-46
+53
 00:01:38,580 --> 00:01:39,340
 1971-yil.
 
-47
-00:01:39,340 --> 00:01:41,340
-Shell kompaniyasi Qatar qirg‘oqlari yaqinida
+54
+00:01:39,340 --> 00:01:41,000
+Shell kompaniyasi Qatar qirg‘oqlari
 
-48
-00:01:41,340 --> 00:01:42,760
-ulkan kon topdi.
+55
+00:01:41,000 --> 00:01:42,760
+yaqinida ulkan kon topdi.
 
-49
+56
 00:01:42,980 --> 00:01:44,560
 Faqat bitta muammo bor edi.
 
-50
+57
 00:01:44,560 --> 00:01:46,700
 Bu neft emas, gaz edi.
 
-51
-00:01:46,840 --> 00:01:49,120
-O‘sha paytda gazni dengiz ortiga sotish juda
-
-52
-00:01:49,120 --> 00:01:51,660
-qiyin va juda qimmat ish hisoblanardi.
-
-53
-00:01:51,900 --> 00:01:54,820
-Natijada dunyodagi eng katta gaz koni 20
-
-54
-00:01:54,820 --> 00:01:56,540
-yilcha deyarli tegilmay yotdi.
-
-55
-00:01:56,980 --> 00:01:58,720
-O‘ylab ko‘ring, oyog‘ingiz ostida
-
-56
-00:01:58,720 --> 00:02:00,680
-trillionlab dollarlik boylik bor,
-
-57
-00:02:00,680 --> 00:02:02,280
-lekin uni sota olmaysiz.
-
 58
-00:02:02,480 --> 00:02:04,890
-Taxt atrofida esa boshqa o‘yin ketayotgan edi.
+00:01:46,840 --> 00:01:48,780
+O‘sha paytda gazni dengiz ortiga sotish
 
 59
+00:01:48,780 --> 00:01:51,660
+juda qiyin va juda qimmat ish hisoblanardi.
+
+60
+00:01:51,900 --> 00:01:54,480
+Natijada dunyodagi eng katta gaz koni
+
+61
+00:01:54,480 --> 00:01:56,540
+20 yilcha deyarli tegilmay yotdi.
+
+62
+00:01:56,980 --> 00:01:57,980
+O‘ylab ko‘ring,
+
+63
+00:01:58,060 --> 00:01:59,980
+oyog‘ingiz ostida trillionlab dollarlik
+
+64
+00:01:59,980 --> 00:02:02,280
+boylik bor, lekin uni sota olmaysiz.
+
+65
+00:02:02,480 --> 00:02:03,920
+Taxt atrofida esa boshqa
+
+66
+00:02:03,920 --> 00:02:04,890
+o‘yin ketayotgan edi.
+
+67
 00:02:04,890 --> 00:02:07,250
 Qatarni Ol Soniy sulolasi boshqaradi.
 
-60
-00:02:07,250 --> 00:02:09,490
-Bu oilada hokimiyat har doim ham tinch yo‘l
+68
+00:02:07,250 --> 00:02:08,850
+Bu oilada hokimiyat har doim
 
-61
-00:02:09,490 --> 00:02:10,490
-bilan o‘tmagan.
+69
+00:02:08,850 --> 00:02:10,310
+ham tinch yo‘l bilan o‘tmagan.
 
-62
-00:02:11,730 --> 00:02:13,710
-1972-yilda amir Ahmad Eronda lochin bilan ov
+70
+00:02:11,730 --> 00:02:12,990
+1972-yilda amir Ahmad Eronda
 
-63
-00:02:13,710 --> 00:02:15,710
-qilib yurganida, taxtni amakivachchasi
+71
+00:02:12,990 --> 00:02:14,730
+lochin bilan ov qilib yurganida,
 
-64
-00:02:15,710 --> 00:02:16,690
-Xalifa egallab oldi.
+72
+00:02:14,730 --> 00:02:16,690
+taxtni amakivachchasi Xalifa egallab oldi.
 
-65
+73
 00:02:16,690 --> 00:02:18,990
 23 yil o‘tib, tarix takrorlandi.
 
-66
+74
 00:02:18,990 --> 00:02:20,930
 Bu safar Xalifaning o‘zi xorijda edi.
 
-67
+75
 00:02:20,930 --> 00:02:22,890
 Taxtni esa o‘g‘li Hamad egalladi.
 
-68
-00:02:22,990 --> 00:02:25,250
-Ota o‘g‘lini johil odam deb atadi va o‘zini
-
-69
-00:02:25,250 --> 00:02:27,190
-qonuniy hukmdor deb e’lon qildi.
-
-70
-00:02:27,370 --> 00:02:28,620
-O‘g‘il esa advokatlar yo‘llab,
-
-71
-00:02:28,620 --> 00:02:30,490
-otasining xorijdagi hisoblarini muzlatishga
-
-72
-00:02:30,490 --> 00:02:31,150
-kirishdi.
-
-73
-00:02:31,150 --> 00:02:33,300
-Yangi hukumat milliardlab dollar davlat puli
-
-74
-00:02:33,300 --> 00:02:35,180
-sobiq amirning qo‘lida qolgan deb da’vo
-
-75
-00:02:35,180 --> 00:02:37,730
-qildi va ish London sudigacha bordi.
-
 76
+00:02:22,990 --> 00:02:24,690
+Ota o‘g‘lini johil odam deb atadi
+
+77
+00:02:24,690 --> 00:02:27,190
+va o‘zini qonuniy hukmdor deb e’lon qildi.
+
+78
+00:02:27,370 --> 00:02:28,940
+O‘g‘il esa advokatlar yo‘llab, otasining
+
+79
+00:02:28,940 --> 00:02:31,080
+xorijdagi hisoblarini muzlatishga kirishdi.
+
+80
+00:02:31,150 --> 00:02:33,000
+Yangi hukumat milliardlab dollar davlat
+
+81
+00:02:33,000 --> 00:02:35,050
+puli sobiq amirning qo‘lida qolgan deb
+
+82
+00:02:35,050 --> 00:02:37,730
+da’vo qildi va ish London sudigacha bordi.
+
+83
 00:02:38,940 --> 00:02:40,400
 1996-yil fevralida taxtni qaytarishga
 
-77
+84
 00:02:40,400 --> 00:02:42,880
 urinish ham bo‘ldi, ammo u barbod qilindi.
 
-78
-00:02:42,880 --> 00:02:44,430
-Keyinchalik Qatar bu fitnada qo‘shni
+85
+00:02:42,880 --> 00:02:44,040
+Keyinchalik Qatar bu fitnada
 
-79
-00:02:44,430 --> 00:02:45,580
-davlatlarni aybladi.
+86
+00:02:44,040 --> 00:02:45,580
+qo‘shni davlatlarni aybladi.
 
-80
-00:02:45,810 --> 00:02:48,270
-Endi yangi amirning oldida bitta savol turardi.
+87
+00:02:45,810 --> 00:02:47,280
+Endi yangi amirning oldida
 
-81
-00:02:48,270 --> 00:02:50,350
-Kichkina davlat yirik qo‘shnilar orasida
+88
+00:02:47,280 --> 00:02:48,270
+bitta savol turardi.
 
-82
-00:02:50,350 --> 00:02:51,750
-qanday omon qoladi?
+89
+00:02:48,270 --> 00:02:49,930
+Kichkina davlat yirik qo‘shnilar
 
-83
+90
+00:02:49,930 --> 00:02:51,750
+orasida qanday omon qoladi?
+
+91
 00:02:51,810 --> 00:02:53,490
 Hamad katta tavakkal qildi.
 
-84
-00:02:53,490 --> 00:02:55,830
-Qatar milliardlab dollar qarz va xorijiy
+92
+00:02:53,490 --> 00:02:55,090
+Qatar milliardlab dollar qarz
 
-85
-00:02:55,830 --> 00:02:58,070
-sarmoya evaziga gazni suyultiradigan ulkan
+93
+00:02:55,090 --> 00:02:56,970
+va xorijiy sarmoya evaziga gazni
 
-86
-00:02:58,070 --> 00:02:59,070
-zavodlar qurdi.
+94
+00:02:56,970 --> 00:02:59,050
+suyultiradigan ulkan zavodlar qurdi.
 
-87
+95
 00:02:59,070 --> 00:03:00,330
 Bu qanday ishlaydi?
 
-88
-00:03:00,330 --> 00:03:03,190
-Gaz minus 160 darajagacha sovitiladi va
+96
+00:03:00,330 --> 00:03:02,470
+Gaz minus 160 darajagacha
 
-89
-00:03:03,190 --> 00:03:04,350
-suyuqlikka aylanadi.
+97
+00:03:02,470 --> 00:03:04,350
+sovitiladi va suyuqlikka aylanadi.
 
-90
+98
 00:03:04,350 --> 00:03:06,530
 Hajmi 600 barobar kichrayadi.
 
-91
-00:03:06,690 --> 00:03:08,770
-Keyin uni kemaga yuklab dunyoning istalgan
+99
+00:03:06,690 --> 00:03:08,290
+Keyin uni kemaga yuklab dunyoning
 
-92
-00:03:08,770 --> 00:03:10,020
-nuqtasiga jo‘natish mumkin.
+100
+00:03:08,290 --> 00:03:10,020
+istalgan nuqtasiga jo‘natish mumkin.
 
-93
+101
 00:03:10,020 --> 00:03:11,360
 Birinchi kemalar
 
-94
+102
 00:03:12,140 --> 00:03:13,360
 1996-yil oxirida yo‘lga chiqdi.
 
-95
-00:03:13,360 --> 00:03:16,280
-15 yil o‘tib, Qatar yiliga 77 million tonna
+103
+00:03:13,360 --> 00:03:16,000
+15 yil o‘tib, Qatar yiliga 77 million
 
-96
-00:03:16,280 --> 00:03:17,940
-gaz sotish quvvatiga ega bo‘ldi.
+104
+00:03:16,000 --> 00:03:17,940
+tonna gaz sotish quvvatiga ega bo‘ldi.
 
-97
+105
 00:03:17,940 --> 00:03:19,840
 Pul daryodek oqib keldi.
 
-98
-00:03:19,920 --> 00:03:21,660
-Ko‘pchilik bunday pulni shunchaki sarflab
+106
+00:03:19,920 --> 00:03:20,780
+Ko‘pchilik bunday pulni
 
-99
-00:03:21,660 --> 00:03:22,280
-yuborardi.
+107
+00:03:20,780 --> 00:03:22,280
+shunchaki sarflab yuborardi.
 
-100
-00:03:22,280 --> 00:03:24,900
-Qatar esa u bilan ta’sir sotib ola boshladi.
+108
+00:03:22,280 --> 00:03:23,800
+Qatar esa u bilan ta’sir
 
-101
-00:03:25,360 --> 00:03:27,810
-Londondagi mashhur Harrods do‘koni Qatarniki.
+109
+00:03:23,800 --> 00:03:24,900
+sotib ola boshladi.
 
-102
+110
+00:03:25,360 --> 00:03:26,940
+Londondagi mashhur Harrods
+
+111
+00:03:26,940 --> 00:03:27,810
+do‘koni Qatarniki.
+
+112
 00:03:27,810 --> 00:03:29,590
 Shahar osmonini kesib turgan Shard
 
-103
+113
 00:03:29,590 --> 00:03:31,910
 binosining 95 foizi ham Qatarniki,
 
-104
+114
 00:03:31,950 --> 00:03:34,370
 Hitrou aeroportining beshdan bir ulushi,
 
-105
-00:03:34,370 --> 00:03:36,270
-Parijning Parij Sen-Jermen klubi ham shu
+115
+00:03:34,370 --> 00:03:35,470
+Parijning Parij Sen-Jermen
 
-106
-00:03:36,270 --> 00:03:37,270
-ro‘yxatda.
+116
+00:03:35,550 --> 00:03:36,910
+klubi ham shu ro‘yxatda.
 
-107
+117
 00:03:38,130 --> 00:03:39,470
 2017-yilgi hisob-kitobga ko‘ra,
 
-108
-00:03:39,470 --> 00:03:41,690
-Qatar bilan bog‘liq kompaniyalar Londonda
+118
+00:03:39,470 --> 00:03:41,190
+Qatar bilan bog‘liq kompaniyalar
 
-109
-00:03:41,690 --> 00:03:44,150
-Britaniya tojiga qaraganda ko‘proq mulkni
+119
+00:03:41,190 --> 00:03:43,430
+Londonda Britaniya tojiga qaraganda
 
-110
-00:03:44,150 --> 00:03:45,230
-nazorat qilgan.
+120
+00:03:43,430 --> 00:03:45,230
+ko‘proq mulkni nazorat qilgan.
 
-111
-00:03:45,490 --> 00:03:47,810
-Bugun Qatar davlat jamg‘armasida taxminan
+121
+00:03:45,490 --> 00:03:47,210
+Bugun Qatar davlat jamg‘armasida
 
-112
-00:03:47,810 --> 00:03:49,970
-580 milliard dollar bor.
+122
+00:03:47,210 --> 00:03:49,970
+taxminan 580 milliard dollar bor.
 
-113
-00:03:49,970 --> 00:03:52,910
-Agar bu pul fuqarolarga teng bo‘lib berilsa,
+123
+00:03:49,970 --> 00:03:51,990
+Agar bu pul fuqarolarga teng
 
-114
-00:03:52,910 --> 00:03:55,670
-har biriga, hatto beshikdagi chaqaloqqa ham
+124
+00:03:51,990 --> 00:03:53,810
+bo‘lib berilsa, har biriga,
 
-115
+125
+00:03:53,810 --> 00:03:55,670
+hatto beshikdagi chaqaloqqa ham
+
+126
 00:03:55,670 --> 00:03:58,490
 1,5 million dollardan ko‘proq tegardi.
 
-116
+127
 00:03:58,690 --> 00:04:01,550
 Lekin pulning o‘zi himoya qila oladimi?
 
-117
+128
 00:04:02,030 --> 00:04:03,790
 Hamad bunga ishonmasdi.
 
-118
-00:04:04,050 --> 00:04:06,630
-Shuning uchun u g‘alati bir strategiya tanladi.
+129
+00:04:04,050 --> 00:04:05,290
+Shuning uchun u g‘alati
 
-119
+130
+00:04:05,290 --> 00:04:06,630
+bir strategiya tanladi.
+
+131
 00:04:06,710 --> 00:04:08,250
 Hammaga kerakli bo‘lish.
 
-120
-00:04:08,390 --> 00:04:10,990
-Qatar o‘z hududida Amerikaning Yaqin
+132
+00:04:08,390 --> 00:04:10,590
+Qatar o‘z hududida Amerikaning
 
-121
-00:04:10,990 --> 00:04:12,950
-Sharqdagi eng yirik harbiy bazasini
+133
+00:04:10,590 --> 00:04:12,170
+Yaqin Sharqdagi eng yirik
 
-122
-00:04:12,950 --> 00:04:13,810
-joylashtirdi.
+134
+00:04:12,170 --> 00:04:13,770
+harbiy bazasini joylashtirdi.
 
-123
-00:04:13,810 --> 00:04:16,550
-Shu bilan birga Eron bilan ham aloqani uzmadi.
+135
+00:04:13,810 --> 00:04:15,030
+Shu bilan birga Eron
 
-124
+136
+00:04:15,030 --> 00:04:16,550
+bilan ham aloqani uzmadi.
+
+137
 00:04:16,730 --> 00:04:19,030
 Tolibon vakillari Dohada idora ochdi.
 
-125
+138
 00:04:19,130 --> 00:04:21,510
 Hamas rahbarlari ham shu shaharda yashadi.
 
-126
+139
 00:04:21,630 --> 00:04:24,350
 Al Jazira telekanali esa arab hukumatlarini
 
-127
+140
 00:04:24,350 --> 00:04:26,390
 efirda ochiq tanqid qila boshladi.
 
-128
-00:04:26,390 --> 00:04:28,810
-Tanqidchilar buni ikkiyuzlamachilik deb
+141
+00:04:26,390 --> 00:04:28,630
+Tanqidchilar buni ikkiyuzlamachilik
 
-129
-00:04:28,810 --> 00:04:30,850
-ataydi va Qatarni radikal guruhlarni
+142
+00:04:28,630 --> 00:04:30,410
+deb ataydi va Qatarni radikal
 
-130
-00:04:30,850 --> 00:04:32,170
-qo‘llashda ayblaydi.
+143
+00:04:30,410 --> 00:04:32,170
+guruhlarni qo‘llashda ayblaydi.
 
-131
-00:04:32,350 --> 00:04:34,830
-Qatar esa bu ayblovlarni rad etib shunday deydi:
+144
+00:04:32,350 --> 00:04:33,970
+Qatar esa bu ayblovlarni
 
-132
+145
+00:04:33,970 --> 00:04:34,830
+rad etib shunday deydi:
+
+146
 00:04:34,830 --> 00:04:37,690
 kimdir hamma bilan gaplasha olishi kerak.
 
-133
+147
 00:04:37,690 --> 00:04:39,330
 Aks holda urushlarni kim to‘xtatadi?
 
-134
-00:04:39,330 --> 00:04:41,330
-2017-yil 5-iyunda bu siyosatning narxi
+148
+00:04:39,330 --> 00:04:40,930
+2017-yil 5-iyunda bu siyosatning
 
-135
-00:04:41,330 --> 00:04:42,430
-ma’lum bo‘ldi.
+149
+00:04:40,930 --> 00:04:42,430
+narxi ma’lum bo‘ldi.
 
-136
-00:04:43,840 --> 00:04:46,280
-Saudiya Arabistoni, Birlashgan Arab
+150
+00:04:43,840 --> 00:04:45,500
+Saudiya Arabistoni,
 
-137
-00:04:46,280 --> 00:04:49,100
-Amirliklari, Bahrayn va Misr bir kunda Qatar
+151
+00:04:45,500 --> 00:04:47,220
+Birlashgan Arab Amirliklari,
 
-138
-00:04:49,100 --> 00:04:50,460
-bilan aloqalarni uzdi.
+152
+00:04:47,220 --> 00:04:48,800
+Bahrayn va Misr bir kunda
 
-139
+153
+00:04:48,800 --> 00:04:50,460
+Qatar bilan aloqalarni uzdi.
+
+154
 00:04:50,700 --> 00:04:52,900
 Yagona quruqlik chegarasi yopildi.
 
-140
-00:04:53,200 --> 00:04:55,200
-Oziq-ovqat importining 40 foizga yaqini
+155
+00:04:53,200 --> 00:04:54,720
+Oziq-ovqat importining 40 foizga
 
-141
-00:04:55,200 --> 00:04:56,960
-aynan shu chegaradan o‘tardi.
+156
+00:04:54,720 --> 00:04:56,960
+yaqini aynan shu chegaradan o‘tardi.
 
-142
+157
 00:04:57,280 --> 00:04:59,640
 Do‘konlarda odamlar sut va non talashdi.
 
-143
+158
 00:04:59,800 --> 00:05:01,800
 Qo‘shnilar 13 ta talab qo‘ydi.
 
-144
-00:05:01,840 --> 00:05:04,410
-Ular orasida Al Jazirani yopish ham bor edi.
+159
+00:05:01,840 --> 00:05:03,260
+Ular orasida Al Jazirani
 
-145
+160
+00:05:03,260 --> 00:05:04,410
+yopish ham bor edi.
+
+161
 00:05:04,410 --> 00:05:06,810
 Donald Tramp o‘sha kunlarda Qatarni
 
-146
+162
 00:05:06,810 --> 00:05:08,490
 terrorizmni juda yuqori darajada
 
-147
+163
 00:05:08,490 --> 00:05:09,890
 moliyalashtirishda aybladi.
 
-148
+164
 00:05:09,910 --> 00:05:12,370
 Bu gapni eslab qoling, unga hali qaytamiz.
 
-149
+165
 00:05:12,650 --> 00:05:14,750
 Hamma Qatar taslim bo‘lishini kutdi.
 
-150
+166
 00:05:14,790 --> 00:05:17,270
 U esa sigirlarni samolyotga chiqardi.
 
-151
+167
 00:05:17,550 --> 00:05:19,070
 Ha, to‘g‘ri eshitdingiz.
 
-152
-00:05:19,110 --> 00:05:21,030
-Cho‘l o‘rtasidagi davlat Yevropa va
+168
+00:05:19,110 --> 00:05:20,890
+Cho‘l o‘rtasidagi davlat Yevropa
 
-153
-00:05:21,030 --> 00:05:22,950
-Amerikadan minglab sog‘in sigirlarni
+169
+00:05:20,890 --> 00:05:22,350
+va Amerikadan minglab sog‘in
 
-154
-00:05:22,950 --> 00:05:24,340
-samolyotlarda olib keldi.
+170
+00:05:22,350 --> 00:05:24,340
+sigirlarni samolyotlarda olib keldi.
 
-155
+171
 00:05:24,340 --> 00:05:26,240
 Iqtisodiyotni ushlab turish uchun esa
 
-156
+172
 00:05:26,240 --> 00:05:29,780
 zaxiradan 38,5 milliard dollar sarfladi.
 
-157
+173
 00:05:29,920 --> 00:05:32,100
 Qamal 3,5 yil davom etdi.
 
-158
+174
 00:05:33,120 --> 00:05:34,780
 2021-yil boshida chegaralar ochildi.
 
-159
+175
 00:05:34,780 --> 00:05:36,540
 Al Jazira esa yopilmadi.
 
-160
-00:05:36,600 --> 00:05:38,990
-Keyingi yili Qatar jahon chempionatini o‘tkazdi.
+176
+00:05:36,600 --> 00:05:37,880
+Keyingi yili Qatar jahon
 
-161
+177
+00:05:37,880 --> 00:05:38,990
+chempionatini o‘tkazdi.
+
+178
 00:05:38,990 --> 00:05:40,990
 Tayyorgarlik davrida butun mamlakat
 
-162
+179
 00:05:40,990 --> 00:05:43,250
 infratuzilmasiga 300 milliard dollargacha
 
-163
+180
 00:05:43,250 --> 00:05:44,490
 pul ketgani aytiladi.
 
-164
-00:05:44,670 --> 00:05:46,930
-Ammo bu yorqin bayramning qorong‘i tomoni
+181
+00:05:44,670 --> 00:05:46,150
+Ammo bu yorqin bayramning
 
-165
-00:05:46,930 --> 00:05:47,930
-ham bor edi.
+182
+00:05:46,150 --> 00:05:47,810
+qorong‘i tomoni ham bor edi.
 
-166
+183
 00:05:48,070 --> 00:05:50,190
 Britaniyaning Guardian gazetasi 10 yil
 
-167
+184
 00:05:50,190 --> 00:05:52,850
 ichida Janubiy Osiyodan kelgan 6,5 mingdan
 
-168
+185
 00:05:52,850 --> 00:05:54,830
 ortiq muhojir vafot etganini yozdi.
 
-169
+186
 00:05:54,830 --> 00:05:57,410
 Bu raqam barcha sabablarni qamrab oladi.
 
-170
+187
 00:05:57,410 --> 00:05:58,950
 Faqat stadion qurilishini emas.
 
-171
-00:05:59,190 --> 00:06:01,590
-Rasmiylar avval stadionlarda 40 ta o‘lim
+188
+00:05:59,190 --> 00:06:01,330
+Rasmiylar avval stadionlarda 40 ta
 
-172
-00:06:01,590 --> 00:06:02,630
-bo‘lganini aytgan edi.
+189
+00:06:01,330 --> 00:06:02,630
+o‘lim bo‘lganini aytgan edi.
 
-173
-00:06:02,630 --> 00:06:05,150
-Keyin esa chempionat rahbarining o‘zi 400
+190
+00:06:02,630 --> 00:06:04,470
+Keyin esa chempionat rahbarining
 
-174
-00:06:05,150 --> 00:06:07,650
-dan 500 tagacha degan raqamni tilga oldi.
+191
+00:06:04,470 --> 00:06:06,090
+o‘zi 400 dan 500 tagacha
 
-175
+192
+00:06:06,090 --> 00:06:07,650
+degan raqamni tilga oldi.
+
+193
 00:06:07,650 --> 00:06:09,330
 Aniq son bugungacha bahsli.
 
-176
+194
 00:06:09,330 --> 00:06:11,550
 Endi Trampga qaytamiz.
 
-177
-00:06:12,590 --> 00:06:14,510
-2025-yilda bir paytlar Qatarni qoralagan
+195
+00:06:12,590 --> 00:06:14,050
+2025-yilda bir paytlar Qatarni
 
-178
-00:06:14,510 --> 00:06:16,830
-o‘sha prezident hukumati Qatardan 400
+196
+00:06:14,050 --> 00:06:15,770
+qoralagan o‘sha prezident hukumati
 
-179
-00:06:16,830 --> 00:06:18,930
-million dollarlik Boeing samolyotini sovg‘a
+197
+00:06:15,770 --> 00:06:18,170
+Qatardan 400 million dollarlik Boeing
 
-180
-00:06:18,930 --> 00:06:20,230
-sifatida qabul qildi.
+198
+00:06:18,170 --> 00:06:20,230
+samolyotini sovg‘a sifatida qabul qildi.
 
-181
+199
 00:06:20,390 --> 00:06:22,050
 Raqiblari buni pora deb atadi.
 
-182
-00:06:22,090 --> 00:06:24,610
-Qatar esa bu ittifoqchilar o‘rtasidagi oddiy
+200
+00:06:22,090 --> 00:06:23,710
+Qatar esa bu ittifoqchilar
 
-183
-00:06:24,610 --> 00:06:25,530
-hol dedi.
+201
+00:06:23,710 --> 00:06:25,250
+o‘rtasidagi oddiy hol dedi.
 
-184
+202
 00:06:25,530 --> 00:06:27,470
 Tramp samolyot shaxsan unga emas,
 
-185
+203
 00:06:27,470 --> 00:06:29,060
 davlatga berilganini ta’kidladi.
 
-186
-00:06:29,060 --> 00:06:31,760
-O‘sha yilning sentyabrida Isroil Dohadagi
+204
+00:06:29,060 --> 00:06:31,280
+O‘sha yilning sentyabrida Isroil
 
-187
-00:06:31,760 --> 00:06:33,520
-Hamas vakillariga zarba berdi.
+205
+00:06:31,280 --> 00:06:33,520
+Dohadagi Hamas vakillariga zarba berdi.
 
-188
-00:06:33,580 --> 00:06:35,280
-Oradan ko‘p o‘tmay, Tramp Qatar
+206
+00:06:33,580 --> 00:06:34,780
+Oradan ko‘p o‘tmay,
 
-189
-00:06:35,280 --> 00:06:37,460
-xavfsizligini himoya qilishga va’da beruvchi
+207
+00:06:34,780 --> 00:06:36,580
+Tramp Qatar xavfsizligini himoya qilishga
 
-190
-00:06:37,460 --> 00:06:38,660
-farmonni imzoladi.
+208
+00:06:36,580 --> 00:06:38,660
+va’da beruvchi farmonni imzoladi.
 
-191
-00:06:39,060 --> 00:06:41,000
-Go‘yo Qatar o‘zining eng katta orzusiga
+209
+00:06:39,060 --> 00:06:40,540
+Go‘yo Qatar o‘zining eng katta
 
-192
-00:06:41,000 --> 00:06:42,040
-yetgandek edi.
+210
+00:06:40,540 --> 00:06:42,040
+orzusiga yetgandek edi.
 
-193
+211
 00:06:42,040 --> 00:06:44,600
 Baza bor, pul bor, kuchli do‘st bor.
 
-194
-00:06:44,840 --> 00:06:46,760
-Ammo 2026-yil
+212
+00:06:44,840 --> 00:06:48,480
+Ammo 2026-yil 28-fevralda Amerika
 
-195
-00:06:47,180 --> 00:06:50,280
-28-fevralda Amerika va Isroil Eronga zarba berdi.
+213
+00:06:48,480 --> 00:06:50,280
+va Isroil Eronga zarba berdi.
 
-196
+214
 00:06:50,280 --> 00:06:52,400
 Eron esa javoban Fors ko‘rfazidagi
 
-197
+215
 00:06:52,400 --> 00:06:54,100
 davlatlarga raketa uchirdi.
 
-198
+216
 00:06:54,300 --> 00:06:56,100
 Qatar ham nishonga aylandi.
 
-199
-00:06:56,720 --> 00:06:58,620
-18-mart kuni raketalar mamlakatning
+217
+00:06:56,720 --> 00:06:57,980
+18-mart kuni raketalar
 
-200
-00:06:58,620 --> 00:07:01,360
-yuragiga, Ras Laffan gaz majmuasiga tushdi.
+218
+00:06:57,980 --> 00:06:59,520
+mamlakatning yuragiga,
 
-201
+219
+00:06:59,680 --> 00:07:01,360
+Ras Laffan gaz majmuasiga tushdi.
+
+220
 00:07:01,360 --> 00:07:04,180
 14 ta ishlab chiqarish liniyasidan 2 tasi
 
-202
+221
 00:07:04,260 --> 00:07:05,240
 og‘ir shikastlandi.
 
-203
+222
 00:07:05,240 --> 00:07:08,120
 Bu eksport quvvatining 17 foizi degani.
 
-204
-00:07:08,280 --> 00:07:10,840
-Energetika vaziri yillik yo‘qotishni 20
+223
+00:07:08,280 --> 00:07:10,280
+Energetika vaziri yillik yo‘qotishni
 
-205
-00:07:10,840 --> 00:07:12,150
-milliard dollar deb baholadi.
+224
+00:07:10,280 --> 00:07:12,150
+20 milliard dollar deb baholadi.
 
-206
-00:07:12,150 --> 00:07:15,390
-Ta’mirlash 3 yildan 5 yilgacha cho‘zilishi mumkin.
+225
+00:07:12,150 --> 00:07:14,570
+Ta’mirlash 3 yildan 5 yilgacha
 
-207
+226
+00:07:14,570 --> 00:07:15,570
+cho‘zilishi mumkin.
+
+227
 00:07:15,590 --> 00:07:17,250
 Eng achchiq kinoya shundaki,
 
-208
+228
 00:07:17,370 --> 00:07:19,590
 Qatarni boy qilgan o‘sha ulkan gaz koni
 
-209
+229
 00:07:19,590 --> 00:07:21,570
 dengiz ostida chegarani kesib o‘tadi.
 
-210
+230
 00:07:21,690 --> 00:07:23,830
 Uning uchdan bir qismi Eronga tegishli.
 
-211
-00:07:23,830 --> 00:07:26,960
-Ya’ni bu ikki davlat bitta xazinadan suv ichadi.
+231
+00:07:23,830 --> 00:07:25,510
+Ya’ni bu ikki davlat bitta
 
-212
-00:07:26,960 --> 00:07:29,740
-Iyul oyida, urush hali tinchimagan bir
+232
+00:07:25,510 --> 00:07:26,960
+xazinadan suv ichadi.
 
-213
-00:07:29,740 --> 00:07:32,360
-paytda, hammasini boshlagan odam,
+233
+00:07:26,960 --> 00:07:28,060
+Iyul oyida,
 
-214
+234
+00:07:28,060 --> 00:07:30,480
+urush hali tinchimagan bir paytda,
+
+235
+00:07:30,480 --> 00:07:32,360
+hammasini boshlagan odam,
+
+236
 00:07:32,360 --> 00:07:34,580
 sobiq amir Hamad vafot etdi.
 
-215
-00:07:34,620 --> 00:07:37,640
-U otasidan qashshoqroq va zaif bir davlatni
+237
+00:07:34,620 --> 00:07:36,820
+U otasidan qashshoqroq va zaif
 
-216
-00:07:37,640 --> 00:07:38,720
-tortib olgan edi.
+238
+00:07:36,820 --> 00:07:38,720
+bir davlatni tortib olgan edi.
 
-217
-00:07:39,100 --> 00:07:41,420
-O‘g‘li Tamimga esa dunyo hisoblashadigan
+239
+00:07:39,100 --> 00:07:40,580
+O‘g‘li Tamimga esa dunyo
 
-218
-00:07:41,420 --> 00:07:42,680
-davlatni qoldirdi.
+240
+00:07:40,580 --> 00:07:42,680
+hisoblashadigan davlatni qoldirdi.
 
-219
+241
 00:07:42,820 --> 00:07:45,240
 Lekin u bilan birga dunyoning barcha
 
-220
+242
 00:07:45,240 --> 00:07:47,460
 dushmanliklarini ham meros qoldirdi.
 
-221
+243
 00:07:47,460 --> 00:07:50,240
 Dekabr oyida sun’iy yo‘ldosh tasvirlari
 
-222
+244
 00:07:50,240 --> 00:07:52,960
 zavodning omon qolgan liniyalari deyarli
 
-223
+245
 00:07:52,960 --> 00:07:54,700
 to‘liq ishga tushganini ko‘rsatdi.
 
-224
-00:07:54,880 --> 00:07:58,180
-Ammo gaz ortilgan kemalar hamon Hormuz
+246
+00:07:54,880 --> 00:07:57,520
+Ammo gaz ortilgan kemalar hamon
 
-225
-00:07:58,180 --> 00:07:59,360
-bo‘g‘ozidan o‘tishi kerak.
+247
+00:07:57,520 --> 00:07:59,360
+Hormuz bo‘g‘ozidan o‘tishi kerak.
 
-226
-00:07:59,420 --> 00:08:02,420
-U yerda esa kemalarga hujumlar davom etyapti.
+248
+00:07:59,420 --> 00:08:00,740
+U yerda esa kemalarga
 
-227
-00:08:02,480 --> 00:08:04,800
-Qatar vositachilari bo‘lsa yana o‘sha eski
+249
+00:08:00,740 --> 00:08:02,420
+hujumlar davom etyapti.
 
-228
-00:08:04,800 --> 00:08:05,880
-ishini qilyapti.
+250
+00:08:02,480 --> 00:08:04,140
+Qatar vositachilari bo‘lsa yana
 
-229
-00:08:05,880 --> 00:08:07,900
-Urushayotgan tomonlar orasida xat
+251
+00:08:04,140 --> 00:08:05,880
+o‘sha eski ishini qilyapti.
 
-230
-00:08:07,900 --> 00:08:08,610
-tashiyapti.
+252
+00:08:05,880 --> 00:08:06,900
+Urushayotgan tomonlar
 
-231
-00:08:08,610 --> 00:08:11,170
-Balki Qatar hikoyasining asl saboqlari ham
+253
+00:08:06,900 --> 00:08:08,610
+orasida xat tashiyapti.
 
-232
-00:08:11,170 --> 00:08:12,170
-shundadir.
+254
+00:08:08,610 --> 00:08:10,590
+Balki Qatar hikoyasining asl
 
-233
+255
+00:08:10,590 --> 00:08:11,990
+saboqlari ham shundadir.
+
+256
 00:08:12,270 --> 00:08:14,550
 Boylik sizga osmono‘par binolar,
 
-234
-00:08:14,550 --> 00:08:16,910
-futbol klublari va qudratli do‘stlar sotib
+257
+00:08:14,550 --> 00:08:16,170
+futbol klublari va qudratli
 
-235
-00:08:16,910 --> 00:08:18,030
-olib berishi mumkin.
+258
+00:08:16,170 --> 00:08:18,030
+do‘stlar sotib olib berishi mumkin.
 
-236
+259
 00:08:18,150 --> 00:08:20,670
 Lekin u sizni xaritadagi o‘rningizdan
 
-237
+260
 00:08:20,670 --> 00:08:21,670
 ko‘chirib qo‘ya olmaydi.
 
-238
+261
 00:08:21,670 --> 00:08:23,420
 Endi o‘zingiz ayting.
 
-239
+262
 00:08:23,440 --> 00:08:25,410
 Agar kichkina bir davlatning rahbari
 
-240
+263
 00:08:25,410 --> 00:08:27,480
 bo‘lganingizda, nimani tanlardingiz?
 
-241
-00:08:27,500 --> 00:08:30,170
-Hech kim sezmaydigan tinch hayotnimi yoki
+264
+00:08:27,500 --> 00:08:29,490
+Hech kim sezmaydigan tinch hayotnimi
 
-242
-00:08:30,170 --> 00:08:31,970
-butun dunyoga kerakli bo‘lib,
+265
+00:08:29,490 --> 00:08:31,970
+yoki butun dunyoga kerakli bo‘lib,
 
-243
+266
 00:08:31,990 --> 00:08:33,800
 butun dunyoning nishoniga aylanishnimi?
 
-244
+267
 00:08:34,450 --> 00:08:36,180
 Javobingizni izohlarda yozing.
 
-245
+268
 00:08:36,260 --> 00:08:38,540
 Chunki Qatar o‘z tanlovini 1995-yilning
 
-246
+269
 00:08:38,540 --> 00:08:40,840
 o‘sha iyun kunida qilib bo‘lgan.
