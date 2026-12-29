@@ -32,7 +32,7 @@ S=[
 (27.80,'q3',QS,190.0,.27,.5,1.0,'none','in','lift'),
 # «...va qo‘shiqlar ham ijro etdi»
 (28.70,'p1',BN,160.6,.40,.5,1.0,'flash','in','stage'),
-(29.62,'p2',TB,138.8,.54,.5,1.0,'whipL','out','cine'),
+(29.62,'p2',TB,75.98,.45,.5,1.0,'whipL','out','cine'),
 # «Ko‘pchilik bilmaydigan yana bir narsa bor»
 (30.52,'V_key',TG,946.95,.62,.45,1.0,'none','','cine'),
 # «Luiza 2013-yildan 2017-yilgacha Kiyevdagi T. Shevchenko nomidagi Milliy universitetda»
@@ -49,7 +49,7 @@ S=[
 (46.90,'a1',YY,729.6,.82,.5,1.0,'whipR','in','cine'),
 (48.16,'a2',BN,241.0,.55,.5,1.0,'zoom','punch','stage'),
 # «Jurnalistlar undan, kinoda qaysi aktyor bilan birga o‘ynashni xohlardingiz deb so‘rashganda»
-(50.02,'j1',YY,92.4,.72,.5,1.0,'whipL','in','cine'),
+(50.02,'j1',YY,91.3,.72,.5,1.0,'whipL','in','cine'),
 (51.42,'V_slot','',0,0,0,0,'zoom','',''),
 # «u kulib: “Indamay Gollivudga ketib qolardim”»
 (54.92,'u1',YY,717.4,.70,.5,1.0,'flash','in','cine'),
@@ -65,7 +65,7 @@ S=[
 # «Sizningcha, Luiza Rasulova Gollivudda ham o‘z o‘rnini topa oladimi?»
 (67.62,'f1',BE,930.0,.52,.45,1.0,'flash','in','cine'),
 (68.84,'V_walk','',0,0,0,0,'zoom','',''),
-(72.08,'e1',TB,150.45,.55,.45,1.0,'star','in','cine'),
+(72.08,'e1',TB,150.45,.45,.45,1.0,'star','in','cine'),
 ]
 # grafika ichida ishlatiladigan qo'shimcha kliplar: (id, manba, vaqt, uzunlik, fx, fy, zoom, rang)
 X=[('x1',XZ,4226.6,2.2,.48,.5,1.0,'lift'),('x2',OM,1241.6,2.2,.42,.5,1.0,'lift'),('x3',IN,25.6,2.2,.68,.5,1.0,'cine'),('x4',BN,124.5,2.2,.50,.5,1.0,'stage'),

@@ -36,7 +36,7 @@ Motiv: kinolenta va oltin yulduz (14 yosh sanog‘idan shon-shuhrat xiyobonigach
 | 30 | 0:45.52–0:46.90 | «BOSHLOVCHI» «INDIGO» | JFC9a8AGPZo | zoom |
 | 31 | 0:46.90–0:48.16 | Javob pufakchalari, «JAVOBLARI» | aSxQDSPv2lM | whipR |
 | 32 | 0:48.16–0:50.02 | Zaldagi olqish, «HAYRATDA!» | 0_th4HgUugM | zoom |
-| 33 | 0:50.02–0:51.42 | Suhbatdosh oldida mikrofonlar ko‘tariladi | aSxQDSPv2lM | whipL |
+| 33 | 0:50.02–0:51.42 | Luiza va suhbatdosh oldida mikrofonlar ko‘tariladi | aSxQDSPv2lM | whipL |
 | 34 | 0:51.42–0:54.92 | Kinoafisha: «LUIZA + KIM?», siluetlar slot kabi aylanadi |  + grafika | zoom |
 | 35 | 0:54.92–0:56.24 | U kuladi, «XA-XA!» | aSxQDSPv2lM | flash |
 | 36 | 0:56.24–0:58.12 | Gollivud yozuvi ustidan samolyot, «INDAMAY...», «GOLLIVUD!» | pjOZvNELQUk + grafika | whipR |
