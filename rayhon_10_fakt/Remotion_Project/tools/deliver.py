@@ -35,7 +35,8 @@ for s in sh:
     if s['spec']=='0.darhol': continue
     for c in s['c']:
         rate={'47.2005':.77}.get(s['spec'],1); a=s['t']
-        if s['spec']=='37.«Izlama»' and c['s']=='WCZ': rate=.52
+        if s['spec']=='37.«Izlama»' and c['s']=='WCZ': rate=.52/1.35
+        if c['s']=='5Sc': rate=1/1.35
         ch,ti=meta.get(c['id'],('',''));
         rows.append([f"https://www.youtube.com/watch?v={c['id']}",ch or c['l'].split(' / ')[0],ti,f"{ts(c['in'])} - {ts(c['in']+s['d']*rate)}",f"{ts(a)} - {ts(a+s['d'])}",f"{s['d']:.2f}",AUTH[c['s']],LIC,'loader.to (720p/1080p/480p MP4), keyin ffmpeg bilan kesilgan, ovozi oʻchirilgan','Manba: '+c['l']])
 with open(O+'YouTube_Footage_Sources.csv','w',newline='',encoding='utf-8-sig') as f:
