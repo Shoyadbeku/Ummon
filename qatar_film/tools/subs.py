@@ -32,7 +32,10 @@ f=lambda t:'%02d:%02d:%02d,%03d'%((ms:=round(t*1000))//3600000,ms//60000%60,ms//
 open('deliverables/Subtitles.srt','w').write('\n'.join(f"{i+1}\n{f(a)} --> {f(b)}\n{t}\n" for i,(a,b,t) in enumerate(cues)))
 h=lambda t:'%d:%02d:%02d.%02d'%((cs:=round(t*100))//360000,cs//6000%60,cs//100%60,cs%100)
 head=open('data/subs.ass').read().split('Dialogue:')[0].replace('Condensed,56,','Condensed,70,').replace('60,60,46,1','60,60,40,1')
-open('data/subs.ass','w').write(head+''.join(f"Dialogue: 0,{h(a)},{h(b)},D,,0,0,0,,{{\\fad(60,40)}}{t}\n" for a,b,t in cues))
+# Oq hujjat ustidagi satrlar to'q fonli uslubda (B)
+if 'Style: B,' not in head: head=head.replace('[Events]','Style: B,Barlow Condensed,70,&H00F2FAFF,&H00FFFFFF,&H14100810,&H14100810,-1,0,0,0,100,100,0.6,0,3,12,0,2,60,60,40,1\n[Events]')
+st=lambda a,b:'B' if any(a<y and b>x for x,y in((347.8,351.9),(393.4,398.7))) else 'D'
+open('data/subs.ass','w').write(head+''.join(f"Dialogue: 0,{h(a)},{h(b)},{st(a,b)},,0,0,0,,{{\\fad(60,40)}}{t}\n" for a,b,t in cues))
 assert ' '.join(c[2] for c in cues).split()==open('data/canon.txt').read().split(), 'matn mos emas'
 assert all(cues[i][1]<=cues[i+1][0]+.001 for i in range(len(cues)-1))
 print(len(cues),'cue; eng uzun',max(len(c[2]) for c in cues),'eng qisqa s',round(min(b-a for a,b,_ in cues),2),'; max belgi/s',round(max(len(t)/(b-a) for a,b,t in cues),1))

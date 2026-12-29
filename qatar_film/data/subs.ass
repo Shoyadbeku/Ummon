@@ -6,6 +6,7 @@ WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: D,Barlow Condensed,70,&H00F2FAFF,&H00FFFFFF,&H00100810,&H96000000,-1,0,0,0,100,100,0.6,0,1,4,2,2,60,60,40,1
+Style: B,Barlow Condensed,70,&H00F2FAFF,&H00FFFFFF,&H14100810,&H14100810,-1,0,0,0,100,100,0.6,0,3,12,0,2,60,60,40,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:02.49,D,,0,0,0,,{\fad(60,40)}Otasini taxtdan ag‘dargan shahzoda.
@@ -189,9 +190,9 @@ Dialogue: 0,0:05:38.99,0:05:40.99,D,,0,0,0,,{\fad(60,40)}Tayyorgarlik davrida bu
 Dialogue: 0,0:05:40.99,0:05:43.25,D,,0,0,0,,{\fad(60,40)}infratuzilmasiga 300 milliard dollargacha
 Dialogue: 0,0:05:43.25,0:05:44.49,D,,0,0,0,,{\fad(60,40)}pul ketgani aytiladi.
 Dialogue: 0,0:05:44.67,0:05:46.15,D,,0,0,0,,{\fad(60,40)}Ammo bu yorqin bayramning
-Dialogue: 0,0:05:46.15,0:05:47.81,D,,0,0,0,,{\fad(60,40)}qorong‘i tomoni ham bor edi.
-Dialogue: 0,0:05:48.07,0:05:50.19,D,,0,0,0,,{\fad(60,40)}Britaniyaning Guardian gazetasi 10 yil
-Dialogue: 0,0:05:50.19,0:05:52.85,D,,0,0,0,,{\fad(60,40)}ichida Janubiy Osiyodan kelgan 6,5 mingdan
+Dialogue: 0,0:05:46.15,0:05:47.81,B,,0,0,0,,{\fad(60,40)}qorong‘i tomoni ham bor edi.
+Dialogue: 0,0:05:48.07,0:05:50.19,B,,0,0,0,,{\fad(60,40)}Britaniyaning Guardian gazetasi 10 yil
+Dialogue: 0,0:05:50.19,0:05:52.85,B,,0,0,0,,{\fad(60,40)}ichida Janubiy Osiyodan kelgan 6,5 mingdan
 Dialogue: 0,0:05:52.85,0:05:54.83,D,,0,0,0,,{\fad(60,40)}ortiq muhojir vafot etganini yozdi.
 Dialogue: 0,0:05:54.83,0:05:57.41,D,,0,0,0,,{\fad(60,40)}Bu raqam barcha sabablarni qamrab oladi.
 Dialogue: 0,0:05:57.41,0:05:58.95,D,,0,0,0,,{\fad(60,40)}Faqat stadion qurilishini emas.
@@ -212,10 +213,10 @@ Dialogue: 0,0:06:23.71,0:06:25.25,D,,0,0,0,,{\fad(60,40)}o‘rtasidagi oddiy hol
 Dialogue: 0,0:06:25.53,0:06:27.47,D,,0,0,0,,{\fad(60,40)}Tramp samolyot shaxsan unga emas,
 Dialogue: 0,0:06:27.47,0:06:29.06,D,,0,0,0,,{\fad(60,40)}davlatga berilganini ta’kidladi.
 Dialogue: 0,0:06:29.06,0:06:31.28,D,,0,0,0,,{\fad(60,40)}O‘sha yilning sentyabrida Isroil
-Dialogue: 0,0:06:31.28,0:06:33.52,D,,0,0,0,,{\fad(60,40)}Dohadagi Hamas vakillariga zarba berdi.
-Dialogue: 0,0:06:33.58,0:06:34.78,D,,0,0,0,,{\fad(60,40)}Oradan ko‘p o‘tmay,
-Dialogue: 0,0:06:34.78,0:06:36.58,D,,0,0,0,,{\fad(60,40)}Tramp Qatar xavfsizligini himoya qilishga
-Dialogue: 0,0:06:36.58,0:06:38.66,D,,0,0,0,,{\fad(60,40)}va’da beruvchi farmonni imzoladi.
+Dialogue: 0,0:06:31.28,0:06:33.52,B,,0,0,0,,{\fad(60,40)}Dohadagi Hamas vakillariga zarba berdi.
+Dialogue: 0,0:06:33.58,0:06:34.78,B,,0,0,0,,{\fad(60,40)}Oradan ko‘p o‘tmay,
+Dialogue: 0,0:06:34.78,0:06:36.58,B,,0,0,0,,{\fad(60,40)}Tramp Qatar xavfsizligini himoya qilishga
+Dialogue: 0,0:06:36.58,0:06:38.66,B,,0,0,0,,{\fad(60,40)}va’da beruvchi farmonni imzoladi.
 Dialogue: 0,0:06:39.06,0:06:40.54,D,,0,0,0,,{\fad(60,40)}Go‘yo Qatar o‘zining eng katta
 Dialogue: 0,0:06:40.54,0:06:42.04,D,,0,0,0,,{\fad(60,40)}orzusiga yetgandek edi.
 Dialogue: 0,0:06:42.04,0:06:44.60,D,,0,0,0,,{\fad(60,40)}Baza bor, pul bor, kuchli do‘st bor.
