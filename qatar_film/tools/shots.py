@@ -85,7 +85,7 @@ X=[
 (184.25,G,'Cube600',{},'cut',"Hajmi 600 barobar kichrayadi"),
 (186.60,C,'nwtsmARvNe8',{'in':325.8,'crop':[.30,.10,.656,.70]},'serr',"LNG tankeri"),
 (188.35,G,'Routes',{},'zoom',"'Dunyoning istalgan nuqtasiga'"),
-(190.05,C,'nwtsmARvNe8',{'in':109.2,'crop':[.2,.10,.638,.68],'tag':'«AZ-ZUBARA» — BIRINCHI YUK'},'flash',"Aynan birinchi yuk kemasi (Al Zubarah) kadri"),
+(190.05,C,'nwtsmARvNe8',{'in':107.05,'crop':[.52,.24,.47,.5015],'tag':'«AZ-ZUBARA» — BIRINCHI YUK'},'flash',"Aynan birinchi yuk kemasi (Al Zubarah) kadri"),
 (193.35,G,'Growth77',{},'serr',"77 million tonna quvvat"),
 (197.85,C,'nwtsmARvNe8',{'in':558,'crop':AR},'cut',"Pul keltirgan LNG terminali"),
 (199.80,C,'nwtsmARvNe8',{'in':41,'crop':AR},'cut',"Boyigan Doha"),
