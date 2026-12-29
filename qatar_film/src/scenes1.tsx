@@ -99,7 +99,7 @@ export const MainTitle = () => {
     <Bleed src="img/iss072e519924.jpg" from={1.1} to={1.25} dur={90} filter="brightness(.75) contrast(1.15)"><Vig k={0.9} />
       <Svg><path d={serrPath(-150 + k * 700, 150)} fill={C.maroon} /></Svg>
       <H T={T} a={32.0} size={430} x={760} y={270} w={1160} align="left" ls={6}>QATAR</H>
-      <H T={T} a={32.5} size={62} x={772} y={690} w={1100} align="left" color={C.gold} ls={5} weight={700}>TORTIB OLINGAN TAXT HIKOYASI</H>
+      <H T={T} a={32.5} size={62} x={772} y={722} w={1100} align="left" color={C.gold} ls={5} weight={700}>TORTIB OLINGAN TAXT HIKOYASI</H>
       <Src>Tungi Doha, Xalqaro kosmik stansiyadan: NASA</Src>
     </Bleed>
   );
