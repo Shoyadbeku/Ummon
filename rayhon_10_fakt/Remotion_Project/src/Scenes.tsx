@@ -50,7 +50,7 @@ const Birth = () => { const a = w(10) + L, b = w(11) + L, y = w(10, '1978'), d =
       <MapSvg scale={3300 + 5200 * z + (t - a) * 50} center={[63.5 + 5.6 * z, 41.3]} at={[1230, 500]} hi={['Uzbekistan']} names={[['Qozog‘iston', 64.5, 44.8], ['Turkmaniston', 59.6, 39.3], ['Tojikiston', 70.6, 38.6], ['Qirg‘iziston', 74.2, 41.5], ['O‘zbekiston', 63.6, 41.9]]}>{(P) => { const q = P([69.24, 41.3]), k = p(t, c, 0.5, back); return (
         <g opacity={p(t, c, 0.2)}>
           {[0, 1].map((i) => { const r = ((t - c) * 0.8 + i * 0.5) % 1; return <circle key={i} cx={q[0]} cy={q[1]} r={20 + r * 120} fill="none" stroke={GOLD} strokeWidth={4} opacity={1 - r} />; })}
-          <circle cx={q[0]} cy={q[1]} r={17 * k} fill={GOLD} /><text x={q[0] + 40} y={q[1] - 34} fill={IVORY} fontFamily="Playfair Display" fontWeight={900} fontSize={84 * k}>Toshkent</text>
+          <circle cx={q[0]} cy={q[1]} r={17 * k} fill={GOLD} /><text x={q[0] - 46} y={q[1] - 34} textAnchor="end" fill={IVORY} fontFamily="Playfair Display" fontWeight={900} fontSize={84 * k}>Toshkent</text>
         </g>); }}</MapSvg>
       <AbsoluteFill style={{background: 'linear-gradient(90deg, #171013 16%, rgba(23,16,19,.75) 34%, transparent 52%)'}} />
       <Box x={150} y={200} s={{width: 520, height: 580, background: IVORY, borderRadius: 10, boxShadow: '0 40px 90px rgba(0,0,0,.6)', transform: `perspective(1400px) rotateY(12deg) translateY(${(1 - p(t, a, 0.7)) * 700}px)`}}>
@@ -67,12 +67,12 @@ const Nabi = () => { const a = w(11, 'afsonaviy') + L, b = w(12) + L, n = w(11, 
       <Box x={170 + k * 26} y={92} s={{padding: 16, background: '#f0e6d2', transform: `rotate(${-3 + k}deg)`, boxShadow: '0 40px 90px rgba(0,0,0,.65)'}}><Img src={img('nabi.jpg')} style={{height: 700, display: 'block', filter: 'sepia(.35)'}} /></Box>
       <Img src={img('nabifull_cut.png')} style={{position: 'absolute', left: 1330 - k * 46, top: 60, height: 960, filter: 'sepia(.3) drop-shadow(0 30px 50px rgba(0,0,0,.7))', opacity: p(t, a + 0.25, 0.5)}} />
       <Box x={960} y={230} s={{opacity: 1}}><Rise t={t} at={n - 0.15}><div style={big(108)}>Nabi</div></Rise><Rise t={t} at={n}><div style={big(108, {color: GOLD})}>G‘aniyev</div></Rise>
-        <div style={{...small(34, {marginTop: 14}), ...enter(t, a + 0.2)}}>afsonaviy kinorejissyor</div>
+        <div style={{...small(34, {marginTop: 14}), ...enter(t, n + 0.35)}}>afsonaviy kinorejissyor</div>
         <div style={{...small(34, {marginTop: 26, color: INK, background: GOLD, display: 'inline-block', padding: '8px 20px', fontWeight: 800}), ...enter(t, g, 0.25)}}>Otabek — uning nabirasi</div></Box>
     </AbsoluteFill>); }}</At>); };
 
 /* 13 — family tree grown along a strip of film */
-const Tree = () => { const a = w(13) + L, b = w(14) + L, c = [w(13, 'oddiy'), w(13, 'balki'), w(13, 'boshli'), w(13, 'sulolaning')]; 
+const Tree = () => { const a = w(13) + L, b = w(14) + L, c = [w(13) + 0.2, w(13, 'oddiy') + 0.3, w(13, 'boshli'), w(13, 'sulolaning')]; 
   const N: [string, string, string, number, number, number, string][] = [['nabi.jpg', 'Nabi G‘aniyev', 'kinorejissyor', 120, 90, c[0], '50% 20%'], ['otabek.jpg', 'Otabek G‘aniyev', 'aktyor', 640, 90, c[1], '40% 20%'], ['tamara.jpg', 'Tamara Shokirova', 'aktrisa', 640, 520, c[2], '50% 10%']];
   return (
   <At a={a} b={b} fi={0.3} fo={0.01}>{(t) => { const pan = lin(t, a, b, 0, -46), l1 = p(t, c[1] - 0.3, 0.6, inout), l2 = p(t, c[3] - 0.35, 0.7, inout), r = p(t, c[3], 0.6, back); return (
