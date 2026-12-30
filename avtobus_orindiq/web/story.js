@@ -167,7 +167,6 @@ export const fxAt = (f, T) => { const S = shotAt(f), out = [];
   const burst = (a, x, y, z, s, n = 10) => { if (f < a || f >= a + n) return; const t = q2((f - a) / n); out.push(FX('b' + t, (p) => { p.g.translate(50, 450); T.fxBurst(p, t, '#ffe45c', 12, 60, 240); }, [x, y, z], s)); };
   const card = (key, s, pos, fn, ex = {}) => out.push(FX(key, (p) => { const g = p.g; g.translate(300, 500); fn(g); }, pos, s, ex));
   if (S.id === 'open') for (let i = 0; i < 8; i++) for (const s of [-1, 1]) puff(2 + i * 3, 100 + s * (1.45 + 0.1 * (i % 3)), busZ(2 + i * 3) - 0.4, 1.0, 15);
-  if (S.id === 'pick') burst(175, 200, 0.35, 1.7, 1.3, 11);
   if (S.id === 'unroll') for (let i = 0; i < 9; i++) puff(220 + i * 6, i % 2 ? 0.55 : -0.55, rollZ(220 + i * 6) - 0.2, 0.55);
   if (S.id === 'jury') [[442, -1.08], [452, 0], [463, 1.08]].forEach(([t, x]) => burst(t, 500 + x * 0.93 + 0.33, 2.3, -0.7, 0.55, 9));
   if (S.id === 'carpet') { puff(541, -0.4, 2.7, 0.9, 18); puff(541, 0.4, 2.7, 0.9, 18); }
