@@ -225,5 +225,5 @@ db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
 print("gain", round(20 * np.log10(g), 2), "dB; voice over bed", round(db(voice) - db(bed), 1), "dB")
 pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
 with wave.open(sys.argv[2], "wb") as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(np.repeat(pcm, 2).tobytes())  # stereo: a mono file would lose 3 dB in yakunla.sh
 np.save(sys.argv[2] + ".bed.npy", bed * g)
