@@ -13,3 +13,4 @@
 2. `plan.py`, so‘ng `prep.py 0 4` … `prep.py 3 4`, so‘ng `mk.py`.
 3. `audio/plan.py src/data/tl.json src/Footage.tsx plan.json`, `audio/synth_score.py plan.json ISH`, `audio/mix.sh OVOZ.mp3 ISH public/mix.wav`.
 4. `npm ci`, `bash render.sh`.
+Subtitrsiz nusxa: `RayhonSubtitrsiz` kompozitsiyasi, buyruq `render.sh` boshida yozilgan.

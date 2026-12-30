@@ -40,10 +40,10 @@ const Grain: React.FC = () => { const g = Math.floor(useCurrentFrame() / 2); ret
     <Img src={staticFile(`grain/g${g % 4}.png`)} style={{position: 'absolute', left: -100 + ((g * 37) % 200) - 100, top: -60 + ((g * 53) % 120) - 60, width: 2220, height: 1260, opacity: 0.06, mixBlendMode: 'overlay'}} />
   </AbsoluteFill>); };
 const ALL = [...new Set([...SHOTS.flatMap((s) => s.c.map((c) => c.l.replace(' / YouTube', ''))), 'Zohirshox Ganiev · Tamara va Otabek suratlari', 'Jasurbek Ruziyev Retro Urgut · «Sensiz» muqovasi, 2001', 'daryo.uz · sarlavhalar, 2015–2016', 'Natural Earth · xarita'])];
-export const Doc: React.FC = () => (
+export const Doc: React.FC<{subs?: boolean}> = ({subs = true}) => (
   <AbsoluteFill style={{background: INK}}>
     <Footage /><Scenes /><Overlays /><Outro src={ALL} /><Grain />
-    <Sources extra={SCENE_SRC} /><Captions />
+    <Sources extra={SCENE_SRC} />{subs ? <Captions /> : null}
     <Audio src={staticFile('mix.wav')} />
   </AbsoluteFill>
 );
