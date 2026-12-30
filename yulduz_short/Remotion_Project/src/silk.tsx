@@ -289,7 +289,7 @@ export const Queen: React.FC<{len: number}> = ({len}) => {
       {hit > 0 && hit < 24 ? <Svg>{Array.from({length: 20}, (_, i) => {const a = (i / 20) * 6.28; const r = ease(hit / 24) * 560; return <path key={i} d={starPath(24)} transform={`translate(${540 + Math.cos(a) * r} ${600 + Math.sin(a) * r}) rotate(${fr * 10})`} fill="#fff" opacity={1 - hit / 24} />;})}</Svg> : null}</div>
     {[-1, 1].map((s) => <div key={s} style={{position: 'absolute', top: 0, bottom: 0, width: 560, left: s < 0 ? 0 : 520, transform: `translateX(${s * o * 415}px)`, overflow: 'hidden', boxShadow: '0 0 60px #000c'}}><Cloth amp={18} sp={0.2} phase={s} /></div>)}
     <AbsoluteFill style={{background: 'linear-gradient(to top, rgba(30,5,14,.92) 14%, transparent 36%)'}} />
-    <Slam t="UNVONI BERILDI" at={f(1.08)} to={len + 6} y={215} size={190} step={0.4} /><Slam t="SAN’AT MALIKASI" at={f(0.3)} to={len + 6} y={1400} size={270} color={GOLD} step={0.6} />
+    <Slam t="UNVONI BERILDI" at={f(1.08)} to={len + 6} y={225} size={168} step={0.4} /><Slam t="SAN’AT MALIKASI" at={f(0.3)} to={len + 6} y={1400} size={270} color={GOLD} step={0.6} />
   </AbsoluteFill>;
 };
 
@@ -309,10 +309,10 @@ export const Price: React.FC<{len: number}> = ({len}) => {
 export const Candle: React.FC<{len: number}> = ({len}) => {
   const fr = useCurrentFrame(); const out = L(fr, 9, 14, 1, 0, lin); const fl = 1 + Math.sin(fr * 1.7) * 0.07;
   return <AbsoluteFill style={{background: '#070508'}}><AbsoluteFill style={{opacity: out * fl, background: 'radial-gradient(60% 38% at 50% 44%, #b8641a99, transparent)'}} />
-    <Svg><rect x={450} y={960} width={180} height={960} rx={20} fill={`rgb(${70 + 150 * out},${64 + 130 * out},${62 + 90 * out})`} /><ellipse cx={540} cy={962} rx={90} ry={22} fill={`rgb(${90 + 165 * out},${84 + 140 * out},${80 + 90 * out})`} /><path d="M540 962 V905" stroke="#1b1210" strokeWidth={10} />
+    <Svg style={{transformOrigin: '50% 48%', transform: `scale(${1.35 - fr * 0.007})`}}><rect x={450} y={960} width={180} height={960} rx={20} fill={`rgb(${70 + 150 * out},${64 + 130 * out},${62 + 90 * out})`} /><ellipse cx={540} cy={962} rx={90} ry={22} fill={`rgb(${90 + 165 * out},${84 + 140 * out},${80 + 90 * out})`} /><path d="M540 962 V905" stroke="#1b1210" strokeWidth={10} />
       <g transform={`translate(540 915) scale(${fl * out} ${out * (2 - fl)}) skewX(${Math.sin(fr) * 5 + (1 - out) * 30})`}><path d="M0 0 C-80 -70 -40 -170 0 -270 C40 -170 80 -70 0 0Z" fill="#ff9d2e" /><path d="M0 0 C-42 -40 -22 -100 0 -160 C22 -100 42 -40 0 0Z" fill="#fff3c0" /></g>
-      {fr > 12 ? [0, 1].map((i) => <path key={i} d={`M540 900 C ${500 + i * 60} ${780 - fr * 4} ${600 - i * 90} ${640 - fr * 5} ${540 + Math.sin(fr / 6 + i) * 50} ${520 - fr * 9}`} stroke="#cfc9d6" strokeWidth={14 + i * 12} fill="none" strokeLinecap="round" opacity={L(fr, 12, 20, 0, 0.32) * L(fr, 26, 44, 1, 0.3, lin)} style={{filter: 'blur(9px)'}} />) : null}</Svg>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 1290, textAlign: 'center', fontFamily: 'Playfair', fontStyle: 'italic', fontWeight: 800, fontSize: 122, lineHeight: 1.1, color: PAPER, opacity: L(fr, 8, 18, 0, 1), textShadow: '0 6px 40px #000'}}>akasi<br />vafot etdi</div>
+      {fr > 12 ? [0, 1].map((i) => <path key={i} d={`M540 900 C ${500 + i * 60} ${780 - fr * 4} ${600 - i * 90} ${640 - fr * 5} ${540 + Math.sin(fr / 4 + i) * 110} ${520 - fr * 9}`} stroke="#cfc9d6" strokeWidth={14 + i * 12} fill="none" strokeLinecap="round" opacity={L(fr, 12, 18, 0, 0.7) * L(fr, 30, 50, 1, 0.45, lin)} style={{filter: 'blur(9px)'}} />) : null}</Svg>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1290, textAlign: 'center', fontFamily: 'Playfair', fontStyle: 'italic', fontWeight: 800, fontSize: 122, lineHeight: 1.1, color: PAPER, opacity: L(fr, 8, 18, 0, 1), transform: `scale(${1 + fr * 0.0025})`, textShadow: '0 6px 40px #000'}}>akasi<br />vafot etdi</div>
   </AbsoluteFill>;
 };
 
