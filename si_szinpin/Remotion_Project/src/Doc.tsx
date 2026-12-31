@@ -66,13 +66,13 @@ const Caps: React.FC = () => {
   const t = f / 30 + 0.04; const k = L(f, c.s, c.s + 4);
   return <div style={{position: 'absolute', bottom: 84, width: 1920, textAlign: 'center', opacity: k}}><span style={{display: 'inline-block', background: 'rgba(8,9,11,.8)', borderRadius: 8, padding: '9px 28px 12px', fontFamily: SANS, fontWeight: 700, fontSize: 44, lineHeight: 1.25, whiteSpace: 'nowrap'}}>{c.w.map(([s, w]: any, i: number) => <span key={i} style={{color: s <= t ? '#fff' : 'rgba(255,255,255,.55)'}}>{w}{i < c.w.length - 1 ? ' ' : ''}</span>)}</span></div>;
 };
-export const Doc: React.FC = () => {
+export const Doc: React.FC<{subs: boolean}> = ({subs}) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: INK}}>
       {(SH as any[]).map((s, i) => <Sequence key={i} from={s.f} durationInFrames={Math.min(s.d + (i < SH.length - 1 ? T : 0), 16350 - s.f)} layout="none"><Shot s={s} /></Sequence>)}
       <Img src={cut('grain.png')} style={{position: 'absolute', width: 2160, height: 1215, left: -((f * 97) % 240), top: -((f * 53) % 135), opacity: 0.055, mixBlendMode: 'overlay'}} />
-      <AbsoluteFill style={{pointerEvents: 'none'}}><Caps /></AbsoluteFill>
+      {subs ? <AbsoluteFill style={{pointerEvents: 'none'}}><Caps /></AbsoluteFill> : null}
       <AbsoluteFill style={{background: '#000', opacity: L(f, 16320, 16349, 0, 1, (n) => n)}} />
     </AbsoluteFill>
   );
