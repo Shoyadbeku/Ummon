@@ -15,8 +15,8 @@ def s(t,id,kind,tr='whipL',c=[],x=[],g='warm',mv='in',src=None,**p):
     S.append(dict(id=id,t=round(t,2),kind=kind,tr=tr,c=[list(k)+[.5,.4,1][len(k)-2:] if len(k)<5 else list(k) for k in c],x=x,g=g,mv=mv,src=src,p=p))
 G_,R_,W_='#FFC83D','#FF2E58','#FFF6E6'
 # ===== HOOK
-s(0,'h1','full','none',[(Z,10)],[('JASURROQ',w(0,'jasurroq'),960,640,230,W_)],'cine','punch')
-s(1.95,'h2','full','zoom',[(V,47)],[],'stage','punch')
+s(0,'h1','full','none',[(Z,10)],[],'cine','punch')
+s(1.95,'h2','full','zoom',[(V,47)],[('JASURROQ',1.98,960,770,230,W_)],'stage','punch')
 s(3.0,'h3','full','glitch',[(PJ,69)],[('MUHOKAMA',w(0,'muhokama'),960,760,230,R_)],'cine','punch')
 s(4.54,'h4','full','flash',[(SQ,19)],[('ERKIN FIKR',w(1,'erkin'),960,650,200,G_)],'cine','pan')
 s(w(1,'hamma',-.05),'h5','shatter','zoom',[(Z,45)],[],'cine',at=w(1,'buzib'))

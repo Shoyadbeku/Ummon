@@ -287,7 +287,7 @@ const Stamp: React.FC<P> = ({s, len, T}) => {
 const FilmStrip: React.FC<P> = ({s, len}) => {
   const fr = useCurrentFrame(), x = interpolate(fr, [0, len], [420, -760]);
   return <><Bg c="#8a4a1a" b="#17100e" /><div style={{position: 'absolute', left: x, top: 130, height: 640, width: 3000, background: '#0a0909', transform: 'rotate(-3deg)', display: 'flex', gap: 26, alignItems: 'center', boxShadow: '0 30px 80px #000a'}}>{[0, 1].map((i) => <div key={i} style={{position: 'absolute', left: 0, right: 0, height: 40, [i ? 'bottom' : 'top']: 16, background: 'repeating-linear-gradient(90deg,#f3e7cf 0 44px,transparent 44px 88px)', borderRadius: 4}} />)}{[0, 1, 2].map((i) => <div key={i} style={{position: 'relative', width: 880, height: 495, overflow: 'hidden', flexShrink: 0, borderRadius: 10, marginLeft: i ? 0 : 20}}><Cam s={s} len={len} i={i} /></div>)}</div>
-    <Slam t="«SEVINCH»" at={6} x={500} y={760} size={170} color={GOLD} max={760} /><Tag t="2004-YIL" at={14} x={930} y={735} size={48} bg={RED} color="#fff" /></>;
+    <Slam t="«SEVINCH»" at={6} x={500} y={760} size={170} color={GOLD} max={760} /><Tag t="2004-YIL" at={14} x={1050} y={735} size={48} bg={RED} color="#fff" /></>;
 };
 const Cinema: React.FC<P> = ({s, len, T}) => {
   const fr = useCurrentFrame(), at = T(s.p.at);
@@ -300,14 +300,15 @@ const Cinema: React.FC<P> = ({s, len, T}) => {
 const Player: React.FC<P> = ({s, len, T}) => {
   const fr = useCurrentFrame(), at = T(s.p.at), k = pop(fr, 15, 150), n = s.p.n, v = tw(fr, Math.max(4, at - 18), at + 10, 0, n), dec = n < 5, z = pop(fr - at - 6, 10, 200);
   return <><Bg c="#8a1a2a" b="#12101c" /><div style={{position: 'absolute', left: 90, top: 80, width: 1130, transform: `translateY(${(1 - k) * 400}px) rotate(-1deg)`}}><div style={{position: 'relative', height: 636, borderRadius: 22, overflow: 'hidden', boxShadow: '0 30px 90px #000b'}}><Cam s={s} len={len} /><div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 10, background: '#ffffff50'}}><div style={{height: 10, background: '#ff0033', width: `${10 + (fr / len) * 70}%`}} /></div></div><div style={{fontFamily: 'Montserrat', fontWeight: 800, fontSize: 42, color: PAPER, marginTop: 20}}>{s.p.name}</div></div>
-    <div style={{position: 'absolute', left: 1270, width: 600, top: 170, textAlign: 'center', fontFamily: 'Anton', color: GOLD, fontSize: dec ? 280 : 330, lineHeight: 1.1, transform: `scale(${1 + 0.08 * Math.max(0, z) * (z < 1 ? 1 : 1)})`, textShadow: '0 16px 50px #000a'}}>{dec ? v.toFixed(1).replace('.', ',') : Math.round(v)}</div>
+    <div style={{position: 'absolute', left: 1270, width: 600, top: 170, textAlign: 'center', fontFamily: 'Anton', color: GOLD, fontSize: dec ? 280 : 330, lineHeight: 1.1, transform: `scale(${1 + 0.08 * Math.max(0, z) * (z < 1 ? 1 : 1)})`, textShadow: '0 16px 50px #000a'}}>{fr < Math.max(4, at - 18) ? '' : dec ? v.toFixed(1).replace('.', ',') : Math.round(v)}</div>
+    {at > 34 ? <><Slam t={s.p.name.split(/[ ,]+/)[0].toUpperCase()} at={3} to={at - 19} x={1570} y={330} size={170} max={580} color={PAPER} /><Slam t={(s.p.name.split(/[ ,]+/)[1] ?? (dec ? 'YANGI KLIP' : 'FILMI')).toUpperCase()} at={8} to={at - 19} x={1570} y={510} size={150} max={580} color={GOLD} /></> : null}
     <Slam t="MILLION+" at={Math.max(6, at + 4)} x={1570} y={600} size={140} max={560} /><Tag t="ko‘rish · YouTube" at={at + 10} x={1570} y={690} size={38} bg="#ff0033" color="#fff" /></>;
 };
 const Pillars: React.FC<P> = ({s, T}) => {
   const fr = useCurrentFrame(), a = T(s.p.a), b = T(s.p.b), e = T(s.p.e);
   const P1 = (x: number, at: number, t: string, col: string) => {const k = pop(fr - at, 14, 120); return <g transform={`translate(${x},${(1 - k) * 900})`}><rect x={-120} y={350} width={240} height={400} fill={col} /><path d="M-60 350 V750 M0 350 V750 M60 350 V750" stroke="#0003" strokeWidth={14} /><rect x={-155} y={310} width={310} height={46} rx={8} fill={col} /><rect x={-165} y={745} width={330} height={50} rx={8} fill={col} /><text textAnchor="middle" y={288} fontFamily="Anton" fontSize={64} fill={PAPER}>{t}</text></g>;};
   const r = pop(fr - e, 13, 130);
-  return <><Bg c="#4a3a9a" /><Sv>{P1(600, a, 'ISTE’DOD', GOLD)}{P1(1320, b, 'MAXSUS TA’LIM', '#5BC8FF')}{fr > e - 2 ? <g transform={`translate(0,${(1 - r) * -500})`}><path d="M960 30 L1560 205 H360Z" fill={RED} stroke="#fff3" strokeWidth={4} /><text x={960} y={175} textAnchor="middle" fontFamily="Anton" fontSize={92} fill="#fff">AKTYORLIK</text></g> : null}</Sv></>;
+  return <><Bg c="#4a3a9a" /><Sv>{P1(600, a, 'ISTE’DOD', GOLD)}{P1(1320, b, 'MAXSUS TA’LIM', '#5BC8FF')}{fr < a - 2 ? <circle cx={960} cy={400} r={300 + fr * 2} fill="none" stroke="#ffffff22" strokeWidth={6} /> : null}{fr > e - 2 ? <g transform={`translate(0,${(1 - r) * -500})`}><path d="M960 30 L1560 205 H360Z" fill={RED} stroke="#fff3" strokeWidth={4} /><text x={960} y={175} textAnchor="middle" fontFamily="Anton" fontSize={92} fill="#fff">AKTYORLIK</text></g> : null}</Sv><Slam t="BU KASB UCHUN" at={2} to={a - 3} y={330} size={190} /><Slam t="NIMA KERAK?" at={12} to={a - 3} y={560} size={230} color={GOLD} /></>;
 };
 const DarkStage: React.FC<P> = ({s, len, T}) => {
   const fr = useCurrentFrame(), at = T(s.p.at), off = tw(fr, at - 8, at, 0, 1);
@@ -351,7 +352,7 @@ const Globe: React.FC<P> = ({s, len, T}) => {
 const Licence: React.FC<P> = ({s, T}) => {
   const fr = useCurrentFrame(), d = T(s.p.d), at = T(s.p.at), o = T(s.p.org), k = pop(fr - o + 14, 14, 110), st = tw(fr, at, at + 5, 2.8, 1), sh = fr > at && fr < at + 10 ? Math.sin(fr * 3) * 10 : 0;
   return <><Bg c="#8a1a2a" b="#160c18" /><div style={{position: 'absolute', inset: 0, transform: `translate(${sh}px,${-sh * 0.6}px)`}}>
-    <div style={{opacity: 1 - tw(fr, o - 14, o - 6)}}><Odo n="14.07.2015" at={Math.max(2, d - 10)} y={440} size={360} color={GOLD} dur={20} /></div>
+    <div style={{opacity: 1 - tw(fr, o - 14, o - 6)}}><Odo n="14.07.2015" at={3} y={440} size={360} color={GOLD} dur={Math.max(20, d)} /></div>
     {fr > o - 15 ? <div style={{position: 'absolute', left: 400, top: 80, width: 1120, height: 720, background: '#f7f0df', border: '14px solid #3a5a8a', boxSizing: 'border-box', borderRadius: 14, transform: `rotate(-1.5deg) scale(${0.6 + 0.4 * k})`, opacity: Math.min(1, k * 2), boxShadow: '0 40px 90px #000a'}}><Txt t="LITSENZIYA" x={546} y={36} size={110} font="Anton" color="#23406a" w={400} /><Txt t="«O‘ZBEKNAVO» ESTRADA BIRLASHMASI" x={546} y={186} size={34} color="#5a6a8a" />
       <div style={{position: 'absolute', left: 80, top: 280, width: 300, height: 350, overflow: 'hidden', border: '6px solid #23406a'}}><Face id={`${s.id}_0`} x={-430} y={-20} z={1.75} /></div>
       <div style={{position: 'absolute', left: 430, top: 290, fontFamily: 'Montserrat', fontWeight: 800, fontSize: 36, color: '#23406a', lineHeight: 1.75}}>Lola Yo‘ldosheva<br />Kasbi: xonanda<br />14.07.2015</div></div> : null}
