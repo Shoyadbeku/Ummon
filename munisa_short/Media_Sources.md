@@ -12,7 +12,7 @@ Kliplarning asl ovozi ishlatilmagan.
 |---|---|---|---|
 | За рулем | VAZ-2101 | https://www.youtube.com/watch?v=5lzGAix7szY | 0:01.30 (j1, manbada 330.8 s); 0:00, 0:02, 0:05 (Jiguli kesimi) |
 | Jahongir Latipov | Munisa Rizayeva bilan intervyu | https://www.youtube.com/watch?v=UUYJRCBMB7E | 0:07.30 (m1, manbada 1040.6 s); 0:56.30 (i2, manbada 5056.0 s); 1:26.10 (i3, manbada 4944.0 s); 0:51.95 (x_int, manbada 4830.0 s); 0:51.95 (x_her, manbada 4830.0 s); 0:39.80 (x_closet, manbada 1052.3 s) |
-| Munisa Rizayeva | Oka | https://www.youtube.com/watch?v=aR07an7Pl1c | 0:08.50 (k1, manbada 93.0 s); 1:02.40 (g1, manbada 105.0 s); 1:36.20 (f1, manbada 158.0 s); 1:32.45 (x_l2, manbada 47.8 s); 1:32.45 (x_l3, manbada 124.0 s); 0:00 (hook kesimi) |
+| Munisa Rizayeva | Oka | https://www.youtube.com/watch?v=aR07an7Pl1c | 0:08.50 (k1, manbada 93.0 s); 1:02.40 (g1, manbada 105.0 s); 1:36.20 (f1, manbada 165.4 s); 1:32.45 (x_l2, manbada 47.8 s); 1:32.45 (x_l3, manbada 124.0 s); 0:00 (hook kesimi) |
 | Drone Uz | Night Tashkent City | https://www.youtube.com/watch?v=pjmolZkBcVk | 0:13.00 (t1, manbada 2.0 s); 0:35.90 (t2, manbada 34.0 s) |
 | Munisa Rizayeva | Ko‘zlarim yana | https://www.youtube.com/watch?v=xoNQccKXG4o | 0:14.40 (s1, manbada 119.0 s) |
 | Munisa Rizayeva | Live 2022 | https://www.youtube.com/watch?v=JIQBTRjSY3E | 0:16.12 (s2, manbada 109.0 s); 0:25.06 (l1, manbada 62.8 s); 0:26.60 (l2, manbada 506.4 s) |
@@ -23,8 +23,8 @@ Kliplarning asl ovozi ishlatilmagan.
 | Jade and Jase | Luxury Hotel Reel | https://www.youtube.com/watch?v=cdKx1Zv3YKs | 0:33.00 (ho1, manbada 3.0 s); 0:34.20 (tu1, manbada 21.4 s) |
 | Shou biznes | Jonli ijro, Farg‘onadagi to‘y | https://www.youtube.com/watch?v=g_ITNKED5KE | 0:42.20 (w1, manbada 131.7 s) |
 | Daryo Lifestyle | To‘y reportaji | https://www.youtube.com/watch?v=kFnZtKb5Bso | 1:06.20 (wd1, manbada 88.0 s) |
-| UZGLOBAL TV | To‘y | https://www.youtube.com/watch?v=eG9FwQXCLS0 | 1:07.85 (wd2, manbada 691.6 s); 1:09.60 (wd3, manbada 759.8 s); 1:11.35 (wd4, manbada 731.0 s); 1:14.30 (b1, manbada 677.2 s); 1:16.20 (b2, manbada 740.4 s) |
-| Munisa Rizayeva | Jonim bolam | https://www.youtube.com/watch?v=Tg28luiQ_7Q | 1:22.75 (mb1, manbada 236.6 s) |
+| UZGLOBAL TV | To‘y | https://www.youtube.com/watch?v=eG9FwQXCLS0 | 1:07.85 (wd2, manbada 691.6 s); 1:09.60 (wd3, manbada 783.9 s); 1:11.35 (wd4, manbada 731.0 s); 1:14.30 (b1, manbada 677.2 s); 1:16.20 (b2, manbada 740.2 s) |
+| Munisa Rizayeva | Jonim bolam | https://www.youtube.com/watch?v=Tg28luiQ_7Q | 1:22.75 (mb1, manbada 234.9 s) |
 | Munisa Rizayeva | Yangi yil ertagi 2018 | https://www.youtube.com/watch?v=8ZIw539zbXs | 1:34 (tojli kesim, video muqovasi) |
 
 Mehmonxona kadrlari (0:33–0:35.9) Munisaning mehmonxonasi emas, ekranda “Illyustrativ kadr” deb yozilgan. Jiguli ham uning shaxsiy mashinasi emas, shu rusumdagi avtomobil.
