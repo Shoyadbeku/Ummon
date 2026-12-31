@@ -226,6 +226,7 @@ mix = voice + bed
 mix *= 0.95 / max(np.abs(mix).max(), 1e-6)  # plain gain only: the narration is never compressed here
 fade = int(0.05 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
 pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
+# note: write stereo before yakunla.sh (pan=stereo|c0=c0|c1=c0), otherwise ffmpeg drops the level by 3 dB
 with wave.open(os.environ["OUT"], "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
 print("ok", len(pcm) / SR)
