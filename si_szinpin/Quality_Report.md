@@ -48,3 +48,7 @@ Ikki bosqichda ko‘z bilan ko‘rildi: render oldidan sahnalarning nazorat kadr
 | Bolgariya aholisi ≈ 6,4 mln (ekrandagi taqqos) | Qo‘shimcha tekshirilmagan |
 
 Tasdiqlangan: 2018-yilgi ovoz berish (2958/2/3), 7,9 mln jazolangan (rasmiy ma’lumot), 33 kishi va 16 harbiy, Chjan Yusya ishi sanalari, Aramco 29,4 mlrd, 98,99 mln (Xitoy mezoni bo‘yicha).
+
+## Subtitrsiz variant
+
+`Final_YouTube_Video_16x9_subtitrsiz.mp4`: xuddi shu film, faqat pastdagi ovoz matni yo‘q. 1920×1080, 30 fps, H.264 High 4.1, 373 MB, −13,9 LUFS, ovoz sinxroni farqi ko‘pi bilan 0,1 ms. 146 sahnaning har biridan bittadan kadr ko‘rildi. 05:51–05:52 da «Eng boy» sahnasi 1,5 soniya deyarli qimirlamay turadi.
