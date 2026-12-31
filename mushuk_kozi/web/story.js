@@ -77,7 +77,7 @@ const CAMS = {
   laugh: [ { f: 311, pos: [200.6, 1.55, 4.4], look: [200, 1.55, 0], fov: 50, roll: -4 }, { f: 335, pos: [200.1, 1.6, 5.3], look: [200, 1.5, 0], fov: 53, roll: 1 }, { f: 364, pos: [199.8, 1.65, 5.6], look: [200, 1.45, 0], fov: 53, roll: 3 } ],
   truck: [ { f: 365, pos: [300.6, 0.75, 3.6], look: [300.05, 1.1, -6], fov: 50, roll: -3 }, { f: 410, pos: [300.45, 0.5, 3.5], look: [300.05, 1.6, -6], fov: 54, roll: 2 }, { f: 426, pos: [300.35, 0.4, 3.6], look: [300.05, 1.9, -4], fov: 62, roll: 6 } ],
   crush: [ { f: 427, pos: [403.4, 2.0, 6.6], look: [400, 1.1, 0], fov: 48, roll: 3 }, { f: 452, pos: [402.4, 1.6, 6.0], look: [400, 0.8, 0], fov: 46, roll: 0 }, { f: 476, pos: [401.6, 2.3, 5.2], look: [400, 0.4, 0], fov: 42, roll: -4 } ],
-  nod: [ { f: 477, pos: [200.3, 1.6, 4.0], look: [200, 1.6, 0], fov: 47, roll: 3 }, { f: 498, pos: [199.9, 1.62, 3.5], look: [200, 1.62, 0], fov: 46, roll: -2 } ],
+  nod: [ { f: 477, pos: [200.2, 1.6, 5.0], look: [200, 1.6, 0], fov: 50, roll: 3 }, { f: 498, pos: [199.95, 1.62, 4.6], look: [200, 1.62, 0], fov: 50, roll: -2 } ],
   but: [ { f: 499, pos: [100.25, 1.5, 3.6], look: [100, 1.5, 0], fov: 44, roll: -5 }, { f: 535, pos: [99.95, 1.52, 2.9], look: [100, 1.5, 0], fov: 42, roll: 2 } ],
   parts: [ { f: 536, pos: [501.6, 1.9, 5.2], look: [500, 1.2, 0], fov: 46, roll: 4 }, { f: 568, pos: [499.2, 2.0, 5.6], look: [500, 1.3, 0], fov: 48, roll: -2 }, { f: 583, pos: [498.8, 1.7, 4.6], look: [500, 0.9, 0], fov: 44, roll: -3 } ],
   press: [ { f: 584, pos: [403.6, 1.9, 6.6], look: [400.1, 0.9, 0], fov: 48, roll: -3 }, { f: 622, pos: [402.9, 1.25, 5.0], look: [400, 0.65, 0], fov: 46, roll: 0 }, { f: 664, pos: [401.8, 0.95, 4.9], look: [400, 0.5, 0], fov: 42, roll: 3 } ],
@@ -98,7 +98,7 @@ export const camAt = (f) => { const S = shotAt(f); let c, F;
   else { c = keyed(CAMS[S.id], f); F = FOCUS[S.id]; }
   c.pos = [c.pos[0] + 0.012 * Math.sin(f * 0.13), c.pos[1] + 0.010 * Math.sin(f * 0.17 + 1), c.pos[2]]; c.roll = c.roll || 0;
   for (const k of KICKS) { const d = f - k.f; if (d >= 0 && d < 8 && shotAt(k.f) === S) { const s = (d % 2 ? -1 : 1) * k.a * (1 - d / 8); c.look = [c.look[0], c.look[1] + s * 2, c.look[2]]; c.roll += s * 22; } }
-  c.flash = Math.max(f >= 906 && f < 911 ? 0.22 * (1 - (f - 906) / 5) : 0, ...SHOTS.slice(1).map((s) => (f >= s.a && f < s.a + 2 ? 0.07 * (1 - (f - s.a) / 2) : 0)));
+  c.flash = Math.max(f >= 906 && f < 911 ? 0.22 * (1 - (f - 906) / 5) : 0, 0);
   c.F = F; c.shadowAt = [F[0], 0, F[2]]; return c; };
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 export const dofAt = (f) => { const S = shotAt(f), C = camAt(f); return { focus: dist(C.pos, C.F), cinf: { road: 7, shop: 9, office: 9, macro: 12, parts: 0, day: 6, curve: 0 }[S.set] * (S.id === 'crash' || S.id === 'middle' ? 0 : 1), near: 0.12 }; };
@@ -180,7 +180,7 @@ export const fxAt = (f, T) => { const S = shotAt(f), out = [];
   if (S.id === 'hook') for (let i = 0; i < 6; i++) puff(-8 + i * 7, i % 2 ? 0.9 : -0.9, -0.2, hookZ(f) - 1.2, 0.7, 14);
   if (S.id === 'plant') [275, 282, 289, 296, 303].forEach((a, i) => { puff(a, 0, -0.25, -4.7 - i * 1.7, 0.55, 14); });
   if (S.id === 'dome') { burst(197, 100, 0.75, 0.75, 0.55, 9); burst(213, 100, 0.75, 0.75, 0.45, 9); }
-  if (S.id === 'balls') [[252, -0.1], [258, 0.1]].forEach(([a, x]) => burst(a, 100 + x, 1.0, 1.4, 0.22, 10, 'glint'));
+  if (S.id === 'balls') [[252, -0.1], [258, 0.1]].forEach(([a, x]) => burst(a, 100 + x, 1.12, 1.4, 0.22, 10, 'glint'));
   if (S.id === 'crush') { at(400.15, 0.95, 1.3, 1.35, (x, y, z, s) => burst(451, x, y, z, s, 10)); puff(452, 399, 0, 1.0, 1.6, 20); puff(454, 401, 0, 1.0, 1.6, 20); }
   if (S.id === 'parts') at(500, 0.8, 0.8, 2, (x, y, z, s) => burst(576, x, y, z, s, 0));
   if (S.id === 'wipe') [[719, -0.33], [725, 0.33], [732, -0.2], [738, 0.4]].forEach(([a, x], i) => at(400 + x + 0.1, 0.45 + (i % 2) * 0.05, 1.0, 0.5, (X, Y, Z, s) => burst(a, X, Y, Z, s, 12, 'glint')));
