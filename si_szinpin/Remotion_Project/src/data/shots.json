@@ -1,0 +1,2356 @@
+[
+{
+"t": 0,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 34.0,
+"txt": "G‘ORDA UXLAGAN BOLA",
+"tr": "none",
+"why": "Lyantszyaxedagi g‘or uy ichi",
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"i": 0,
+"f": 0,
+"d": 56,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 1.85,
+"k": "g",
+"name": "Hero",
+"desc": "Si qirqimi, orqasida ulkan «XITOY» yozuvi",
+"tr": "flash",
+"label": "Kadr: China News Service / YouTube · 2022",
+"i": 1,
+"f": 56,
+"d": 86
+},
+{
+"t": 4.75,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 577.6,
+"txt": "«XALQ DUSHMANINING O‘G‘LI»",
+"big": "13 yosh",
+"st": "stamp",
+"tr": "whip",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"why": "Madaniy inqilob olomoni, 1968",
+"i": 2,
+"f": 142,
+"d": 111,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 8.45,
+"k": "g",
+"name": "MapVillage",
+"desc": "Pekin → Lyantszyaxe yo‘li",
+"v": 0,
+"tr": "zoom",
+"i": 3,
+"f": 253,
+"d": 89
+},
+{
+"t": 11.4,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 92.4,
+"txt": "G‘OR UYI",
+"big": "7 yil",
+"tr": "flash",
+"why": "O‘sha qishloqdagi g‘or uy",
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"i": 4,
+"f": 342,
+"d": 63,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 13.5,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 50.1,
+"txt": "",
+"tr": "none",
+"why": "G‘ordagi sopol to‘shak (kan)",
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"i": 5,
+"f": 405,
+"d": 60,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 15.5,
+"k": "clip",
+"src": "fxw7FFvKMJ4",
+"at": 32.2,
+"txt": "",
+"tr": "none",
+"crop": [
+0,
+0,
+1,
+0.88
+],
+"why": "Yosh Si Szinpinning qishloqdagi surati",
+"still": 1,
+"i": 6,
+"f": 465,
+"d": 51,
+"label": "Manba: CGTN America / YouTube"
+},
+{
+"t": 17.2,
+"k": "clip",
+"src": "nd9Ke_qWZXo",
+"at": 23.5,
+"txt": "OTASI",
+"card": "R",
+"crop": [
+0,
+0.125,
+1,
+0.7
+],
+"tr": "zoom",
+"why": "Si va otasi Si Chjunsyun surati",
+"still": 1,
+"i": 7,
+"f": 516,
+"d": 106,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 20.75,
+"k": "g",
+"name": "Forms",
+"desc": "Partiyaga arizalar, ustiga «RAD ETILDI» muhri",
+"n": 2,
+"at": [
+124,
+199
+],
+"tr": "whip",
+"ill": 1,
+"i": 8,
+"f": 622,
+"d": 228
+},
+{
+"t": 28.35,
+"k": "clip",
+"src": "NgADNaYPMWo",
+"at": 34.5,
+"txt": "PARTIYA",
+"tr": "flash",
+"why": "KXKP 20-qurultoyi",
+"crop": [
+0,
+0,
+1,
+0.87
+],
+"i": 9,
+"f": 850,
+"d": 59,
+"label": "Manba: CCTV · China News Service / YouTube · 2022"
+},
+{
+"t": 30.3,
+"k": "clip",
+"src": "nG14Ns_3VI0",
+"at": 96,
+"txt": "ARMIYA",
+"tr": "whip",
+"why": "2019-yilgi parad qo‘shinlari",
+"i": 10,
+"f": 909,
+"d": 78,
+"label": "Manba: China News Service / YouTube · 2019"
+},
+{
+"t": 32.9,
+"k": "clip",
+"src": "nG14Ns_3VI0",
+"at": 156,
+"txt": "ODAM",
+"count": [
+0,
+1.4,
+1,
+" mlrd"
+],
+"tr": "whip",
+"why": "Tyananmendagi xalq, 2019",
+"i": 11,
+"f": 987,
+"d": 109,
+"label": "Manba: China News Service / YouTube · 2019"
+},
+{
+"t": 36.55,
+"k": "clip",
+"src": "yIfxqaDsnmk",
+"at": 34.0,
+"txt": "SI SZINPIN",
+"st": "title",
+"tr": "flash",
+"why": "Si zalga kirib kelmoqda",
+"i": 12,
+"f": 1096,
+"d": 80,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 39.2,
+"k": "clip",
+"src": "yIfxqaDsnmk",
+"at": 76.5,
+"txt": "QANDAY KELGANI EMAS",
+"tr": "none",
+"why": "Siyosiy byuro doimiy qo‘mitasi",
+"i": 13,
+"f": 1176,
+"d": 117,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 43.1,
+"k": "g",
+"name": "Board",
+"desc": "Tergov taxtasi: raqiblar, keyin do‘st surati ham o‘chiriladi",
+"v": 0,
+"at": [
+87,
+153,
+177
+],
+"tr": "zoom",
+"label": "Portretlar: Al Jazeera · CCTV+ · IBTimes UK · China News Service / YouTube",
+"i": 14,
+"f": 1293,
+"d": 213
+},
+{
+"t": 50.2,
+"k": "clip",
+"src": "nd9Ke_qWZXo",
+"at": 11.8,
+"txt": "JAVOB — BOLALIGIDA",
+"card": "L",
+"crop": [
+0,
+0.125,
+1,
+0.7
+],
+"tr": "zoom",
+"why": "Si oilasi, 1960",
+"still": 1,
+"i": 15,
+"f": 1506,
+"d": 105,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 53.7,
+"k": "g",
+"name": "YearMap",
+"desc": "1953-yil, Pekin",
+"year": 1953,
+"ch": "1 · Bolalik",
+"tr": "flash",
+"i": 16,
+"f": 1611,
+"d": 99
+},
+{
+"t": 57.0,
+"k": "clip",
+"src": "DsWpaDKx-dc",
+"at": 103.8,
+"txt": "1958-yil surati",
+"st": "note",
+"card": "R",
+"crop": [
+0.21,
+0.05,
+0.58,
+0.75
+],
+"tr": "zoom",
+"why": "Kichik Si otasi bilan",
+"still": 1,
+"i": 17,
+"f": 1710,
+"d": 54,
+"label": "Manba: 罕见历史资料大全库 / YouTube"
+},
+{
+"t": 58.8,
+"k": "clip",
+"src": "DsWpaDKx-dc",
+"at": 7,
+"txt": "Si Chjunsyun|Otasi · inqilob qahramoni",
+"st": "l3",
+"card": "R",
+"crop": [
+0.02,
+0.0,
+0.96,
+0.84
+],
+"tr": "zoom",
+"why": "Si Chjunsyun arxivi, 1980-yillar",
+"i": 18,
+"f": 1764,
+"d": 156,
+"label": "Manba: 罕见历史资料大全库 / YouTube"
+},
+{
+"t": 64.0,
+"k": "clip",
+"src": "DsWpaDKx-dc",
+"at": 110.2,
+"txt": "HUKMDORLAR FARZANDLARI",
+"card": "L",
+"crop": [
+0.24,
+0.02,
+0.52,
+0.78
+],
+"tr": "zoom",
+"why": "Si oilasi, 1959",
+"still": 1,
+"i": 19,
+"f": 1920,
+"d": 99,
+"label": "Manba: 罕见历史资料大全库 / YouTube"
+},
+{
+"t": 67.3,
+"k": "clip",
+"src": "nd9Ke_qWZXo",
+"at": 5.6,
+"txt": "QATTIQQO‘L OTA",
+"card": "R",
+"crop": [
+0,
+0.125,
+1,
+0.56
+],
+"tr": "whip",
+"why": "Si otasining talabchanligi haqida gapirmoqda",
+"i": 20,
+"f": 2019,
+"d": 87,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 70.2,
+"k": "g",
+"name": "Shoe",
+"desc": "Gulli poyabzal qora rangga bo‘yaladi",
+"tr": "zoom",
+"ill": 1,
+"i": 21,
+"f": 2106,
+"d": 183
+},
+{
+"t": 76.3,
+"k": "g",
+"name": "Collapse",
+"desc": "1962: oila surati darz ketib quladi",
+"tr": "flash",
+"label": "Foto: China News Service / YouTube · 1960",
+"i": 22,
+"f": 2289,
+"d": 126
+},
+{
+"t": 80.5,
+"k": "clip",
+"src": "mWO0QmgtJH0",
+"at": 58,
+"txt": "MAO SZEDUN",
+"crop": [
+0.02,
+0.12,
+0.94,
+0.7
+],
+"tr": "whip",
+"why": "Mao Szedun, 1966",
+"i": 23,
+"f": 2415,
+"d": 48,
+"label": "Manba: 罕见历史资料大全库 / YouTube · 1966"
+},
+{
+"t": 82.1,
+"k": "g",
+"name": "Book",
+"desc": "«Lyu Chjidan» romani shubha ostida",
+"tr": "zoom",
+"ill": 1,
+"i": 24,
+"f": 2463,
+"d": 137
+},
+{
+"t": 86.65,
+"k": "g",
+"name": "Removed",
+"desc": "Rahbariyatdan ota surati olib tashlanadi",
+"tr": "whip",
+"ill": 1,
+"i": 25,
+"f": 2600,
+"d": 73
+},
+{
+"t": 89.1,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 520,
+"txt": "TA’QIB",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"tr": "none",
+"why": "Ommaviy qoralash yig‘ini, 1968",
+"i": 26,
+"f": 2673,
+"d": 93,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 92.2,
+"k": "clip",
+"src": "mWO0QmgtJH0",
+"at": 1,
+"txt": "MADANIY INQILOB",
+"big": "1966",
+"crop": [
+0.1,
+0.16,
+0.8,
+0.62
+],
+"tr": "flash",
+"why": "Qizil gvardiyachilar mitingi",
+"i": 27,
+"f": 2766,
+"d": 81,
+"label": "Manba: 罕见历史资料大全库 / YouTube · 1966"
+},
+{
+"t": 94.9,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 182,
+"txt": "O‘QITUVCHI",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"tr": "whip",
+"why": "Qoralash mitingi ishtirokchisi",
+"i": 28,
+"f": 2847,
+"d": 51,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 96.6,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 575.2,
+"txt": "QO‘SHNI",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"tr": "whip",
+"why": "Miting olomoni",
+"i": 29,
+"f": 2898,
+"d": 40,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 97.95,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 588.7,
+"txt": "HATTO OTA-ONA",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"tr": "whip",
+"why": "Ko‘cha kurashi",
+"i": 30,
+"f": 2938,
+"d": 71,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 100.3,
+"k": "clip",
+"src": "nd9Ke_qWZXo",
+"at": 12.1,
+"txt": "NISHON",
+"card": "C",
+"target": 1,
+"crop": [
+0,
+0.125,
+1,
+0.7
+],
+"tr": "zoom",
+"why": "Si oilasi, 1960",
+"still": 1,
+"i": 31,
+"f": 3009,
+"d": 66,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 102.5,
+"k": "g",
+"name": "Memorial",
+"desc": "Si Xepin: deraza chirog‘i o‘chadi",
+"tr": "none",
+"ill": 1,
+"i": 32,
+"f": 3075,
+"d": 114
+},
+{
+"t": 106.3,
+"k": "g",
+"name": "BlackList",
+"desc": "Maktab «qora ro‘yxati»",
+"tr": "whip",
+"ill": 1,
+"i": 33,
+"f": 3189,
+"d": 123
+},
+{
+"t": 110.4,
+"k": "g",
+"name": "Fork",
+"desc": "Ikki yo‘l: nafrat yoki cho‘qqi",
+"at": [
+81,
+165
+],
+"tr": "zoom",
+"i": 34,
+"f": 3312,
+"d": 318
+},
+{
+"t": 121.0,
+"k": "g",
+"name": "MapVillage",
+"desc": "1969: Pekindan Lyantszyaxega",
+"v": 1,
+"ch": "2 · G‘or",
+"tr": "flash",
+"i": 35,
+"f": 3630,
+"d": 170
+},
+{
+"t": 126.65,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 5.2,
+"txt": "",
+"tr": "zoom",
+"why": "Shensi lyoss tog‘lari",
+"crop": [
+0,
+0,
+0.79,
+0.84
+],
+"i": 36,
+"f": 3800,
+"d": 52,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 128.4,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 95.0,
+"txt": "G‘OR UYLAR",
+"tr": "none",
+"why": "Lyantszyaxe g‘or uylari, 2017",
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"i": 37,
+"f": 3852,
+"d": 70,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 130.75,
+"k": "clip",
+"src": "fxw7FFvKMJ4",
+"at": 136.5,
+"txt": "CHIDAY OLMADI",
+"crop": [
+0,
+0,
+1,
+0.88
+],
+"tr": "none",
+"why": "G‘or ichi",
+"i": 38,
+"f": 3922,
+"d": 64,
+"label": "Manba: CGTN America / YouTube"
+},
+{
+"t": 132.85,
+"k": "g",
+"name": "MapVillage",
+"desc": "Pekinga qochish va ortga qaytarilish",
+"v": 2,
+"tr": "whip",
+"i": 39,
+"f": 3986,
+"d": 133
+},
+{
+"t": 137.3,
+"k": "clip",
+"src": "fxw7FFvKMJ4",
+"at": 21.6,
+"txt": "IKKINCHI SAFAR",
+"crop": [
+0,
+0,
+1,
+0.88
+],
+"tr": "flash",
+"why": "Yoshlar surati, Si ham bor",
+"still": 1,
+"i": 40,
+"f": 4119,
+"d": 84,
+"label": "Manba: CGTN America / YouTube"
+},
+{
+"t": 140.1,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 113.2,
+"txt": "TO‘G‘ON QURDI",
+"tr": "none",
+"why": "O‘sha loyqa to‘g‘oni",
+"crop": [
+0,
+0,
+0.79,
+0.84
+],
+"i": 41,
+"f": 4203,
+"d": 69,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 142.4,
+"k": "clip",
+"src": "fxw7FFvKMJ4",
+"at": 61,
+"txt": "KITOB O‘QIDI",
+"crop": [
+0,
+0,
+1,
+0.88
+],
+"tr": "whip",
+"why": "Muzeydagi o‘sha davr kitoblari",
+"i": 42,
+"f": 4272,
+"d": 48,
+"label": "Manba: CGTN America / YouTube"
+},
+{
+"t": 144.0,
+"k": "g",
+"name": "Forms",
+"desc": "Kamida sakkiz marta rad etilgan ariza",
+"n": 8,
+"at": [
+84
+],
+"tr": "whip",
+"ill": 1,
+"i": 43,
+"f": 4320,
+"d": 166
+},
+{
+"t": 149.55,
+"k": "g",
+"name": "Accepted",
+"desc": "1974: «QABUL QILINDI»",
+"tr": "flash",
+"ill": 1,
+"i": 44,
+"f": 4486,
+"d": 110
+},
+{
+"t": 153.2,
+"k": "clip",
+"src": "FZl7VBLah40",
+"at": 138,
+"txt": "QISHLOQ PARTIYA RAHBARI",
+"tr": "zoom",
+"why": "Si qishloqdoshlari bilan arxiv surati",
+"still": 1,
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"i": 45,
+"f": 4596,
+"d": 96,
+"label": "Manba: CGTN / YouTube"
+},
+{
+"t": 156.4,
+"k": "clip",
+"src": "ZyF-WtKRfXE",
+"at": 23,
+"txt": "AFSONA",
+"tr": "none",
+"why": "Lyantszyaxe muzeyi",
+"i": 46,
+"f": 4692,
+"d": 57,
+"label": "Manba: Al Jazeera English / YouTube · 2017"
+},
+{
+"t": 158.3,
+"k": "clip",
+"src": "ZyF-WtKRfXE",
+"at": 35,
+"txt": "",
+"tr": "none",
+"why": "Ziyoratchilar bayroq bilan",
+"i": 47,
+"f": 4749,
+"d": 57,
+"label": "Manba: Al Jazeera English / YouTube · 2017"
+},
+{
+"t": 160.2,
+"k": "clip",
+"src": "ZyF-WtKRfXE",
+"at": 114.2,
+"txt": "ZIYORATGOH",
+"tr": "whip",
+"why": "Ziyoratchilar oqimi",
+"i": 48,
+"f": 4806,
+"d": 56,
+"label": "Manba: Al Jazeera English / YouTube · 2017"
+},
+{
+"t": 162.05,
+"k": "clip",
+"src": "fxw7FFvKMJ4",
+"at": 50.3,
+"txt": "RASMIY TALQIN: BEZATILGANMI?",
+"still": 1,
+"crop": [
+0,
+0,
+1,
+0.88
+],
+"tr": "none",
+"why": "«Si Szinpinning yetti yili» rasmiy kitobi",
+"i": 49,
+"f": 4862,
+"d": 115,
+"label": "Manba: CGTN America / YouTube"
+},
+{
+"t": 165.9,
+"k": "clip",
+"src": "a0mT6DBx6KE",
+"at": 3.5,
+"txt": "HAQIQAT",
+"big": "7 yil",
+"crop": [
+0.1,
+0.0,
+0.8,
+0.84
+],
+"tr": "flash",
+"why": "Lyantszyaxe g‘or uyi",
+"i": 50,
+"f": 4977,
+"d": 135,
+"label": "Manba: New China TV / YouTube · 2015"
+},
+{
+"t": 170.4,
+"k": "clip",
+"src": "nd9Ke_qWZXo",
+"at": 20,
+"txt": "OTASI OQLANDI|1978-yil: Si otasi bilan Guandunda",
+"st": "l3",
+"card": "R",
+"crop": [
+0,
+0.25,
+1,
+0.41
+],
+"tr": "zoom",
+"why": "1978-yilgi surat",
+"still": 1,
+"i": 51,
+"f": 5112,
+"d": 128,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 174.65,
+"k": "g",
+"name": "Ladder",
+"desc": "Karyera zinasi 1982–2008",
+"tr": "whip",
+"i": 52,
+"f": 5240,
+"d": 188
+},
+{
+"t": 180.95,
+"k": "g",
+"name": "MapIowa",
+"desc": "1985: Xitoydan Ayovaga",
+"ch": "3 · Ayova",
+"tr": "flash",
+"i": 53,
+"f": 5428,
+"d": 161
+},
+{
+"t": 186.3,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 0.3,
+"txt": "MASKATIN, AYOVA",
+"tr": "zoom",
+"why": "Si tunagan uyning o‘zi",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 54,
+"f": 5589,
+"d": 87,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 189.2,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 18.5,
+"txt": "TALABANING XONASI",
+"tr": "none",
+"why": "O‘sha yotoqxona",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 55,
+"f": 5676,
+"d": 66,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 191.4,
+"k": "g",
+"name": "Wallpaper",
+"desc": "Futbol gulqog‘ozi va kosmik o‘yinchoqlar (illyustratsiya)",
+"tr": "zoom",
+"ill": 1,
+"i": 56,
+"f": 5742,
+"d": 158
+},
+{
+"t": 196.65,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 25.4,
+"txt": "ODDIY MEHMON",
+"big": "1985",
+"tr": "flash",
+"why": "1985-yilgi delegatsiya surati",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 57,
+"f": 5900,
+"d": 86,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 199.55,
+"k": "clip",
+"src": "LK12dOUN-ps",
+"at": 33.9,
+"txt": "27 YIL O‘TIB",
+"big": "2012",
+"crop": [
+0,
+0,
+1,
+0.76
+],
+"tr": "flash",
+"why": "Si va Obama, 2012-yil fevral",
+"i": 58,
+"f": 5986,
+"d": 82,
+"label": "Manba: CNN / YouTube · 2012"
+},
+{
+"t": 202.25,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 31.4,
+"txt": "",
+"tr": "none",
+"why": "Ayovaga qaytish, 2012",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 59,
+"f": 6068,
+"d": 106,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 205.8,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 52,
+"txt": "CHOY USTIDA",
+"tr": "none",
+"why": "Maskatindagi o‘sha uchrashuv",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 60,
+"f": 6174,
+"d": 82,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 208.55,
+"k": "clip",
+"src": "nKc0-QoJhNs",
+"at": 45.6,
+"txt": "YUMSHOQ? KELISHUVCHAN?",
+"tr": "zoom",
+"why": "Si mezbonlar bilan, 2012",
+"crop": [
+0,
+0,
+1,
+0.79
+],
+"i": 61,
+"f": 6256,
+"d": 98,
+"label": "Manba: South China Morning Post / YouTube · 2020"
+},
+{
+"t": 211.8,
+"k": "clip",
+"src": "LK12dOUN-ps",
+"at": 28.7,
+"txt": "",
+"crop": [
+0,
+0,
+1,
+0.76
+],
+"tr": "none",
+"why": "Si vitse-prezident paytida",
+"i": 62,
+"f": 6354,
+"d": 126,
+"label": "Manba: CNN / YouTube · 2012"
+},
+{
+"t": 216.0,
+"k": "g",
+"name": "CaseFile",
+"desc": "2012: detektiv ish papkasi",
+"ch": "4 · Raqiblar",
+"tr": "flash",
+"i": 63,
+"f": 6480,
+"d": 202
+},
+{
+"t": 222.75,
+"k": "clip",
+"src": "ccbAUPpj2Dk",
+"at": 35.3,
+"txt": "Van Litszyun|Chuntsinning sobiq politsiya boshlig‘i",
+"st": "l3",
+"crop": [
+0,
+0,
+1,
+0.82
+],
+"tr": "zoom",
+"why": "Van Litszyun sudda, 2012",
+"i": 64,
+"f": 6682,
+"d": 107,
+"label": "Manba: IBTimes UK / YouTube · 2012"
+},
+{
+"t": 226.3,
+"k": "clip",
+"src": "tIaSWl0rVkI",
+"at": 10.6,
+"txt": "AQSH KONSULLIGI, CHENDU",
+"crop": [
+0,
+0.0,
+1,
+0.84
+],
+"tr": "whip",
+"why": "AQShning Chendudagi konsulligi",
+"i": 65,
+"f": 6789,
+"d": 83,
+"label": "Manba: Bloomberg News / YouTube · 2020"
+},
+{
+"t": 229.05,
+"k": "clip",
+"src": "tIaSWl0rVkI",
+"at": 29.4,
+"txt": "DAHSHATLI SIR",
+"crop": [
+0,
+0.0,
+1,
+0.84
+],
+"tr": "none",
+"why": "Konsullik darvozasi",
+"i": 66,
+"f": 6872,
+"d": 84,
+"label": "Manba: Bloomberg News / YouTube · 2020"
+},
+{
+"t": 231.85,
+"k": "clip",
+"src": "MwagWNT4gTw",
+"at": 70.3,
+"txt": "Bo Silay va Gu Kaylay|Shahar partiya rahbari va rafiqasi",
+"st": "l3",
+"tr": "flash",
+"why": "Bo Silay va rafiqasi surati",
+"i": 67,
+"f": 6956,
+"d": 85,
+"label": "Manba: Al Jazeera English / YouTube · 2013"
+},
+{
+"t": 234.7,
+"k": "clip",
+"src": "MwagWNT4gTw",
+"at": 61.8,
+"txt": "Gu Kaylay|Britaniyalik Nil Xeyvudni o‘ldirganlikda aybdor deb topilgan, 2012",
+"st": "l3",
+"tr": "whip",
+"why": "Gu Kaylay sudda, 2012",
+"i": 68,
+"f": 7041,
+"d": 93,
+"label": "Manba: Al Jazeera English / YouTube · 2013"
+},
+{
+"t": 237.8,
+"k": "clip",
+"src": "MwagWNT4gTw",
+"at": 52.4,
+"txt": "YORQIN RAQIB",
+"tr": "zoom",
+"why": "Bo Silay parlament majlisida",
+"i": 69,
+"f": 7134,
+"d": 130,
+"label": "Manba: Al Jazeera English / YouTube · 2013"
+},
+{
+"t": 242.15,
+"k": "clip",
+"src": "lbV1hdirlGU",
+"at": 114.0,
+"txt": "BIR ZUMDA YO‘Q",
+"tr": "whip",
+"why": "Bo Silay sudda, 2013",
+"i": 70,
+"f": 7264,
+"d": 66,
+"label": "Manba: The Telegraph / YouTube · 2013"
+},
+{
+"t": 244.35,
+"k": "clip",
+"src": "MwagWNT4gTw",
+"at": 17.6,
+"txt": "UMRBOD QAMOQ",
+"st": "stamp",
+"tr": "flash",
+"why": "Bo Silay hukmni eshitmoqda",
+"i": 71,
+"f": 7330,
+"d": 70,
+"label": "Manba: Al Jazeera English / YouTube · 2013"
+},
+{
+"t": 246.65,
+"k": "g",
+"name": "Hero",
+"desc": "2012-yil noyabr: Si partiya rahbari",
+"v": 1,
+"tr": "flash",
+"label": "Kadr: China News Service / YouTube · 2022",
+"i": 72,
+"f": 7400,
+"d": 162
+},
+{
+"t": 252.05,
+"k": "clip",
+"src": "2NpgdmvardU",
+"at": 4,
+"txt": "«YO‘LBARS HAM, PASHSHA HAM»",
+"tr": "zoom",
+"why": "Si korrupsiya haqida nutq so‘zlamoqda, 2022",
+"i": 73,
+"f": 7562,
+"d": 120,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 256.05,
+"k": "g",
+"name": "TigerFly",
+"desc": "Ulkan «YO‘LBARSLAR» va uchayotgan pashshalar",
+"at": [
+70
+],
+"tr": "whip",
+"i": 74,
+"f": 7682,
+"d": 140
+},
+{
+"t": 260.75,
+"k": "clip",
+"src": "2NpgdmvardU",
+"at": 43.2,
+"txt": "NAVBATDAGI SHIOR?",
+"tr": "none",
+"why": "Qurultoy zali",
+"i": 75,
+"f": 7822,
+"d": 101,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 264.1,
+"k": "clip",
+"src": "CzGm1F00ppY",
+"at": 2.5,
+"txt": "Chjou Yunkan|Sobiq xavfsizlik rahbari · umrbod qamoq, 2015",
+"st": "l3",
+"crop": [
+0.12,
+0,
+0.76,
+0.8
+],
+"tr": "flash",
+"why": "Chjou Yunkan sudi",
+"i": 76,
+"f": 7923,
+"d": 117,
+"label": "Manba: CCTV Video News Agency / YouTube · 2015"
+},
+{
+"t": 268.0,
+"k": "clip",
+"src": "CzGm1F00ppY",
+"at": 73.0,
+"txt": "",
+"crop": [
+0.12,
+0,
+0.76,
+0.8
+],
+"tr": "none",
+"why": "Chjou Yunkan yirik plan",
+"i": 77,
+"f": 8040,
+"d": 114,
+"label": "Manba: CCTV Video News Agency / YouTube · 2015"
+},
+{
+"t": 271.8,
+"k": "clip",
+"src": "CzGm1F00ppY",
+"at": 84,
+"txt": "ILGARI HECH KIM TEGMAGAN",
+"crop": [
+0.12,
+0,
+0.76,
+0.8
+],
+"tr": "none",
+"why": "Hukm o‘qilmoqda",
+"i": 78,
+"f": 8154,
+"d": 118,
+"label": "Manba: CCTV Video News Agency / YouTube · 2015"
+},
+{
+"t": 275.75,
+"k": "g",
+"name": "Count79",
+"desc": "7,9 mln jazolangan: nuqtalar maydoni",
+"at": [
+202
+],
+"tr": "flash",
+"i": 79,
+"f": 8272,
+"d": 300
+},
+{
+"t": 285.75,
+"k": "g",
+"name": "Scales",
+"desc": "Tarozi: tarafdorlar fikri",
+"v": 0,
+"tr": "zoom",
+"i": 80,
+"f": 8572,
+"d": 204
+},
+{
+"t": 292.55,
+"k": "clip",
+"src": "MwagWNT4gTw",
+"at": 34.5,
+"txt": "NEGA AYNAN RAQIBLAR?",
+"tr": "whip",
+"why": "Bo Silay sudda",
+"i": 81,
+"f": 8776,
+"d": 76,
+"label": "Manba: Al Jazeera English / YouTube · 2013"
+},
+{
+"t": 295.05,
+"k": "clip",
+"src": "CzGm1F00ppY",
+"at": 91.1,
+"txt": "",
+"crop": [
+0.12,
+0,
+0.76,
+0.8
+],
+"tr": "whip",
+"why": "Chjou Yunkan",
+"i": 82,
+"f": 8852,
+"d": 94,
+"label": "Manba: CCTV Video News Agency / YouTube · 2015"
+},
+{
+"t": 298.2,
+"k": "g",
+"name": "Scales",
+"desc": "Tarozi muvozanatga keladi",
+"v": 1,
+"tr": "zoom",
+"i": 83,
+"f": 8946,
+"d": 102
+},
+{
+"t": 301.6,
+"k": "clip",
+"src": "fhtZdzxZbEM",
+"at": 27.6,
+"txt": "YANA BIR DEVOR",
+"big": "2018",
+"ch": "5 · Devor",
+"tr": "flash",
+"why": "Deputatlar parlamentga kirmoqda, 2018",
+"i": 84,
+"f": 9048,
+"d": 112,
+"label": "Manba: Al Jazeera English / YouTube · 2018"
+},
+{
+"t": 305.35,
+"k": "g",
+"name": "Terms",
+"desc": "Ikki muddat devori buziladi",
+"at": [
+265
+],
+"tr": "zoom",
+"i": 85,
+"f": 9160,
+"d": 310
+},
+{
+"t": 315.65,
+"k": "clip",
+"src": "fhtZdzxZbEM",
+"at": 47.8,
+"txt": "",
+"tr": "whip",
+"why": "Deputatlar ovoz bermoqda, 2018-yil 11-mart",
+"i": 86,
+"f": 9470,
+"d": 60,
+"label": "Manba: Al Jazeera English / YouTube · 2018"
+},
+{
+"t": 317.65,
+"k": "clip",
+"src": "fhtZdzxZbEM",
+"at": 65.5,
+"txt": "ATIGI 2 QARSHI",
+"tr": "zoom",
+"why": "Ovoz berish tablosi: 2958 rozi, 2 qarshi, 3 betaraf",
+"i": 87,
+"f": 9530,
+"d": 80,
+"label": "Manba: Al Jazeera English / YouTube · 2018"
+},
+{
+"t": 320.35,
+"k": "clip",
+"src": "f9kKgelCJRE",
+"at": 2,
+"txt": "MILLIARDERLAR NAVBATI",
+"tr": "flash",
+"why": "Jek Ma, Davos 2015",
+"i": 88,
+"f": 9610,
+"d": 71,
+"label": "Manba: World Economic Forum / YouTube · 2015"
+},
+{
+"t": 322.7,
+"k": "clip",
+"src": "62bM7DZjej8",
+"at": 18.5,
+"txt": "Jek Ma|Alibaba asoschisi",
+"st": "l3",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "none",
+"why": "Jek Ma Alibaba yig‘inida, 2019",
+"i": 89,
+"f": 9681,
+"d": 113,
+"label": "Manba: China News Service / YouTube · 2019"
+},
+{
+"t": 326.45,
+"k": "clip",
+"src": "21_dH35rlMU",
+"at": 52,
+"txt": "2020-YIL 24-OKTYABR",
+"crop": [
+0,
+0,
+1,
+0.72
+],
+"tr": "whip",
+"why": "Aynan o‘sha nutq: Bund Summit",
+"i": 90,
+"f": 9794,
+"d": 68,
+"label": "Manba: Be Informed / YouTube · 2020"
+},
+{
+"t": 328.75,
+"k": "clip",
+"src": "21_dH35rlMU",
+"at": 802,
+"txt": "«NAZORAT ESKIRGAN»",
+"crop": [
+0.12,
+0,
+0.62,
+0.62
+],
+"tr": "none",
+"why": "Aynan o‘sha nutq davomi",
+"i": 91,
+"f": 9862,
+"d": 66,
+"label": "Manba: Be Informed / YouTube · 2020"
+},
+{
+"t": 330.95,
+"k": "g",
+"name": "Ipo",
+"desc": "37 mlrd dollarlik savdo to‘xtatiladi",
+"at": [
+218,
+262
+],
+"tr": "flash",
+"i": 92,
+"f": 9928,
+"d": 292
+},
+{
+"t": 340.65,
+"k": "g",
+"name": "Vanish",
+"desc": "Jek Ma qiyofasi zarralarga sochiladi, uch oy",
+"tr": "whip",
+"label": "Kadr: Be Informed / YouTube · 2020",
+"i": 93,
+"f": 10220,
+"d": 116
+},
+{
+"t": 344.55,
+"k": "clip",
+"src": "21_dH35rlMU",
+"at": 1229,
+"txt": "RASMIY IZOH: MOLIYAVIY XAVFSIZLIK",
+"crop": [
+0,
+0,
+1,
+0.72
+],
+"tr": "zoom",
+"why": "Bund Summit nutqi",
+"i": 94,
+"f": 10336,
+"d": 92,
+"label": "Manba: Be Informed / YouTube · 2020"
+},
+{
+"t": 347.6,
+"k": "clip",
+"src": "62bM7DZjej8",
+"at": 27.5,
+"txt": "BOSHQA XABAR",
+"crop": [
+0,
+0,
+1,
+0.9
+],
+"tr": "none",
+"why": "Jek Ma ekranda, zal qorong‘i",
+"i": 95,
+"f": 10428,
+"d": 84,
+"label": "Manba: China News Service / YouTube · 2019"
+},
+{
+"t": 350.4,
+"k": "g",
+"name": "RichStrong",
+"desc": "Eng boy pastda, eng kuchli tepada",
+"tr": "zoom",
+"label": "Kadrlar: Be Informed · China News Service / YouTube",
+"i": 96,
+"f": 10512,
+"d": 153
+},
+{
+"t": 355.5,
+"k": "clip",
+"src": "nG14Ns_3VI0",
+"at": 181,
+"txt": "ULKAN NATIJALAR",
+"ch": "6 · Qudrat",
+"tr": "flash",
+"why": "Tyananmen, 2019",
+"i": 97,
+"f": 10665,
+"d": 91,
+"label": "Manba: China News Service / YouTube · 2019"
+},
+{
+"t": 358.55,
+"k": "clip",
+"src": "gTgfC1UJ3SE",
+"at": 5.5,
+"txt": "POYEZDLAR",
+"tr": "whip",
+"why": "Fusin tezyurar poyezdi",
+"crop": [
+0.25,
+0,
+0.75,
+0.75
+],
+"i": 98,
+"f": 10756,
+"d": 44,
+"label": "Manba: China News Service / YouTube · 2023"
+},
+{
+"t": 360.0,
+"k": "clip",
+"src": "XQ0h3CiUes4",
+"at": 19,
+"txt": "ELEKTROMOBILLAR",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"tr": "whip",
+"why": "Xitoy elektromobil zavodi",
+"i": 99,
+"f": 10800,
+"d": 30,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 361.0,
+"k": "clip",
+"src": "m_scnltAZ-M",
+"at": 1,
+"txt": "KOSMIK STANSIYA",
+"tr": "whip",
+"why": "Xitoy kosmik stansiyasidan ko‘rinish",
+"crop": [
+0,
+0,
+1,
+0.76
+],
+"i": 100,
+"f": 10830,
+"d": 44,
+"label": "Manba: China News Service / YouTube"
+},
+{
+"t": 362.45,
+"k": "g",
+"name": "Poverty",
+"desc": "2021: rasmiy e’lon, 98,99 mln kishi",
+"tr": "zoom",
+"i": 101,
+"f": 10874,
+"d": 90
+},
+{
+"t": 365.45,
+"k": "clip",
+"src": "Cpk7zt2Eyh8",
+"at": 210,
+"txt": "SHINJON",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"tr": "flash",
+"why": "Shinjondagi qamoq muassasasi, CBS",
+"i": 102,
+"f": 10964,
+"d": 64,
+"label": "Manba: CBS News / YouTube"
+},
+{
+"t": 367.6,
+"k": "clip",
+"src": "Cpk7zt2Eyh8",
+"at": 168.4,
+"txt": "OMMAVIY HIBSLAR",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"tr": "none",
+"why": "Shinjondagi yopiq hudud",
+"i": 103,
+"f": 11028,
+"d": 50,
+"label": "Manba: CBS News / YouTube"
+},
+{
+"t": 369.25,
+"k": "clip",
+"src": "e_osVCYHgSY",
+"at": 14,
+"txt": "GONKONG",
+"big": "2019",
+"tr": "whip",
+"why": "Gonkong namoyishi dron kadri",
+"i": 104,
+"f": 11078,
+"d": 55,
+"label": "Manba: AFP News Agency / YouTube · 2019"
+},
+{
+"t": 371.1,
+"k": "clip",
+"src": "-CJ50by0-bQ",
+"at": 50,
+"txt": "",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "none",
+"why": "Gonkong yurishi, 2019-yil 16-iyun",
+"i": 105,
+"f": 11133,
+"d": 55,
+"label": "Manba: am730 / YouTube · 2019"
+},
+{
+"t": 372.95,
+"k": "clip",
+"src": "Cpk7zt2Eyh8",
+"at": 163.0,
+"txt": "PEKIN RAD ETADI: «XAVFSIZLIK CHORALARI»",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"tr": "none",
+"why": "Shinjon yo‘li",
+"i": 106,
+"f": 11188,
+"d": 125,
+"label": "Manba: CBS News / YouTube"
+},
+{
+"t": 377.1,
+"k": "g",
+"name": "Elements",
+"desc": "Raketa o‘chiriladi, nodir metallar katakchalari yonadi",
+"at": [
+96,
+147
+],
+"tr": "zoom",
+"i": 107,
+"f": 11313,
+"d": 204
+},
+{
+"t": 383.9,
+"k": "g",
+"name": "Devices",
+"desc": "Telefon, elektromobil, qiruvchi samolyot",
+"at": [
+6,
+36,
+63
+],
+"tr": "whip",
+"i": 108,
+"f": 11517,
+"d": 114
+},
+{
+"t": 387.7,
+"k": "clip",
+"src": "U8WZWhNwej8",
+"at": 24.8,
+"txt": "NODIR METALLAR RUDASI",
+"tr": "flash",
+"why": "Nodir yer rudasi namunasi, Baotou",
+"i": 109,
+"f": 11631,
+"d": 61,
+"label": "Manba: Reuters / YouTube"
+},
+{
+"t": 389.75,
+"k": "g",
+"name": "Donut",
+"desc": "90% qayta ishlash Xitoyda",
+"tr": "zoom",
+"i": 110,
+"f": 11692,
+"d": 108
+},
+{
+"t": 393.35,
+"k": "g",
+"name": "Tap",
+"desc": "Pekin jo‘mrakni buraydi",
+"at": [
+109
+],
+"tr": "whip",
+"i": 111,
+"f": 11800,
+"d": 154
+},
+{
+"t": 398.45,
+"k": "clip",
+"src": "t_UdqZdFr-w",
+"at": 36.5,
+"txt": "BAOTOU, XITOY",
+"tr": "none",
+"why": "Baotou qayta ishlash chiqindi havzasi",
+"i": 112,
+"f": 11954,
+"d": 62,
+"label": "Manba: Tim Maughan / YouTube"
+},
+{
+"t": 400.55,
+"k": "clip",
+"src": "hPjaPf6EpjE",
+"at": 99.5,
+"txt": "MUZOKARA STOLI",
+"tr": "whip",
+"why": "Si–Tramp muzokarasi, Pekin 2026",
+"i": 113,
+"f": 12016,
+"d": 76,
+"label": "Manba: China News Service / YouTube · 2026"
+},
+{
+"t": 403.05,
+"k": "clip",
+"src": "vgcGwgOIHEY",
+"at": 18.7,
+"txt": "TRAMP PEKINDA|2026-yil may",
+"st": "l3",
+"card": "R",
+"crop": [
+0,
+0.1,
+1,
+0.8
+],
+"tr": "flash",
+"why": "Trampni kutib olish, Pekin",
+"i": 114,
+"f": 12092,
+"d": 98,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 406.35,
+"k": "clip",
+"src": "58jAKv0K0LI",
+"at": 32.5,
+"txt": "SI VASHINGTONDA|2026-yil sentyabr",
+"st": "l3",
+"tr": "flash",
+"why": "Oq uydagi kutib olish",
+"i": 115,
+"f": 12190,
+"d": 58,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 408.25,
+"k": "g",
+"name": "Truce",
+"desc": "Sulh muddati va yangilangan sana",
+"at": [
+82,
+148
+],
+"tr": "zoom",
+"label": "Kadrlar: China News Service / YouTube",
+"i": 116,
+"f": 12248,
+"d": 220
+},
+{
+"t": 415.6,
+"k": "g",
+"name": "Board",
+"desc": "Taxta: savol «do‘stlar»ga qaytadi",
+"v": 1,
+"at": [
+12,
+81,
+17502
+],
+"ch": "7 · Do‘st",
+"tr": "flash",
+"label": "Portretlar: Al Jazeera · CCTV+ · IBTimes UK · China News Service / YouTube",
+"i": 117,
+"f": 12468,
+"d": 99
+},
+{
+"t": 418.9,
+"k": "clip",
+"src": "84FKf4ffBnU",
+"at": 1.8,
+"txt": "Chjan Yusya|Markaziy harbiy kengash raisi o‘rinbosari",
+"st": "l3",
+"card": "R",
+"crop": [
+0,
+0.17,
+1,
+0.45
+],
+"tr": "zoom",
+"why": "General Chjan Yusya, 2025",
+"i": 118,
+"f": 12567,
+"d": 60,
+"label": "Manba: China News Service / YouTube · 2025"
+},
+{
+"t": 420.9,
+"k": "clip",
+"src": "XLHxd1nWW0A",
+"at": 18,
+"txt": "ENG YUQORI GENERAL",
+"crop": [
+0.1,
+0.0,
+0.8,
+0.82
+],
+"tr": "none",
+"why": "Chjan Yusya nutq so‘zlamoqda, 2024",
+"i": 119,
+"f": 12627,
+"d": 61,
+"label": "Manba: China News Service / YouTube · 2024"
+},
+{
+"t": 422.95,
+"k": "g",
+"name": "Fathers",
+"desc": "Ikki ota, ikki o‘g‘il: tarixiy bog‘liqlik",
+"tr": "zoom",
+"label": "Foto: China News Service / YouTube",
+"i": 120,
+"f": 12688,
+"d": 203
+},
+{
+"t": 429.7,
+"k": "clip",
+"src": "ojlQo-17GDg",
+"at": 164.4,
+"txt": "ENG ISHONCHLI ODAMI",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "flash",
+"why": "Si va Chjan Yusya yonma-yon",
+"i": 121,
+"f": 12891,
+"d": 105,
+"label": "Manba: CCTV · China News Service / YouTube"
+},
+{
+"t": 433.2,
+"k": "clip",
+"src": "ugeQZHSv-0o",
+"at": 10.0,
+"txt": "DAXLSIZ?",
+"crop": [
+0.1,
+0.0,
+0.8,
+0.84
+],
+"tr": "none",
+"why": "Chjan Yusya Syanshan forumida, 2024",
+"i": 122,
+"f": 12996,
+"d": 84,
+"label": "Manba: CCTV · China News Service / YouTube · 2024"
+},
+{
+"t": 436.0,
+"k": "clip",
+"src": "3YCSAN2dj88",
+"at": 5,
+"txt": "2026-yil 24-yanvar|Xitoy Mudofaa vazirligi bayonoti",
+"st": "l3",
+"card": "R",
+"crop": [
+0,
+0.03,
+1,
+0.6
+],
+"tr": "flash",
+"why": "Aynan o‘sha rasmiy bayonot",
+"i": 123,
+"f": 13080,
+"d": 144,
+"label": "Manba: China News Service / YouTube · 2026"
+},
+{
+"t": 440.8,
+"k": "clip",
+"src": "XLHxd1nWW0A",
+"at": 36,
+"txt": "TERGOV OSTIDA",
+"st": "stamp",
+"crop": [
+0.1,
+0.0,
+0.8,
+0.82
+],
+"tr": "zoom",
+"why": "Chjan Yusya",
+"i": 124,
+"f": 13224,
+"d": 60,
+"label": "Manba: China News Service / YouTube · 2024"
+},
+{
+"t": 442.8,
+"k": "clip",
+"src": "0uCCMW2sKpI",
+"at": 20,
+"txt": "PARTIYADAN HAYDALDI",
+"crop": [
+0,
+0,
+1,
+0.84
+],
+"tr": "whip",
+"why": "CCTV: partiyadan haydash xabari, 21-sentyabr",
+"i": 125,
+"f": 13284,
+"d": 56,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 444.65,
+"k": "clip",
+"src": "0uCCMW2sKpI",
+"at": 40,
+"txt": "SADOQATSIZLIK",
+"st": "stamp",
+"crop": [
+0.12,
+0.0,
+0.74,
+0.74
+],
+"tr": "zoom",
+"why": "Rasmiy ayblov matni",
+"i": 126,
+"f": 13340,
+"d": 72,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 447.05,
+"k": "g",
+"name": "Door",
+"desc": "Yopiq eshik ortida nima bo‘lgani noma’lum",
+"tr": "none",
+"ill": 1,
+"i": 127,
+"f": 13412,
+"d": 126
+},
+{
+"t": 451.25,
+"k": "clip",
+"src": "iuD0QYcs4h0",
+"at": 1220,
+"txt": "BESHINCHI PLENUM, OKTYABR",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "flash",
+"why": "Plenum ovoz berishi, 2026-yil oktyabr",
+"i": 128,
+"f": 13538,
+"d": 74,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 453.75,
+"k": "g",
+"name": "Grid33",
+"desc": "33 kishi, 16 tasi harbiy",
+"at": [
+62
+],
+"tr": "whip",
+"i": 129,
+"f": 13612,
+"d": 128
+},
+{
+"t": 458.0,
+"k": "g",
+"name": "Seats",
+"desc": "Harbiy kengashning yetti o‘rni ikkitaga tushadi",
+"at": [
+111,
+147
+],
+"tr": "zoom",
+"label": "Portretlar: China News Service / YouTube",
+"i": 130,
+"f": 13740,
+"d": 192
+},
+{
+"t": 464.4,
+"k": "clip",
+"src": "nhuzI6OUqgU",
+"at": 16.0,
+"txt": "",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "none",
+"why": "Si unvon berish marosimida",
+"i": 131,
+"f": 13932,
+"d": 50,
+"label": "Manba: CCTV · China News Service / YouTube"
+},
+{
+"t": 466.05,
+"k": "clip",
+"src": "NgADNaYPMWo",
+"at": 7,
+"txt": "KUCH CHO‘QQISI",
+"tr": "zoom",
+"why": "Si qurultoy zalida, 2022",
+"crop": [
+0,
+0,
+1,
+0.87
+],
+"i": 132,
+"f": 13982,
+"d": 98,
+"label": "Manba: CCTV · China News Service / YouTube · 2022"
+},
+{
+"t": 469.35,
+"k": "clip",
+"src": "iuD0QYcs4h0",
+"at": 57,
+"txt": "HECH KIM «YO‘Q» DEMAYDI",
+"crop": [
+0,
+0,
+1,
+0.86
+],
+"tr": "none",
+"why": "Beshinchi plenum zali, 2026",
+"i": 133,
+"f": 14080,
+"d": 70,
+"label": "Manba: CCTV · China News Service / YouTube · 2026"
+},
+{
+"t": 471.65,
+"k": "g",
+"name": "Mirror",
+"desc": "Kuch yozuvi teskari aylanib «SHUBHA»ga aylanadi",
+"at": [
+77
+],
+"tr": "flash",
+"label": "Kadr: China News Service / YouTube · 2022",
+"i": 134,
+"f": 14150,
+"d": 204
+},
+{
+"t": 478.45,
+"k": "g",
+"name": "Silence",
+"desc": "Atrofdagilar jim: pufakchalar o‘chadi",
+"at": [
+110,
+170
+],
+"tr": "zoom",
+"ill": 1,
+"i": 135,
+"f": 14354,
+"d": 202
+},
+{
+"t": 485.2,
+"k": "clip",
+"src": "NgADNaYPMWo",
+"at": 49.5,
+"txt": "PARTIYA QURULTOYI",
+"big": "2027",
+"tr": "flash",
+"why": "Qurultoy zali, 2022",
+"crop": [
+0,
+0,
+1,
+0.87
+],
+"i": 136,
+"f": 14556,
+"d": 122,
+"label": "Manba: CCTV · China News Service / YouTube · 2022"
+},
+{
+"t": 489.25,
+"k": "clip",
+"src": "j3mieV_vWqo",
+"at": 28.5,
+"txt": "TO‘RTINCHI MUDDAT?",
+"tr": "zoom",
+"why": "Si qurultoyda, 2022",
+"i": 137,
+"f": 14678,
+"d": 90,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 492.25,
+"k": "g",
+"name": "Heir",
+"desc": "Bo‘sh o‘rindiq: voris yo‘q",
+"tr": "whip",
+"ill": 1,
+"i": 138,
+"f": 14768,
+"d": 148
+},
+{
+"t": 497.2,
+"k": "g",
+"name": "Night",
+"desc": "Tun: bola otasini olib ketishlarini ko‘rmoqda (illyustratsiya)",
+"ch": "8 · Saboq",
+"tr": "none",
+"ill": 1,
+"i": 139,
+"f": 14916,
+"d": 188
+},
+{
+"t": 503.45,
+"k": "clip",
+"src": "c5Zm4P2xu-A",
+"at": 613.3,
+"txt": "HOKIMIYAT = HIMOYA",
+"crop": [
+0.02,
+0.03,
+0.96,
+0.8
+],
+"tr": "flash",
+"why": "1968-yil olomoni",
+"i": 140,
+"f": 15104,
+"d": 120,
+"label": "Manba: Nuclear Vault / YouTube · 1968"
+},
+{
+"t": 507.45,
+"k": "clip",
+"src": "j3mieV_vWqo",
+"at": 12.0,
+"txt": "BUTUN UMR",
+"tr": "zoom",
+"why": "Si qurultoy minbarida, 2022",
+"i": 141,
+"f": 15224,
+"d": 97,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 510.7,
+"k": "clip",
+"src": "yIfxqaDsnmk",
+"at": 64,
+"txt": "HAMMA NARSAGA ERISHDI",
+"tr": "none",
+"why": "Si uchinchi muddat boshida, 2022",
+"i": 142,
+"f": 15321,
+"d": 69,
+"label": "Manba: China News Service / YouTube · 2022"
+},
+{
+"t": 513.0,
+"k": "g",
+"name": "Windows",
+"desc": "Minglab derazalar: boshqa bolalar (illyustratsiya)",
+"at": [
+90,
+192,
+294
+],
+"tr": "zoom",
+"ill": 1,
+"i": 143,
+"f": 15390,
+"d": 381
+},
+{
+"t": 525.7,
+"k": "g",
+"name": "Final",
+"desc": "Mamlakat bitta ipda osilib turibdi",
+"at": [
+168
+],
+"tr": "flash",
+"ill": 1,
+"i": 144,
+"f": 15771,
+"d": 288
+},
+{
+"t": 535.3,
+"k": "g",
+"name": "Credits",
+"desc": "Video manbalari",
+"tr": "zoom",
+"i": 145,
+"f": 16059,
+"d": 291
+}
+]
