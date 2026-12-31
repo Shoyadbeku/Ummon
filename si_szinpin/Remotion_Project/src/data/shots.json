@@ -1159,7 +1159,14 @@
 "k": "clip",
 "src": "MwagWNT4gTw",
 "at": 52.4,
-"txt": "YORQIN RAQIB",
+"txt": "Bo Silay|Sining eng yorqin raqiblaridan biri",
+"st": "l3",
+"crop": [
+0.36,
+0.06,
+0.64,
+0.64
+],
 "tr": "zoom",
 "why": "Bo Silay parlament majlisida",
 "i": 69,
@@ -1955,7 +1962,8 @@
 "k": "clip",
 "src": "ojlQo-17GDg",
 "at": 164.4,
-"txt": "ENG ISHONCHLI ODAMI",
+"txt": "Chjan Yusya|Sining armiyadagi eng ishonchli odami deyilgan",
+"st": "l3",
 "crop": [
 0,
 0,
@@ -2034,7 +2042,8 @@
 "k": "clip",
 "src": "0uCCMW2sKpI",
 "at": 20,
-"txt": "PARTIYADAN HAYDALDI",
+"txt": "CCTV xabari|Chjan Yusya partiyadan haydaldi · 2026-yil 21-sentyabr",
+"st": "l3",
 "crop": [
 0,
 0,
