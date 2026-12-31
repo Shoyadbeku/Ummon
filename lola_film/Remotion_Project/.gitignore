@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+out/
+public/audio/
+public/clips/
+public/cut
+public/cut/
