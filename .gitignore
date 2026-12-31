@@ -1,3 +1,6 @@
 # Ovoz modellari ochiq repozitoriyga qo'yilmaydi
 *.pth
 *.index
+
+# Render vaqtinchalik fayllari
+node_modules
