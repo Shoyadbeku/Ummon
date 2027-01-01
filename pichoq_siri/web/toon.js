@@ -2703,7 +2703,7 @@ const rickBody = (g, o, opts = {}) => {
   face(g, hcx, hcy, expr, look, { blink: opts.blink, talk: opts.talk, moustache: o.moustache, goatee: o.goatee, browCol: o.beard && o.hairStyle === "bald" ? "#9a958c" : LINE });
   g.restore();
   
-  if (o.glasses === "goggles") { line(g, [[hcx - 100, hcy + 6], [hcx + 100, hcy + 6]], 9, "#3b3f52"); for (const s of [-1, 1]) ell(g, hcx + s * 30, hcy + 10, 22, 20, "rgba(190,232,255,0.55)", 5); }
+  if (o.glasses === "goggles") { line(g, [[hcx - 100, hcy - 12], [hcx - 60, hcy - 12]], 9, "#3b3f52"); line(g, [[hcx + 60, hcy - 12], [hcx + 100, hcy - 12]], 9, "#3b3f52"); for (const s of [-1, 1]) ell(g, hcx + s * 33 + look * 8, hcy - 11, 30, 28, "rgba(190,232,255,0.55)", 5); }
   else if (o.glasses === "aviator") { for (const s of [-1, 1]) { P(g, [[hcx + s * 6, hcy - 4], [hcx + s * 54, hcy - 6], [hcx + s * 50, hcy + 20], [hcx + s * 30, hcy + 28], [hcx + s * 10, hcy + 16]]); fillLine(g, "#2a2f3a", 3.5); } line(g, [[hcx - 6, hcy - 2], [hcx + 6, hcy - 2]], 3.5); }
   else if (o.glasses === "round") { const lx = look * 9.6; for (const s of [-1, 1]) ell(g, hcx + s * 32 + lx, hcy - 9, 28, 27, "rgba(200,235,255,0.22)", 5); line(g, [[hcx - 5 + lx, hcy - 11], [hcx + 5 + lx, hcy - 11]], 5); }
   const hk = o.hat ?? o.hairStyle ?? (o.hair ? "hair" : null);
