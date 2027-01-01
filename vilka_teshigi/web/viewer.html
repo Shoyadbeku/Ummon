@@ -1,0 +1,20 @@
+<!doctype html><html><body style="margin:0;background:#fff"><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from './lib/three.module.js';
+import { GLTFLoader } from './lib/jsm/GLTFLoader.js';
+const names = (await (await fetch('models/list.txt')).text()).trim().split('\n');
+const COLS = 6, CELL = 300, ROWS = Math.ceil(names.length / COLS);
+const canvas = document.getElementById('c');
+const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true }); r.setSize(COLS * CELL, ROWS * CELL); r.setScissorTest(true);
+r.outputColorSpace = THREE.SRGBColorSpace;
+const L = new GLTFLoader();
+for (let i = 0; i < names.length; i++) {
+  const g = await L.loadAsync('models/' + names[i] + '.glb');
+  const s = new THREE.Scene(); s.background = new THREE.Color('#eef'); s.add(new THREE.HemisphereLight('#fff', '#888', 2.5)); const d = new THREE.DirectionalLight('#fff', 2); d.position.set(2, 4, 3); s.add(d);
+  s.add(g.scene); const b = new THREE.Box3().setFromObject(g.scene); const c = b.getCenter(new THREE.Vector3());
+  const ax = new THREE.AxesHelper(1.2); ax.position.set(b.min.x, b.min.y, b.min.z); s.add(ax);
+  const cam = new THREE.PerspectiveCamera(35, 1, 0.01, 100); cam.position.set(c.x + 1.6, c.y + 1.6, c.z + 4.2); cam.lookAt(c);
+  const x = (i % COLS) * CELL, y = (ROWS - 1 - Math.floor(i / COLS)) * CELL; r.setViewport(x, y, CELL, CELL); r.setScissor(x, y, CELL, CELL); r.render(s, cam);
+}
+window.ready = true;
+</script></body></html>
