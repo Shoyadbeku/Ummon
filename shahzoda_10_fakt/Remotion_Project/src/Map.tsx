@@ -42,9 +42,9 @@ export const World: React.FC<P> = ({f, d, s}) => {
   const A = s.v ? ARC : ARC.slice(0, 3); const T0 = pw(C.tas)!; const z = s.v ? L(f, 0, d, 1.5, 1.0, io) : L(f, 0, d, 2.5, 2.1, io); const mx = s.v ? 960 - 40 : (T0[0] + pw(C.par)![0]) / 2, my = s.v ? 520 : 430;
   return <AbsoluteFill style={{background: '#150b16'}}><svg viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}><g transform={`translate(960 560) scale(${z}) translate(${-mx} ${-my})`}>
     {world.map((c: any) => <path key={c.i} d={c.d} fill={c.id === '860' ? RED : '#4a2b43'} stroke="#7a4c66" strokeWidth={0.9 / z} />)}
-    {A.map((a, i) => {const q = s.v ? 7 : 16; const k = L(f, 6 + i * q, (s.v ? 30 : 46) + i * q, 0, 1, io); return <g key={a.k}><path d={a.d} fill="none" stroke={GOLD} strokeWidth={(s.v ? 7 : 8) / z} pathLength={100} strokeDasharray={`${k * 100} 200`} strokeLinecap="round" /><Pin p={a.p} k={pop(f - (s.v ? 26 : 40) - i * q)} t={a.t} z={z} c={GOLD} dy={a.k === 'mos' ? -40 : a.k === 'buc' ? 74 : -40} /></g>;})}
+    {A.map((a, i) => {const q = s.v ? 7 : 16; const k = L(f, 6 + i * q, (s.v ? 30 : 46) + i * q, 0, 1, io); return <g key={a.k}><path d={a.d} fill="none" stroke={GOLD} strokeWidth={(s.v ? 7 : 8) / z} pathLength={100} strokeDasharray={`${k * 100} 200`} strokeLinecap="round" /><Pin p={a.p} k={pop(f - (s.v ? 26 : 40) - i * q)} t={a.t} z={z} c={GOLD} dy={a.k === 'buc' ? 74 : -40} anchor={s.v && a.k !== 'mos' ? 'end' : 'middle'} /></g>;})}
     {s.v ? Array.from({length: 4}, (_, i) => {const r = ((f * 2.2 + i * 60) % 240); return <circle key={i} cx={T0[0]} cy={T0[1]} r={r} fill="none" stroke={RED} strokeWidth={3} opacity={0.7 * (1 - r / 240)} />;}) : null}
-    <Pin p={T0} k={pop(f - 2)} t="Toshkent" z={z} dy={76} />
+    <Pin p={T0} k={pop(f - 2)} t="Toshkent" z={z} dy={76} anchor={s.v ? 'start' : 'middle'} />
   </g></svg><Vig k={0.8} /><Dust n={16} /><Abs x={110} y={700}><Words t={s.v ? 'O‘zbek san’ati dunyoda' : 'Yangi bozorlar sari'} f={f} at={3} style={{fontSize: 100}} hi={['dunyoda', 'sari']} /><Small style={{fontSize: 34, color: GOLD, opacity: L(f, 14, 26)}}>{s.v ? 'HAMKORLIK YO‘LLARI' : 'YEVROPA VA ROSSIYA'}</Small></Abs></AbsoluteFill>;
 };
 export const GlobeNY: React.FC<P> = ({f, d}) => {
