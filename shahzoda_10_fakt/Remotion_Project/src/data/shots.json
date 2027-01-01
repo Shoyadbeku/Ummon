@@ -1,0 +1,2557 @@
+[
+{
+"t": 0,
+"k": "clip",
+"src": "NxCtaAryKRI",
+"at": 30.5,
+"txt": "",
+"big": "25 yil+",
+"tr": "none",
+"why": "Shahzoda, «Medlenno» klipi",
+"i": 0,
+"f": 0,
+"d": 61,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 2.05,
+"k": "clip",
+"src": "8LF8MiWdB0A",
+"at": 10.5,
+"txt": "2002",
+"st": "yr",
+"tr": "flash",
+"card": "C",
+"why": "Shahzoda, 2002-yil sahnasi",
+"i": 1,
+"f": 61,
+"d": 43,
+"label": "Manba: Umid Shox96 / YouTube"
+},
+{
+"t": 3.45,
+"k": "clip",
+"src": "wBCoHfjvAD0",
+"at": 26,
+"txt": "2003",
+"st": "yr",
+"tr": "whip",
+"card": "C",
+"why": "«Tarona 2003» shousi",
+"i": 2,
+"f": 104,
+"d": 38,
+"label": "Manba: TheMakSTraffic / YouTube"
+},
+{
+"t": 4.75,
+"k": "clip",
+"src": "H8MjrRjjRTo",
+"at": 114.35,
+"txt": "2019",
+"st": "yr",
+"tr": "whip",
+"why": "BraVo sahnasi, Moskva",
+"i": 3,
+"f": 142,
+"d": 53,
+"label": "Manba: Тузар Рубаев (Россия 1) / YouTube"
+},
+{
+"t": 6.5,
+"k": "clip",
+"src": "nPHGZGvSVOM",
+"at": 272,
+"txt": "MILLIONLAB QALBLAR",
+"tr": "flash",
+"crop": [
+0,
+0.12,
+1,
+0.76
+],
+"why": "«To‘rt qadam» konserti, to‘la zal",
+"i": 4,
+"f": 195,
+"d": 78,
+"label": "Manba: RizaNovaUZ / YouTube"
+},
+{
+"t": 9.1,
+"k": "g",
+"name": "Tabloid",
+"desc": "Shov-shuvli gazetalar uchib ketadi, Shahzoda jahon sahnasida qoladi",
+"im": [
+"hero"
+],
+"at": [
+10.5,
+11.3
+],
+"tr": "zoom",
+"i": 5,
+"f": 273,
+"d": 101,
+"label": "Surat: SHou Biznes Olami / YouTube",
+"cut": [
+[
+"hero",
+"peZ75CeEIq4",
+70
+]
+]
+},
+{
+"t": 12.45,
+"k": "clip",
+"src": "NxCtaAryKRI",
+"at": 61.35,
+"txt": "KIM?",
+"st": "ask",
+"tr": "zoom",
+"why": "Shahzoda yaqin planda",
+"i": 6,
+"f": 374,
+"d": 50,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 14.15,
+"k": "g",
+"name": "TitleHero",
+"desc": "Ism orqada, qahramon oldinda (2.5D)",
+"im": [
+"desert"
+],
+"tr": "flash",
+"i": 7,
+"f": 424,
+"d": 92,
+"label": "Surat: Shahzoda / YouTube",
+"cut": [
+[
+"desert",
+"NxCtaAryKRI",
+32
+]
+]
+},
+{
+"t": 17.2,
+"k": "g",
+"name": "MapStars",
+"desc": "Markaziy Osiyo va MDH xaritasi birin-ketin yonadi",
+"at": [
+15.9,
+17.2,
+18.7
+],
+"tr": "zoom",
+"i": 8,
+"f": 516,
+"d": 135
+},
+{
+"t": 21.7,
+"k": "clip",
+"src": "PyuRPhQItME",
+"at": 6360.05,
+"txt": "«FOTIMA VA ZUHRA»",
+"tr": "whip",
+"why": "Film kadri: Shahzoda",
+"i": 9,
+"f": 651,
+"d": 57,
+"label": "Manba: «Fotima va Zuhra» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 23.6,
+"k": "clip",
+"src": "IJQcXp_3ZYo",
+"at": 1799.6,
+"txt": "«ZUMRAD VA QIMMAT»",
+"tr": "whip",
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"why": "Film kadri: Shahzoda",
+"i": 10,
+"f": 708,
+"d": 51,
+"label": "Manba: «Zumrad va Qimmat» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 25.3,
+"k": "clip",
+"src": "OwV5IC43jrs",
+"at": 3374,
+"txt": "ROLLARI YODDA",
+"tr": "none",
+"why": "«Sarvinoz» filmida qo‘shiq",
+"i": 11,
+"f": 759,
+"d": 51,
+"label": "Manba: «Sarvinoz» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 27.0,
+"k": "g",
+"name": "Cassette",
+"desc": "Magnitofon kassetasi: bolalik qo‘shiqlari",
+"tr": "zoom",
+"at": [
+27.8,
+29.0
+],
+"i": 12,
+"f": 810,
+"d": 90
+},
+{
+"t": 30.0,
+"k": "g",
+"name": "Passport",
+"desc": "Pasport sahifasi: Zilola Musayeva (illyustratsiya)",
+"im": [
+"studioj"
+],
+"at": [
+31.9,
+33.2
+],
+"tr": "flash",
+"ill": 1,
+"i": 13,
+"f": 900,
+"d": 142,
+"label": "Surat: Milliy TV / YouTube",
+"cut": [
+[
+"studioj",
+"mJ0YORGY_Do",
+250
+]
+]
+},
+{
+"t": 34.75,
+"k": "g",
+"name": "Secrets",
+"desc": "10 ta yopiq karta",
+"at": [
+36.0,
+37.0
+],
+"tr": "zoom",
+"i": 14,
+"f": 1042,
+"d": 114
+},
+{
+"t": 38.55,
+"k": "g",
+"name": "Lens",
+"desc": "Oq-qora portret rangga aylanadi: boshqa ko‘z bilan",
+"im": [
+"glam"
+],
+"at": [
+40.4
+],
+"tr": "whip",
+"i": 15,
+"f": 1156,
+"d": 146,
+"label": "Surat: трес пу / YouTube",
+"cut": [
+[
+"glam",
+"1no316GXUXo",
+40.5
+]
+]
+},
+{
+"t": 43.4,
+"k": "clip",
+"src": "NxCtaAryKRI",
+"at": 44.6,
+"txt": "",
+"tr": "flash",
+"why": "«Medlenno» klipi",
+"i": 16,
+"f": 1302,
+"d": 57,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 45.3,
+"k": "clip",
+"src": "7NGvESDndng",
+"at": 88.5,
+"txt": "LATOFATLI YULDUZ",
+"tr": "none",
+"why": "«Faqat sen» klipi",
+"i": 17,
+"f": 1359,
+"d": 55,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 47.15,
+"k": "g",
+"name": "Ten",
+"desc": "Ulkan 10 raqami, marjon donalari yonadi",
+"at": [
+48.1
+],
+"tr": "zoom",
+"i": 18,
+"f": 1414,
+"d": 94
+},
+{
+"t": 50.25,
+"k": "g",
+"name": "Curtain",
+"desc": "Kinozal pardasi ochiladi: 3-2-1",
+"at": [
+51.6
+],
+"tr": "none",
+"i": 19,
+"f": 1508,
+"d": 70
+},
+{
+"t": 52.6,
+"k": "g",
+"name": "Chapter",
+"desc": "1-fakt",
+"n": 1,
+"h": "Ziyoli oila va|Moskvadagi bolalik",
+"im": [
+"zilola"
+],
+"tr": "flash",
+"i": 20,
+"f": 1578,
+"d": 134,
+"label": "Surat: POZITIVE TV® / YouTube",
+"cut": [
+[
+"zilola",
+"DENd1qHSpx8",
+5
+]
+]
+},
+{
+"t": 57.05,
+"k": "clip",
+"src": "mJ0YORGY_Do",
+"at": 900.1,
+"txt": "Zilola Bahodirovna Musayeva|Shahzoda",
+"st": "l3",
+"tr": "whip",
+"why": "Shahzoda Milliy TV studiyasida",
+"i": 21,
+"f": 1712,
+"d": 102,
+"label": "Manba: Milliy TV / YouTube"
+},
+{
+"t": 60.45,
+"k": "g",
+"name": "Birth",
+"desc": "Yirtma taqvim: 1979-yil 28-iyul",
+"at": [
+60.5,
+62.5,
+63.3
+],
+"tr": "zoom",
+"i": 22,
+"f": 1814,
+"d": 94
+},
+{
+"t": 63.6,
+"k": "clip",
+"src": "twPTNM8G_5E",
+"at": 81.3,
+"txt": "FARG‘ONA",
+"big": "Farg‘ona",
+"tr": "flash",
+"why": "Farg‘ona shahri (bugungi ko‘rinish)",
+"txt2": 1,
+"i": 23,
+"f": 1908,
+"d": 64,
+"label": "Manba: Max Umurzakov / YouTube"
+},
+{
+"t": 65.75,
+"k": "g",
+"name": "Library",
+"desc": "Kitob javoni: bilimli xonadon",
+"at": [
+67.3,
+67.8
+],
+"tr": "whip",
+"i": 24,
+"f": 1972,
+"d": 102
+},
+{
+"t": 69.15,
+"k": "g",
+"name": "Family",
+"desc": "Shajara: otasi, onasi, akasi",
+"at": [
+69.2,
+71.9,
+77.1
+],
+"tr": "zoom",
+"i": 25,
+"f": 2074,
+"d": 311
+},
+{
+"t": 79.5,
+"k": "g",
+"name": "Route",
+"desc": "Toshkent → Moskva",
+"v": "mos",
+"at": [
+81.9,
+84.6
+],
+"tr": "zoom",
+"i": 26,
+"f": 2385,
+"d": 153
+},
+{
+"t": 84.6,
+"k": "clip",
+"src": "7DiHpvOIj3M",
+"at": 151,
+"txt": "",
+"big": "1980–1987",
+"crop": [
+0.135,
+0,
+0.73,
+1
+],
+"tr": "flash",
+"why": "Moskva, 1985-yil (Qizil maydon)",
+"i": 27,
+"f": 2538,
+"d": 60,
+"label": "Manba: Footageforpro.com / YouTube"
+},
+{
+"t": 86.6,
+"k": "clip",
+"src": "7DiHpvOIj3M",
+"at": 633,
+"txt": "",
+"tr": "none",
+"crop": [
+0.135,
+0,
+0.73,
+1
+],
+"why": "Moskva, 1985-yil",
+"i": 28,
+"f": 2598,
+"d": 52,
+"label": "Manba: Footageforpro.com / YouTube"
+},
+{
+"t": 88.35,
+"k": "clip",
+"src": "7DiHpvOIj3M",
+"at": 392,
+"txt": "MOSKVA",
+"tr": "none",
+"crop": [
+0.135,
+0,
+0.73,
+1
+],
+"why": "Moskva manzarasi, 1985-yil",
+"i": 29,
+"f": 2650,
+"d": 52,
+"label": "Manba: Footageforpro.com / YouTube"
+},
+{
+"t": 90.05,
+"k": "g",
+"name": "Route",
+"desc": "Moskva → Toshkent",
+"v": "back",
+"at": [
+90.1,
+91.2
+],
+"tr": "whip",
+"i": 30,
+"f": 2702,
+"d": 58
+},
+{
+"t": 92.0,
+"k": "g",
+"name": "Diploma",
+"desc": "Gimnaziya shahodatnomasi (illyustratsiya): a’lo baholar, 1997",
+"at": [
+93.2,
+94.1,
+95.3
+],
+"tr": "zoom",
+"ill": 1,
+"i": 31,
+"f": 2760,
+"d": 120
+},
+{
+"t": 96.0,
+"k": "g",
+"name": "Chapter",
+"desc": "2-fakt",
+"n": 2,
+"h": "Musiqa uchun tashlab|ketilgan universitet",
+"im": [
+"y2002j"
+],
+"tr": "flash",
+"i": 32,
+"f": 2880,
+"d": 160,
+"label": "Surat: Umid Shox96 / YouTube",
+"cut": [
+[
+"y2002j",
+"8LF8MiWdB0A",
+12
+]
+]
+},
+{
+"t": 101.35,
+"k": "clip",
+"src": "DENd1qHSpx8",
+"at": 13,
+"txt": "",
+"tr": "whip",
+"card": "C",
+"crop": [
+0.06,
+0.07,
+0.88,
+0.86
+],
+"why": "Zilola (o‘ngda), 2000-yil intervyusi",
+"i": 33,
+"f": 3040,
+"d": 70,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 103.65,
+"k": "g",
+"name": "Route",
+"desc": "Toshkent → Kiyev, 1999",
+"v": "kyiv",
+"at": [
+103.7,
+105.4
+],
+"tr": "zoom",
+"i": 34,
+"f": 3110,
+"d": 79
+},
+{
+"t": 106.3,
+"k": "clip",
+"src": "APrMD7pIEMg",
+"at": 1.5,
+"txt": "MENEJMENT FAKULTETI",
+"tr": "flash",
+"why": "Kiyev milliy universiteti qizil binosi",
+"i": 35,
+"f": 3189,
+"d": 93,
+"label": "Manba: German Bogapov / YouTube"
+},
+{
+"t": 109.4,
+"k": "g",
+"name": "Doors",
+"desc": "Ochiq eshiklar: karyera va tinch hayot",
+"at": [
+110.1,
+111.8,
+112.9
+],
+"tr": "zoom",
+"i": 36,
+"f": 3282,
+"d": 128
+},
+{
+"t": 113.65,
+"k": "g",
+"name": "Scale",
+"desc": "Tarozi: diplom va yurak",
+"at": [
+114.1,
+116.4,
+117.3
+],
+"tr": "whip",
+"i": 37,
+"f": 3410,
+"d": 132
+},
+{
+"t": 118.05,
+"k": "g",
+"name": "Route",
+"desc": "Kiyev → Toshkent",
+"v": "kback",
+"at": [
+118.7,
+120.3
+],
+"tr": "zoom",
+"i": 38,
+"f": 3542,
+"d": 104
+},
+{
+"t": 121.55,
+"k": "clip",
+"src": "Uf3YYkN24Os",
+"at": 668,
+"txt": "VOKAL",
+"card": "L",
+"crop": [
+0,
+0.06,
+0.75,
+0.72
+],
+"tr": "flash",
+"why": "Shahzoda «Tarona Records» studiyasida",
+"i": 39,
+"f": 3646,
+"d": 58,
+"label": "Manba: Sayyodmedia / YouTube"
+},
+{
+"t": 123.45,
+"k": "clip",
+"src": "Q_Pkr4nIW14",
+"at": 112,
+"txt": "MUSIQA",
+"tr": "none",
+"why": "Studiyada yozuv, «Flying Tonight»",
+"i": 40,
+"f": 3704,
+"d": 50,
+"label": "Manba: SEAN BAY / YouTube"
+},
+{
+"t": 125.15,
+"k": "g",
+"name": "Chapter",
+"desc": "3-fakt",
+"n": 3,
+"h": "Sahnadagi ilk qadam:|«Jonim» guruhi",
+"im": [
+"duo"
+],
+"tr": "flash",
+"i": 41,
+"f": 3754,
+"d": 198,
+"label": "Surat: POZITIVE TV® / YouTube",
+"cut": [
+[
+"duo",
+"DENd1qHSpx8",
+12
+]
+]
+},
+{
+"t": 131.75,
+"k": "g",
+"name": "School",
+"desc": "Ikki daftar: Zilola va Aziza, 307-gimnaziya",
+"at": [
+132.7,
+134.9,
+135.6
+],
+"tr": "whip",
+"ill": 1,
+"i": 42,
+"f": 3952,
+"d": 143
+},
+{
+"t": 136.5,
+"k": "clip",
+"src": "sL4OjtVKcWY",
+"at": 789,
+"txt": "Aziza (Natella) Xalilova|«Jonim»ning ikkinchi ovozi · 2023-yil intervyusi",
+"st": "l3",
+"tr": "flash",
+"why": "Aziza, 2023-yil",
+"i": 43,
+"f": 4095,
+"d": 72,
+"label": "Manba: Lazizashokuz / YouTube"
+},
+{
+"t": 138.9,
+"k": "clip",
+"src": "DENd1qHSpx8",
+"at": 6.5,
+"txt": "YAQIN DUGONALAR",
+"tr": "whip",
+"card": "C",
+"crop": [
+0.06,
+0.07,
+0.88,
+0.86
+],
+"why": "Ikki dugona, 2000-yil",
+"i": 44,
+"f": 4167,
+"d": 43,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 140.35,
+"k": "g",
+"name": "Composer",
+"desc": "Nota yo‘li: Vagif Zokirov, 1999; ikki mikrofon yonadi",
+"at": [
+140.4,
+143.6,
+145.2,
+146.4
+],
+"tr": "zoom",
+"i": 45,
+"f": 4210,
+"d": 212
+},
+{
+"t": 147.4,
+"k": "clip",
+"src": "bJO8AE4JqsY",
+"at": 106.5,
+"txt": "«JONIM»",
+"st": "neon",
+"crop": [
+0.135,
+0,
+0.73,
+1
+],
+"tr": "flash",
+"why": "«Jonim» dueti, Tarona shou 2000",
+"i": 46,
+"f": 4422,
+"d": 104,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 150.85,
+"k": "g",
+"name": "Album",
+"desc": "Ikki oy: taqvim varaqlari va «O‘tib ketadi» albomi",
+"at": [
+151.3,
+152.6,
+155.0
+],
+"tr": "zoom",
+"i": 47,
+"f": 4526,
+"d": 109
+},
+{
+"t": 154.5,
+"k": "clip",
+"src": "bJO8AE4JqsY",
+"at": 66.5,
+"txt": "",
+"crop": [
+0.135,
+0,
+0.73,
+1
+],
+"tr": "none",
+"why": "«O‘tib ketadi», Tarona shou 2000",
+"i": 48,
+"f": 4635,
+"d": 48,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 156.1,
+"k": "clip",
+"src": "x89SveJ8QfQ",
+"at": 273.5,
+"txt": "«QARAMA KO‘ZLARIMGA»",
+"crop": [
+0.03,
+0.14,
+0.95,
+0.72
+],
+"tr": "flash",
+"why": "Klipdan: Shahzoda",
+"i": 49,
+"f": 4683,
+"d": 61,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 158.15,
+"k": "clip",
+"src": "x89SveJ8QfQ",
+"at": 138.6,
+"txt": "",
+"crop": [
+0.03,
+0.14,
+0.95,
+0.72
+],
+"tr": "whip",
+"why": "Klipdan lavha",
+"i": 50,
+"f": 4744,
+"d": 38,
+"label": "Manba: POZITIVE TV® / YouTube"
+},
+{
+"t": 159.4,
+"k": "g",
+"name": "Waves",
+"desc": "O‘zbekiston bo‘ylab radio to‘lqinlari: xit",
+"at": [
+160.2
+],
+"tr": "zoom",
+"i": 51,
+"f": 4782,
+"d": 64
+},
+{
+"t": 161.55,
+"k": "g",
+"name": "Tear",
+"desc": "2000: duet surati ikkiga ajraladi",
+"im": [
+"duo"
+],
+"at": [
+163.2,
+165.0
+],
+"tr": "none",
+"i": 52,
+"f": 4846,
+"d": 134,
+"label": "Surat: POZITIVE TV® / YouTube",
+"cut": [
+[
+"duo",
+"DENd1qHSpx8",
+12
+]
+]
+},
+{
+"t": 166.0,
+"k": "g",
+"name": "Chapter",
+"desc": "4-fakt",
+"n": 4,
+"h": "Muhabbat keltirgan taxallus:|«Shahzoda»",
+"im": [
+"y2002j"
+],
+"tr": "flash",
+"i": 53,
+"f": 4980,
+"d": 150,
+"label": "Surat: Umid Shox96 / YouTube",
+"cut": [
+[
+"y2002j",
+"8LF8MiWdB0A",
+12
+]
+]
+},
+{
+"t": 171.0,
+"k": "clip",
+"src": "X0gn6K-lLs",
+"at": 20,
+"txt": "YOLG‘IZ SAHNADA",
+"card": "L",
+"tr": "whip",
+"why": "Shahzoda yakkaxon, 2002",
+"i": 54,
+"f": 5130,
+"d": 62,
+"label": "Manba: BAKHRIEV23 / YouTube"
+},
+{
+"t": 173.05,
+"k": "g",
+"name": "Contract",
+"desc": "2001: Tarona Records taklifi",
+"at": [
+174.1,
+176.9,
+178.3
+],
+"tr": "zoom",
+"ill": 1,
+"i": 55,
+"f": 5192,
+"d": 154
+},
+{
+"t": 178.2,
+"k": "g",
+"name": "NameMorph",
+"desc": "ZILOLA → SHAHZODA",
+"at": [
+178.9,
+180.5
+],
+"tr": "flash",
+"i": 56,
+"f": 5346,
+"d": 102
+},
+{
+"t": 181.6,
+"k": "clip",
+"src": "8LF8MiWdB0A",
+"at": 43.5,
+"txt": "BUTUN HAYOTI O‘ZGARDI",
+"card": "R",
+"tr": "whip",
+"why": "Shahzoda, 2002",
+"i": 57,
+"f": 5448,
+"d": 92,
+"label": "Manba: Umid Shox96 / YouTube"
+},
+{
+"t": 184.65,
+"k": "clip",
+"src": "xEms1oV8jwU",
+"at": 60,
+"txt": "",
+"tr": "zoom",
+"why": "Shahzoda sahnada, «Tarona»",
+"i": 58,
+"f": 5540,
+"d": 43,
+"label": "Manba: IMTVUZ / YouTube"
+},
+{
+"t": 186.1,
+"k": "g",
+"name": "Ticket",
+"desc": "2003: ilk yirik yakkaxon konsert chiptasi",
+"at": [
+186.1,
+188.3,
+189.5
+],
+"tr": "flash",
+"ill": 1,
+"i": 59,
+"f": 5583,
+"d": 125
+},
+{
+"t": 190.25,
+"k": "clip",
+"src": "wBCoHfjvAD0",
+"at": 52.6,
+"txt": "O‘SHA YILI",
+"card": "C",
+"tr": "whip",
+"why": "«Tarona 2003» shousi",
+"i": 60,
+"f": 5708,
+"d": 49,
+"label": "Manba: TheMakSTraffic / YouTube"
+},
+{
+"t": 191.9,
+"k": "g",
+"name": "Trophies",
+"desc": "Ikki nominatsiya g‘olibi",
+"ill": 1,
+"at": [
+192.3,
+194.4,
+196.7
+],
+"tr": "zoom",
+"i": 61,
+"f": 5757,
+"d": 177
+},
+{
+"t": 197.8,
+"k": "g",
+"name": "Chapter",
+"desc": "5-fakt",
+"n": 5,
+"h": "O‘zbek kinosining|oltin fondi",
+"im": [
+"sevinch"
+],
+"tr": "flash",
+"i": 62,
+"f": 5934,
+"d": 170,
+"label": "Surat: «Sevinch» · UzbekFilmsHD / YouTube",
+"cut": [
+[
+"sevinch",
+"L_lriWFWdks",
+620
+]
+]
+},
+{
+"t": 203.45,
+"k": "clip",
+"src": "OwV5IC43jrs",
+"at": 1204,
+"txt": "QO‘SHIQCHI",
+"tr": "whip",
+"why": "«Sarvinoz» filmi",
+"i": 63,
+"f": 6104,
+"d": 60,
+"label": "Manba: «Sarvinoz» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 205.45,
+"k": "clip",
+"src": "L_lriWFWdks",
+"at": 619,
+"txt": "AKTRISA",
+"tr": "flash",
+"why": "«Sevinch» filmi",
+"i": 64,
+"f": 6164,
+"d": 55,
+"label": "Manba: «Sevinch» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 207.3,
+"k": "clip",
+"src": "OwV5IC43jrs",
+"at": 5078.6,
+"txt": "",
+"tr": "none",
+"why": "«Sarvinoz» filmi",
+"i": 65,
+"f": 6219,
+"d": 71,
+"label": "Manba: «Sarvinoz» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 209.65,
+"k": "g",
+"name": "Clapper",
+"desc": "Xlopushka: 2004",
+"at": [
+209.9
+],
+"yr": "2004",
+"tr": "zoom",
+"i": 66,
+"f": 6290,
+"d": 43
+},
+{
+"t": 211.1,
+"k": "clip",
+"src": "OwV5IC43jrs",
+"at": 274,
+"txt": "«SARVINOZ» · 2004",
+"tr": "flash",
+"why": "Film kadri",
+"i": 67,
+"f": 6333,
+"d": 30,
+"label": "Manba: «Sarvinoz» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 212.1,
+"k": "clip",
+"src": "L_lriWFWdks",
+"at": 3867,
+"txt": "«SEVINCH» · 2004",
+"tr": "whip",
+"why": "Film kadri",
+"i": 68,
+"f": 6363,
+"d": 47,
+"label": "Manba: «Sevinch» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 213.65,
+"k": "clip",
+"src": "OwV5IC43jrs",
+"at": 1669,
+"txt": "EKRAN YULDUZI",
+"tr": "none",
+"why": "«Sarvinoz» filmi",
+"i": 69,
+"f": 6410,
+"d": 48,
+"label": "Manba: «Sarvinoz» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 215.25,
+"k": "g",
+"name": "Clapper",
+"desc": "Xlopushka: 2005",
+"at": [
+215.5
+],
+"yr": "2005",
+"tr": "zoom",
+"i": 70,
+"f": 6458,
+"d": 46
+},
+{
+"t": 216.8,
+"k": "clip",
+"src": "PyuRPhQItME",
+"at": 419.85,
+"txt": "«FOTIMA VA ZUHRA»",
+"tr": "flash",
+"why": "Ikkala opa-singil bir kadrda",
+"i": 71,
+"f": 6504,
+"d": 50,
+"label": "Manba: «Fotima va Zuhra» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 218.45,
+"k": "g",
+"name": "Twins",
+"desc": "Egizaklar: Fotima va Zuhra",
+"im": [
+"fotima",
+"zuhra"
+],
+"at": [
+218.5,
+220.5
+],
+"tr": "zoom",
+"i": 72,
+"f": 6554,
+"d": 85,
+"label": "Surat: «Fotima va Zuhra» · UzbekFilmsHD / YouTube",
+"cut": [
+[
+"fotima",
+"PyuRPhQItME",
+1200
+],
+[
+"zuhra",
+"PyuRPhQItME",
+6360
+]
+]
+},
+{
+"t": 221.3,
+"k": "clip",
+"src": "PyuRPhQItME",
+"at": 5099,
+"txt": "ZUHRA ROLI",
+"tr": "none",
+"why": "Shahzoda — Zuhra",
+"i": 73,
+"f": 6639,
+"d": 83,
+"label": "Manba: «Fotima va Zuhra» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 224.05,
+"k": "g",
+"name": "FilmRail",
+"desc": "Kinolenta: to‘rt film",
+"im": [
+"zumrad",
+"majruh",
+"maryam"
+],
+"at": [
+224.9,
+226.0,
+226.8,
+227.7
+],
+"tr": "whip",
+"i": 74,
+"f": 6722,
+"d": 148,
+"label": "Surat: «Zumrad va Qimmat»; «Majruh»; «O Maryam, Maryam» · UzbekFilmsHD / YouTube",
+"cut": [
+[
+"zumrad",
+"IJQcXp_3ZYo",
+1800
+],
+[
+"majruh",
+"z-DFMz5XJTc",
+2685
+],
+[
+"maryam",
+"C8uREKy2Ke0",
+3735
+]
+]
+},
+{
+"t": 229.0,
+"k": "clip",
+"src": "IJQcXp_3ZYo",
+"at": 2744.55,
+"txt": "«ZUMRAD VA QIMMAT»",
+"tr": "flash",
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"why": "Film kadri",
+"i": 75,
+"f": 6870,
+"d": 51,
+"label": "Manba: «Zumrad va Qimmat» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 230.7,
+"k": "clip",
+"src": "z-DFMz5XJTc",
+"at": 3434,
+"txt": "«MAJRUH»",
+"tr": "none",
+"why": "Film kadri",
+"i": 76,
+"f": 6921,
+"d": 51,
+"label": "Manba: «Majruh» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 232.4,
+"k": "clip",
+"src": "C8uREKy2Ke0",
+"at": 5099,
+"txt": "«O MARYAM, MARYAM»",
+"tr": "none",
+"crop": [
+0,
+0.13,
+1,
+0.74
+],
+"why": "Film kadri",
+"i": 77,
+"f": 6972,
+"d": 88,
+"label": "Manba: «O Maryam, Maryam» · UzbekFilmsHD / YouTube"
+},
+{
+"t": 235.35,
+"k": "g",
+"name": "Chapter",
+"desc": "6-fakt",
+"n": 6,
+"h": "Xalqaro duetlar",
+"im": [
+"smash"
+],
+"tr": "flash",
+"i": 78,
+"f": 7060,
+"d": 150,
+"label": "Surat: Shahzoda / YouTube",
+"cut": [
+[
+"smash",
+"7xxuKojKEXM",
+198.5
+]
+]
+},
+{
+"t": 240.35,
+"k": "g",
+"name": "World",
+"desc": "Toshkentdan Yevropa va Rossiyaga yo‘nalishlar",
+"v": 0,
+"at": [
+242.0,
+242.7,
+244.6
+],
+"tr": "zoom",
+"i": 79,
+"f": 7210,
+"d": 202
+},
+{
+"t": 247.05,
+"k": "clip",
+"src": "7xxuKojKEXM",
+"at": 33.5,
+"txt": "",
+"big": "2009",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "flash",
+"why": "«Mejdu nebom i zemlyoy» klipi",
+"i": 80,
+"f": 7412,
+"d": 58,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 249.0,
+"k": "clip",
+"src": "7xxuKojKEXM",
+"at": 197.95,
+"txt": "DJ Smash × Shahzoda|«Между небом и землёй»",
+"st": "l3",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "whip",
+"why": "DJ Smash va Shahzoda",
+"i": 81,
+"f": 7470,
+"d": 62,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 251.05,
+"k": "clip",
+"src": "7xxuKojKEXM",
+"at": 41.5,
+"txt": "",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "none",
+"why": "Shahzoda klipda",
+"i": 82,
+"f": 7532,
+"d": 44,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 252.55,
+"k": "g",
+"name": "Chart8",
+"desc": "Muz-TV xit-paradi: 8-o‘rin",
+"at": [
+253.2,
+254.6
+],
+"tr": "zoom",
+"i": 83,
+"f": 7576,
+"d": 148
+},
+{
+"t": 257.45,
+"k": "g",
+"name": "Versus",
+"desc": "Akcent (Ruminiya) × Shahzoda",
+"at": [
+258.6,
+259.7,
+260.6
+],
+"tr": "whip",
+"i": 84,
+"f": 7724,
+"d": 97
+},
+{
+"t": 260.7,
+"k": "clip",
+"src": "y8HDL-oL004",
+"at": 40.3,
+"txt": "«ALL ALONE»",
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"tr": "flash",
+"why": "«All Alone» konsert varianti",
+"i": 85,
+"f": 7821,
+"d": 42,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 262.1,
+"k": "clip",
+"src": "Q_Pkr4nIW14",
+"at": 102.6,
+"txt": "Sean Bay feat. Shahzoda|«Flying Tonight»",
+"st": "l3",
+"tr": "whip",
+"why": "Klipdan: Nyu-York",
+"i": 86,
+"f": 7863,
+"d": 60,
+"label": "Manba: SEAN BAY / YouTube"
+},
+{
+"t": 264.1,
+"k": "clip",
+"src": "rP5wPue2LhA",
+"at": 147.25,
+"txt": "Dr. Costi|Ruminiyalik prodyuser",
+"st": "l3",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "whip",
+"why": "Dr. Costi klipda",
+"i": 87,
+"f": 7923,
+"d": 51,
+"label": "Manba: Costi / YouTube"
+},
+{
+"t": 265.8,
+"k": "clip",
+"src": "rP5wPue2LhA",
+"at": 113.95,
+"txt": "«МОЙ ЗОЛОТОЙ»",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "flash",
+"why": "Shahzoda klipda",
+"i": 88,
+"f": 7974,
+"d": 81,
+"label": "Manba: Costi / YouTube"
+},
+{
+"t": 268.5,
+"k": "g",
+"name": "World",
+"desc": "O‘zbek san’ati dunyoga: nur yo‘llari",
+"v": 1,
+"at": [
+268.6,
+270.3
+],
+"tr": "zoom",
+"i": 89,
+"f": 8055,
+"d": 79
+},
+{
+"t": 271.15,
+"k": "g",
+"name": "Chapter",
+"desc": "7-fakt",
+"n": 7,
+"h": "Xalqaro mukofotlar",
+"im": [
+"applej"
+],
+"tr": "flash",
+"i": 90,
+"f": 8134,
+"d": 180,
+"label": "Surat: Uzbek TV New York / YouTube",
+"cut": [
+[
+"applej",
+"DHCpt1MHt90",
+105.5
+]
+]
+},
+{
+"t": 277.15,
+"k": "clip",
+"src": "nPHGZGvSVOM",
+"at": 126.7,
+"txt": "",
+"crop": [
+0,
+0.12,
+1,
+0.76
+],
+"tr": "whip",
+"why": "Konsert zali",
+"i": 91,
+"f": 8314,
+"d": 71,
+"label": "Manba: RizaNovaUZ / YouTube"
+},
+{
+"t": 279.5,
+"k": "clip",
+"src": "nPHGZGvSVOM",
+"at": 84,
+"txt": "YUKSAK BAHO",
+"crop": [
+0,
+0.12,
+1,
+0.76
+],
+"tr": "none",
+"why": "Tomoshabinlar qarsagi",
+"i": 92,
+"f": 8385,
+"d": 67,
+"label": "Manba: RizaNovaUZ / YouTube"
+},
+{
+"t": 281.75,
+"k": "g",
+"name": "Medal",
+"desc": "«Shuhrat» medali, 2006",
+"at": [
+281.8,
+283.4
+],
+"tr": "flash",
+"ill": 1,
+"i": 93,
+"f": 8452,
+"d": 114
+},
+{
+"t": 285.55,
+"k": "g",
+"name": "GlobeNY",
+"desc": "Yer shari: Toshkent → Nyu-York, 2010",
+"at": [
+285.6,
+290.4
+],
+"tr": "zoom",
+"i": 94,
+"f": 8566,
+"d": 166
+},
+{
+"t": 291.05,
+"k": "clip",
+"src": "Q_Pkr4nIW14",
+"at": 281,
+"txt": "NYU-YORK",
+"tr": "none",
+"why": "Nyu-York manzarasi",
+"i": 95,
+"f": 8732,
+"d": 79,
+"label": "Manba: SEAN BAY / YouTube"
+},
+{
+"t": 293.7,
+"k": "clip",
+"src": "DHCpt1MHt90",
+"at": 54,
+"txt": "BIG APPLE MUSIC AWARDS",
+"st": "l3",
+"crop": [
+0.14,
+0.0,
+0.72,
+0.84
+],
+"tr": "flash",
+"why": "Mukofot topshirilishi (sahnada «2011»)",
+"note": "Sahna ekranida «2011» yozuvi bor",
+"i": 96,
+"f": 8811,
+"d": 121,
+"label": "Manba: Uzbek TV New York / YouTube"
+},
+{
+"t": 297.75,
+"k": "clip",
+"src": "DHCpt1MHt90",
+"at": 41,
+"txt": "MARKAZIY OSIYO VA KAVKAZ",
+"crop": [
+0.14,
+0.0,
+0.72,
+0.84
+],
+"tr": "none",
+"why": "Gul va ramkali mukofot",
+"i": 97,
+"f": 8932,
+"d": 66,
+"label": "Manba: Uzbek TV New York / YouTube"
+},
+{
+"t": 299.95,
+"k": "clip",
+"src": "DHCpt1MHt90",
+"at": 105.2,
+"txt": "ENG YAXSHI SAN’ATKOR",
+"crop": [
+0.14,
+0.0,
+0.72,
+0.84
+],
+"tr": "zoom",
+"why": "Shahzoda yaqin planda",
+"i": 98,
+"f": 8998,
+"d": 78,
+"label": "Manba: Uzbek TV New York / YouTube"
+},
+{
+"t": 302.55,
+"k": "clip",
+"src": "cczNZiSk-3I",
+"at": 51,
+"txt": "World Fashion Awards|Moskva · 2010",
+"st": "l3",
+"crop": [
+0,
+0.02,
+1,
+0.84
+],
+"tr": "flash",
+"why": "Mukofot sahnasi, 2010",
+"i": 99,
+"f": 9076,
+"d": 107,
+"label": "Manba: Олег Тарнопольский / YouTube"
+},
+{
+"t": 306.1,
+"k": "clip",
+"src": "7xxuKojKEXM",
+"at": 238.05,
+"txt": "",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "whip",
+"why": "DJ Smash va Shahzoda",
+"i": 100,
+"f": 9183,
+"d": 66,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 308.3,
+"k": "clip",
+"src": "7xxuKojKEXM",
+"at": 228.65,
+"txt": "ENG YAXSHI VIDEOKLIP",
+"crop": [
+0,
+0.09,
+1,
+0.82
+],
+"tr": "none",
+"why": "Mukofot olgan klipdan",
+"i": 101,
+"f": 9249,
+"d": 91,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 311.35,
+"k": "clip",
+"src": "j3TL9dfQzpE",
+"at": 2.5,
+"txt": "",
+"big": "2019",
+"tr": "flash",
+"why": "BraVo mukofoti, Moskva",
+"i": 102,
+"f": 9340,
+"d": 59,
+"label": "Manba: aditovich / YouTube"
+},
+{
+"t": 313.3,
+"k": "clip",
+"src": "WmY3nFvBJLs",
+"at": 15.5,
+"txt": "BraVo mukofoti|Topshirilish lahzasi",
+"st": "l3",
+"tr": "whip",
+"why": "Mukofot topshirilmoqda",
+"i": 103,
+"f": 9399,
+"d": 63,
+"label": "Manba: Тузар Рубаев (Россия 1) / YouTube"
+},
+{
+"t": 315.4,
+"k": "clip",
+"src": "WmY3nFvBJLs",
+"at": 27.72,
+"txt": "ENG YAXSHI IJROCHI",
+"tr": "zoom",
+"why": "Shahzoda minnatdorchilik bildirmoqda",
+"i": 104,
+"f": 9462,
+"d": 94,
+"label": "Manba: Тузар Рубаев (Россия 1) / YouTube"
+},
+{
+"t": 318.55,
+"k": "g",
+"name": "Chapter",
+"desc": "8-fakt",
+"n": 8,
+"h": "Shaxsiy hayot va|eng og‘ir sinov",
+"im": [
+"bluej"
+],
+"tr": "none",
+"i": 105,
+"f": 9556,
+"d": 190,
+"label": "Surat: трес пу / YouTube",
+"cut": [
+[
+"bluej",
+"1no316GXUXo",
+136.5
+]
+]
+},
+{
+"t": 324.85,
+"k": "clip",
+"src": "mJ0YORGY_Do",
+"at": 1899.85,
+"txt": "",
+"tr": "zoom",
+"why": "Shahzoda intervyuda",
+"i": 106,
+"f": 9746,
+"d": 64,
+"label": "Manba: Milliy TV / YouTube"
+},
+{
+"t": 327.0,
+"k": "g",
+"name": "Husband",
+"desc": "Ravshanbek Yo‘ldoshev: prodyuser, Tarona Records asoschisi",
+"im": [
+"rav2"
+],
+"at": [
+327.6,
+329.3,
+330.8
+],
+"tr": "zoom",
+"i": 107,
+"f": 9810,
+"d": 146,
+"label": "Surat: Mustafo S / YouTube",
+"cut": [
+[
+"rav2",
+"EzjQRAN6Ahw",
+97
+]
+]
+},
+{
+"t": 331.85,
+"k": "g",
+"name": "Sons",
+"desc": "Ikki qog‘oz qayiq: Solih va Xolid",
+"at": [
+332.2,
+333.6,
+334.4
+],
+"tr": "whip",
+"i": 108,
+"f": 9956,
+"d": 126
+},
+{
+"t": 336.05,
+"k": "g",
+"name": "StopDate",
+"desc": "2020-yil 30-mart: soat to‘xtaydi",
+"at": [
+336.6,
+337.7,
+338.8
+],
+"tr": "none",
+"i": 109,
+"f": 10082,
+"d": 118
+},
+{
+"t": 340.0,
+"k": "g",
+"name": "LightsOut",
+"desc": "Sahna chiroqlari birma-bir o‘chadi",
+"at": [
+341.1,
+342.0
+],
+"tr": "none",
+"i": 110,
+"f": 10200,
+"d": 96
+},
+{
+"t": 343.2,
+"k": "g",
+"name": "Memorial",
+"desc": "Ravshan Yo‘ldoshev, 1961–2020",
+"im": [
+"rav"
+],
+"at": [
+344.3,
+346.4
+],
+"tr": "none",
+"i": 111,
+"f": 10296,
+"d": 130,
+"label": "Surat: Mustafo S / YouTube",
+"cut": [
+[
+"rav",
+"EzjQRAN6Ahw",
+193
+]
+]
+},
+{
+"t": 347.55,
+"k": "g",
+"name": "Rain",
+"desc": "Deraza, yomg‘ir, bitta chiroq",
+"im": [
+"studio"
+],
+"at": [
+348.9,
+351.4
+],
+"tr": "none",
+"i": 112,
+"f": 10426,
+"d": 179,
+"label": "Surat: Milliy TV / YouTube",
+"cut": [
+[
+"studio",
+"mJ0YORGY_Do",
+250
+]
+]
+},
+{
+"t": 353.5,
+"k": "g",
+"name": "Chapter",
+"desc": "9-fakt",
+"n": 9,
+"h": "Mustahkam do‘stlik va|yirik biznes",
+"im": [
+"uzum"
+],
+"tr": "flash",
+"i": 113,
+"f": 10605,
+"d": 157,
+"label": "Surat: Uzum Market / YouTube",
+"cut": [
+[
+"uzum",
+"_-aZTQO_t84",
+7
+]
+]
+},
+{
+"t": 358.75,
+"k": "g",
+"name": "Ice",
+"desc": "Muz ustidagi ko‘prik: shou-biznesda do‘stlik kam",
+"at": [
+360.2,
+361.3
+],
+"tr": "zoom",
+"i": 114,
+"f": 10762,
+"d": 102
+},
+{
+"t": 362.15,
+"k": "g",
+"name": "Friends",
+"desc": "Shahzoda va Rayhon bir kadrga keladi",
+"im": [
+"brand",
+"rayhon"
+],
+"at": [
+363.0,
+363.8,
+366.7
+],
+"tr": "flash",
+"i": 115,
+"f": 10864,
+"d": 156,
+"label": "Surat: Milliy TV / YouTube; SBuzOfficial / YouTube",
+"cut": [
+[
+"brand",
+"mJ0YORGY_Do",
+2560
+],
+[
+"rayhon",
+"ggSsha0KdFE",
+16
+]
+]
+},
+{
+"t": 367.35,
+"k": "clip",
+"src": "ggSsha0KdFE",
+"at": 14.5,
+"txt": "Rayhon|Shahzoda haqida gapirmoqda",
+"st": "l3",
+"tr": "whip",
+"why": "Rayhon intervyusi",
+"i": 116,
+"f": 11020,
+"d": 48,
+"label": "Manba: SBuzOfficial / YouTube"
+},
+{
+"t": 368.95,
+"k": "g",
+"name": "Trust",
+"desc": "Toza obro‘ ishonch ko‘rsatkichini ko‘taradi",
+"at": [
+371.6,
+372.8,
+374.4
+],
+"tr": "zoom",
+"i": 117,
+"f": 11068,
+"d": 185
+},
+{
+"t": 375.1,
+"k": "clip",
+"src": "mJ0YORGY_Do",
+"at": 2559,
+"txt": "YIRIK BRENDLAR",
+"tr": "flash",
+"why": "Brend tadbiridagi surat",
+"i": 118,
+"f": 11253,
+"d": 83,
+"label": "Manba: Milliy TV / YouTube"
+},
+{
+"t": 377.85,
+"k": "clip",
+"src": "_-aZTQO_t84",
+"at": 5.6,
+"txt": "",
+"big": "2023",
+"tr": "flash",
+"why": "Uzum Market reklamasi, 2023",
+"i": 119,
+"f": 11336,
+"d": 76,
+"label": "Manba: Uzum Market / YouTube"
+},
+{
+"t": 380.4,
+"k": "clip",
+"src": "_-aZTQO_t84",
+"at": 18.15,
+"txt": "UZUM MARKET",
+"tr": "none",
+"why": "Uzum Market reklamasi",
+"i": 120,
+"f": 11412,
+"d": 74,
+"label": "Manba: Uzum Market / YouTube"
+},
+{
+"t": 382.85,
+"k": "clip",
+"src": "_-aZTQO_t84",
+"at": 10.7,
+"txt": "Brend ambassadori|Uzum Market · 2023-yildan",
+"st": "l3",
+"tr": "zoom",
+"why": "Shahzoda reklamada",
+"i": 121,
+"f": 11486,
+"d": 114,
+"label": "Manba: Uzum Market / YouTube"
+},
+{
+"t": 386.65,
+"k": "g",
+"name": "Chapter",
+"desc": "10-fakt",
+"n": 10,
+"h": "So‘nmas ijod va|zamonaviy xitlar",
+"im": [
+"qadamj"
+],
+"tr": "flash",
+"i": 122,
+"f": 11600,
+"d": 211,
+"label": "Surat: RizaNovaUZ / YouTube",
+"cut": [
+[
+"qadamj",
+"nPHGZGvSVOM",
+108
+]
+]
+},
+{
+"t": 393.7,
+"k": "clip",
+"src": "Z_VDCqMiMGc",
+"at": 29,
+"txt": "«KERAGIMSAN»",
+"tr": "whip",
+"why": "Konsert, 2005",
+"i": 123,
+"f": 11811,
+"d": 65,
+"label": "Manba: IMTVUZ / YouTube"
+},
+{
+"t": 395.85,
+"k": "clip",
+"src": "nPHGZGvSVOM",
+"at": 150,
+"txt": "«TO‘RT QADAM»",
+"crop": [
+0,
+0.12,
+1,
+0.76
+],
+"tr": "whip",
+"why": "Konsert",
+"i": 124,
+"f": 11876,
+"d": 28,
+"label": "Manba: RizaNovaUZ / YouTube"
+},
+{
+"t": 396.8,
+"k": "clip",
+"src": "QUDvVvta7pg",
+"at": 107.25,
+"txt": "«KECHALARI YOQIMLI»",
+"tr": "whip",
+"why": "«Kechalar» rasmiy klipi",
+"i": 125,
+"f": 11904,
+"d": 38,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 398.05,
+"k": "clip",
+"src": "ieBNwAbrVSM",
+"at": 109,
+"txt": "«SHUNCHAKI»",
+"crop": [
+0,
+0.13,
+1,
+0.74
+],
+"tr": "whip",
+"why": "Rasmiy klip",
+"i": 126,
+"f": 11942,
+"d": 31,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 399.1,
+"k": "clip",
+"src": "CHf7gmxzkHw",
+"at": 20.5,
+"txt": "«QORA KO‘ZLARING»",
+"crop": [
+0.12,
+0.22,
+0.76,
+0.5
+],
+"tr": "whip",
+"why": "Rasmiy klip, 2011",
+"i": 127,
+"f": 11973,
+"d": 37,
+"label": "Manba: taronarekords / YouTube"
+},
+{
+"t": 400.35,
+"k": "clip",
+"src": "y8HDL-oL004",
+"at": 179.3,
+"txt": "MUXLISLAR QALBI",
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"tr": "flash",
+"why": "To‘la zal",
+"i": 128,
+"f": 12010,
+"d": 60,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 402.35,
+"k": "g",
+"name": "Vinyl",
+"desc": "Plastinka aylanadi: to‘xtab qolmadi",
+"im": [
+"qadam"
+],
+"at": [
+403.9
+],
+"tr": "zoom",
+"i": 129,
+"f": 12070,
+"d": 82,
+"label": "Surat: RizaNovaUZ / YouTube",
+"cut": [
+[
+"qadam",
+"nPHGZGvSVOM",
+108
+]
+]
+},
+{
+"t": 405.05,
+"k": "g",
+"name": "Player",
+"desc": "Pleyer: Alla, Mayli, Bir dona, Don’t Leave Me",
+"im": [
+"bravoj",
+"roses",
+"glam",
+"bluej"
+],
+"at": [
+406.3,
+407.3,
+408.1,
+409.3
+],
+"tr": "whip",
+"i": 130,
+"f": 12152,
+"d": 216,
+"label": "Surat: Тузар Рубаев (Россия 1) / YouTube; трес пу / YouTube",
+"cut": [
+[
+"bravoj",
+"H8MjrRjjRTo",
+114.5
+],
+[
+"roses",
+"1no316GXUXo",
+15.5
+],
+[
+"glam",
+"1no316GXUXo",
+40.5
+],
+[
+"bluej",
+"1no316GXUXo",
+136.5
+]
+]
+},
+{
+"t": 412.25,
+"k": "g",
+"name": "Remix",
+"desc": "2024–2025: to‘lqinlar va remiks",
+"at": [
+412.3,
+413.9
+],
+"tr": "flash",
+"i": 131,
+"f": 12368,
+"d": 108
+},
+{
+"t": 415.85,
+"k": "clip",
+"src": "QUDvVvta7pg",
+"at": 31.88,
+"txt": "«KECHALAR»",
+"tr": "whip",
+"why": "«Kechalar» rasmiy klipi",
+"i": 132,
+"f": 12476,
+"d": 66,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 418.05,
+"k": "clip",
+"src": "H8MjrRjjRTo",
+"at": 101,
+"txt": "«QO‘LLAR TEPAGA»",
+"tr": "flash",
+"why": "«Qo‘llar tepaga», BraVo",
+"i": 133,
+"f": 12542,
+"d": 64,
+"label": "Manba: Тузар Рубаев (Россия 1) / YouTube"
+},
+{
+"t": 420.2,
+"k": "g",
+"name": "Climb",
+"desc": "Qo‘shiqlar playlistda yuqoriga qaytadi",
+"at": [
+421.5,
+423.3
+],
+"tr": "zoom",
+"i": 134,
+"f": 12606,
+"d": 124
+},
+{
+"t": 424.35,
+"k": "clip",
+"src": "dv1AiZLGytg",
+"at": 69.1,
+"txt": "",
+"tr": "flash",
+"why": "«Chicco» klipi",
+"i": 135,
+"f": 12730,
+"d": 66,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 426.55,
+"k": "clip",
+"src": "H8MjrRjjRTo",
+"at": 147.55,
+"txt": "OVOZ VA NAFOSAT",
+"tr": "none",
+"why": "BraVo sahnasi",
+"i": 136,
+"f": 12796,
+"d": 71,
+"label": "Manba: Тузар Рубаев (Россия 1) / YouTube"
+},
+{
+"t": 428.9,
+"k": "clip",
+"src": "DHCpt1MHt90",
+"at": 135,
+"txt": "NYU-YORK",
+"crop": [
+0.14,
+0.0,
+0.72,
+0.84
+],
+"tr": "whip",
+"why": "Big Apple sahnasi",
+"i": 137,
+"f": 12867,
+"d": 77,
+"label": "Manba: Uzbek TV New York / YouTube"
+},
+{
+"t": 431.45,
+"k": "clip",
+"src": "y8HDL-oL004",
+"at": 204.35,
+"txt": "SAHNA",
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"tr": "whip",
+"why": "Konsert",
+"i": 138,
+"f": 12944,
+"d": 54,
+"label": "Manba: Shahzoda / YouTube"
+},
+{
+"t": 433.25,
+"k": "g",
+"name": "Recap",
+"desc": "Marjon to‘ldi: 10 fakt",
+"im": [
+"zilola",
+"sevinch",
+"smash",
+"applej",
+"uzum"
+],
+"at": [
+435.7
+],
+"tr": "zoom",
+"i": 139,
+"f": 12998,
+"d": 138,
+"label": "Surat: POZITIVE TV®; «Sevinch» · UzbekFilmsHD; Shahzoda; Uzbek TV New York; Uzum Market / YouTube",
+"cut": [
+[
+"zilola",
+"DENd1qHSpx8",
+5
+],
+[
+"sevinch",
+"L_lriWFWdks",
+620
+],
+[
+"smash",
+"7xxuKojKEXM",
+198.5
+],
+[
+"applej",
+"DHCpt1MHt90",
+105.5
+],
+[
+"uzum",
+"_-aZTQO_t84",
+7
+]
+]
+},
+{
+"t": 437.85,
+"k": "g",
+"name": "Question",
+"desc": "Qaysi biri kutilmagan bo‘ldi?",
+"at": [
+439.6,
+441.3
+],
+"tr": "flash",
+"i": 140,
+"f": 13136,
+"d": 132
+},
+{
+"t": 442.25,
+"k": "g",
+"name": "Vote",
+"desc": "Qo‘shig‘imi yoki filmi?",
+"im": [
+"qadamj",
+"zuhra"
+],
+"at": [
+443.8,
+444.4
+],
+"tr": "whip",
+"i": 141,
+"f": 13268,
+"d": 118,
+"label": "Surat: RizaNovaUZ / YouTube; «Fotima va Zuhra» · UzbekFilmsHD / YouTube",
+"cut": [
+[
+"qadamj",
+"nPHGZGvSVOM",
+108
+],
+[
+"zuhra",
+"PyuRPhQItME",
+6360
+]
+]
+},
+{
+"t": 446.2,
+"k": "g",
+"name": "Comment",
+"desc": "Izoh yozilmoqda",
+"at": [
+447.7
+],
+"tr": "zoom",
+"i": 142,
+"f": 13386,
+"d": 99
+},
+{
+"t": 449.5,
+"k": "g",
+"name": "NextStar",
+"desc": "Keyingi san’atkor kim? Siluetlar",
+"at": [
+451.4,
+453.6
+],
+"tr": "whip",
+"i": 143,
+"f": 13485,
+"d": 191
+},
+{
+"t": 455.85,
+"k": "g",
+"name": "Cta",
+"desc": "Nomini yozing, obuna, like",
+"at": [
+455.9,
+457.5,
+458.3
+],
+"tr": "zoom",
+"i": 144,
+"f": 13676,
+"d": 124
+},
+{
+"t": 460.0,
+"k": "clip",
+"src": "NxCtaAryKRI",
+"at": 163.3,
+"txt": "XAYR!",
+"st": "ask",
+"tr": "flash",
+"why": "Shahzoda",
+"i": 145,
+"f": 13800,
+"d": 87,
+"label": "Manba: Shahzoda / YouTube"
+}
+]
