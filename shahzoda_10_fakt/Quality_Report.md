@@ -14,7 +14,7 @@ Fayl: `Final_YouTube_Video_16x9.mp4`. Barcha o‘lchovlar tayyor faylning o‘zi
 | Musiqa va effektlar | Gap paytida ovozdan o‘rtacha 13 dB past |
 | Qora yoki qotgan kadr | Topilmadi (qora ≥0,3 s, qotish ≥1,2 s) |
 | Sahnalar | 146 ta, o‘rtacha 3,17 s, eng uzuni 10,4 s (oila daraxti, ichida kamera harakati bor) |
-| Haqiqiy lavha | 79 klip, 167 s (36%), eng uzuni 5 s dan kam; qolgani grafika, xarita va suratlar |
+| Haqiqiy lavha | 79 klip, 167 s (36%), eng uzuni 4,0 s; qolgani grafika, xarita va suratlar |
 | Subtitr | 205 ta; `Subtitles.srt` bilan bir xil |
 | Manbalar | 41 ta YouTube videosi; havola, nom va kanal oEmbed bilan mos keldi. Har bir klipda manba yozuvi bor |
 
@@ -47,3 +47,5 @@ Ovoz matni o‘zgartirilmadi. Nashrdan oldin quyidagilarni tekshirib ko‘ring:
 - `Final_YouTube_Video_16x9.mp4`: eng yuqori sifat, YouTube uchun. 100 MB chegarasi sababli GitHub’da yo‘q.
 - `Final_telefon_subtitrli.mp4`: shu filmning yengil nusxasi.
 - `Final_subtitrsiz.mp4`: kuydirilgan subtitrsiz nusxa; `Subtitles.srt` ni YouTube’ga alohida yuklash mumkin.
+
+Ikkala yengil nusxa ham tekshirildi: davomiylik va ovoz mosligi bir xil, cho‘qqi −0,7 dBTP. Shovqin kamaytirilgani uchun ularda ayrim grafikalar (masalan, 67,9 s da) 1–2 soniya harakatsiz ko‘rinadi; asosiy faylda bunday joy topilmadi.
