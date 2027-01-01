@@ -139,8 +139,8 @@ export const Born: React.FC<P> = ({len}) => {
   return <AbsoluteFill style={{background: 'radial-gradient(80% 60% at 50% 35%, #1fa99b, #06333a 75%)'}}>
     <Rays c="#fff6e62e" y={30} sp={0.35} /><Bokeh n={16} v={2} />
     <div style={{...ABS, left: 90, top: 470, width: 900, height: 420, opacity: 0.25}}>{[0, 1, 2].map((i) => <div key={i} style={{...ABS, left: 300 * i + (150 - 130), top: 40, width: 260, height: 260, borderRadius: 200, border: '4px dashed #fff', transform: `rotate(${fr * (i % 2 ? 2 : -2)}deg)`}} />)}</div>
-    <Odo n="1979" at={f(0.42)} to={len + 8} y={250} size={470} color={GOLD} dur={24} />
-    <div style={{...ABS, left: 210, top: 880 + (1 - s) * 900, width: 660, height: 720, transform: `rotate(${-3 + (1 - s) * 16}deg) scale(${fr > t0 + 17 ? 0.94 + 0.06 * hit : 1})`}}>
+    <Odo n="1979" at={f(0.06)} to={len + 8} y={250} size={470} color={GOLD} dur={34} />
+    <div style={{...ABS, left: 210, top: 880 + (1 - s) * 1200, width: 660, height: 720, transform: `rotate(${-3 + (1 - s) * 16}deg) scale(${fr > t0 + 17 ? 0.94 + 0.06 * hit : 1})`}}>
       {[3, 2, 1].map((i) => <div key={i} style={{...ABS, inset: 0, transform: `translate(${i * 7}px,${i * 9}px)`, background: '#e6d8bd', borderRadius: 34, boxShadow: i === 3 ? sh : undefined}} />)}
       <div style={{...ABS, inset: 0, background: PAPER, borderRadius: 34, overflow: 'hidden'}}><div style={{height: 180, background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center', ...font(136, '#fff')}}>IYUL</div><div style={{textAlign: 'center', ...font(470, INK), transform: `scale(${d === 28 ? 1.25 - 0.25 * hit : 1})`, color: d === 28 ? RED : INK}}>{d}</div></div>
       {fl ? <div style={{...ABS, left: 0, right: 0, top: 180, height: 540, background: PAPER, borderRadius: '0 0 34px 34px', transformOrigin: 'top', transform: `perspective(900px) rotateX(${((fr * 60) % 120) + 20}deg)`, opacity: 0.85, boxShadow: '0 20px 40px #0006'}} /> : null}
@@ -343,7 +343,7 @@ export const Leave: React.FC<P> = ({len}) => {
 /** 0:54 Intervyu ovozi qulog‘iga yetib boradi */
 export const Gossip: React.FC<P> = ({len}) => {
   const fr = useCurrentFrame();
-  return <AbsoluteFill style={{background: INK}}><Clip id="eye2" style={{transform: `scale(${1.1 + fr * 0.004})`, filter: 'hue-rotate(-62deg) saturate(.9) brightness(1.25)'}} /><AbsoluteFill style={{background: 'linear-gradient(transparent 40%,#000c 88%)'}} />
+  return <AbsoluteFill style={{background: INK}}><Clip id="eye2" style={{transform: `scale(${1.1 + fr * 0.004})`, filter: 'brightness(1.1)'}} /><AbsoluteFill style={{background: 'linear-gradient(transparent 40%,#000c 88%)'}} />
     <Svg style={{mixBlendMode: 'screen'}}><Rings x={110} y={1290} c={GOLD} max={1000} sp={30} w={18} /></Svg>
     <Svg>{[[150, 1700, 24, 0], [420, 1760, 2, 4], [700, 1740, -16, 8], [950, 1700, -32, 12]].map(([x, y, r, d]) => {const s = pop(fr - d, 10); return <g key={x} transform={`translate(${x} ${y + (1 - s) * 600 + Math.sin(fr / 6 + d) * 12}) rotate(${r})`}><g transform="translate(0 -330)"><MicG s={1.05} /></g></g>;})}</Svg>
     <Slam t="INTERVYU" at={f(0.25)} to={len + 8} y={880} size={300} from="left" step={0.5} />
@@ -436,7 +436,7 @@ export const StarMask: React.FC<P> = ({len}) => {
   const fr = useCurrentFrame(); const s = pop(fr - 1, 11, 120); const flash = [8, 17, 27, 38].map((t) => fr - t).filter((q) => q >= 0 && q < 5)[0];
   return <AbsoluteFill style={{background: 'radial-gradient(70% 55% at 50% 43%, #7a2b06, #170606)'}}><Rays c="#ffc83d66" y={43} sp={0.9} /><Bokeh n={30} v={3} />
     <Svg style={{filter: 'drop-shadow(0 30px 60px #000a)'}}><path d={starPath(600 * s, 0.56, 540, 760)} fill={GOLD} stroke="#fff6d0" strokeWidth={10} /></Svg>
-    <AbsoluteFill style={{clipPath: `path('${starPath(548 * s, 0.56, 540, 760)}')`}}><Clip id="V_star" style={{transform: `translate(-8%,9%) scale(${1.24 + fr * 0.0015})`}} /></AbsoluteFill>
+    <AbsoluteFill style={{clipPath: `path('${starPath(548 * s, 0.56, 540, 760)}')`}}><Clip id="V_star" style={{transform: `translate(0%,8%) scale(${1.2 + fr * 0.0015})`}} /></AbsoluteFill>
     {flash !== undefined ? <AbsoluteFill style={{background: '#fff', opacity: 0.4 - flash * 0.09}} /> : null}
     <Tag t="HAQIQIY" at={f(0.7)} to={len + 8} y={1350} size={70} bg={RED} color="#fff" /><Slam t="YULDUZLIK" at={f(1.28)} to={len + 8} y={1460} size={290} color={GOLD} from="big" step={0.4} />
   </AbsoluteFill>;

@@ -29,7 +29,7 @@ S=[
 (25.44,'V_train',SH,29.94,.50,.5,1.0,'whipR','','warm'),
 (27.14,'t1',TS,0.6,.64,.5,1.0,'zoom','in','warm'),
 # «Shuning uchun ham u asosan rus tilida gaplashadi»
-(28.60,'l1',K19,3920.9,.52,.5,1.0,'whipL','in','cine'),
+(28.60,'l1',K19,3919.7,.52,.5,1.0,'whipL','in','cine'),
 (29.90,'V_lang',JH,57.5,.5,.5,1.0,'zoom','','cine'),
 # «Uning aytishicha, bunga oilasi ham, maktabdagi ta’lim ham sabab bo‘lgan»
 (32.14,'V_says',JH,1130.5,.5,.5,1.0,'whipR','','cine'),
@@ -68,7 +68,7 @@ S=[
 (69.34,'V_award',T5,184.6,.47,.5,1.0,'flash','','cine'),
 # «Va shundan keyin Shahzodaning haqiqiy yulduzlik davri boshlandi»
 (70.88,'y1',K19,2656.1,.5,.5,1.0,'whipL','in','stage'),
-(72.02,'V_star',K19,696.6,.37,.45,1.0,'star','','cine'),
+(72.02,'V_star',K19,696.6,.46,.45,1.0,'star','','cine'),
 (73.66,'y2',RH,138.2,.52,.5,1.0,'whipR','in',''),
 # «U nafaqat O‘zbekistonda, balki butun Markaziy Osiyoda mashhur bo‘ldi»
 (74.82,'V_asia','',0,0,0,0,'zoom','',''),
@@ -89,7 +89,7 @@ S=[
 X=[('w_duo',YO,18.15,3.2,.56,.5,1.0,''),
 ('zil',OT,219.6,2.2,.22,.5,1.0,''),('zi3',LB,174.1,.6,.42,.5,1.0,'lift'),('hp','2MSC5tc7O2w',4.0,.3,.80,.5,1.0,''),('w_air',IV,12.6,1.9,.49,.5,1.0,'lift'),('ot2',LB,174.0,.6,.80,.5,1.0,'lift'),
 ('kl1',OT,118.7,.9,.45,.5,1.0,''),('kl2',LB,172.35,.9,.76,.5,1.0,'lift'),
-('eye2',QK,81.05,2.2,.5,.5,1.0,''),('k05',T5,202.0,1.5,.38,.5,1.0,'cine'),('k20',NI,1016.0,1.0,.66,.5,1.0,'cine'),
+('eye2',RD,14.0,2.2,.62,.5,1.0,''),('k05',T5,202.0,1.5,.38,.5,1.0,'cine'),('k20',NI,1016.0,1.0,.66,.5,1.0,'cine'),
 ('a1',K19,3918.3,2.4,.50,.5,1.0,'cine')]
 if __name__=='__main__':
     o=[]

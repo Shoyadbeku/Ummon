@@ -7,13 +7,13 @@ DL=sys.argv[1];only=set(sys.argv[2:]);OUT=os.path.join(os.path.dirname(os.path.a
 PRE={'HlcL-I9LfE8':(160,0,1600,1080),'DENd1qHSpx8':(85,50,830,455),'Bx-1a2vSNwI':(300,90,1320,860),'Gu9mO-s5jns':(255,0,1400,1080),'1B1hpKQMo3o':(0,165,1440,660),'Z_VDCqMiMGc':(148,0,984,720),'xNMS9v0J11Q':(6,6,372,270),
 'm7InMebxxyc':(186,0,268,480),'EsYnQdmRa5A':(0,64,1280,594),'ieBNwAbrVSM':(0,140,1920,802),'DG3hbCXVsJ8':(0,74,1920,932)}
 # bitta kadr uchun alohida kesim
-PID={'V_static':(0,0,960,720),'V_shock':(60,90,515,268),'V_phone':(60,52,515,250),'eye2':(60,44,520,386)}
+PID={'V_static':(0,0,960,720),'V_shock':(60,90,515,268),'V_phone':(60,52,515,250)}
 G={'dark':'curves=all=0/0 0.25/0.36 0.6/0.74 1/1,eq=saturation=1.1,colorbalance=rm=.04:bm=-.03','lift':'curves=all=0/0 0.25/0.31 0.6/0.68 1/1,eq=saturation=1.08','stage':'eq=contrast=1.08:saturation=1.08,colorbalance=rs=-.03:bs=.05:rh=.04:bh=-.02',
 'retro':'eq=contrast=1.05:brightness=.01:saturation=1.05,colorbalance=rm=.05:bm=-.05:rh=.03:bh=-.05',
 'warm':'eq=contrast=1.07:saturation=1.08,colorbalance=rm=.05:bm=-.04','cine':'eq=contrast=1.09:saturation=1.05,colorbalance=rs=-.05:bs=.06:rh=.05:bh=-.04',
 'vhs':'colorchannelmixer=.45:.45:.10:0:.38:.45:.10:0:.30:.40:.15,eq=contrast=1.12:brightness=-.02',
 'cold':'eq=contrast=1.12:saturation=.62:brightness=-.02,colorbalance=rs=-.06:bs=.08:bm=.04','fresh':'eq=contrast=1.08:saturation=1.12,colorbalance=rh=.04:bh=-.03','':'null'}
-SLOW={'V_phone':.5,'c1':.5,'V_shock':.25,'eye2':.15,'w_duo':.7,'kl1':.9,'V_train':.7}
+SLOW={'V_phone':.5,'c1':.5,'V_shock':.25,'w_duo':.7,'kl1':.9,'V_train':.36}
 RAMP={'y1','y2'}
 J=[(s[1],s[2],s[3],(S[i+1][0] if i+1<len(S) else END)-s[0],s[4],s[5],s[6],s[9]) for i,s in enumerate(S) if s[2]]+list(X)
 def go(j):
