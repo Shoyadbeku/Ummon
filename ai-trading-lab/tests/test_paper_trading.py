@@ -1,0 +1,228 @@
+import threading
+
+import numpy as np
+import pandas as pd
+import pytest
+
+import paper_trading
+from config import HOUR_MS, INITIAL_BALANCE, MINUTE_MS
+from conftest import T0, frame
+from database import Database, InstanceLock
+from market_data import Candle, MarketDataError
+from paper_trading import PaperBroker, PaperTradingEngine
+from strategy import BUY, SELL, WAIT
+
+
+class FakeMarket:
+    def __init__(self, db):
+        self.db, self.now, self.price = db, T0 + MINUTE_MS, 50_000.0
+        self.history, self.fail = [], None
+
+    def server_time(self):
+        if self.fail:
+            raise self.fail
+        return self.now
+
+    def sync_candles(self, now, days):
+        end = now // HOUR_MS * HOUR_MS
+        _, last = self.db.candle_range()
+        start = last + HOUR_MS if last else end - 100 * HOUR_MS
+        rows = [Candle(t, 100, 100, 100, 100, 1) for t in range(start, end, HOUR_MS)]
+        self.db.save_candles(rows)
+        return len(rows)
+
+    def candles_since(self, start, now):
+        return [c for c in self.history if start <= c.open_time]
+
+    def current_price(self):
+        return self.price
+
+
+@pytest.fixture
+def lab(db, settings, monkeypatch):
+    """Dvigatel + signallarni sham vaqti bo'yicha qo'lda belgilash imkoniyati."""
+    signals = {}
+
+    def fake_signals(candles):
+        df = candles.copy()
+        df["signal"] = df["open_time"].map(signals).fillna(WAIT)
+        df["sma20"] = df["sma50"] = df["rsi"] = 50.0
+        df["reason"] = "sinov"
+        return df
+
+    monkeypatch.setattr(paper_trading, "generate_signals", fake_signals)
+    market = FakeMarket(db)
+    engine = PaperTradingEngine(db, market, settings)
+    engine.signals = signals
+    return engine
+
+
+def advance(engine, **delta):
+    engine.market.now += int(pd.Timedelta(**delta).total_seconds() * 1000)
+    assert engine.tick()
+
+
+def buy(engine):
+    engine.signals[T0 - HOUR_MS] = BUY
+    assert engine.tick()
+    trade = engine.db.open_trade()
+    assert trade
+    return trade
+
+
+# --- Broker ---
+def test_round_trip_accounting(db, settings):
+    broker = PaperBroker(db, settings)
+    plan, _ = broker.open_long(50_000, T0, T0)
+    assert db.account()["cash"] == pytest.approx(INITIAL_BALANCE - plan.total_cost)
+    pnl = broker.close_long(50_000, "STOP_LOSS", T0 + 1)
+    assert pnl < 0  # narx o'zgarmasa ham komissiya va sirpanish yo'qotiladi
+    assert db.account()["cash"] == pytest.approx(INITIAL_BALANCE + pnl)
+    assert db.closed_trades()["pnl"].sum() == pytest.approx(pnl)
+    assert broker.close_long(50_000, "STOP_LOSS", T0 + 2) is None
+
+
+def test_numpy_values_are_stored_as_numbers(db, settings):
+    PaperBroker(db, settings).open_long(np.float64(50_000), np.int64(T0), np.int64(T0))
+    trade = db.open_trade()
+    assert trade["checked_until"] == trade["signal_candle"] == T0
+
+
+def test_duplicates_blocked(db, settings):
+    broker = PaperBroker(db, settings)
+    assert broker.open_long(50_000, T0, T0)[0]
+    assert broker.open_long(50_000, T0 + HOUR_MS, T0)[0] is None
+    broker.close_long(50_000, "STOP_LOSS", T0 + 1)
+    assert broker.open_long(50_000, T0, T0 + 2)[0] is None
+    assert broker.open_long(50_000, T0 + HOUR_MS, T0 + 2)[0]
+
+
+def test_concurrent_opens_create_one_position(db, settings):
+    results = []
+    threads = [
+        threading.Thread(target=lambda i=i: results.append(
+            PaperBroker(Database(settings.db_path), settings).open_long(50_000, T0 + i * HOUR_MS, T0)[0]))
+        for i in range(8)
+    ]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    assert len(results) == 8 and sum(r is not None for r in results) == 1
+
+
+# --- Dvigatel ---
+def test_buy_then_take_profit(lab):
+    trade = buy(lab)
+    lab.market.price = trade["take_price"] + 500
+    advance(lab, seconds=20)
+    closed = lab.db.closed_trades().iloc[0]
+    assert closed["exit_reason"] == "TAKE_PROFIT" and closed["pnl"] > 0
+    assert closed["exit_price"] < trade["take_price"]
+
+
+def test_stop_loss_costs_at_most_one_percent(lab):
+    trade = buy(lab)
+    lab.market.price = trade["stop_price"]
+    advance(lab, seconds=20)
+    closed = lab.db.closed_trades().iloc[0]
+    assert closed["exit_reason"] == "STOP_LOSS"
+    assert -500.01 <= closed["pnl"] < -490
+
+
+def test_wick_between_checks_triggers_stop(lab):
+    """Narx SL ga tegib qaytgan bo'lsa, joriy narx normal bo'lsa ham pozitsiya yopiladi."""
+    trade = buy(lab)
+    stop = trade["stop_price"]
+    lab.market.history = [
+        Candle(T0 + 2 * MINUTE_MS, 50_000, 50_001, stop - 1, 50_000, 1),
+        Candle(T0 + 3 * MINUTE_MS, 50_000, trade["take_price"] + 1, 50_000, 50_000, 1)]
+    advance(lab, minutes=3)
+    closed = lab.db.closed_trades().iloc[0]
+    assert closed["exit_reason"] == "STOP_LOSS" and closed["exit_time"] == T0 + 3 * MINUTE_MS
+
+
+def test_sell_signal_closes_once(lab):
+    buy(lab)
+    lab.signals[T0] = SELL
+    advance(lab, hours=1)
+    advance(lab, seconds=20)
+    assert lab.db.closed_trades()["exit_reason"].tolist() == ["SELL_SIGNAL"]
+
+
+def test_sell_without_position_does_nothing(lab):
+    lab.signals[T0 - HOUR_MS] = SELL
+    assert lab.tick()
+    assert lab.db.open_trade() is None and lab.db.account()["cash"] == INITIAL_BALANCE
+
+
+def test_same_signal_processed_once(lab):
+    buy(lab)
+    for _ in range(3):
+        advance(lab, seconds=20)
+    assert len(lab.db.recent_signals()) == 1 and lab.db.closed_trades().empty
+
+
+def test_old_buy_signal_is_not_opened(lab):
+    lab.market.now += 30 * MINUTE_MS
+    lab.signals[T0 - HOUR_MS] = BUY
+    assert lab.tick()
+    assert lab.db.open_trade() is None
+    assert "eskirgan" in lab.db.last_signal()["action"]
+
+
+def test_sell_missed_during_downtime_closes_on_return(lab):
+    buy(lab)
+    lab.signals[T0 + 2 * HOUR_MS] = SELL
+    advance(lab, hours=8)
+    assert lab.db.closed_trades()["exit_reason"].tolist() == ["SELL_SIGNAL"]
+
+
+def test_emergency_stop(lab):
+    lab.db.set_emergency_stop(True)
+    lab.signals[T0 - HOUR_MS] = BUY
+    assert lab.tick()
+    assert lab.db.open_trade() is None
+    lab.db.set_emergency_stop(False)
+    advance(lab, seconds=20)
+    assert lab.db.open_trade() is None  # o'tib ketgan signal keyin ham bajarilmaydi
+
+
+def test_emergency_stop_keeps_position_protected(lab):
+    trade = buy(lab)
+    lab.db.set_emergency_stop(True)
+    advance(lab, seconds=20)
+    assert lab.db.open_trade()["id"] == trade["id"]
+    lab.market.price = trade["stop_price"] - 1
+    advance(lab, seconds=20)
+    assert lab.db.open_trade() is None
+
+
+@pytest.mark.parametrize("error", [MarketDataError("uzildi"), RuntimeError("kutilmagan")])
+def test_failure_enters_safe_mode_and_recovers(lab, error):
+    trade, cash = buy(lab), lab.db.account()["cash"]
+    lab.market.fail = error
+    lab.market.price = 1.0
+    assert lab.tick() is False
+    assert lab.db.get_state("safe_mode") == "1"
+    assert lab.db.open_trade()["id"] == trade["id"] and lab.db.account()["cash"] == cash
+    lab.market.fail, lab.market.price = None, 50_000.0
+    advance(lab, seconds=20)
+    assert lab.db.get_state("safe_mode") == "0"
+    assert "ERROR" in set(lab.db.recent_events()["level"])
+
+
+def test_state_survives_restart(lab, settings):
+    trade = buy(lab)
+    again = Database(settings.db_path)
+    assert again.open_trade() == trade
+    assert again.account() == lab.db.account() and again.account()["cash"] < INITIAL_BALANCE
+    assert not again.equity_curve().empty
+
+
+def test_instance_lock(tmp_path):
+    first, second = InstanceLock(tmp_path / "lock"), InstanceLock(tmp_path / "lock")
+    assert first.acquire() and not second.acquire()
+    first.release()
+    assert second.acquire()
+    second.release()

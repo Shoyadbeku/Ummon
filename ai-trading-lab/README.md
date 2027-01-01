@@ -1,0 +1,153 @@
+# AI Trading Lab
+
+BTC/USDT bozorini kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 000 dollarlik virtual balans** bilan demo savdo qiladigan laboratoriya.
+
+> **Faqat demo.** Loyihada haqiqiy savdo moduli, birja hisobiga ulanish va API kalit maydoni yo'q. Strategiya foyda keltirishiga kafolat berilmaydi, bu moliyaviy maslahat emas.
+
+## Muhim: backtest natijasi
+
+Strategiya tarixiy ma'lumotda **zarar ko'rgan**. Uni haqiqiy pul bilan ishlatish uchun asos yo'q.
+
+| Ko'rsatkich | 30.03.2018 – 01.01.2027 |
+|---|---|
+| Natija | **-41.78%** ($50,000 → $29,112) |
+| Shunchaki BTC ushlab turish | +571.09% |
+| Maksimal pasayish (Maximum Drawdown) | 49.22% |
+| Savdolar | 602 (foydali 195, zararli 407) |
+| Win Rate | 32.4% |
+| Profit Factor | 0.86 (1 dan past: zarar) |
+| To'langan komissiya | $23,607 |
+
+Hisobda har ijroda 0.1% komissiya va 0.05% slippage olingan. O'zingiz tekshirish uchun: `python backtest.py --days 3200`. Davr bugungi kundan orqaga sanaladi, shuning uchun raqamlar biroz farq qiladi.
+
+## O'rnatish
+
+Python 3.11 yoki undan yangisi kerak ([python.org](https://www.python.org/downloads/)). Windows'da o'rnatishda **Add Python to PATH** belgisini qo'ying.
+
+**1-qadam.** Terminalda loyiha papkasiga kiring:
+
+```bash
+cd ai-trading-lab
+```
+
+**2-qadam.** Virtual muhit yarating va yoqing:
+
+```bash
+# Windows
+python -m venv .venv
+.venv\Scripts\activate
+
+# macOS / Linux
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**3-qadam.** Kutubxonalarni o'rnating:
+
+```bash
+pip install -r requirements.txt
+```
+
+**4-qadam (ixtiyoriy).** Sozlamalarni o'zgartirmoqchi bo'lsangiz, `.env.example` faylidan `.env` nomli nusxa oling. Bu faylsiz ham hammasi ishlaydi.
+
+## Ishga tushirish
+
+```bash
+python main.py --dashboard
+```
+
+Bot va panel birga ishga tushadi. Brauzer o'zi ochilmasa, <http://localhost:8501> ga kiring. To'xtatish: `Ctrl+C`.
+
+| Buyruq | Vazifasi |
+|---|---|
+| `python main.py` | Faqat bot |
+| `streamlit run dashboard.py` | Faqat panel (boshqa terminalda) |
+| `python main.py --once` | Bitta tekshiruv va chiqish |
+| `python backtest.py --days 1825` | 5 yillik tarixiy sinov |
+| `python -m pytest` | Avtomatik testlar |
+
+Bot birinchi ishga tushganda 365 kunlik tarixni yuklaydi, bu odatda bir necha soniya oladi. Savdo faqat kesishuv bo'lganda ochiladi: backtestda o'rtacha haftasiga 1–2 ta. Shuning uchun panel ko'p vaqt **WAIT** ko'rsatadi.
+
+## Strategiya qoidalari
+
+Signal faqat **yopilgan** 1 soatlik shamdan hisoblanadi.
+
+| Signal | Kesishuv | RSI 14 tasdig'i |
+|---|---|---|
+| **BUY** | SMA 20 SMA 50 ni pastdan yuqoriga kesadi | 50 ≤ RSI ≤ 70 |
+| **SELL** | SMA 20 SMA 50 ni yuqoridan pastga kesadi | 30 ≤ RSI ≤ 50 |
+| **WAIT** | Kesishuv yo'q yoki RSI tasdiqlamadi | – |
+
+Nega aynan shu chegaralar:
+
+- **BUY uchun 50 dan yuqori:** o'sish kuchi pasayishdan ustun, ya'ni kesishuv yo'nalishi tasdiqlanadi.
+- **BUY uchun 70 dan past:** bozor haddan tashqari ko'tarilib ketgan paytda kech kirishning oldi olinadi.
+- **SELL uchun 50 dan past:** pasayish kuchi ustun.
+- **SELL uchun 30 dan yuqori:** narx allaqachon keskin tushib bo'lgan paytda vahima bilan sotilmaydi. Bunda pozitsiyani Stop-Loss himoya qiladi.
+
+RSI aynan kesishuv bo'lgan shamda tekshiriladi. Shu shamda tasdiqlanmasa, kesishuv o'tkazib yuboriladi. RSI Wilder usulida hisoblanadi. Chegaralar umumiy qabul qilingan darajalar, tarixga moslab tanlanmagan.
+
+**SELL nimani anglatadi:** leverage va short yo'q, shuning uchun SELL faqat ochiq pozitsiyani yopadi. Pozitsiya bo'lmasa, signal qayd etiladi, lekin savdo ochilmaydi.
+
+## Xavfni boshqarish
+
+- **Stop-Loss 2%, Take-Profit 4%**, kirish narxidan hisoblanadi.
+- **Har savdoda xavf 1% dan oshmaydi.** Hajm shunday tanlanadiki, Stop-Loss ishlasa, komissiya va slippage bilan birga zarar kapitalning 1% idan oshmaydi. 50 000 dollarda bu 500 dollar, pozitsiya esa taxminan 22 000 dollar bo'ladi.
+- **Istisno:** narx Stop-Loss'dan sakrab o'tsa, pozitsiya yomonroq narxda yopiladi va zarar 1% dan biroz oshishi mumkin. Haqiqiy bozorda ham shunday.
+- **Bir vaqtda bitta pozitsiya.** Takroriy savdoni kod ham, bazaning o'zi ham taqiqlaydi.
+- **Balansdan ortiq sarflab bo'lmaydi.** Naqd manfiyga tushishi baza darajasida bloklangan.
+
+### Emergency Stop
+
+Paneldagi qizil tugma yangi savdolarni darhol to'xtatadi. Ochiq pozitsiya saqlanadi, uning Stop-Loss, Take-Profit va SELL himoyasi ishlashda davom etadi. Holat qayta ishga tushirishdan keyin ham saqlanadi. Yoqish uchun **Savdoni davom ettirish** tugmasini bosib, tasdiqlang.
+
+## Internet yoki bot uzilib qolsa
+
+- **API ishlamasa:** bot qulamaydi, **xavfsiz holatga** o'tadi, qaror qabul qilmaydi va har tekshiruvda qayta ulanib ko'radi. Xato logga yoziladi.
+- **Aloqa qaytsa yoki bot qayta yoqilsa:** balans va pozitsiya bazadan tiklanadi. Uzilish vaqtidagi 1 daqiqalik shamlar ko'rib chiqiladi, Stop-Loss yoki Take-Profit tegilgan bo'lsa, pozitsiya o'sha narxda yopiladi.
+- **O'tkazib yuborilgan BUY** 15 daqiqadan eski bo'lsa bajarilmaydi. **O'tkazib yuborilgan SELL** pozitsiyani joriy narxda yopadi.
+- **Ikkinchi bot nusxasi** ishga tushmaydi.
+
+## Haqiqiy savdo nega mumkin emas
+
+- Tarmoqqa faqat `market_data.py` chiqadi, faqat `GET` so'rovi bilan, faqat `data-api.binance.vision` manziliga. Bu Binance'ning kalitsiz, bozor ma'lumoti beradigan ommaviy hosti.
+- Ruxsat etilgan uchta yo'l: birja vaqti, narx va shamlar. Boshqasi kod darajasida rad etiladi.
+- Loyihada birja SDK'si, imzolash kodi va kalit sozlamasi yo'q.
+- `tests/test_safety.py` buni manba kodidan tekshiradi: kimdir savdo kutubxonasi yoki `POST` qo'shsa, test yiqiladi.
+
+## Fayllar
+
+| Fayl | Vazifasi |
+|---|---|
+| `main.py` | Botni ishga tushirish va asosiy sikl |
+| `dashboard.py` | Streamlit paneli |
+| `strategy.py`, `indicators.py` | Signal qoidalari, SMA va RSI |
+| `paper_trading.py` | Virtual broker va savdo dvigateli |
+| `risk_manager.py` | Pozitsiya hajmi, SL/TP, komissiya va slippage |
+| `market_data.py` | Bozor ma'lumotini olish va tekshirish |
+| `backtest.py` | Tarixiy sinov |
+| `database.py` | SQLite bazasi |
+| `logger.py`, `config.py` | Loglar va sozlamalar |
+| `tests/` | Avtomatik testlar |
+
+Ishlash paytida `data/trading_lab.db` (balans, savdolar, shamlar), `data/backtest_trades.csv` va `logs/` papkasi yaratiladi. Loglarda vaqt UTC, panelda Toshkent vaqti (`DISPLAY_TZ`).
+
+**Demo hisobni noldan boshlash:** botni to'xtatib, `data` papkasini o'chiring. Butun savdo tarixi ham o'chadi.
+
+## Simulyatsiya cheklovlari
+
+- Backtestda signal keyingi shamning ochilish narxida bajariladi. Bitta shamda SL ham, TP ham tegilsa, SL birinchi deb olinadi.
+- Slippage doimiy foiz. Keskin harakatda haqiqiy sirpanish kattaroq bo'lishi mumkin.
+- Order book chuqurligi va qisman ijro hisobga olinmagan.
+- Backtest drawdown'i soatlik yopilish narxlaridan hisoblanadi, sham ichidagi pasayish biroz chuqurroq bo'lishi mumkin.
+- Binance tarixida 2018-yildan beri 88 ta sham yo'q (birja to'xtagan soatlar). Uzilish yaqinida signal berilmaydi.
+
+## Muammolar
+
+| Belgi | Yechim |
+|---|---|
+| Panelda "Bot ishlamayapti" | `python main.py` ni ishga tushiring |
+| "Xavfsiz holat" uzoq davom etsa | Internetni va `data-api.binance.vision` ochilishini tekshiring |
+| "Bot allaqachon ishlab turibdi" | Oldingi terminaldagi botni `Ctrl+C` bilan to'xtating |
+| "Ishga tushmadi: ..." | Xabarda ko'rsatilgan `.env` qiymatini tuzating |
+| 8501 porti band | `streamlit run dashboard.py --server.port 8502` |

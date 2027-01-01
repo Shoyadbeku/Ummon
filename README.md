@@ -68,3 +68,7 @@ Ovoz klonlash Illinoys, Texas, Yevropa iqtisodiy hududi, Buyuk Britaniya, Shveyt
 1. `space/` papkasidagi fayllarni yangi Hugging Face Space'ga (Gradio, CPU basic) yuklang. Batafsil: `space/README.md`.
 2. Ovoz modelini (`.pth`) Space'ga `myvoice.pth` nomi bilan yoki yopiq model repozitoriyga yuklang. Model bu ochiq repozitoriyga qo‘yilmaydi (`.gitignore`).
 3. `matn.html` → «Sozlamalar» → Space manzilini kiriting (standart: `Baxtbek97/ummon-ovoz`).
+
+## AI Trading Lab
+
+BTC/USDT uchun demo (virtual pul) savdo laboratoriyasi: [`ai-trading-lab/`](ai-trading-lab/README.md).

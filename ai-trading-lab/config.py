@@ -1,0 +1,96 @@
+"""Loyiha sozlamalari: o'zgarmas qoidalar va .env dan o'qiladigan parametrlar."""
+
+from __future__ import annotations
+
+import math
+import os
+from dataclasses import dataclass
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from dotenv import load_dotenv
+
+BASE_DIR = Path(__file__).resolve().parent
+
+# --- Loyihaning o'zgarmas qoidalari (.env orqali o'zgartirilmaydi) ---
+SYMBOL = "BTCUSDT"
+SYMBOL_LABEL = "BTC/USDT"
+HOUR_MS = 3_600_000
+MINUTE_MS = 60_000
+
+INITIAL_BALANCE = 50_000.0
+STOP_LOSS_PCT = 0.02
+TAKE_PROFIT_PCT = 0.04
+MAX_RISK_PER_TRADE = 0.01
+
+SMA_FAST = 20
+SMA_SLOW = 50
+RSI_PERIOD = 14
+RSI_BUY_RANGE = (50.0, 70.0)
+RSI_SELL_RANGE = (30.0, 50.0)
+
+# BUY signali sham yopilganidan keyin shu muddat ichidagina bajariladi
+SIGNAL_MAX_AGE_MS = 15 * MINUTE_MS
+# Yangi yopilgan sham shuncha kechiksa, ma'lumot eskirgan hisoblanadi
+CANDLE_MAX_LAG_MS = 5 * MINUTE_MS
+
+
+class ConfigError(ValueError):
+    """Sozlama noto'g'ri."""
+
+
+@dataclass(frozen=True)
+class Settings:
+    fee_rate: float = 0.001
+    slippage_rate: float = 0.0005
+    risk_per_trade: float = MAX_RISK_PER_TRADE
+    poll_seconds: int = 20
+    history_days: int = 365
+    display_tz: str = "Asia/Tashkent"
+    data_dir: Path = BASE_DIR / "data"
+    log_dir: Path = BASE_DIR / "logs"
+
+    def __post_init__(self) -> None:
+        _check("FEE_RATE", self.fee_rate, 0, 0.02)
+        _check("SLIPPAGE_RATE", self.slippage_rate, 0, 0.02)
+        _check("RISK_PER_TRADE", self.risk_per_trade, 0.0001, MAX_RISK_PER_TRADE)
+        _check("POLL_SECONDS", self.poll_seconds, 5, 300)
+        _check("HISTORY_DAYS", self.history_days, 10, 4000)
+        try:
+            ZoneInfo(self.display_tz)
+        except Exception as exc:
+            raise ConfigError(f"DISPLAY_TZ noto'g'ri: {self.display_tz!r}") from exc
+
+    @property
+    def db_path(self) -> Path:
+        return self.data_dir / "trading_lab.db"
+
+
+def _check(name: str, value: float, low: float, high: float) -> None:
+    if not math.isfinite(value) or not low <= value <= high:
+        raise ConfigError(f"{name}={value}: qiymat {low} va {high} oralig'ida bo'lishi kerak")
+
+
+def _number(name: str, default: float, cast=float):
+    raw = os.getenv(name, "").strip()
+    if not raw:
+        return default
+    try:
+        return cast(raw)
+    except ValueError as exc:
+        raise ConfigError(f"{name}={raw!r}: son kutilgan edi") from exc
+
+
+def load_settings() -> Settings:
+    """`.env` faylini o'qib, tekshirilgan sozlamalarni qaytaradi."""
+    load_dotenv(BASE_DIR / ".env")
+    return Settings(
+        fee_rate=_number("FEE_RATE", 0.001),
+        slippage_rate=_number("SLIPPAGE_RATE", 0.0005),
+        risk_per_trade=_number("RISK_PER_TRADE", MAX_RISK_PER_TRADE),
+        poll_seconds=_number("POLL_SECONDS", 20, int),
+        history_days=_number("HISTORY_DAYS", 365, int),
+        display_tz=os.getenv("DISPLAY_TZ", "").strip() or "Asia/Tashkent",
+        data_dir=BASE_DIR / (os.getenv("DATA_DIR", "").strip() or "data"),
+        log_dir=BASE_DIR / (os.getenv("LOG_DIR", "").strip() or "logs"),
+    )
