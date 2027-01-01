@@ -42,7 +42,7 @@ def test_stop_loss_is_one_percent(monkeypatch):
     report, trades, _ = run_backtest(frame([100, 100, 97, 97]), Settings())
     # Sham SL dan o'tib ketdi, lekin SL dan yuqorida ochilgan: aynan SL narxida yopiladi
     assert trades["reason"].tolist() == ["STOP_LOSS"]
-    assert trades["pnl"][0] == pytest.approx(-500, rel=0.001)
+    assert trades["pnl"][0] == pytest.approx(-INITIAL_BALANCE * 0.01, rel=0.001)
     assert report["final_balance"] == pytest.approx(INITIAL_BALANCE + trades["pnl"].sum())
 
 

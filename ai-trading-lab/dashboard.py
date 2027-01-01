@@ -171,8 +171,8 @@ def equity_chart(ts: pd.Series, equity: pd.Series, tz: str, key: str, time_forma
                                hovertemplate="Balans: %{y:$,.2f}<extra></extra>", showlegend=False))
     reference_line(fig, INITIAL_BALANCE, f"Boshlang'ich {usd(INITIAL_BALANCE)}")
     low, high = min(equity.min(), INITIAL_BALANCE), max(equity.max(), INITIAL_BALANCE)
-    pad = max((high - low) * 0.12, 50)
-    fig.update_yaxes(tickformat="$,.0f", range=[low - pad, high + pad])
+    pad = max((high - low) * 0.12, INITIAL_BALANCE * 0.001)
+    fig.update_yaxes(tickformat="$,.2f", range=[low - pad, high + pad])
     show_chart(fig, key, 320, time_format)
 
 

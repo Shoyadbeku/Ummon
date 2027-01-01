@@ -127,7 +127,7 @@ def test_stop_loss_costs_at_most_one_percent(lab):
     advance(lab, seconds=20)
     closed = lab.db.closed_trades().iloc[0]
     assert closed["exit_reason"] == "STOP_LOSS"
-    assert -500.01 <= closed["pnl"] < -490
+    assert -INITIAL_BALANCE * 0.01001 <= closed["pnl"] < -INITIAL_BALANCE * 0.0097
 
 
 def test_wick_between_checks_triggers_stop(lab):

@@ -1,11 +1,11 @@
 {
- "saved_at": 1798847389999,
+ "saved_at": 1798847550429,
  "account": [
   {
    "id": 1,
-   "initial_balance": 50000.0,
-   "cash": 50000.0,
-   "created_at": 1798846699742
+   "initial_balance": 50.0,
+   "cash": 50.0,
+   "created_at": 1798847548768
   }
  ],
  "trades": [],
@@ -23,30 +23,24 @@
  ],
  "equity": [
   {
-   "ts": 1798846700530,
-   "equity": 50000.0,
-   "cash": 50000.0,
-   "price": 47267.37
-  },
-  {
-   "ts": 1798847389721,
-   "equity": 50000.0,
-   "cash": 50000.0,
-   "price": 47412.58
+   "ts": 1798847550144,
+   "equity": 50.0,
+   "cash": 50.0,
+   "price": 47401.63
   }
  ],
  "state": [
   {
    "key": "price",
-   "value": "47412.58"
+   "value": "47401.63"
   },
   {
    "key": "price_time",
-   "value": "1798847389975"
+   "value": "1798847550396"
   },
   {
    "key": "heartbeat",
-   "value": "1798847389984"
+   "value": "1798847550408"
   }
  ]
 }

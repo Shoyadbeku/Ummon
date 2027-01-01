@@ -1,6 +1,6 @@
 # AI Trading Lab
 
-BTC/USDT bozorini kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 000 dollarlik virtual balans** bilan demo savdo qiladigan laboratoriya.
+BTC/USDT bozorini kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 dollarlik virtual balans** bilan demo savdo qiladigan laboratoriya.
 
 > **Faqat demo.** Loyihada haqiqiy savdo moduli, birja hisobiga ulanish va API kalit maydoni yo'q. Strategiya foyda keltirishiga kafolat berilmaydi, bu moliyaviy maslahat emas.
 
@@ -10,13 +10,13 @@ Strategiya tarixiy ma'lumotda **zarar ko'rgan**. Uni haqiqiy pul bilan ishlatish
 
 | Ko'rsatkich | 30.03.2018 – 01.01.2027 |
 |---|---|
-| Natija | **-41.78%** ($50,000 → $29,112) |
+| Natija | **-40.96%** ($50 → $29.52) |
 | Shunchaki BTC ushlab turish | +571.09% |
-| Maksimal pasayish (Maximum Drawdown) | 49.22% |
+| Maksimal pasayish (Maximum Drawdown) | 48.46% |
 | Savdolar | 602 (foydali 195, zararli 407) |
 | Win Rate | 32.4% |
 | Profit Factor | 0.86 (1 dan past: zarar) |
-| To'langan komissiya | $23,607 |
+| To'langan komissiya | $23.42 |
 
 Hisobda har ijroda 0.1% komissiya va 0.05% slippage olingan. O'zingiz tekshirish uchun: `python backtest.py --days 3200`. Davr bugungi kundan orqaga sanaladi, shuning uchun raqamlar biroz farq qiladi.
 
@@ -92,7 +92,7 @@ RSI aynan kesishuv bo'lgan shamda tekshiriladi. Shu shamda tasdiqlanmasa, kesish
 ## Xavfni boshqarish
 
 - **Stop-Loss 2%, Take-Profit 4%**, kirish narxidan hisoblanadi.
-- **Har savdoda xavf 1% dan oshmaydi.** Hajm shunday tanlanadiki, Stop-Loss ishlasa, komissiya va slippage bilan birga zarar kapitalning 1% idan oshmaydi. 50 000 dollarda bu 500 dollar, pozitsiya esa taxminan 22 000 dollar bo'ladi.
+- **Har savdoda xavf 1% dan oshmaydi.** Hajm shunday tanlanadiki, Stop-Loss ishlasa, komissiya va slippage bilan birga zarar kapitalning 1% idan oshmaydi. 50 dollarda bu 0.50 dollar, pozitsiya esa taxminan 22 dollar bo'ladi. Pozitsiya 10 dollardan kichik chiqsa (balans taxminan 23 dollardan tushsa), yangi savdo ochilmaydi.
 - **Istisno:** narx Stop-Loss'dan sakrab o'tsa, pozitsiya yomonroq narxda yopiladi va zarar 1% dan biroz oshishi mumkin. Haqiqiy bozorda ham shunday.
 - **Bir vaqtda bitta pozitsiya.** Takroriy savdoni kod ham, bazaning o'zi ham taqiqlaydi.
 - **Balansdan ortiq sarflab bo'lmaydi.** Naqd manfiyga tushishi baza darajasida bloklangan.
