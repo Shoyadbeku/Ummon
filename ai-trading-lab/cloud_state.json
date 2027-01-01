@@ -1,0 +1,52 @@
+{
+ "saved_at": 1798847389999,
+ "account": [
+  {
+   "id": 1,
+   "initial_balance": 50000.0,
+   "cash": 50000.0,
+   "created_at": 1798846699742
+  }
+ ],
+ "trades": [],
+ "signals": [
+  {
+   "candle_time": 1798840800000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 47581.52,
+   "sma20": 49101.3465,
+   "sma50": 49762.1638,
+   "rsi": 23.426211518179894,
+   "action": "Kutish"
+  }
+ ],
+ "equity": [
+  {
+   "ts": 1798846700530,
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "price": 47267.37
+  },
+  {
+   "ts": 1798847389721,
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "price": 47412.58
+  }
+ ],
+ "state": [
+  {
+   "key": "price",
+   "value": "47412.58"
+  },
+  {
+   "key": "price_time",
+   "value": "1798847389975"
+  },
+  {
+   "key": "heartbeat",
+   "value": "1798847389984"
+  }
+ ]
+}
