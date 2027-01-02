@@ -1,10 +1,10 @@
 {
- "saved_at": 1798849316147,
+ "saved_at": 1798858016074,
  "account": [
   {
    "id": 1,
    "initial_balance": 50.0,
-   "cash": 43.92772219841,
+   "cash": 38.241322138869805,
    "created_at": 1798847548768
   }
  ],
@@ -21,7 +21,27 @@
    "stop_price": 0.0401504652,
    "take_price": 0.0471331548,
    "risk_amount": 0.49973172032686664,
-   "checked_until": 1798849312706,
+   "checked_until": 1798857960000,
+   "exit_time": null,
+   "exit_price": null,
+   "exit_fee": null,
+   "exit_reason": null,
+   "pnl": null,
+   "strategy": "DIP"
+  },
+  {
+   "id": 2,
+   "status": "OPEN",
+   "symbol": "BTCUSDT",
+   "signal_candle": 1798851600000,
+   "quantity": 0.00012,
+   "entry_time": 1798858012706,
+   "entry_price": 47339.327835,
+   "entry_fee": 0.0056807193402,
+   "stop_price": 43552.1816082,
+   "take_price": 51126.4740618,
+   "risk_amount": 0.4679750461147784,
+   "checked_until": 1798858012706,
    "exit_time": null,
    "exit_price": null,
    "exit_fee": null,
@@ -151,6 +171,226 @@
    "sma50": 0.286614,
    "rsi": 35.14069453884731,
    "action": "Kutish"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 46827.94,
+   "sma20": 48893.445499999994,
+   "sma50": 49675.973,
+   "rsi": 18.36740630901233,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 1535.12,
+   "sma20": 1599.6304999999998,
+   "sma50": 1610.3956,
+   "rsi": 24.387603955556557,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "SOLUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 57.53,
+   "sma20": 60.190999999999995,
+   "sma50": 60.4184,
+   "rsi": 25.29468841351783,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ZECUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 985.6,
+   "sma20": 1019.6899999999999,
+   "sma50": 1022.2,
+   "rsi": 35.61783186398199,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "XRPUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.7184,
+   "sma20": 0.743965,
+   "sma50": 0.7490359999999999,
+   "rsi": 24.829470687391606,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "BNBUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 445.0,
+   "sma20": 460.87000000000006,
+   "sma50": 465.564,
+   "rsi": 20.742822081480757,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "NEARUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 2.574,
+   "sma20": 2.6381,
+   "sma50": 2.60108,
+   "rsi": 43.6636910083716,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.0435,
+   "sma20": 0.045864,
+   "sma50": 0.04660040000000001,
+   "rsi": 21.786123250047098,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ADAUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.1203,
+   "sma20": 0.126605,
+   "sma50": 0.126828,
+   "rsi": 27.590472495187136,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "TRXUSDT",
+   "candle_time": 1798848000000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.285,
+   "sma20": 0.28669500000000003,
+   "sma50": 0.286582,
+   "rsi": 33.72960242141238,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 47195.93,
+   "sma20": 48795.087,
+   "sma50": 49619.892,
+   "rsi": 26.836992601321203,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 1548.77,
+   "sma20": 1597.413,
+   "sma50": 1609.4474,
+   "rsi": 32.3325817747452,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "SOLUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 58.19,
+   "sma20": 60.107499999999995,
+   "sma50": 60.3742,
+   "rsi": 34.00942516168893,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ZECUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 985.4,
+   "sma20": 1018.5200000000001,
+   "sma50": 1022.424,
+   "rsi": 35.54822024602724,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "XRPUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.7219,
+   "sma20": 0.74305,
+   "sma50": 0.7483319999999999,
+   "rsi": 29.851036994069585,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "BNBUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 448.3,
+   "sma20": 460.18,
+   "sma50": 465.256,
+   "rsi": 29.53970809845554,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "NEARUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 2.57,
+   "sma20": 2.6395999999999997,
+   "sma50": 2.60144,
+   "rsi": 43.09460068413929,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.04379,
+   "sma20": 0.0457525,
+   "sma50": 0.0465354,
+   "rsi": 27.07373366825561,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "ADAUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.1211,
+   "sma20": 0.12646,
+   "sma50": 0.126718,
+   "rsi": 31.919425184398474,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "TRXUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 0.2845,
+   "sma20": 0.28661,
+   "sma50": 0.28653599999999996,
+   "rsi": 30.438831209475918,
+   "action": "Kutish"
   }
  ],
  "equity": [
@@ -173,56 +413,76 @@
    "ts": 1798849312706,
    "equity": 49.990902198410005,
    "cash": 43.92772219841
+  },
+  {
+   "ts": 1798851870976,
+   "equity": 49.98395219841,
+   "cash": 43.92772219841
+  },
+  {
+   "ts": 1798855474556,
+   "equity": 50.02843219841,
+   "cash": 43.92772219841
+  },
+  {
+   "ts": 1798858008825,
+   "equity": 50.035382198410005,
+   "cash": 43.92772219841
+  },
+  {
+   "ts": 1798858012706,
+   "equity": 50.02686253886981,
+   "cash": 38.241322138869805
   }
  ],
  "state": [
   {
    "key": "price:BTCUSDT",
-   "value": "46904.43"
+   "value": "47322.06"
   },
   {
    "key": "price:ETHUSDT",
-   "value": "1539.32"
+   "value": "1547.41"
   },
   {
    "key": "price:SOLUSDT",
-   "value": "57.77"
+   "value": "58.11"
   },
   {
    "key": "price:ZECUSDT",
-   "value": "994.6"
+   "value": "967.0"
   },
   {
    "key": "price:XRPUSDT",
-   "value": "0.7241"
+   "value": "0.7233"
   },
   {
    "key": "price:BNBUSDT",
-   "value": "445.5"
+   "value": "449.8"
   },
   {
    "key": "price:NEARUSDT",
-   "value": "2.556"
+   "value": "2.561"
   },
   {
    "key": "price:DOGEUSDT",
-   "value": "0.04363"
+   "value": "0.04394"
   },
   {
    "key": "price:ADAUSDT",
-   "value": "0.1209"
+   "value": "0.1211"
   },
   {
    "key": "price:TRXUSDT",
-   "value": "0.2852"
+   "value": "0.2844"
   },
   {
    "key": "price_time",
-   "value": "1798849316061"
+   "value": "1798858015997"
   },
   {
    "key": "heartbeat",
-   "value": "1798849316129"
+   "value": "1798858016058"
   }
  ]
 }
