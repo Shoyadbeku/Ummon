@@ -8,17 +8,19 @@ from __future__ import annotations
 
 import sqlite3
 
-from config import HOUR_MS, MINUTE_MS, SIGNAL_MAX_AGE_MS, SYMBOLS, Settings, coin
+from config import HOUR_MS, MINUTE_MS, SIGNAL_MAX_AGE_MS, SYMBOLS, TREND, DIP, Settings, coin
 from database import Database, now_ms
 from logger import get_logger
 from market_data import MarketData, MarketDataError
 from risk_manager import EntryPlan, check_exit, plan_entry, sell_fill
-from strategy import BUY, SELL, WAIT, generate_signals
+from strategy import BUY, WAIT, generate_signals, should_sell
 
 SIGNAL_EXIT = "SELL_SIGNAL"
 EQUITY_INTERVAL_MS = 5 * MINUTE_MS
 # RSI (Wilder) boshlang'ich nuqtaga bog'liq; shuncha sham bilan bu ta'sir yo'qoladi
 SIGNAL_LOOKBACK = 500
+
+STRATEGY_LABELS = {TREND: "Trend", DIP: "Tushganda olish"}
 
 EXIT_LABELS = {
     "STOP_LOSS": "Stop-Loss",
@@ -42,7 +44,9 @@ class PaperBroker:
             t["quantity"] * prices.get(t["symbol"], t["entry_price"]) for t in self.db.open_trades()
         )
 
-    def open_long(self, symbol: str, price: float, signal_candle: int, ts: int) -> tuple[EntryPlan | None, str]:
+    def open_long(
+        self, symbol: str, price: float, signal_candle: int, ts: int, strategy: str = TREND
+    ) -> tuple[EntryPlan | None, str]:
         """Virtual BUY. (reja, natija matni) qaytaradi; rad etilsa reja None."""
         # Barcha tekshiruvlar yozish qulfi ostida: ular va yozuv orasida holat o'zgara olmaydi
         with self.db.transaction() as conn:
@@ -60,15 +64,15 @@ class PaperBroker:
                 "SELECT COALESCE(SUM(t.quantity * COALESCE(CAST(s.value AS REAL), t.entry_price)), 0) AS total"
                 " FROM trades t LEFT JOIN state s ON s.key = 'price:' || t.symbol WHERE t.status = 'OPEN'"
             ).fetchone()["total"]
-            plan = plan_entry(price, cash + invested, cash, SYMBOLS[symbol], self.settings)
+            plan = plan_entry(price, cash + invested, cash, SYMBOLS[symbol], self.settings, strategy)
             if plan is None:
                 return None, "Bo'sh virtual balans yangi savdo uchun yetarli emas"
             conn.execute("UPDATE account SET cash = cash - ? WHERE id = 1", (plan.total_cost,))
             conn.execute(
-                "INSERT INTO trades (status, symbol, signal_candle, quantity, entry_time, entry_price, entry_fee,"
+                "INSERT INTO trades (status, symbol, strategy, signal_candle, quantity, entry_time, entry_price, entry_fee,"
                 " stop_price, take_price, risk_amount, checked_until)"
-                " VALUES ('OPEN', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (symbol, signal_candle, plan.quantity, ts, plan.fill_price, plan.fee,
+                " VALUES ('OPEN', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (symbol, strategy, signal_candle, plan.quantity, ts, plan.fill_price, plan.fee,
                  plan.stop_price, plan.take_price, plan.risk_amount, ts),
             )
         return plan, "Virtual BUY bajarildi"
@@ -224,27 +228,37 @@ class PaperTradingEngine:
 
     def _act(self, symbol: str, row: dict, price: float, now: int) -> str:
         closed_at = row["open_time"] + HOUR_MS
+        trade = self.db.open_trade(symbol)
+        if trade and closed_at > trade["entry_time"] and should_sell(trade["strategy"], trade["entry_time"], row):
+            self._close(symbol, price, SIGNAL_EXIT, now)
+            return "Virtual SELL bajarildi"
         if row["signal"] == BUY:
             if now - closed_at > SIGNAL_MAX_AGE_MS:
                 return "Signal eskirgan: savdo ochilmadi"
-            plan, message = self.broker.open_long(symbol, price, row["open_time"], now)
-            if plan:
-                self.record(
-                    "INFO",
-                    f"{coin(symbol)} virtual BUY: {plan.quantity:g} dona, narx {plan.fill_price:.6g}, "
-                    f"SL {plan.stop_price:.6g}, TP {plan.take_price:.6g}, xavf {plan.risk_amount:,.2f} USD",
-                )
-                self._snapshot_equity(now, force=True)
-            return message
-        if row["signal"] == SELL:
-            trade = self.db.open_trade(symbol)
-            if trade is None:
-                return "Ochiq pozitsiya yo'q: hech narsa sotilmadi"
-            if closed_at <= trade["entry_time"]:
-                return "Signal pozitsiyadan oldingi: e'tiborga olinmadi"
-            self._close(symbol, price, SIGNAL_EXIT, now)
-            return "Virtual SELL bajarildi"
-        return "Kutish"
+            return self._buy(symbol, price, row["open_time"], now, row.get("strategy", TREND))
+        return "Kutish" if row["signal"] == WAIT else "Bu signal yopadigan pozitsiya yo'q"
+
+    def _buy(self, symbol: str, price: float, signal_candle: int, now: int, strategy: str) -> str:
+        plan, message = self.broker.open_long(symbol, price, signal_candle, now, strategy)
+        if plan:
+            self.record(
+                "INFO",
+                f"{coin(symbol)} virtual BUY ({STRATEGY_LABELS[strategy]}): {plan.quantity:g} dona, "
+                f"{plan.total_cost:,.2f} USD, narx {plan.fill_price:.6g}, SL {plan.stop_price:.6g}, "
+                f"TP {plan.take_price:.6g}, xavf {plan.risk_amount:,.2f} USD",
+            )
+            self._snapshot_equity(now, force=True)
+        return message
+
+    def manual_buy(self, symbol: str) -> str:
+        """Foydalanuvchi buyrug'i bilan demo xarid. Himoya va chiqish qoidalari DIP bilan bir xil."""
+        try:
+            now = self.market.server_time()
+            _, price = self._load(symbol, now)
+        except MarketDataError as exc:
+            return f"Narx olinmadi, xarid qilinmadi: {exc}"
+        _, latest = self.db.candle_range(symbol)
+        return self._buy(symbol, price, latest, now, DIP)
 
     # --- Hisobot va holat ---
     def _snapshot_equity(self, now: int, force: bool = False) -> None:

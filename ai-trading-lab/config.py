@@ -30,8 +30,12 @@ HOUR_MS = 3_600_000
 MINUTE_MS = 60_000
 
 INITIAL_BALANCE = 50.0
-STOP_LOSS_PCT = 0.02
-TAKE_PROFIT_PCT = 0.04
+# Strategiya -> (Stop-Loss, Take-Profit)
+TREND, DIP = "TREND", "DIP"
+# Yangi savdo ochadigan strategiyalar. TREND sinovda katta zarar bergani uchun o'chirilgan;
+# qaytarish uchun: (TREND, DIP)
+ENTRY_STRATEGIES = (DIP,)
+EXIT_LEVELS = {TREND: (0.02, 0.04), DIP: (0.08, 0.08)}
 MAX_RISK_PER_TRADE = 0.01
 
 SMA_FAST = 20
@@ -39,6 +43,12 @@ SMA_SLOW = 50
 RSI_PERIOD = 14
 RSI_BUY_RANGE = (50.0, 70.0)
 RSI_SELL_RANGE = (30.0, 50.0)
+
+# "Tushganda olish": 24 soatda shuncha tushsa BUY; RSI tiklansa yoki muddat o'tsa SELL
+DIP_DROP = 0.08
+DIP_WINDOW = 24
+DIP_RSI_EXIT = 55.0
+DIP_MAX_HOURS = 240
 
 # BUY signali sham yopilganidan keyin shu muddat ichidagina bajariladi
 SIGNAL_MAX_AGE_MS = 15 * MINUTE_MS

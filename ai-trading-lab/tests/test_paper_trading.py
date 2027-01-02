@@ -274,3 +274,11 @@ def test_instance_lock(tmp_path):
     first.release()
     assert second.acquire()
     second.release()
+
+
+def test_manual_buy_uses_wide_levels_and_same_risk(lab):
+    assert "bajarildi" in lab.manual_buy(BTC)
+    trade = lab.db.open_trade(BTC)
+    assert trade["strategy"] == "DIP" and trade["stop_price"] == pytest.approx(trade["entry_price"] * 0.92)
+    assert trade["risk_amount"] <= INITIAL_BALANCE * 0.01
+    assert "takroriy" in lab.manual_buy(BTC)

@@ -1,4 +1,7 @@
-"""Savdo strategiyasi: SMA 20/50 kesishuvi + RSI 14 tasdig'i.
+"""Ikki savdo strategiyasi.
+
+TREND: SMA 20/50 kesishuvi + RSI 14 tasdig'i.
+DIP:   24 soatda keskin tushgan coinni olish, RSI tiklanganda sotish.
 
 Kirish faqat YOPILGAN 1 soatlik shamlar bo'lishi shart. Har bir signal faqat
 o'sha shamgacha bo'lgan ma'lumotdan hisoblanadi (kelajakka qaralmaydi).
@@ -9,7 +12,10 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from config import HOUR_MS, RSI_BUY_RANGE, RSI_SELL_RANGE, SMA_SLOW
+from config import (
+    DIP, DIP_DROP, DIP_MAX_HOURS, DIP_RSI_EXIT, DIP_WINDOW, ENTRY_STRATEGIES, HOUR_MS, RSI_BUY_RANGE, RSI_SELL_RANGE,
+    SMA_SLOW, TREND,
+)
 from indicators import add_indicators
 
 BUY, SELL, WAIT = "BUY", "SELL", "WAIT"
@@ -31,23 +37,38 @@ def generate_signals(candles: pd.DataFrame) -> pd.DataFrame:
     continuous = contiguous(df["open_time"], SMA_SLOW + 1)
     cross_up = (side == 1) & (previous == -1)
     cross_down = (side == -1) & (previous == 1)
-    buy = cross_up & df["rsi"].between(*RSI_BUY_RANGE)
+    trend_buy = cross_up & df["rsi"].between(*RSI_BUY_RANGE)
+    buy = trend_buy & (TREND in ENTRY_STRATEGIES)
     sell = cross_down & df["rsi"].between(*RSI_SELL_RANGE)
 
-    df["signal"] = np.select([~continuous, buy, sell], [WAIT, BUY, SELL], default=WAIT)
+    df["drop"] = df["close"] / df["close"].shift(DIP_WINDOW) - 1
+    dip = (df["drop"] <= -DIP_DROP) & (DIP in ENTRY_STRATEGIES)
+
+    df["signal"] = np.select([~continuous, sell, buy, dip], [WAIT, SELL, BUY, BUY], default=WAIT)
+    df["strategy"] = np.where(dip & ~buy, DIP, TREND)
     df["reason"] = np.select(
-        [df["sma50"].isna() | df["rsi"].isna(), ~continuous, buy, sell, cross_up, cross_down],
+        [df["sma50"].isna() | df["rsi"].isna(), ~continuous, buy, sell, dip, trend_buy, cross_up, cross_down],
         [
             "Indikatorlar uchun ma'lumot yetarli emas",
             "Shamlar ketma-ketligida uzilish bor",
             "SMA 20 SMA 50 ni yuqoriga kesdi, RSI tasdiqladi",
             "SMA 20 SMA 50 ni pastga kesdi, RSI tasdiqladi",
+            f"24 soatda {DIP_DROP:.0%} dan ko'p tushdi: tushganda olish",
+            "Yuqoriga kesishuv tasdiqlandi, lekin Trend usuli o'chirilgan",
             "Yuqoriga kesishuv bor, lekin RSI tasdiqlamadi",
             "Pastga kesishuv bor, lekin RSI tasdiqlamadi",
         ],
         default="Kesishuv yo'q",
     )
     return df
+
+
+def should_sell(strategy: str, entry_time: int, row: dict) -> bool:
+    """Yopilgan sham ochiq pozitsiyani (SL/TP dan tashqari) yopishni talab qiladimi?"""
+    if strategy == TREND:
+        return row["signal"] == SELL
+    held = row["open_time"] + HOUR_MS - entry_time
+    return row["rsi"] > DIP_RSI_EXIT or held >= DIP_MAX_HOURS * HOUR_MS
 
 
 def contiguous(open_time: pd.Series, window: int) -> pd.Series:

@@ -25,6 +25,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="AI Trading Lab: kripto demo savdo boti (virtual pul)")
     parser.add_argument("--dashboard", action="store_true", help="boshqaruv panelini ham ochish")
     parser.add_argument("--once", action="store_true", help="bir marta tekshirib, chiqish")
+    parser.add_argument("--buy", metavar="COIN", type=str.upper, choices=[coin(s) for s in SYMBOLS],
+                        help="demo hisobda hozirgi narxda sotib olish (virtual pul)")
     args = parser.parse_args(argv)
 
     try:
@@ -46,6 +48,9 @@ def main(argv: list[str] | None = None) -> int:
     )
     panel = None
     try:
+        if args.buy:
+            print(engine.manual_buy(f"{args.buy}USDT"))
+            return 0
         if args.once:
             return 0 if engine.tick() else 2
         stop = threading.Event()

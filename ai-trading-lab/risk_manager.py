@@ -8,7 +8,7 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 
-from config import MAX_RISK_PER_TRADE, STOP_LOSS_PCT, TAKE_PROFIT_PCT, Settings
+from config import EXIT_LEVELS, MAX_RISK_PER_TRADE, TREND, Settings
 
 MIN_NOTIONAL = 5.0  # Binance'dagi eng kichik buyurtma (USDT)
 
@@ -40,7 +40,7 @@ def sell_fill(price: float, settings: Settings) -> float:
 
 
 def plan_entry(
-    price: float, equity: float, cash: float, lot_step: float, settings: Settings
+    price: float, equity: float, cash: float, lot_step: float, settings: Settings, strategy: str = TREND
 ) -> EntryPlan | None:
     """Pozitsiya hajmini hisoblaydi. Savdo mumkin bo'lmasa None.
 
@@ -50,7 +50,8 @@ def plan_entry(
     if not all(math.isfinite(v) and v > 0 for v in (price, equity, cash)):
         return None
     fill = buy_fill(price, settings)
-    stop, take = fill * (1 - STOP_LOSS_PCT), fill * (1 + TAKE_PROFIT_PCT)
+    stop_pct, take_pct = EXIT_LEVELS[strategy]
+    stop, take = fill * (1 - stop_pct), fill * (1 + take_pct)
     cost_per_unit = fill * (1 + settings.fee_rate)
     loss_per_unit = cost_per_unit - sell_fill(stop, settings) * (1 - settings.fee_rate)
 

@@ -14,11 +14,11 @@ import streamlit as st
 
 from backtest import max_drawdown, trade_statistics
 from config import (
-    HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, SYMBOLS, ConfigError, coin, load_settings,
+    DIP_DROP, DIP_RSI_EXIT, HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, SYMBOLS, ConfigError, coin, load_settings,
 )
 from database import Database, now_ms
 from logger import setup_logging
-from paper_trading import EXIT_LABELS
+from paper_trading import EXIT_LABELS, STRATEGY_LABELS
 from risk_manager import sell_fill
 from strategy import BUY, SELL, generate_signals
 
@@ -278,8 +278,9 @@ def overview(db: Database, settings, fresh: bool) -> None:
         "SMA 20": coin_price(row["sma20"]), "SMA 50": coin_price(row["sma50"]), "RSI 14": number(row["rsi"]),
         "Izoh": row["reason"],
     } for symbol, row in signals.items() if row])
-    st.caption(f"RSI tasdig'i: BUY uchun {RSI_BUY_RANGE[0]:.0f}–{RSI_BUY_RANGE[1]:.0f}, "
-               f"SELL uchun {RSI_SELL_RANGE[0]:.0f}–{RSI_SELL_RANGE[1]:.0f}")
+    st.caption(f"Tushganda olish: 24 soatda {DIP_DROP:.0%} va undan ko'p tushsa BUY, RSI {DIP_RSI_EXIT:.0f} dan oshsa "
+               f"yopiladi. Trend tasdig'i: BUY uchun RSI {RSI_BUY_RANGE[0]:.0f}–{RSI_BUY_RANGE[1]:.0f}, "
+               f"SELL uchun {RSI_SELL_RANGE[0]:.0f}–{RSI_SELL_RANGE[1]:.0f}.")
 
     st.subheader("Equity Curve: hisob balansining o'zgarishi")
     if curve.empty:
@@ -304,7 +305,7 @@ def position_row(trade: dict, price: float, settings) -> dict:
     exit_value = trade["quantity"] * sell_fill(price, settings) * (1 - settings.fee_rate)
     unrealized = exit_value - trade["quantity"] * trade["entry_price"] - trade["entry_fee"]
     return {
-        "Coin": coin(trade["symbol"]), "Ochilgan": local_time(trade["entry_time"], settings.display_tz),
+        "Coin": coin(trade["symbol"]), "Usul": STRATEGY_LABELS[trade["strategy"]], "Ochilgan": local_time(trade["entry_time"], settings.display_tz),
         "Miqdor": f"{trade['quantity']:g}", "Kirish narxi": coin_price(trade["entry_price"]),
         "Joriy narx": coin_price(price), "Stop-Loss": coin_price(trade["stop_price"]),
         "Take-Profit": coin_price(trade["take_price"]), "Xavf": usd(trade["risk_amount"]),
@@ -319,7 +320,7 @@ def trades_tab(db: Database, tz: str) -> None:
         st.caption("Hali yopilgan savdo yo'q.")
     else:
         table([{
-            "№": str(t.id), "Coin": coin(t.symbol), "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
+            "№": str(t.id), "Coin": coin(t.symbol), "Usul": STRATEGY_LABELS[t.strategy], "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
             "Miqdor": f"{t.quantity:g}", "Kirish": coin_price(t.entry_price), "Chiqish": coin_price(t.exit_price),
             "Komissiya": usd(t.entry_fee + t.exit_fee), "Sabab": EXIT_LABELS.get(t.exit_reason, t.exit_reason),
             "P/L": usd(t.pnl, True),

@@ -1,14 +1,35 @@
 {
- "saved_at": 1798848271435,
+ "saved_at": 1798849316147,
  "account": [
   {
    "id": 1,
    "initial_balance": 50.0,
-   "cash": 50.0,
+   "cash": 43.92772219841,
    "created_at": 1798847548768
   }
  ],
- "trades": [],
+ "trades": [
+  {
+   "id": 1,
+   "status": "OPEN",
+   "symbol": "DOGEUSDT",
+   "signal_candle": 1798844400000,
+   "quantity": 139.0,
+   "entry_time": 1798849312706,
+   "entry_price": 0.043641809999999996,
+   "entry_fee": 0.0060662115899999995,
+   "stop_price": 0.0401504652,
+   "take_price": 0.0471331548,
+   "risk_amount": 0.49973172032686664,
+   "checked_until": 1798849312706,
+   "exit_time": null,
+   "exit_price": null,
+   "exit_fee": null,
+   "exit_reason": null,
+   "pnl": null,
+   "strategy": "DIP"
+  }
+ ],
  "signals": [
   {
    "symbol": "BTCUSDT",
@@ -142,56 +163,66 @@
    "ts": 1798848269439,
    "equity": 50.0,
    "cash": 50.0
+  },
+  {
+   "ts": 1798848989629,
+   "equity": 50.0,
+   "cash": 50.0
+  },
+  {
+   "ts": 1798849312706,
+   "equity": 49.990902198410005,
+   "cash": 43.92772219841
   }
  ],
  "state": [
   {
    "key": "price:BTCUSDT",
-   "value": "47289.28"
+   "value": "46904.43"
   },
   {
    "key": "price:ETHUSDT",
-   "value": "1546.27"
+   "value": "1539.32"
   },
   {
    "key": "price:SOLUSDT",
-   "value": "58.55"
+   "value": "57.77"
   },
   {
    "key": "price:ZECUSDT",
-   "value": "996.3"
+   "value": "994.6"
   },
   {
    "key": "price:XRPUSDT",
-   "value": "0.7293"
+   "value": "0.7241"
   },
   {
    "key": "price:BNBUSDT",
-   "value": "448.8"
+   "value": "445.5"
   },
   {
    "key": "price:NEARUSDT",
-   "value": "2.569"
+   "value": "2.556"
   },
   {
    "key": "price:DOGEUSDT",
-   "value": "0.04398"
+   "value": "0.04363"
   },
   {
    "key": "price:ADAUSDT",
-   "value": "0.1221"
+   "value": "0.1209"
   },
   {
    "key": "price:TRXUSDT",
-   "value": "0.2853"
+   "value": "0.2852"
   },
   {
    "key": "price_time",
-   "value": "1798848271261"
+   "value": "1798849316061"
   },
   {
    "key": "heartbeat",
-   "value": "1798848271424"
+   "value": "1798849316129"
   }
  ]
 }

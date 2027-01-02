@@ -35,6 +35,7 @@ CREATE TABLE IF NOT EXISTS trades (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     status TEXT NOT NULL CHECK (status IN ('OPEN', 'CLOSED')),
     symbol TEXT NOT NULL, signal_candle INTEGER NOT NULL,
+    strategy TEXT NOT NULL DEFAULT 'TREND',
     quantity REAL NOT NULL CHECK (quantity > 0),
     entry_time INTEGER NOT NULL,
     entry_price REAL NOT NULL,
@@ -84,6 +85,8 @@ class Database:
             conn.execute("PRAGMA journal_mode = WAL")
             self._migrate_single_coin(conn)
             conn.executescript(SCHEMA)
+            if "strategy" not in [r["name"] for r in conn.execute("PRAGMA table_info(trades)")]:
+                conn.execute("ALTER TABLE trades ADD COLUMN strategy TEXT NOT NULL DEFAULT 'TREND'")
             # Hisob faqat birinchi marta yaratiladi: keyin balans bazadan tiklanadi
             conn.execute(
                 "INSERT OR IGNORE INTO account VALUES (1, ?, ?, ?)",

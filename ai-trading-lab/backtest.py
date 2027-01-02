@@ -16,13 +16,13 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import pandas as pd
 
-from config import HOUR_MS, INITIAL_BALANCE, SYMBOLS, ConfigError, Settings, coin, load_settings
+from config import HOUR_MS, INITIAL_BALANCE, SYMBOLS, TREND, ConfigError, Settings, coin, load_settings
 from database import Database, now_ms
 from logger import setup_logging
 from market_data import DAY_MS, MarketData, MarketDataError
-from paper_trading import EXIT_LABELS, SIGNAL_EXIT
+from paper_trading import EXIT_LABELS, SIGNAL_EXIT, STRATEGY_LABELS
 from risk_manager import check_exit, plan_entry, sell_fill
-from strategy import BUY, SELL, generate_signals
+from strategy import BUY, generate_signals, should_sell
 
 MIN_TRADES = 100
 DISCLAIMER = "O'tmishdagi natija kelajakdagi foydaga kafolat bermaydi."
@@ -42,7 +42,7 @@ def run_backtest(
 
     cash = INITIAL_BALANCE
     positions: dict[str, dict] = {}
-    pending: dict[str, tuple[str, int]] = {}
+    pending: dict[str, dict] = {}
     last_price: dict[str, float] = {}
     trades: list[dict] = []
     curve: list[tuple[int, float]] = []
@@ -60,7 +60,7 @@ def run_backtest(
         fee = gross * settings.fee_rate
         cash += gross - fee
         trades.append({
-            "symbol": symbol, "entry_time": position["time"], "exit_time": ts,
+            "symbol": symbol, "strategy": position["strategy"], "entry_time": position["time"], "exit_time": ts,
             "entry_price": plan.fill_price, "exit_price": fill, "quantity": plan.quantity,
             "fees": plan.fee + fee, "pnl": gross - fee - plan.total_cost, "reason": reason,
         })
@@ -70,14 +70,18 @@ def run_backtest(
         last_price.update((symbol, bar.open) for symbol, bar in bars)
         # 1. Oldingi sham signallari shu shamning ochilishida: avval SELL, keyin BUY
         for symbol, bar in bars:
-            if pending.get(symbol, (None,))[0] == SELL and symbol in positions:
+            held = positions.get(symbol)
+            if held and symbol in pending and should_sell(held["strategy"], held["time"], pending[symbol]):
                 close(symbol, bar.open, SIGNAL_EXIT, ts)
         for symbol, bar in bars:
-            if pending.get(symbol) == (BUY, ts - HOUR_MS) and symbol not in positions:
-                plan = plan_entry(bar.open, equity(), cash, SYMBOLS[symbol], settings)
+            signal = pending.get(symbol)
+            if (signal and signal["signal"] == BUY and signal["open_time"] == ts - HOUR_MS
+                    and symbol not in positions):
+                strategy = signal.get("strategy", TREND)
+                plan = plan_entry(bar.open, equity(), cash, SYMBOLS[symbol], settings, strategy)
                 if plan:
                     cash -= plan.total_cost
-                    positions[symbol] = {"plan": plan, "time": ts}
+                    positions[symbol] = {"plan": plan, "time": ts, "strategy": strategy}
                 else:
                     skipped += 1
         hours_in_market += bool(positions)
@@ -92,7 +96,7 @@ def run_backtest(
         # 3. Shamlar yopildi: kapital va keyingi sham uchun signallar
         for symbol, bar in bars:
             last_price[symbol] = bar.close
-            pending[symbol] = (bar.signal, ts)
+            pending[symbol] = bar._asdict()
         curve.append((ts + HOUR_MS, equity()))
 
     for symbol in list(positions):
@@ -100,7 +104,7 @@ def run_backtest(
     curve[-1] = (curve[-1][0], cash)
 
     trades_df = pd.DataFrame(trades, columns=[
-        "symbol", "entry_time", "exit_time", "entry_price", "exit_price", "quantity", "fees", "pnl", "reason"])
+        "symbol", "strategy", "entry_time", "exit_time", "entry_price", "exit_price", "quantity", "fees", "pnl", "reason"])
     equity_df = pd.DataFrame(curve, columns=["ts", "equity"])
     report = trade_statistics(trades_df["pnl"])
     times = [(int(df["open_time"].iloc[0]), int(df["open_time"].iloc[-1])) for df in candles.values()]
@@ -121,6 +125,7 @@ def run_backtest(
         "by_reason": {k: int(v) for k, v in trades_df["reason"].value_counts().items()},
         "by_year": _grouped(
             trades_df, pd.to_datetime(trades_df["exit_time"], unit="ms", utc=True).dt.year, "year"),
+        "by_strategy": _grouped(trades_df, trades_df["strategy"], "strategy"),
         "by_symbol": _grouped(trades_df, trades_df["symbol"], "symbol"),
         "verdict": verdict(len(trades_df), cash - INITIAL_BALANCE),
     })
@@ -197,6 +202,9 @@ def format_report(r: dict) -> str:
         "Yopilish sabablari:      " + ", ".join(f"{EXIT_LABELS[k]}: {v}" for k, v in r["by_reason"].items()),
         "", "Yil    Savdo  Win Rate        P/L",
         *(f"{y['year']}  {y['trades']:>5}  {y['win_rate']:>7.1f}%  {y['pnl']:>+10,.2f}" for y in r["by_year"]),
+        "", "Strategiya        Savdo  Win Rate        P/L",
+        *(f"{STRATEGY_LABELS[c['strategy']]:16} {c['trades']:>6}  {c['win_rate']:>7.1f}%  {c['pnl']:>+10,.2f}"
+          for c in r["by_strategy"]),
         "", "Coin   Savdo  Win Rate        P/L",
         *(f"{coin(c['symbol']):5} {c['trades']:>5}  {c['win_rate']:>7.1f}%  {c['pnl']:>+10,.2f}" for c in r["by_symbol"]),
         "", "XULOSA: " + r["verdict"], "",

@@ -2,8 +2,9 @@ import numpy as np
 import pandas as pd
 
 import strategy
+from config import DIP, HOUR_MS, TREND
 from conftest import frame, wave
-from strategy import BUY, SELL, WAIT, generate_signals
+from strategy import BUY, SELL, WAIT, generate_signals, should_sell
 
 
 def patched(monkeypatch, sma20, sma50, rsi):
@@ -50,7 +51,7 @@ def test_touch_is_not_a_cross(monkeypatch):
 def test_signals_alternate_sides_and_exist():
     signals = generate_signals(wave(3000))
     assert {BUY, SELL} <= set(signals["signal"])
-    buys = signals[signals["signal"] == BUY]
+    buys = signals[(signals["signal"] == BUY) & (signals["strategy"] == TREND)]
     assert (buys["sma20"] > buys["sma50"]).all() and buys["rsi"].between(50, 70).all()
 
 
@@ -72,3 +73,19 @@ def test_gap_blocks_signal():
 
 def test_not_enough_data():
     assert (generate_signals(frame(range(100, 130)))["signal"] == WAIT).all()
+
+
+def test_dip_entry_and_exit_rules():
+    data = generate_signals(frame([100] * 80 + [91]))
+    assert (data["signal"].iloc[-1], data["strategy"].iloc[-1]) == (BUY, DIP)
+    assert generate_signals(frame([100] * 80 + [93]))["signal"].iloc[-1] == WAIT
+    row = {"open_time": 0, "rsi": 40, "signal": SELL}
+    assert should_sell(TREND, 0, row) and not should_sell(DIP, 0, row)
+    assert should_sell(DIP, 0, row | {"rsi": 56})
+    assert should_sell(DIP, 0, row | {"open_time": 239 * HOUR_MS})
+
+
+def test_disabled_trend_opens_nothing(monkeypatch):
+    monkeypatch.setattr(strategy, "ENTRY_STRATEGIES", (DIP,))
+    assert last_signal(monkeypatch, 99, 101, 60) == WAIT
+    assert last_signal(monkeypatch, 101, 99, 40) == SELL

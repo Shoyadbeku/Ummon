@@ -2,10 +2,16 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from config import HOUR_MS, Settings
+import strategy
+from config import DIP, HOUR_MS, TREND, Settings
 from database import Database
 
 T0 = 1_700_000_000_000 // HOUR_MS * HOUR_MS
+
+
+@pytest.fixture(autouse=True)
+def both_strategies(monkeypatch):
+    monkeypatch.setattr(strategy, "ENTRY_STRATEGIES", (TREND, DIP))
 
 
 @pytest.fixture
