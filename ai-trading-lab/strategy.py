@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 from config import (
-    DIP, DIP_DROP, DIP_MAX_HOURS, DIP_RSI_EXIT, DIP_WINDOW, ENTRY_STRATEGIES, HOUR_MS, RSI_BUY_RANGE, RSI_SELL_RANGE,
+    DIP, DIP_DROP, DIP_MAX_HOURS, DIP_RSI_EXIT, DIP_WINDOW, ENTRY_STRATEGIES, HOLD, HOUR_MS, RSI_BUY_RANGE, RSI_SELL_RANGE,
     SMA_SLOW, TREND,
 )
 from indicators import add_indicators
@@ -67,6 +67,8 @@ def should_sell(strategy: str, entry_time: int, row: dict) -> bool:
     """Yopilgan sham ochiq pozitsiyani (SL/TP dan tashqari) yopishni talab qiladimi?"""
     if strategy == TREND:
         return row["signal"] == SELL
+    if strategy == HOLD:
+        return False
     held = row["open_time"] + HOUR_MS - entry_time
     return row["rsi"] > DIP_RSI_EXIT or held >= DIP_MAX_HOURS * HOUR_MS
 

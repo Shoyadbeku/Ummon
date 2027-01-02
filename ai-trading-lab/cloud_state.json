@@ -1,10 +1,10 @@
 {
- "saved_at": 1798858016074,
+ "saved_at": 1798858206112,
  "account": [
   {
    "id": 1,
    "initial_balance": 50.0,
-   "cash": 38.241322138869805,
+   "cash": 26.471789414420307,
    "created_at": 1798847548768
   }
  ],
@@ -21,7 +21,7 @@
    "stop_price": 0.0401504652,
    "take_price": 0.0471331548,
    "risk_amount": 0.49973172032686664,
-   "checked_until": 1798857960000,
+   "checked_until": 1798858140000,
    "exit_time": null,
    "exit_price": null,
    "exit_fee": null,
@@ -41,13 +41,53 @@
    "stop_price": 43552.1816082,
    "take_price": 51126.4740618,
    "risk_amount": 0.4679750461147784,
-   "checked_until": 1798858012706,
+   "checked_until": 1798858140000,
    "exit_time": null,
    "exit_price": null,
    "exit_fee": null,
    "exit_reason": null,
    "pnl": null,
    "strategy": "DIP"
+  },
+  {
+   "id": 3,
+   "status": "OPEN",
+   "symbol": "SPYBUSDT",
+   "signal_candle": 1798851600000,
+   "quantity": 0.008,
+   "entry_time": 1798858189584,
+   "entry_price": 719.07936,
+   "entry_fee": 0.0057526348799999995,
+   "stop_price": 661.5530112,
+   "take_price": 862.895232,
+   "risk_amount": 0.47389941520235335,
+   "checked_until": 1798858189584,
+   "exit_time": null,
+   "exit_price": null,
+   "exit_fee": null,
+   "exit_reason": null,
+   "pnl": null,
+   "strategy": "HOLD"
+  },
+  {
+   "id": 4,
+   "status": "OPEN",
+   "symbol": "PAXGUSDT",
+   "signal_candle": 1798851600000,
+   "quantity": 0.0017,
+   "entry_time": 1798858192173,
+   "entry_price": 3532.4353349999997,
+   "entry_fee": 0.0060051400694999995,
+   "stop_price": 3249.8405082,
+   "take_price": 4238.922401999999,
+   "risk_amount": 0.49470067656097716,
+   "checked_until": 1798858192173,
+   "exit_time": null,
+   "exit_price": null,
+   "exit_fee": null,
+   "exit_reason": null,
+   "pnl": null,
+   "strategy": "HOLD"
   }
  ],
  "signals": [
@@ -391,6 +431,83 @@
    "sma50": 0.28653599999999996,
    "rsi": 30.438831209475918,
    "action": "Kutish"
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 3540.01,
+   "sma20": 3553.7225000000008,
+   "sma50": 3552.2226,
+   "rsi": 30.693925715331954,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "SPYBUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 718.0,
+   "sma20": 722.6665,
+   "sma50": 724.8152,
+   "rsi": 24.074000680115475,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "QQQBUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 656.64,
+   "sma20": 661.7814999999999,
+   "sma50": 664.2888,
+   "rsi": 24.261403533189377,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "NVDABUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 133.37,
+   "sma20": 134.9185,
+   "sma50": 135.3494,
+   "rsi": 35.71475167363635,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "TSLABUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 390.03,
+   "sma20": 393.506,
+   "sma50": 390.4426,
+   "rsi": 38.42910554148244,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "AAPLBUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 334.82,
+   "sma20": 337.01599999999996,
+   "sma50": 337.76919999999996,
+   "rsi": 26.87759950959655,
+   "action": "Kutish"
+  },
+  {
+   "symbol": "GOOGLBUSDT",
+   "candle_time": 1798851600000,
+   "signal": "WAIT",
+   "reason": "Kesishuv yo'q",
+   "close": 278.66,
+   "sma20": 281.06,
+   "sma50": 280.914,
+   "rsi": 29.820654440137346,
+   "action": "Kutish"
   }
  ],
  "equity": [
@@ -433,56 +550,94 @@
    "ts": 1798858012706,
    "equity": 50.02686253886981,
    "cash": 38.241322138869805
+  },
+  {
+   "ts": 1798858189584,
+   "equity": 50.019001823989804,
+   "cash": 32.482934623989806
+  },
+  {
+   "ts": 1798858192173,
+   "equity": 50.009995614420305,
+   "cash": 26.471789414420307
   }
  ],
  "state": [
   {
    "key": "price:BTCUSDT",
-   "value": "47322.06"
+   "value": "47300.0"
   },
   {
    "key": "price:ETHUSDT",
-   "value": "1547.41"
+   "value": "1546.12"
   },
   {
    "key": "price:SOLUSDT",
-   "value": "58.11"
+   "value": "58.02"
   },
   {
    "key": "price:ZECUSDT",
-   "value": "967.0"
+   "value": "961.9"
   },
   {
    "key": "price:XRPUSDT",
-   "value": "0.7233"
+   "value": "0.7223"
   },
   {
    "key": "price:BNBUSDT",
-   "value": "449.8"
+   "value": "449.2"
   },
   {
    "key": "price:NEARUSDT",
-   "value": "2.561"
+   "value": "2.554"
   },
   {
    "key": "price:DOGEUSDT",
-   "value": "0.04394"
+   "value": "0.04385"
   },
   {
    "key": "price:ADAUSDT",
-   "value": "0.1211"
+   "value": "0.121"
   },
   {
    "key": "price:TRXUSDT",
-   "value": "0.2844"
+   "value": "0.2843"
+  },
+  {
+   "key": "price:PAXGUSDT",
+   "value": "3530.12"
+  },
+  {
+   "key": "price:SPYBUSDT",
+   "value": "718.6"
+  },
+  {
+   "key": "price:QQQBUSDT",
+   "value": "657.22"
+  },
+  {
+   "key": "price:NVDABUSDT",
+   "value": "133.51"
+  },
+  {
+   "key": "price:TSLABUSDT",
+   "value": "390.23"
+  },
+  {
+   "key": "price:AAPLBUSDT",
+   "value": "335.19"
+  },
+  {
+   "key": "price:GOOGLBUSDT",
+   "value": "278.88"
   },
   {
    "key": "price_time",
-   "value": "1798858015997"
+   "value": "1798858205935"
   },
   {
    "key": "heartbeat",
-   "value": "1798858016058"
+   "value": "1798858206094"
   }
  ]
 }

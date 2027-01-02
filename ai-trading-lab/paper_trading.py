@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import sqlite3
 
-from config import HOUR_MS, MINUTE_MS, SIGNAL_MAX_AGE_MS, SYMBOLS, TREND, DIP, Settings, coin
+from config import (
+    ASSETS, DIP, HOLD, HOUR_MS, INVESTMENTS, MINUTE_MS, SIGNAL_MAX_AGE_MS, TREND, Settings, coin,
+)
 from database import Database, now_ms
 from logger import get_logger
 from market_data import MarketData, MarketDataError
@@ -20,7 +22,7 @@ EQUITY_INTERVAL_MS = 5 * MINUTE_MS
 # RSI (Wilder) boshlang'ich nuqtaga bog'liq; shuncha sham bilan bu ta'sir yo'qoladi
 SIGNAL_LOOKBACK = 500
 
-STRATEGY_LABELS = {TREND: "Trend", DIP: "Tushganda olish"}
+STRATEGY_LABELS = {TREND: "Trend", DIP: "Tushganda olish", HOLD: "Ushlab turish"}
 
 EXIT_LABELS = {
     "STOP_LOSS": "Stop-Loss",
@@ -64,7 +66,7 @@ class PaperBroker:
                 "SELECT COALESCE(SUM(t.quantity * COALESCE(CAST(s.value AS REAL), t.entry_price)), 0) AS total"
                 " FROM trades t LEFT JOIN state s ON s.key = 'price:' || t.symbol WHERE t.status = 'OPEN'"
             ).fetchone()["total"]
-            plan = plan_entry(price, cash + invested, cash, SYMBOLS[symbol], self.settings, strategy)
+            plan = plan_entry(price, cash + invested, cash, ASSETS[symbol], self.settings, strategy)
             if plan is None:
                 return None, "Bo'sh virtual balans yangi savdo uchun yetarli emas"
             conn.execute("UPDATE account SET cash = cash - ? WHERE id = 1", (plan.total_cost,))
@@ -133,7 +135,7 @@ class PaperTradingEngine:
         now = self.market.server_time()
         # 1. Ma'lumot. Bitta coindagi nosozlik qolganlarini to'xtatmaydi
         markets, errors = {}, []
-        for symbol in SYMBOLS:
+        for symbol in ASSETS:
             try:
                 markets[symbol] = self._load(symbol, now)
                 self._set_error(symbol, "")
@@ -233,6 +235,8 @@ class PaperTradingEngine:
             self._close(symbol, price, SIGNAL_EXIT, now)
             return "Virtual SELL bajarildi"
         if row["signal"] == BUY:
+            if symbol in INVESTMENTS:
+                return "Investitsiya: avtomatik sotib olinmaydi"
             if now - closed_at > SIGNAL_MAX_AGE_MS:
                 return "Signal eskirgan: savdo ochilmadi"
             return self._buy(symbol, price, row["open_time"], now, row.get("strategy", TREND))
@@ -251,14 +255,14 @@ class PaperTradingEngine:
         return message
 
     def manual_buy(self, symbol: str) -> str:
-        """Foydalanuvchi buyrug'i bilan demo xarid. Himoya va chiqish qoidalari DIP bilan bir xil."""
+        """Foydalanuvchi buyrug'i bilan demo xarid. Kripto DIP, investitsiya HOLD qoidasi bilan yopiladi."""
         try:
             now = self.market.server_time()
             _, price = self._load(symbol, now)
         except MarketDataError as exc:
             return f"Narx olinmadi, xarid qilinmadi: {exc}"
         _, latest = self.db.candle_range(symbol)
-        return self._buy(symbol, price, latest, now, DIP)
+        return self._buy(symbol, price, latest, now, HOLD if symbol in INVESTMENTS else DIP)
 
     # --- Hisobot va holat ---
     def _snapshot_equity(self, now: int, force: bool = False) -> None:

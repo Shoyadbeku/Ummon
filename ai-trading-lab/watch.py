@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 import main as bot
-from config import BASE_DIR, SYMBOLS, coin, load_settings
+from config import BASE_DIR, ASSETS, asset_name, coin, load_settings
 from database import Database, now_ms
 
 STATE_FILE = BASE_DIR / "cloud_state.json"
@@ -66,9 +66,9 @@ def main(state_file: Path = STATE_FILE) -> int:
     print(f"NATIJA kod={code} xavfsiz_holat={db.get_state('safe_mode') or 0} savdo_ozgardi={int(changed and bool(saved))}")
     print(f"Balans {equity:,.2f} | Ochiq pozitsiyalar: {len(trades)} | Yopilgan savdolar: {len(db.closed_trades())}")
     for t in trades:
-        print(f"  {coin(t['symbol'])}: kirish {t['entry_price']:.6g}, hozir {prices.get(t['symbol'], 0):.6g}, "
+        print(f"  {asset_name(t['symbol'])}: kirish {t['entry_price']:.6g}, hozir {prices.get(t['symbol'], 0):.6g}, "
               f"SL {t['stop_price']:.6g}, TP {t['take_price']:.6g}")
-    for symbol in SYMBOLS:
+    for symbol in ASSETS:
         signal = db.last_signal(symbol)
         error = db.get_state(f"error:{symbol}")
         print(f"  {coin(symbol):5} {prices.get(symbol, 0):>10.6g}  {signal['signal'] if signal else '-':4}  {error or ''}")

@@ -83,7 +83,15 @@ Signal faqat **yopilgan** 1 soatlik shamdan hisoblanadi.
 - Stop keng, shuning uchun 1% xavfni saqlash uchun pozitsiya kichik: 50 dollarda taxminan 6 dollar.
 - Qo'lda demo xarid: `python main.py --buy DOGE`. Chiqish qoidalari bir xil.
 
-### 2. Trend (o'chirilgan)
+### 2. Ushlab turish: aksiya va oltin (faqat buyruq bilan)
+
+`python main.py --buy SPYB` kabi buyruq bilan olinadi, bot o'zi sotib olmaydi. Kodlar: `PAXG` (oltin), `SPYB` (S&P 500), `QQQB` (Nasdaq 100), `NVDAB` (Nvidia), `TSLAB` (Tesla), `AAPLB` (Apple), `GOOGLB` (Google).
+
+- **Chiqish:** faqat Stop-Loss 8% yoki Take-Profit 20%.
+- Bular Binance'dagi **tokenlar**, aksiyaning o'zi emas. Birja yopiq paytda (tunda, dam olish kuni) narxi haqiqiy aksiyadan farq qilishi mumkin.
+- Aksiya tokenlari 2026-yilda chiqqan, tarixi qisqa. Shuning uchun bu usul backtestda sinalmagan.
+
+### 3. Trend (o'chirilgan)
 
 Sinovda katta zarar bergani uchun yangi savdo ochmaydi. Qaytarish: `config.py` da `ENTRY_STRATEGIES = (TREND, DIP)`.
 

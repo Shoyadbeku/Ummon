@@ -48,7 +48,7 @@ def lab(db, settings, monkeypatch):
     """Dvigatel + signallarni sham vaqti bo'yicha qo'lda belgilash imkoniyati."""
     signals = {}
     # Signallar faqat BTC ga tegishli bo'lishi uchun qolgan coinlar o'chiq
-    monkeypatch.setattr(paper_trading, "SYMBOLS", {BTC: SYMBOLS[BTC]})
+    monkeypatch.setattr(paper_trading, "ASSETS", {BTC: SYMBOLS[BTC]})
 
     def fake_signals(candles):
         df = candles.copy()
@@ -228,7 +228,7 @@ def test_state_survives_restart(lab, settings):
 
 
 def test_coins_share_balance_and_fail_independently(lab, monkeypatch):
-    monkeypatch.setattr(paper_trading, "SYMBOLS", SYMBOLS)
+    monkeypatch.setattr(paper_trading, "ASSETS", SYMBOLS)
     lab.market.broken = {ETH}
     lab.market.price = 1.0
     lab.signals[T0 - HOUR_MS] = BUY
@@ -282,3 +282,18 @@ def test_manual_buy_uses_wide_levels_and_same_risk(lab):
     assert trade["strategy"] == "DIP" and trade["stop_price"] == pytest.approx(trade["entry_price"] * 0.92)
     assert trade["risk_amount"] <= INITIAL_BALANCE * 0.01
     assert "takroriy" in lab.manual_buy(BTC)
+
+
+def test_investments_are_manual_and_held(lab, monkeypatch):
+    spy = "SPYBUSDT"
+    monkeypatch.setattr(paper_trading, "ASSETS", {spy: 0.001})
+    lab.market.price = 700.0
+    lab.signals[T0 - HOUR_MS] = BUY
+    assert lab.tick() and not lab.db.open_trades()
+    assert "bajarildi" in lab.manual_buy(spy)
+    lab.signals[T0] = SELL
+    advance(lab, hours=300)
+    assert lab.db.open_trade(spy)["strategy"] == "HOLD"
+    lab.market.price = 700 * 0.91
+    advance(lab, seconds=20)
+    assert lab.db.closed_trades()["exit_reason"].tolist() == ["STOP_LOSS"]

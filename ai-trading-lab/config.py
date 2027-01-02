@@ -26,16 +26,32 @@ SYMBOLS = {
     "ADAUSDT": 0.1,
     "TRXUSDT": 0.1,
 }
+# Investitsiyalar: oltin va AQSh aksiyalariga bog'langan tokenlar. Bot ularni o'zi sotib olmaydi,
+# faqat `--buy` buyrug'i bilan olinadi va HOLD qoidasi bo'yicha ushlab turiladi.
+INVESTMENTS = {
+    "PAXGUSDT": 0.0001,
+    "SPYBUSDT": 0.001,
+    "QQQBUSDT": 0.001,
+    "NVDABUSDT": 0.001,
+    "TSLABUSDT": 0.001,
+    "AAPLBUSDT": 0.001,
+    "GOOGLBUSDT": 0.001,
+}
+INVESTMENT_NAMES = {
+    "PAXGUSDT": "Oltin", "SPYBUSDT": "S&P 500", "QQQBUSDT": "Nasdaq 100", "NVDABUSDT": "Nvidia",
+    "TSLABUSDT": "Tesla", "AAPLBUSDT": "Apple", "GOOGLBUSDT": "Google",
+}
+ASSETS = {**SYMBOLS, **INVESTMENTS}
 HOUR_MS = 3_600_000
 MINUTE_MS = 60_000
 
 INITIAL_BALANCE = 50.0
 # Strategiya -> (Stop-Loss, Take-Profit)
-TREND, DIP = "TREND", "DIP"
+TREND, DIP, HOLD = "TREND", "DIP", "HOLD"
 # Yangi savdo ochadigan strategiyalar. TREND sinovda katta zarar bergani uchun o'chirilgan;
 # qaytarish uchun: (TREND, DIP)
 ENTRY_STRATEGIES = (DIP,)
-EXIT_LEVELS = {TREND: (0.02, 0.04), DIP: (0.08, 0.08)}
+EXIT_LEVELS = {TREND: (0.02, 0.04), DIP: (0.08, 0.08), HOLD: (0.08, 0.20)}
 MAX_RISK_PER_TRADE = 0.01
 
 SMA_FAST = 20
@@ -59,6 +75,12 @@ CANDLE_MAX_LAG_MS = 5 * MINUTE_MS
 def coin(symbol: str) -> str:
     """BTCUSDT -> BTC"""
     return symbol.removesuffix("USDT")
+
+
+def asset_name(symbol: str) -> str:
+    """Investitsiyalar uchun tushunarli nom: SPYB (S&P 500)"""
+    name = INVESTMENT_NAMES.get(symbol)
+    return f"{coin(symbol)} ({name})" if name else coin(symbol)
 
 
 class ConfigError(ValueError):

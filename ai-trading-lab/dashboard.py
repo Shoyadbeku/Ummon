@@ -14,7 +14,7 @@ import streamlit as st
 
 from backtest import max_drawdown, trade_statistics
 from config import (
-    DIP_DROP, DIP_RSI_EXIT, HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, SYMBOLS, ConfigError, coin, load_settings,
+    DIP_DROP, DIP_RSI_EXIT, HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, ASSETS, ConfigError, asset_name, coin, load_settings,
 )
 from database import Database, now_ms
 from logger import setup_logging
@@ -205,7 +205,7 @@ def status_bar(db: Database, settings) -> bool:
     elif safe_mode:
         st.warning(f"Xavfsiz holat: savdo qarorlari to'xtatilgan. Sabab: {db.get_state('safe_mode_reason')}")
     else:
-        broken = [coin(s) for s in SYMBOLS if db.get_state(f"error:{s}")]
+        broken = [coin(s) for s in ASSETS if db.get_state(f"error:{s}")]
         if broken:
             st.warning(f"Ma'lumot kelmayotgan coinlar vaqtincha o'tkazib yuborilmoqda: {', '.join(broken)}")
     return running and not safe_mode
@@ -236,7 +236,7 @@ def overview(db: Database, settings, fresh: bool) -> None:
     tz = settings.display_tz
     account, trades, closed = db.account(), db.open_trades(), db.closed_trades()
     prices, curve = db.prices(), db.equity_curve()
-    signals = {symbol: db.last_signal(symbol) for symbol in SYMBOLS}
+    signals = {symbol: db.last_signal(symbol) for symbol in ASSETS}
     if not prices or not any(signals.values()):
         st.info("Hali ma'lumot yo'q. Botni ishga tushiring: python main.py")
         return
@@ -270,10 +270,10 @@ def overview(db: Database, settings, fresh: bool) -> None:
     else:
         st.caption("Ochiq pozitsiya yo'q.")
 
-    st.subheader("Coinlar va signallar")
+    st.subheader("Aktivlar va signallar")
     marks = {BUY: "▲ ", SELL: "▼ "}
     table([{
-        "Coin": coin(symbol), "Narx": coin_price(prices.get(symbol)),
+        "Aktiv": asset_name(symbol), "Narx": coin_price(prices.get(symbol)),
         "Signal": marks.get(row["signal"], "● ") + row["signal"],
         "SMA 20": coin_price(row["sma20"]), "SMA 50": coin_price(row["sma50"]), "RSI 14": number(row["rsi"]),
         "Izoh": row["reason"],
@@ -291,7 +291,7 @@ def overview(db: Database, settings, fresh: bool) -> None:
         equity_chart(points["ts"], points["equity"], tz, "equity")
 
     st.subheader("Narx va o'rtachalar, 1 soatlik shamlar")
-    symbol = st.selectbox("Coin", list(SYMBOLS), format_func=coin, key="chart_symbol")
+    symbol = st.selectbox("Aktiv", list(ASSETS), format_func=asset_name, key="chart_symbol")
     data = generate_signals(db.load_candles(symbol, limit=CHART_CANDLES + 300)).tail(CHART_CANDLES)
     if data.empty:
         st.caption("Bu coin uchun hali ma'lumot yo'q.")
@@ -305,7 +305,7 @@ def position_row(trade: dict, price: float, settings) -> dict:
     exit_value = trade["quantity"] * sell_fill(price, settings) * (1 - settings.fee_rate)
     unrealized = exit_value - trade["quantity"] * trade["entry_price"] - trade["entry_fee"]
     return {
-        "Coin": coin(trade["symbol"]), "Usul": STRATEGY_LABELS[trade["strategy"]], "Ochilgan": local_time(trade["entry_time"], settings.display_tz),
+        "Aktiv": asset_name(trade["symbol"]), "Usul": STRATEGY_LABELS[trade["strategy"]], "Ochilgan": local_time(trade["entry_time"], settings.display_tz),
         "Miqdor": f"{trade['quantity']:g}", "Kirish narxi": coin_price(trade["entry_price"]),
         "Joriy narx": coin_price(price), "Stop-Loss": coin_price(trade["stop_price"]),
         "Take-Profit": coin_price(trade["take_price"]), "Xavf": usd(trade["risk_amount"]),
@@ -320,7 +320,7 @@ def trades_tab(db: Database, tz: str) -> None:
         st.caption("Hali yopilgan savdo yo'q.")
     else:
         table([{
-            "№": str(t.id), "Coin": coin(t.symbol), "Usul": STRATEGY_LABELS[t.strategy], "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
+            "№": str(t.id), "Aktiv": asset_name(t.symbol), "Usul": STRATEGY_LABELS[t.strategy], "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
             "Miqdor": f"{t.quantity:g}", "Kirish": coin_price(t.entry_price), "Chiqish": coin_price(t.exit_price),
             "Komissiya": usd(t.entry_fee + t.exit_fee), "Sabab": EXIT_LABELS.get(t.exit_reason, t.exit_reason),
             "P/L": usd(t.pnl, True),
@@ -332,7 +332,7 @@ def trades_tab(db: Database, tz: str) -> None:
         st.caption("Hali BUY yoki SELL signali bo'lmagan.")
     else:
         table([{
-            "Sham yopilgan": local_time(s.candle_time + HOUR_MS, tz), "Coin": coin(s.symbol), "Signal": s.signal, "Narx": coin_price(s.close),
+            "Sham yopilgan": local_time(s.candle_time + HOUR_MS, tz), "Aktiv": asset_name(s.symbol), "Signal": s.signal, "Narx": coin_price(s.close),
             "RSI": number(s.rsi), "Natija": s.action,
         } for s in signals.itertuples()], wrap=("Natija",))
 
