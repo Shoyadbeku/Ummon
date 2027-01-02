@@ -1,0 +1,3403 @@
+{
+"fps": 30,
+"frames": 15660,
+"shots": [
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "Hook: 1995-yil gulxanining asl kadri",
+"p": {
+"in": 118.2,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 0,
+"e": 19,
+"i": 0,
+"file": "c000",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "PvfGK2ONpDs",
+"tr": "flash",
+"why": "Hook: Li Gon Xi, Frankfurt nutqi",
+"p": {
+"in": 383.5,
+"crop": [
+0.03,
+0.0,
+0.94,
+0.705
+]
+},
+"s": 19,
+"e": 36,
+"i": 1,
+"file": "c001",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "0Pudnwvlgkc",
+"tr": "flash",
+"why": "Hook: Li Je Yon hibsda",
+"p": {
+"in": 14.2,
+"crop": [
+0,
+0,
+1,
+1
+]
+},
+"s": 36,
+"e": 52,
+"i": 2,
+"file": "c002",
+"label": "Manba: AFP / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "jI8pCcec7dY",
+"tr": "flash",
+"why": "Hook: shamlar namoyishi",
+"p": {
+"crop": [
+0.02,
+0.0,
+0.74,
+0.74
+],
+"in": 89.2
+},
+"s": 52,
+"e": 69,
+"i": 3,
+"file": "c003",
+"label": "Manba: CBS Nocut News / YouTube · 2016"
+},
+{
+"kind": "gfx",
+"name": "Title",
+"tr": "zoom",
+"why": "Sarlavha: Koreya xaritasi uch yulduzga bog'lanadi",
+"p": {},
+"s": 69,
+"e": 158,
+"i": 4
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "ember",
+"why": "Marosim maydoni",
+"p": {
+"big": "1995",
+"bigsub": "MART · GUMI ZAVODI",
+"low": 1,
+"crop": [
+0.02,
+0.1,
+0.6,
+0.6
+],
+"in": 99.95
+},
+"s": 158,
+"e": 236,
+"i": 5,
+"file": "c005",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "Qasamyod",
+"p": {
+"in": 104.4,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 236,
+"e": 278,
+"i": 6,
+"file": "c006",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "Saf tortgan ishchilar",
+"p": {
+"tag": "2 000 ISHCHI",
+"in": 107.1,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 278,
+"e": 350,
+"i": 7,
+"file": "c007",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "cut",
+"why": "Ishchilar qasamyodi",
+"p": {
+"in": 97.4,
+"crop": [
+0.1,
+0.08,
+0.66,
+0.66
+]
+},
+"s": 350,
+"e": 399,
+"i": 8,
+"file": "c008",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "Telefon uyumi",
+"p": {
+"in": 112.8,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 399,
+"e": 458,
+"i": 9,
+"file": "c009",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Phones",
+"tr": "zoom",
+"why": "150 000 telefon — soni hisoblagichda",
+"p": {
+"a": 16.88,
+"b": 18.26
+},
+"s": 458,
+"e": 560,
+"i": 10
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "whip",
+"why": "Bolg'a bilan maydalash",
+"p": {
+"in": 125.1,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 560,
+"e": 595,
+"i": 11,
+"file": "c011",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "Maydalash, ikkinchi zarba",
+"p": {
+"in": 123.0,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 595,
+"e": 643,
+"i": 12,
+"file": "c012",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "ember",
+"why": "Uyumga o't qo'yiladi",
+"p": {
+"in": 89.9,
+"crop": [
+0.1,
+0.08,
+0.66,
+0.66
+]
+},
+"s": 643,
+"e": 719,
+"i": 13,
+"file": "c013",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "cut",
+"why": "Yonayotgan uyum",
+"p": {
+"big": "~50 MLRD VON",
+"bigsub": "KULGA AYLANGAN MAHSULOT",
+"low": 1,
+"in": 93.3,
+"crop": [
+0.1,
+0.08,
+0.66,
+0.66
+]
+},
+"s": 719,
+"e": 812,
+"i": 14,
+"file": "c014",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "gfx",
+"name": "NotRival",
+"tr": "zoom",
+"why": "Raqib emas — o'zi: o'q yo'nalishi ichkariga buriladi",
+"p": {
+"a": 28.92
+},
+"s": 812,
+"e": 895,
+"i": 15
+},
+{
+"kind": "clip",
+"name": "PvfGK2ONpDs",
+"tr": "flash",
+"why": "Buyruq bergan odam",
+"p": {
+"lower": [
+"Li Gon Xi",
+"Samsung raisi, 1987–2020"
+],
+"in": 622.0,
+"crop": [
+0.03,
+0.0,
+0.94,
+0.705
+]
+},
+"s": 895,
+"e": 966,
+"i": 16,
+"file": "c016",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "k-aZqYBYNp8",
+"tr": "dark",
+"why": "Samsung majmuasi, DSR Tower",
+"p": {
+"crop": [
+0.1,
+0.0,
+0.68,
+0.68
+],
+"in": 31.5
+},
+"s": 966,
+"e": 1045,
+"i": 17,
+"file": "c017",
+"label": "Manba: Samsung Semiconductor / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Presidents",
+"tr": "zoom",
+"why": "Prezidentlar almashadi, Samsung ustuni turadi",
+"p": {
+"a": 37.82
+},
+"s": 1045,
+"e": 1189,
+"i": 18
+},
+{
+"kind": "clip",
+"name": "7cv_HYfOWZc",
+"tr": "whip",
+"why": "1-avlod sudlangan: Li Gon Xi",
+"p": {
+"tag": "LI GON XI · SUDLANGAN: 1996, 2009",
+"in": 117.0,
+"crop": [
+0.02,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 1189,
+"e": 1215,
+"i": 19,
+"file": "c019",
+"label": "Manba: JTBC News / YouTube"
+},
+{
+"kind": "clip",
+"name": "bZxIfTsrF_Q",
+"tr": "whip",
+"why": "2-avlod sudlangan: Li Je Yon",
+"p": {
+"tag": "2017",
+"in": 10.4,
+"crop": [
+0.04,
+0.0,
+0.88,
+0.88
+]
+},
+"s": 1215,
+"e": 1265,
+"i": 20,
+"file": "c020",
+"label": "Manba: Sharjah24 News / YouTube · 2017"
+},
+{
+"kind": "gfx",
+"name": "Stamps",
+"tr": "zoom",
+"why": "Uch afv: 1997, 2009, 2022",
+"p": {
+"a": 42.18
+},
+"s": 1265,
+"e": 1323,
+"i": 21
+},
+{
+"kind": "clip",
+"name": "jI8pCcec7dY",
+"tr": "dark",
+"why": "Namoyish",
+"p": {
+"in": 84.2,
+"crop": [
+0.02,
+0.03,
+0.76,
+0.76
+]
+},
+"s": 1323,
+"e": 1363,
+"i": 22,
+"file": "c022",
+"label": "Manba: CBS Nocut News / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "72GP4eCBf6M",
+"tr": "cut",
+"why": "Sobiq prezident Pak Kin Xe",
+"p": {
+"crop": [
+0.2,
+0.02,
+0.76,
+0.76
+],
+"lower": [
+"Pak Kin Xe",
+"Janubiy Koreya prezidenti, 2013–2017"
+],
+"in": 22.8
+},
+"s": 1363,
+"e": 1448,
+"i": 23,
+"file": "c023",
+"label": "Manba: Nocut V / YouTube · may 2017"
+},
+{
+"kind": "clip",
+"name": "aqPKWdS3mMI",
+"tr": "zoom",
+"why": "Kompaniya kuchayadi: Pxyontxek",
+"p": {
+"in": 38.0,
+"crop": [
+0,
+0,
+1,
+1
+]
+},
+"s": 1448,
+"e": 1538,
+"i": 24,
+"file": "c024",
+"label": "Manba: Samsung Semiconductor / YouTube · Pxyontxek"
+},
+{
+"kind": "gfx",
+"name": "FishChip",
+"tr": "zoom",
+"why": "Quritilgan baliq chipga aylanadi",
+"p": {
+"a": 53.26
+},
+"s": 1538,
+"e": 1674,
+"i": 25
+},
+{
+"kind": "gfx",
+"name": "MapOnChip",
+"tr": "whip",
+"why": "Koreya bitta chip ustida turibdi",
+"p": {
+"a": 57.48
+},
+"s": 1674,
+"e": 1823,
+"i": 26
+},
+{
+"kind": "clip",
+"name": "v4DsOGGwrw0",
+"tr": "dark",
+"why": "1930-yillar Seul",
+"p": {
+"big": "1938",
+"low": 1,
+"in": 51.0,
+"crop": [
+0.13,
+0.08,
+0.74,
+0.74
+]
+},
+"s": 1823,
+"e": 1900,
+"i": 27,
+"file": "c027",
+"label": "Arxiv: JSK Archive / YouTube · 1930-yillar, ranglangan"
+},
+{
+"kind": "gfx",
+"name": "MapEA",
+"tr": "zoom",
+"why": "Yaponiya imperiyasi xaritasi",
+"p": {
+"a": 64.28,
+"b": 9999
+},
+"s": 1900,
+"e": 1990,
+"i": 28
+},
+{
+"kind": "clip",
+"name": "4fbC9Rs_a7I",
+"tr": "flash",
+"why": "Asoschining yoshlik surati",
+"p": {
+"crop": [
+0.02,
+0.02,
+0.48,
+0.48
+],
+"lower": [
+"Li Byong Chxol",
+"Samsung asoschisi, 1910–1987"
+],
+"in": 117.4
+},
+"s": 1990,
+"e": 2058,
+"i": 29,
+"file": "c029",
+"label": "Arxiv: 소비더머니 (MBC) / YouTube"
+},
+{
+"kind": "gfx",
+"name": "MapEA",
+"tr": "zoom",
+"why": "Tegu shahri xaritada",
+"p": {
+"a": 0,
+"b": 69.03999999999999
+},
+"s": 2058,
+"e": 2092,
+"i": 30
+},
+{
+"kind": "clip",
+"name": "4fbC9Rs_a7I",
+"tr": "whip",
+"why": "Samsung Sanghoe binosining asl surati",
+"p": {
+"tag": "SAMSUNG SANGHOE · TEGU",
+"crop": [
+0.1,
+0.04,
+0.78,
+0.78
+],
+"in": 212.3
+},
+"s": 2092,
+"e": 2134,
+"i": 31,
+"file": "c031",
+"label": "Arxiv: 소비더머니 (MBC) / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Goods",
+"tr": "zoom",
+"why": "Baliq, meva, lag'mon",
+"p": {
+"a": 71.12,
+"b": 72.26,
+"c": 72.86
+},
+"s": 2134,
+"e": 2214,
+"i": 32
+},
+{
+"kind": "gfx",
+"name": "ThreeStars",
+"tr": "zoom",
+"why": "三星 — uch yulduz",
+"p": {
+"a": 74.3,
+"b": 76.2
+},
+"s": 2214,
+"e": 2344,
+"i": 33
+},
+{
+"kind": "clip",
+"name": "l1HmIEg9cEw",
+"tr": "ember",
+"why": "Seul uchun jang",
+"p": {
+"in": 57.2,
+"crop": [
+0.14,
+0.14,
+0.7,
+0.7
+]
+},
+"s": 2344,
+"e": 2395,
+"i": 34,
+"file": "c034",
+"label": "Arxiv: AP Archive / YouTube · Seul, 1950-yillar"
+},
+{
+"kind": "clip",
+"name": "G3MjtB1h8FI",
+"tr": "cut",
+"why": "Vayron bo'lgan Seul",
+"p": {
+"big": "1950–1953",
+"low": 1,
+"in": 45.8,
+"crop": [
+0.13,
+0.08,
+0.74,
+0.74
+]
+},
+"s": 2395,
+"e": 2441,
+"i": 35,
+"file": "c035",
+"label": "Arxiv: 용산공원 시민소통공간 / YouTube · Seul, urush davri"
+},
+{
+"kind": "clip",
+"name": "4fbC9Rs_a7I",
+"tr": "dark",
+"why": "Li Byong Chxol arxiv surati",
+"p": {
+"crop": [
+0.16,
+0.06,
+0.7,
+0.7
+],
+"in": 97.0
+},
+"s": 2441,
+"e": 2530,
+"i": 36,
+"file": "c036",
+"label": "Arxiv: 소비더머니 (MBC) / YouTube"
+},
+{
+"kind": "clip",
+"name": "puzRiUALpqc",
+"tr": "whip",
+"why": "Shakar: birinchi zavod",
+"p": {
+"tag": "SHAKAR · 1953",
+"crop": [
+0.275,
+0.2,
+0.45,
+0.45
+],
+"in": 138.6
+},
+"s": 2530,
+"e": 2551,
+"i": 37,
+"file": "c037",
+"label": "Arxiv: KBS History / YouTube · 1950-yillar"
+},
+{
+"kind": "clip",
+"name": "puzRiUALpqc",
+"tr": "whip",
+"why": "Mato: Cheil to'qimachilik fabrikasi, Tegu",
+"p": {
+"tag": "MATO · 1954",
+"in": 32.2,
+"crop": [
+0.13,
+0.12,
+0.74,
+0.74
+]
+},
+"s": 2551,
+"e": 2574,
+"i": 38,
+"file": "c038",
+"label": "Arxiv: KBS History / YouTube · 1950-yillar"
+},
+{
+"kind": "clip",
+"name": "xL6dLeSv4iY",
+"tr": "whip",
+"why": "Sug'urta: bugungi Samsung Life",
+"p": {
+"tag": "SUG'URTA",
+"in": 689.0,
+"crop": [
+0.06,
+0.03,
+0.82,
+0.82
+]
+},
+"s": 2574,
+"e": 2601,
+"i": 39,
+"file": "c039",
+"label": "Arxiv: 생각화가 / YouTube"
+},
+{
+"kind": "clip",
+"name": "oIG9b2Bt8NQ",
+"tr": "flash",
+"why": "Milliy qurilish kampaniyasi",
+"p": {
+"in": 26.9,
+"crop": [
+0.13,
+0.12,
+0.74,
+0.74
+]
+},
+"s": 2601,
+"e": 2659,
+"i": 40,
+"file": "c040",
+"label": "Arxiv: KBS History / YouTube · 1961–62"
+},
+{
+"kind": "clip",
+"name": "xL6dLeSv4iY",
+"tr": "cut",
+"why": "Li Byong Chxol davlat kishilari bilan",
+"p": {
+"in": 495.0,
+"crop": [
+0.06,
+0.03,
+0.82,
+0.82
+]
+},
+"s": 2659,
+"e": 2725,
+"i": 41,
+"file": "c041",
+"label": "Arxiv: 생각화가 / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Deal",
+"tr": "zoom",
+"why": "Davlat — kredit — oila — zavod",
+"p": {
+"a": 92.38,
+"b": 93.54
+},
+"s": 2725,
+"e": 2842,
+"i": 42
+},
+{
+"kind": "gfx",
+"name": "Chaebol",
+"tr": "whip",
+"why": "재벌 so'zi: boylik + klan",
+"p": {
+"a": 96.18
+},
+"s": 2842,
+"e": 2951,
+"i": 43
+},
+{
+"kind": "clip",
+"name": "imZPLRmDPjA",
+"tr": "flash",
+"why": "1967: yangi zavod qurilishi",
+"p": {
+"in": 21.0,
+"crop": [
+0.02,
+0.18,
+0.8,
+0.8
+]
+},
+"s": 2951,
+"e": 2985,
+"i": 44,
+"file": "c044",
+"label": "Arxiv: KTV / Daehan News / YouTube · 1967"
+},
+{
+"kind": "clip",
+"name": "imZPLRmDPjA",
+"tr": "cut",
+"why": "Sanoatlashgan Koreya",
+"p": {
+"in": 106.7,
+"crop": [
+0.02,
+0.18,
+0.8,
+0.8
+]
+},
+"s": 2985,
+"e": 3056,
+"i": 45,
+"file": "c045",
+"label": "Arxiv: KTV / Daehan News / YouTube · 1967"
+},
+{
+"kind": "clip",
+"name": "oIG9b2Bt8NQ",
+"tr": "dark",
+"why": "Bitim tuzilmoqda",
+"p": {
+"crop": [
+0.2,
+0.08,
+0.6,
+0.6
+],
+"big": "NARXI?",
+"low": 1,
+"in": 107.0
+},
+"s": 3056,
+"e": 3115,
+"i": 46,
+"file": "c046",
+"label": "Arxiv: KBS History / YouTube · 1961–62"
+},
+{
+"kind": "clip",
+"name": "JB6r0UkA3SE",
+"tr": "zoom",
+"why": "1966-yil sentabr",
+"p": {
+"big": "1966",
+"low": 1,
+"crop": [
+0.06,
+0.06,
+0.66,
+0.66
+],
+"in": 176.8
+},
+"s": 3115,
+"e": 3235,
+"i": 47,
+"file": "c047",
+"label": "Manba: KBS Busan / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Saccharin",
+"tr": "zoom",
+"why": "55 t saxarin: qoplar orasida fosh bo'ladi",
+"p": {
+"a": 109.84,
+"b": 111.76,
+"d": 112.82
+},
+"s": 3235,
+"e": 3439,
+"i": 48
+},
+{
+"kind": "clip",
+"name": "JB6r0UkA3SE",
+"tr": "ember",
+"why": "1966: talabalar namoyishi",
+"p": {
+"crop": [
+0.06,
+0.1,
+0.58,
+0.58
+],
+"in": 1656.0
+},
+"s": 3439,
+"e": 3491,
+"i": 49,
+"file": "c049",
+"label": "Manba: KBS Busan / YouTube"
+},
+{
+"kind": "gfx",
+"name": "FamilyTree",
+"tr": "zoom",
+"why": "Oila daraxti: taxt qo'ldan qo'lga",
+"p": {
+"a": 116.36,
+"b": 117.94,
+"c": 119.8,
+"d": 121.9,
+"f": 125.97,
+"h": 127.24,
+"j": 130.4,
+"k": 134.94
+},
+"s": 3491,
+"e": 4103,
+"i": 50
+},
+{
+"kind": "clip",
+"name": "E6VLbLhg7SI",
+"tr": "dark",
+"why": "Asoschi dafn marosimi: portret",
+"p": {
+"big": "1987",
+"low": 1,
+"crop": [
+0.2,
+0.0,
+0.6,
+0.6
+],
+"in": 168.8
+},
+"s": 4103,
+"e": 4213,
+"i": 51,
+"file": "c051",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1987"
+},
+{
+"kind": "gfx",
+"name": "Clock",
+"tr": "zoom",
+"why": "30 daqiqa ichida yangi rahbar",
+"p": {
+"a": 140.84,
+"b": 141.62
+},
+"s": 4213,
+"e": 4328,
+"i": 52
+},
+{
+"kind": "clip",
+"name": "qboxbN-Pq8s",
+"tr": "flash",
+"why": "1987: lavozimga kirish marosimi",
+"p": {
+"lower": [
+"Li Gon Xi",
+"uchinchi o'g'il · 45 yosh"
+],
+"in": 32.2,
+"crop": [
+0.02,
+0.06,
+0.95,
+0.7125
+]
+},
+"s": 4328,
+"e": 4392,
+"i": 53,
+"file": "c053",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1987"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "cut",
+"why": "1979: merosxo'r etib tayinlangan davr",
+"p": {
+"crop": [
+0.1,
+0.02,
+0.66,
+0.66
+],
+"in": 21.25
+},
+"s": 4392,
+"e": 4466,
+"i": 54,
+"file": "c054",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "qpoiV0gSwyU",
+"tr": "dark",
+"why": "Bolalik surati: otasi bilan",
+"p": {
+"crop": [
+0.2,
+0.05,
+0.6,
+0.6
+],
+"in": 20.9
+},
+"s": 4466,
+"e": 4519,
+"i": 55,
+"file": "c055",
+"label": "Arxiv: MBN News / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Explode",
+"tr": "zoom",
+"why": "Kino va texnikani bo'laklash",
+"p": {
+"a": 151.5,
+"b": 152.32
+},
+"s": 4519,
+"e": 4633,
+"i": 56
+},
+{
+"kind": "clip",
+"name": "NN5T_oKylZE",
+"tr": "whip",
+"why": "Chet el do'koni, kompaniya ichki filmi",
+"p": {
+"tag": "SAMSUNG ICHKI FILMI · OSIYODAGI DO'KON",
+"in": 262.0,
+"crop": [
+0.02,
+0.1,
+0.95,
+0.7125
+]
+},
+"s": 4633,
+"e": 4676,
+"i": 57,
+"file": "c057",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993–94"
+},
+{
+"kind": "clip",
+"name": "NN5T_oKylZE",
+"tr": "cut",
+"why": "Javonda televizorlar",
+"p": {
+"in": 269.5,
+"crop": [
+0.02,
+0.1,
+0.95,
+0.7125
+]
+},
+"s": 4676,
+"e": 4742,
+"i": 58,
+"file": "c058",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993–94"
+},
+{
+"kind": "clip",
+"name": "NN5T_oKylZE",
+"tr": "cut",
+"why": "Burchakdagi Samsung televizori",
+"p": {
+"sepia": 1,
+"in": 279.6,
+"crop": [
+0.02,
+0.1,
+0.95,
+0.7125
+]
+},
+"s": 4742,
+"e": 4822,
+"i": 59,
+"file": "c059",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993–94"
+},
+{
+"kind": "gfx",
+"name": "Prices",
+"tr": "zoom",
+"why": "Asl narx yorliqlari: Sony 438, Philips 418, Samsung 348",
+"p": {
+"a": 162.14
+},
+"s": 4822,
+"e": 4922,
+"i": 60
+},
+{
+"kind": "clip",
+"name": "-k6spS-Wwhg",
+"tr": "dark",
+"why": "1993: rahbarlar yig'ini",
+"p": {
+"big": "1993",
+"low": 1,
+"in": 0.4,
+"crop": [
+0.03,
+0.09,
+0.88,
+0.88
+]
+},
+"s": 4922,
+"e": 4978,
+"i": 61,
+"file": "c061",
+"label": "Arxiv: JoongAng Ilbo / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "-k6spS-Wwhg",
+"tr": "cut",
+"why": "Yuzlab rahbar",
+"p": {
+"in": 70.4,
+"crop": [
+0.03,
+0.09,
+0.88,
+0.88
+]
+},
+"s": 4978,
+"e": 5001,
+"i": 62,
+"file": "c062",
+"label": "Arxiv: JoongAng Ilbo / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "-k6spS-Wwhg",
+"tr": "cut",
+"why": "Yig'ilish",
+"p": {
+"tag": "FRANKFURT, GERMANIYA",
+"in": 5.2,
+"crop": [
+0.03,
+0.09,
+0.88,
+0.88
+]
+},
+"s": 5001,
+"e": 5048,
+"i": 63,
+"file": "c063",
+"label": "Arxiv: JoongAng Ilbo / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "PvfGK2ONpDs",
+"tr": "cut",
+"why": "Frankfurt zali",
+"p": {
+"in": 1272.0,
+"crop": [
+0.03,
+0.0,
+0.94,
+0.705
+]
+},
+"s": 5048,
+"e": 5123,
+"i": 64,
+"file": "c064",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "PvfGK2ONpDs",
+"tr": "zoom",
+"why": "Nutq",
+"p": {
+"in": 851.0,
+"crop": [
+0.03,
+0.0,
+0.94,
+0.705
+]
+},
+"s": 5123,
+"e": 5202,
+"i": 65,
+"file": "c065",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993"
+},
+{
+"kind": "clip",
+"name": "PvfGK2ONpDs",
+"tr": "flash",
+"why": "Mashhur jumla",
+"p": {
+"quote": [
+[
+"XOTININGIZ VA"
+],
+[
+"BOLALARINGIZDAN BOSHQA"
+],
+[
+"HAMMA NARSANI"
+],
+[
+"O'ZGARTIRING"
+]
+],
+"qt": [
+173.4,
+174.14,
+175.46,
+176.3
+],
+"dim": 1,
+"in": 1600.4,
+"crop": [
+0.03,
+0.0,
+0.94,
+0.705
+]
+},
+"s": 5202,
+"e": 5318,
+"i": 66,
+"file": "c066",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1993"
+},
+{
+"kind": "gfx",
+"name": "DeadPhone",
+"tr": "zoom",
+"why": "Yangi yil sovg'asi — ishlamaydigan telefon",
+"p": {
+"a": 178.76,
+"b": 179.7
+},
+"s": 5318,
+"e": 5483,
+"i": 67
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "dark",
+"why": "Mash'ala",
+"p": {
+"in": 110.9,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 5483,
+"e": 5525,
+"i": 68,
+"file": "c068",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "5neHs3Xpx44",
+"tr": "ember",
+"why": "Gulxan",
+"p": {
+"in": 119.9,
+"crop": [
+0.14,
+0.045,
+0.69,
+0.69
+]
+},
+"s": 5525,
+"e": 5546,
+"i": 69,
+"file": "c069",
+"label": "Arxiv: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "ember",
+"why": "Olovdan keyin: Samsung bayrog'i",
+"p": {
+"in": 130.3,
+"crop": [
+0.1,
+0.08,
+0.66,
+0.66
+]
+},
+"s": 5546,
+"e": 5642,
+"i": 70,
+"file": "c070",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Race",
+"tr": "zoom",
+"why": "Sony, Nokia, DRAM: uchta quvib o'tish",
+"p": {
+"a": 188.06,
+"b": 190.1,
+"c": 191.9
+},
+"s": 5642,
+"e": 5782,
+"i": 71
+},
+{
+"kind": "clip",
+"name": "yQyxuLu6hBc",
+"tr": "flash",
+"why": "1992: 64M DRAM",
+"p": {
+"tag": "XOTIRA CHIPLARI · №1",
+"in": 65.2,
+"crop": [
+0.1,
+0.08,
+0.66,
+0.66
+]
+},
+"s": 5782,
+"e": 5874,
+"i": 72,
+"file": "c072",
+"label": "Arxiv: YTN / YouTube"
+},
+{
+"kind": "gfx",
+"name": "DarkScreen",
+"tr": "dark",
+"why": "Yaltiroq ekran ortiga o'tish",
+"p": {
+"a": 197.54
+},
+"s": 5874,
+"e": 6028,
+"i": 73
+},
+{
+"kind": "clip",
+"name": "lD0BvOscfJ0",
+"tr": "dark",
+"why": "Xvan Yumi portreti",
+"p": {
+"crop": [
+0.02,
+0.1,
+0.6,
+0.6
+],
+"lower": [
+"Xvan Yumi",
+"1985–2007"
+],
+"in": 95.6
+},
+"s": 6028,
+"e": 6089,
+"i": 74,
+"file": "c074",
+"label": "Manba: MBN News / YouTube · 2018"
+},
+{
+"kind": "clip",
+"name": "Y-yrKkwgctA",
+"tr": "dark",
+"why": "Xvan Yumi otasi bilan",
+"p": {
+"crop": [
+0.16,
+0.06,
+0.78,
+0.78
+],
+"in": 49.2
+},
+"s": 6089,
+"e": 6218,
+"i": 75,
+"file": "c075",
+"label": "Manba: 민중의소리 (Vop) / YouTube"
+},
+{
+"kind": "clip",
+"name": "rP-uMQwWeFk",
+"tr": "flash",
+"why": "Chip sexi",
+"p": {
+"in": 101.4,
+"crop": [
+0.03,
+0.03,
+0.74,
+0.74
+]
+},
+"s": 6218,
+"e": 6301,
+"i": 76,
+"file": "c076",
+"label": "Manba: KBS News / YouTube"
+},
+{
+"kind": "clip",
+"name": "Y-yrKkwgctA",
+"tr": "zoom",
+"why": "Otasi",
+"p": {
+"lower": [
+"Xvan Sang Gi",
+"taksi haydovchisi, Yumining otasi"
+],
+"lowtop": 1,
+"in": 15.5,
+"crop": [
+0.14,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 6301,
+"e": 6389,
+"i": 77,
+"file": "c077",
+"label": "Manba: 민중의소리 (Vop) / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Envelope",
+"tr": "zoom",
+"why": "Konvert uzatiladi va qaytariladi",
+"p": {
+"a": 212.98,
+"b": 215.98
+},
+"s": 6389,
+"e": 6514,
+"i": 78
+},
+{
+"kind": "clip",
+"name": "Y-yrKkwgctA",
+"tr": "flash",
+"why": "Ota gapirmoqda",
+"p": {
+"in": 90.6,
+"crop": [
+0.14,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 6514,
+"e": 6571,
+"i": 79,
+"file": "c079",
+"label": "Manba: 민중의소리 (Vop) / YouTube"
+},
+{
+"kind": "clip",
+"name": "YQpklK20SY8",
+"tr": "zoom",
+"why": "Yaqin plan",
+"p": {
+"quote": [
+[
+"HAQIQATNI"
+],
+[
+"AYTING"
+]
+],
+"qt": [
+219.14,
+219.92
+],
+"dim": 1,
+"crop": [
+0.1,
+0.06,
+0.62,
+0.62
+],
+"in": 50.5
+},
+"s": 6571,
+"e": 6629,
+"i": 80,
+"file": "c080",
+"label": "Manba: 미디어뻐꾹 / YouTube · 2018"
+},
+{
+"kind": "gfx",
+"name": "Goliath",
+"tr": "zoom",
+"why": "Taksi va minora: 11 yil sanog'i",
+"p": {
+"a": 223.68,
+"b": 225.26
+},
+"s": 6629,
+"e": 6765,
+"i": 81
+},
+{
+"kind": "clip",
+"name": "rP-uMQwWeFk",
+"tr": "flash",
+"why": "Kasal ishchilar va oilalar",
+"p": {
+"in": 72.4,
+"crop": [
+0.03,
+0.03,
+0.74,
+0.74
+]
+},
+"s": 6765,
+"e": 6794,
+"i": 82,
+"file": "c082",
+"label": "Manba: KBS News / YouTube"
+},
+{
+"kind": "clip",
+"name": "ntnfPGzaYE0",
+"tr": "cut",
+"why": "Ota namoyishda",
+"p": {
+"in": 58.4,
+"crop": [
+0.14,
+0.06,
+0.7,
+0.7
+]
+},
+"s": 6794,
+"e": 6859,
+"i": 83,
+"file": "c083",
+"label": "Manba: YTN / YouTube"
+},
+{
+"kind": "clip",
+"name": "DuZ37p7JZUQ",
+"tr": "zoom",
+"why": "2018: matbuot markazi zali",
+"p": {
+"big": "2018",
+"low": 1,
+"crop": [
+0.02,
+0.1,
+0.72,
+0.72
+],
+"in": 64.2
+},
+"s": 6859,
+"e": 6887,
+"i": 84,
+"file": "c084",
+"label": "Manba: KBS News / YouTube · 2018"
+},
+{
+"kind": "clip",
+"name": "DuZ37p7JZUQ",
+"tr": "cut",
+"why": "Kim Ki Nam minbarda",
+"p": {
+"crop": [
+0.05,
+0.0,
+0.72,
+0.72
+],
+"in": 66.1
+},
+"s": 6887,
+"e": 6986,
+"i": 85,
+"file": "c085",
+"label": "Manba: KBS News / YouTube · 2018"
+},
+{
+"kind": "clip",
+"name": "lD0BvOscfJ0",
+"tr": "cut",
+"why": "Kim Ki Nam bosh egadi",
+"p": {
+"tag": "UZR VA KELISHUV HUJJATI · 2018",
+"crop": [
+0.1,
+0.12,
+0.84,
+0.84
+],
+"in": 68.5
+},
+"s": 6986,
+"e": 7053,
+"i": 86,
+"file": "c086",
+"label": "Manba: MBN News / YouTube · 2018"
+},
+{
+"kind": "clip",
+"name": "i9E3D1KmfpY",
+"tr": "cut",
+"why": "Rasmiy tan olish",
+"p": {
+"in": 79.2,
+"crop": [
+0.03,
+0.07,
+0.72,
+0.72
+]
+},
+"s": 7053,
+"e": 7166,
+"i": 87,
+"file": "c087",
+"label": "Manba: KBS News / YouTube · 2018"
+},
+{
+"kind": "clip",
+"name": "DuZ37p7JZUQ",
+"tr": "whip",
+"why": "Kelishuv imzolari",
+"p": {
+"tag": "KELISHUV · 23-NOYABR 2018",
+"in": 38.4,
+"crop": [
+0.03,
+0.02,
+0.75,
+0.75
+]
+},
+"s": 7166,
+"e": 7254,
+"i": 88,
+"file": "c088",
+"label": "Manba: KBS News / YouTube · 2018"
+},
+{
+"kind": "gfx",
+"name": "MissingLink",
+"tr": "zoom",
+"why": "Uzilgan zanjir: modda — kasallik",
+"p": {
+"a": 242.28,
+"b": 243.22,
+"c": 245.64
+},
+"s": 7254,
+"e": 7440,
+"i": 89
+},
+{
+"kind": "clip",
+"name": "OKbvCrzKDrI",
+"tr": "dark",
+"why": "Oila a'zolari",
+"p": {
+"in": 18.2,
+"crop": [
+0.05,
+0.08,
+0.72,
+0.72
+]
+},
+"s": 7440,
+"e": 7489,
+"i": 90,
+"file": "c090",
+"label": "Manba: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "lFBU9hRXWew",
+"tr": "flash",
+"why": "Li Gon Xi",
+"p": {
+"tag": "2 MARTA SUDLANGAN",
+"in": 44.0,
+"crop": [
+0.1,
+0.06,
+0.68,
+0.68
+]
+},
+"s": 7489,
+"e": 7562,
+"i": 91,
+"file": "c091",
+"label": "Arxiv: Yonhap News TV / YouTube · 1990-yillar"
+},
+{
+"kind": "gfx",
+"name": "Cases",
+"tr": "zoom",
+"why": "Ikki jinoyat ishi papkasi",
+"p": {
+"a": 252.72,
+"b": 254.09
+},
+"s": 7562,
+"e": 7717,
+"i": 92
+},
+{
+"kind": "gfx",
+"name": "Cell",
+"tr": "whip",
+"why": "Bo'sh kamera",
+"p": {
+"a": 258.39
+},
+"s": 7717,
+"e": 7774,
+"i": 93
+},
+{
+"kind": "gfx",
+"name": "Stamps",
+"tr": "zoom",
+"why": "Ikki afv: 1997 va 2009",
+"p": {
+"a": 259.15,
+"two": 1
+},
+"s": 7774,
+"e": 7841,
+"i": 94
+},
+{
+"kind": "clip",
+"name": "7cv_HYfOWZc",
+"tr": "flash",
+"why": "Afv komissiyasi bayonnomasi, 2009-yil 24-dekabr — asl hujjat",
+"p": {
+"tag": "AFV KOMISSIYASI BAYONNOMASI",
+"crop": [
+0.08,
+0.12,
+0.8,
+0.8
+],
+"in": 52.8
+},
+"s": 7841,
+"e": 7903,
+"i": 95,
+"file": "c095",
+"label": "Manba: JTBC News / YouTube"
+},
+{
+"kind": "clip",
+"name": "7cv_HYfOWZc",
+"tr": "cut",
+"why": "Hujjatdan parcha",
+"p": {
+"crop": [
+0.02,
+0.1,
+0.72,
+0.72
+],
+"in": 79.2
+},
+"s": 7903,
+"e": 7966,
+"i": 96,
+"file": "c096",
+"label": "Manba: JTBC News / YouTube"
+},
+{
+"kind": "clip",
+"name": "7cv_HYfOWZc",
+"tr": "whip",
+"why": "Durban: Li Gon Xi va prezident Li Myon Bak",
+"p": {
+"tag": "DURBAN, XOQ SESSIYASI · 2011",
+"crop": [
+0.02,
+0.12,
+0.86,
+0.86
+],
+"in": 74.2
+},
+"s": 7966,
+"e": 8021,
+"i": 97,
+"file": "c097",
+"label": "Manba: JTBC News / YouTube"
+},
+{
+"kind": "clip",
+"name": "bengcxS9FhQ",
+"tr": "cut",
+"why": "XOQ prezidenti konvertni ochadi",
+"p": {
+"in": 189.5,
+"crop": [
+0.06,
+0.03,
+0.86,
+0.86
+]
+},
+"s": 8021,
+"e": 8082,
+"i": 98,
+"file": "c098",
+"label": "Manba: SBS / YouTube · Durban, 2011"
+},
+{
+"kind": "clip",
+"name": "bengcxS9FhQ",
+"tr": "flash",
+"why": "G'alaba lahzasi",
+"p": {
+"big": "PYEONGCHANG 2018",
+"low": 1,
+"in": 207.5,
+"crop": [
+0.06,
+0.03,
+0.86,
+0.86
+]
+},
+"s": 8082,
+"e": 8138,
+"i": 99,
+"file": "c099",
+"label": "Manba: SBS / YouTube · Durban, 2011"
+},
+{
+"kind": "gfx",
+"name": "Scale",
+"tr": "zoom",
+"why": "Tarozi: qonun va Olimpiada",
+"p": {
+"a": 274.13,
+"b": 275.47,
+"l": "QONUN",
+"r": "OLIMPIADA",
+"q": 1
+},
+"s": 8138,
+"e": 8338,
+"i": 100
+},
+{
+"kind": "gfx",
+"name": "Ecg",
+"tr": "dark",
+"why": "Yurak chizig'i to'xtaydi",
+"p": {
+"a": 279.97,
+"b": 280.93
+},
+"s": 8338,
+"e": 8523,
+"i": 101
+},
+{
+"kind": "clip",
+"name": "9VXYTcze5OE",
+"tr": "zoom",
+"why": "Li Gon Xi oilasi bilan",
+"p": {
+"in": 26.9,
+"crop": [
+0.08,
+0.03,
+0.72,
+0.72
+]
+},
+"s": 8523,
+"e": 8551,
+"i": 102,
+"file": "c102",
+"label": "Manba: SBS / YouTube"
+},
+{
+"kind": "clip",
+"name": "9FYyFw77Tgs",
+"tr": "cut",
+"why": "Merosxo'r",
+"p": {
+"lower": [
+"Li Je Yon",
+"Samsung raisi, uchinchi avlod"
+],
+"in": 30.0,
+"crop": [
+0.02,
+0.0,
+0.82,
+0.82
+]
+},
+"s": 8551,
+"e": 8607,
+"i": 103,
+"file": "c103",
+"label": "Manba: TV Chosun / YouTube · may 2020"
+},
+{
+"kind": "gfx",
+"name": "Control",
+"tr": "zoom",
+"why": "Nazorat ulushi: 0,57 %",
+"p": {
+"a": 288.11,
+"b": 289.65
+},
+"s": 8607,
+"e": 8746,
+"i": 104
+},
+{
+"kind": "gfx",
+"name": "Merger",
+"tr": "whip",
+"why": "Samsung C&T + Cheil",
+"p": {
+"a": 291.55,
+"b": 293.51
+},
+"s": 8746,
+"e": 8837,
+"i": 105
+},
+{
+"kind": "clip",
+"name": "x3aa9oiHSuk",
+"tr": "flash",
+"why": "2015: aksiyadorlar yig'ini",
+"p": {
+"tag": "AKSIYADORLAR YIG'INI · 17-IYUL 2015",
+"in": 90.9,
+"crop": [
+0.09,
+0.09,
+0.68,
+0.68
+]
+},
+"s": 8837,
+"e": 8904,
+"i": 106,
+"file": "c106",
+"label": "Manba: YTN / YouTube · iyul 2015"
+},
+{
+"kind": "clip",
+"name": "aCPeEa84XSE",
+"tr": "cut",
+"why": "Milliy pensiya jamg'armasi",
+"p": {
+"tag": "MILLIY PENSIYA JAMG'ARMASI · 11,21 %",
+"in": 45.6,
+"crop": [
+0.05,
+0.08,
+0.76,
+0.76
+]
+},
+"s": 8904,
+"e": 8947,
+"i": 107,
+"file": "c107",
+"label": "Manba: SBS / YouTube · iyul 2015"
+},
+{
+"kind": "clip",
+"name": "3vni0HDDyMY",
+"tr": "cut",
+"why": "Ovoz byulleteni",
+"p": {
+"in": 42.9,
+"crop": [
+0.14,
+0.06,
+0.7,
+0.7
+]
+},
+"s": 8947,
+"e": 9008,
+"i": 108,
+"file": "c108",
+"label": "Manba: Yonhap News TV / YouTube · iyul 2015"
+},
+{
+"kind": "clip",
+"name": "ZmkTCr-LGJM",
+"tr": "ember",
+"why": "Ot",
+"p": {
+"in": 48.2,
+"crop": [
+0.02,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 9008,
+"e": 9117,
+"i": 109,
+"file": "c109",
+"label": "Manba: Kyunghyang TV / YouTube · sentabr 2015"
+},
+{
+"kind": "clip",
+"name": "vIWMQB4GxuQ",
+"tr": "dark",
+"why": "Choy Sun Sil",
+"p": {
+"lower": [
+"Choy Sun Sil",
+"prezident dugonasi"
+],
+"in": 83.5,
+"crop": [
+0.12,
+0.1,
+0.66,
+0.66
+]
+},
+"s": 9117,
+"e": 9231,
+"i": 110,
+"file": "c110",
+"label": "Manba: 법률방송 (Law TV) / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "vIWMQB4GxuQ",
+"tr": "whip",
+"why": "Chon Yu Ra musobaqada",
+"p": {
+"lower": [
+"Chon Yu Ra",
+"chavandoz, Choy Sun Silning qizi"
+],
+"in": 48.3,
+"crop": [
+0.12,
+0.1,
+0.66,
+0.66
+]
+},
+"s": 9231,
+"e": 9309,
+"i": 111,
+"file": "c111",
+"label": "Manba: 법률방송 (Law TV) / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "ZmkTCr-LGJM",
+"tr": "zoom",
+"why": "Samsung bergan otni sinash",
+"p": {
+"tag": "GERMANIYA, 2015",
+"in": 27.0,
+"crop": [
+0.02,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 9309,
+"e": 9387,
+"i": 112,
+"file": "c112",
+"label": "Manba: Kyunghyang TV / YouTube · sentabr 2015"
+},
+{
+"kind": "clip",
+"name": "ZmkTCr-LGJM",
+"tr": "cut",
+"why": "Otga mingan payt",
+"p": {
+"crop": [
+0.02,
+0.04,
+0.72,
+0.72
+],
+"in": 37.8
+},
+"s": 9387,
+"e": 9464,
+"i": 113,
+"file": "c113",
+"label": "Manba: Kyunghyang TV / YouTube · sentabr 2015"
+},
+{
+"kind": "gfx",
+"name": "Horse",
+"tr": "zoom",
+"why": "Ot narxi: pora summasi",
+"p": {
+"a": 315.91
+},
+"s": 9464,
+"e": 9537,
+"i": 114
+},
+{
+"kind": "clip",
+"name": "vIWMQB4GxuQ",
+"tr": "flash",
+"why": "Sud hujjati: pora moddasi",
+"p": {
+"big": "PORA",
+"low": 1,
+"in": 127.7,
+"crop": [
+0.12,
+0.1,
+0.66,
+0.66
+]
+},
+"s": 9537,
+"e": 9603,
+"i": 115,
+"file": "c115",
+"label": "Manba: 법률방송 (Law TV) / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "jI8pCcec7dY",
+"tr": "ember",
+"why": "Koreyaliklar ko'chada",
+"p": {
+"in": 58.9,
+"crop": [
+0.02,
+0.03,
+0.76,
+0.76
+]
+},
+"s": 9603,
+"e": 9651,
+"i": 116,
+"file": "c116",
+"label": "Manba: CBS Nocut News / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "IGfBTR-Suik",
+"tr": "cut",
+"why": "Shamlar",
+"p": {
+"in": 94.3,
+"crop": [
+0.07,
+0.08,
+0.7,
+0.7
+]
+},
+"s": 9651,
+"e": 9692,
+"i": 117,
+"file": "c117",
+"label": "Manba: YTN / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "IGfBTR-Suik",
+"tr": "cut",
+"why": "Olomon ko'paymoqda",
+"p": {
+"in": 21.5,
+"crop": [
+0.07,
+0.08,
+0.7,
+0.7
+]
+},
+"s": 9692,
+"e": 9732,
+"i": 118,
+"file": "c118",
+"label": "Manba: YTN / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "jI8pCcec7dY",
+"tr": "cut",
+"why": "Yuqoridan",
+"p": {
+"count": [
+324.39,
+325.45,
+300000,
+1000000
+],
+"in": 83.0,
+"crop": [
+0.02,
+0.03,
+0.76,
+0.76
+]
+},
+"s": 9732,
+"e": 9764,
+"i": 119,
+"file": "c119",
+"label": "Manba: CBS Nocut News / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "jI8pCcec7dY",
+"tr": "flash",
+"why": "Million odam",
+"p": {
+"big": "1 000 000",
+"low": 1,
+"crop": [
+0.02,
+0.0,
+0.74,
+0.74
+],
+"in": 95.3
+},
+"s": 9764,
+"e": 9812,
+"i": 120,
+"file": "c120",
+"label": "Manba: CBS Nocut News / YouTube · 2016"
+},
+{
+"kind": "clip",
+"name": "Ij4EH_Zy5og",
+"tr": "zoom",
+"why": "2017-yil mart: sud qarori kuni",
+"p": {
+"big": "2017",
+"low": 1,
+"in": 26.0,
+"crop": [
+0.02,
+0.1,
+0.76,
+0.76
+]
+},
+"s": 9812,
+"e": 9836,
+"i": 121,
+"file": "c121",
+"label": "Manba: AP Archive / YouTube · mart 2017"
+},
+{
+"kind": "clip",
+"name": "72GP4eCBf6M",
+"tr": "cut",
+"why": "Pak Kin Xe sudga olib kelinmoqda",
+"p": {
+"crop": [
+0.1,
+0.02,
+0.8,
+0.8
+],
+"in": 13.6
+},
+"s": 9836,
+"e": 9946,
+"i": 122,
+"file": "c122",
+"label": "Manba: Nocut V / YouTube · may 2017"
+},
+{
+"kind": "clip",
+"name": "0Pudnwvlgkc",
+"tr": "dark",
+"why": "Li Je Yon kishanda",
+"p": {
+"crop": [
+0.1,
+0.0,
+0.8,
+0.8
+],
+"in": 6.9
+},
+"s": 9946,
+"e": 9993,
+"i": 123,
+"file": "c123",
+"label": "Manba: AFP / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "0Pudnwvlgkc",
+"tr": "cut",
+"why": "Yaqin plan",
+"p": {
+"crop": [
+0.06,
+0.0,
+0.8,
+0.8
+],
+"big": "5 YIL",
+"low": 1,
+"in": 15.5
+},
+"s": 9993,
+"e": 10095,
+"i": 124,
+"file": "c124",
+"label": "Manba: AFP / YouTube · 2017"
+},
+{
+"kind": "clip",
+"name": "Ij4EH_Zy5og",
+"tr": "dark",
+"why": "Umid",
+"p": {
+"in": 10.5,
+"crop": [
+0.02,
+0.1,
+0.76,
+0.76
+]
+},
+"s": 10095,
+"e": 10155,
+"i": 125,
+"file": "c125",
+"label": "Manba: AP Archive / YouTube · mart 2017"
+},
+{
+"kind": "gfx",
+"name": "TermBar",
+"tr": "zoom",
+"why": "5 yil hukm va ~1,5 yil qamoq",
+"p": {
+"a": 339.73
+},
+"s": 10155,
+"e": 10253,
+"i": 126
+},
+{
+"kind": "clip",
+"name": "2honkQWIfMY",
+"tr": "flash",
+"why": "2021: shartli ozodlik",
+"p": {
+"tag": "13-AVGUST 2021",
+"in": 21.6,
+"crop": [
+0.05,
+0.05,
+0.74,
+0.74
+]
+},
+"s": 10253,
+"e": 10317,
+"i": 127,
+"file": "c127",
+"label": "Manba: MBC News / YouTube · avgust 2021"
+},
+{
+"kind": "clip",
+"name": "wsZN5uiL2I8",
+"tr": "whip",
+"why": "Prezident Yun Sok Yol bolg'acha uradi",
+"p": {
+"tag": "AVGUST 2022",
+"lower": [
+"Yun Sok Yol",
+"prezident, 2022–2025"
+],
+"in": 33.9,
+"crop": [
+0.1,
+0.05,
+0.76,
+0.76
+]
+},
+"s": 10317,
+"e": 10359,
+"i": 128,
+"file": "c128",
+"label": "Manba: KBS News / YouTube · avgust 2022"
+},
+{
+"kind": "clip",
+"name": "Oz885GePjhM",
+"tr": "cut",
+"why": "Li Je Yon afv kuni",
+"p": {
+"in": 138.9,
+"crop": [
+0.1,
+0.08,
+0.68,
+0.68
+]
+},
+"s": 10359,
+"e": 10427,
+"i": 129,
+"file": "c129",
+"label": "Manba: YTN / YouTube · avgust 2022"
+},
+{
+"kind": "gfx",
+"name": "Echo",
+"tr": "zoom",
+"why": "2009 va 2022: bir xil asos",
+"p": {
+"a": 347.57,
+"b": 349.11
+},
+"s": 10427,
+"e": 10530,
+"i": 130
+},
+{
+"kind": "clip",
+"name": "3vni0HDDyMY",
+"tr": "dark",
+"why": "Birlashtirish ishi: Samsung C&T",
+"p": {
+"in": 69.2,
+"crop": [
+0.14,
+0.06,
+0.7,
+0.7
+]
+},
+"s": 10530,
+"e": 10592,
+"i": 131,
+"file": "c131",
+"label": "Manba: Yonhap News TV / YouTube · iyul 2015"
+},
+{
+"kind": "clip",
+"name": "Y-o27-m9hic",
+"tr": "zoom",
+"why": "Oliy sud",
+"p": {
+"tag": "OLIY SUD · 17-IYUL 2025",
+"in": 94.2,
+"crop": [
+0.0,
+0.06,
+0.74,
+0.74
+]
+},
+"s": 10592,
+"e": 10659,
+"i": 132,
+"file": "c132",
+"label": "Manba: YTN / YouTube · 2025"
+},
+{
+"kind": "clip",
+"name": "Y-o27-m9hic",
+"tr": "cut",
+"why": "Oliy sud toshi",
+"p": {
+"big": "OQLANDI",
+"low": 1,
+"crop": [
+0.06,
+0.02,
+0.72,
+0.72
+],
+"in": 96.97
+},
+"s": 10659,
+"e": 10742,
+"i": 133,
+"file": "c133",
+"label": "Manba: YTN / YouTube · 2025"
+},
+{
+"kind": "clip",
+"name": "zWsTShm937E",
+"tr": "whip",
+"why": "Tarafdorlar plakati (2021)",
+"p": {
+"tag": "TARAFDORLAR",
+"in": 80.65,
+"crop": [
+0.05,
+0.1,
+0.66,
+0.66
+]
+},
+"s": 10742,
+"e": 10806,
+"i": 134,
+"file": "c134",
+"label": "Manba: Yonhap News TV / YouTube · avgust 2021"
+},
+{
+"kind": "clip",
+"name": "zWsTShm937E",
+"tr": "whip",
+"why": "Norozilar plakatlari (2021)",
+"p": {
+"tag": "TANQIDCHILAR",
+"in": 69.6,
+"crop": [
+0.05,
+0.1,
+0.66,
+0.66
+]
+},
+"s": 10806,
+"e": 10868,
+"i": 135,
+"file": "c135",
+"label": "Manba: Yonhap News TV / YouTube · avgust 2021"
+},
+{
+"kind": "gfx",
+"name": "Doors",
+"tr": "zoom",
+"why": "Ikki eshik: merosxo'r va oddiy odam",
+"p": {
+"a": 363.69
+},
+"s": 10868,
+"e": 10950,
+"i": 136
+},
+{
+"kind": "clip",
+"name": "WmS4alTror0",
+"tr": "flash",
+"why": "Samsung belgisi",
+"p": {
+"in": 35.2,
+"crop": [
+0.1,
+0.02,
+0.71,
+0.71
+]
+},
+"s": 10950,
+"e": 10994,
+"i": 137,
+"file": "c137",
+"label": "Manba: Arirang News / YouTube · 2026"
+},
+{
+"kind": "clip",
+"name": "9VXYTcze5OE",
+"tr": "dark",
+"why": "Li Gon Xi",
+"p": {
+"big": "2020",
+"low": 1,
+"in": 29.8,
+"crop": [
+0.08,
+0.03,
+0.72,
+0.72
+]
+},
+"s": 10994,
+"e": 11050,
+"i": 138,
+"file": "c138",
+"label": "Manba: SBS / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Bill",
+"tr": "zoom",
+"why": "Soliq varaqasi: 12 000 000 000 000 von",
+"p": {
+"a": 372.45,
+"b": 373.87
+},
+"s": 11050,
+"e": 11316,
+"i": 139
+},
+{
+"kind": "gfx",
+"name": "TaxCompare",
+"tr": "whip",
+"why": "Taqqoslash va aniqlik: 8,2 trln — 12 trln = 1,5 barobar",
+"p": {
+"a": 378.55,
+"b": 379.91
+},
+"s": 11316,
+"e": 11459,
+"i": 140
+},
+{
+"kind": "gfx",
+"name": "SixPay",
+"tr": "zoom",
+"why": "Olti to'lov: 2021–2026",
+"p": {
+"a": 383.06
+},
+"s": 11459,
+"e": 11545,
+"i": 141
+},
+{
+"kind": "clip",
+"name": "WmS4alTror0",
+"tr": "flash",
+"why": "Muzeyga topshirilgan asarlar",
+"p": {
+"tag": "23 000 DAN ORTIQ ASAR",
+"in": 122.6,
+"crop": [
+0.1,
+0.02,
+0.71,
+0.71
+]
+},
+"s": 11545,
+"e": 11580,
+"i": 142,
+"file": "c142",
+"label": "Manba: Arirang News / YouTube · 2026"
+},
+{
+"kind": "clip",
+"name": "ArRUjNon0Mg",
+"tr": "cut",
+"why": "Kolleksiya",
+"p": {
+"in": 72.8,
+"crop": [
+0.06,
+0.1,
+0.7,
+0.7
+]
+},
+"s": 11580,
+"e": 11638,
+"i": 143,
+"file": "c143",
+"label": "Manba: Channel A / YouTube · Li Gon Xi kolleksiyasi"
+},
+{
+"kind": "clip",
+"name": "EGAbTGH27PQ",
+"tr": "zoom",
+"why": "Pikasso sopollari",
+"p": {
+"tag": "PABLO PIKASSO",
+"in": 42.9,
+"crop": [
+0.14,
+0.07,
+0.68,
+0.68
+]
+},
+"s": 11638,
+"e": 11679,
+"i": 144,
+"file": "c144",
+"label": "Manba: YTN / YouTube · Li Gon Xi kolleksiyasi"
+},
+{
+"kind": "clip",
+"name": "ArRUjNon0Mg",
+"tr": "whip",
+"why": "Mone, Nilufarlar",
+"p": {
+"tag": "KLOD MONE",
+"crop": [
+0.14,
+0.04,
+0.68,
+0.68
+],
+"in": 13.2
+},
+"s": 11679,
+"e": 11723,
+"i": 145,
+"file": "c145",
+"label": "Manba: Channel A / YouTube · Li Gon Xi kolleksiyasi"
+},
+{
+"kind": "clip",
+"name": "WmS4alTror0",
+"tr": "flash",
+"why": "Milliy soliq xizmati",
+"p": {
+"tag": "OXIRGI TO'LOV · 2026",
+"in": 100.1,
+"crop": [
+0.1,
+0.02,
+0.71,
+0.71
+]
+},
+"s": 11723,
+"e": 11842,
+"i": 146,
+"file": "c146",
+"label": "Manba: Arirang News / YouTube · 2026"
+},
+{
+"kind": "clip",
+"name": "OKbvCrzKDrI",
+"tr": "dark",
+"why": "Oila",
+"p": {
+"in": 60.2,
+"crop": [
+0.05,
+0.08,
+0.72,
+0.72
+]
+},
+"s": 11842,
+"e": 11890,
+"i": 147,
+"file": "c147",
+"label": "Manba: Channel A / YouTube"
+},
+{
+"kind": "gfx",
+"name": "Wealth",
+"tr": "zoom",
+"why": "Oila boyligi: 20,1 → 45,5 mlrd dollar",
+"p": {
+"a": 396.32,
+"b": 399.24
+},
+"s": 11890,
+"e": 12045,
+"i": 148
+},
+{
+"kind": "clip",
+"name": "s5ffcqiixEw",
+"tr": "flash",
+"why": "AI chipi",
+"p": {
+"in": 128.4,
+"crop": [
+0.05,
+0.03,
+0.74,
+0.74
+]
+},
+"s": 12045,
+"e": 12101,
+"i": 149,
+"file": "c149",
+"label": "Manba: MBC News / YouTube · dekabr 2026"
+},
+{
+"kind": "gfx",
+"name": "AiNeeds",
+"tr": "zoom",
+"why": "Sun'iy intellekt xotira chiplarini tortadi",
+"p": {
+"a": 404.58
+},
+"s": 12101,
+"e": 12197,
+"i": 150
+},
+{
+"kind": "gfx",
+"name": "ThreeMakers",
+"tr": "whip",
+"why": "Uch ishlab chiqaruvchi",
+"p": {
+"a": 407.6
+},
+"s": 12197,
+"e": 12284,
+"i": 151
+},
+{
+"kind": "clip",
+"name": "KFXnlNlxU6k",
+"tr": "flash",
+"why": "Samsung belgisi, may 2026",
+"p": {
+"big": "$1 TRLN",
+"low": 1,
+"in": 0.3,
+"crop": [
+0,
+0,
+1,
+1
+]
+},
+"s": 12284,
+"e": 12319,
+"i": 152,
+"file": "c152",
+"label": "Manba: Bloomberg / YouTube · may 2026"
+},
+{
+"kind": "clip",
+"name": "KFXnlNlxU6k",
+"tr": "cut",
+"why": "Xotira chipi",
+"p": {
+"tag": "6-MAY 2026",
+"in": 47.8,
+"crop": [
+0,
+0,
+1,
+1
+]
+},
+"s": 12319,
+"e": 12437,
+"i": 153,
+"file": "c153",
+"label": "Manba: Bloomberg / YouTube · may 2026"
+},
+{
+"kind": "gfx",
+"name": "Profit",
+"tr": "zoom",
+"why": "107,4 trln von chorak foydasi",
+"p": {
+"a": 416.1,
+"b": 416.58,
+"c": 418.12,
+"d": 418.72
+},
+"s": 12437,
+"e": 12620,
+"i": 154
+},
+{
+"kind": "clip",
+"name": "OKbvCrzKDrI",
+"tr": "flash",
+"why": "Li Je Yon",
+"p": {
+"big": "$30 MLRD+",
+"low": 1,
+"in": 35.7,
+"crop": [
+0.05,
+0.08,
+0.72,
+0.72
+]
+},
+"s": 12620,
+"e": 12746,
+"i": 155,
+"file": "c155",
+"label": "Manba: Channel A / YouTube"
+},
+{
+"kind": "clip",
+"name": "zS8iZO0Obbk",
+"tr": "ember",
+"why": "Port",
+"p": {
+"in": 30.2,
+"crop": [
+0.05,
+0.02,
+0.76,
+0.76
+]
+},
+"s": 12746,
+"e": 12794,
+"i": 156,
+"file": "c156",
+"label": "Manba: MBC News / YouTube · noyabr 2026"
+},
+{
+"kind": "clip",
+"name": "zS8iZO0Obbk",
+"tr": "cut",
+"why": "Konteynerlar",
+"p": {
+"in": 39.6,
+"crop": [
+0.05,
+0.02,
+0.76,
+0.76
+]
+},
+"s": 12794,
+"e": 12830,
+"i": 157,
+"file": "c157",
+"label": "Manba: MBC News / YouTube · noyabr 2026"
+},
+{
+"kind": "gfx",
+"name": "Exports",
+"tr": "zoom",
+"why": "Eksport ustunlari: 709,7 → 1 193 mlrd",
+"p": {
+"a": 428.44,
+"b": 432.2
+},
+"s": 12830,
+"e": 13007,
+"i": 158
+},
+{
+"kind": "gfx",
+"name": "Hundred",
+"tr": "zoom",
+"why": "Yuz dollardan 45 tasi chip",
+"p": {
+"a": 435.48,
+"b": 436.58
+},
+"s": 13007,
+"e": 13168,
+"i": 159
+},
+{
+"kind": "gfx",
+"name": "Kospi",
+"tr": "zoom",
+"why": "Birja doirasi: 30 %, keyin yarmi",
+"p": {
+"a": 442.4,
+"b": 445.92,
+"c": 447.52,
+"d": 449.14
+},
+"s": 13168,
+"e": 13579,
+"i": 160
+},
+{
+"kind": "clip",
+"name": "s5ffcqiixEw",
+"tr": "dark",
+"why": "Xotira chipi ishlab chiqarish",
+"p": {
+"tag": "DDR5 SHARTNOMA NARXI: –9,8 %",
+"in": 64.2,
+"crop": [
+0.05,
+0.03,
+0.74,
+0.74
+]
+},
+"s": 13579,
+"e": 13636,
+"i": 161,
+"file": "c161",
+"label": "Manba: MBC News / YouTube · dekabr 2026"
+},
+{
+"kind": "clip",
+"name": "6jqzuv8lyAw",
+"tr": "flash",
+"why": "KOSPI grafigi, SBS",
+"p": {
+"tag": "KOSPI · 2026",
+"in": 113.2,
+"crop": [
+0.1,
+0.02,
+0.76,
+0.76
+]
+},
+"s": 13636,
+"e": 13667,
+"i": 162,
+"file": "c162",
+"label": "Manba: SBS / YouTube · 2026"
+},
+{
+"kind": "clip",
+"name": "6jqzuv8lyAw",
+"tr": "cut",
+"why": "Birja tablosi",
+"p": {
+"in": 125.0,
+"crop": [
+0.1,
+0.02,
+0.76,
+0.76
+]
+},
+"s": 13667,
+"e": 13720,
+"i": 163,
+"file": "c163",
+"label": "Manba: SBS / YouTube · 2026"
+},
+{
+"kind": "clip",
+"name": "6jqzuv8lyAw",
+"tr": "cut",
+"why": "Birja monitorlari",
+"p": {
+"in": 119.1,
+"crop": [
+0.1,
+0.02,
+0.76,
+0.76
+]
+},
+"s": 13720,
+"e": 13798,
+"i": 164,
+"file": "c164",
+"label": "Manba: SBS / YouTube · 2026"
+},
+{
+"kind": "gfx",
+"name": "TowerFall",
+"tr": "zoom",
+"why": "Bitta ustunga tayangan minora",
+"p": {
+"a": 461.12,
+"b": 461.54
+},
+"s": 13798,
+"e": 13921,
+"i": 165
+},
+{
+"kind": "gfx",
+"name": "FishChip",
+"tr": "zoom",
+"why": "Halqa yopiladi: baliq — chip",
+"p": {
+"a": 464.91999999999996,
+"back": 1
+},
+"s": 13921,
+"e": 14008,
+"i": 166
+},
+{
+"kind": "gfx",
+"name": "Scale",
+"tr": "whip",
+"why": "Tarozi ag'dariladi: avval Samsung, endi davlat muhtoj",
+"p": {
+"a": 467.58,
+"b": 470.54,
+"l": "DAVLAT",
+"r": "SAMSUNG"
+},
+"s": 14008,
+"e": 14196,
+"i": 167
+},
+{
+"kind": "clip",
+"name": "s4tr7Wl49UA",
+"tr": "dark",
+"why": "2020-yil may: bayonot",
+"p": {
+"tag": "6-MAY 2020",
+"in": 34.52,
+"crop": [
+0.08,
+0.06,
+0.74,
+0.74
+]
+},
+"s": 14196,
+"e": 14246,
+"i": 168,
+"file": "c168",
+"label": "Manba: MBC News / YouTube · may 2020"
+},
+{
+"kind": "clip",
+"name": "9FYyFw77Tgs",
+"tr": "cut",
+"why": "Va'da",
+"p": {
+"in": 105.9,
+"crop": [
+0.02,
+0.0,
+0.82,
+0.82
+]
+},
+"s": 14246,
+"e": 14329,
+"i": 169,
+"file": "c169",
+"label": "Manba: TV Chosun / YouTube · may 2020"
+},
+{
+"kind": "clip",
+"name": "9FYyFw77Tgs",
+"tr": "zoom",
+"why": "Va'da so'zlari",
+"p": {
+"quote": [
+[
+"BOSHQARUVNI"
+],
+[
+"FARZANDLARIMGA"
+],
+[
+"QOLDIRMAYMAN"
+]
+],
+"qt": [
+477.62,
+478.26,
+479.5
+],
+"dim": 1,
+"in": 210.0,
+"crop": [
+0.02,
+0.0,
+0.82,
+0.82
+]
+},
+"s": 14329,
+"e": 14412,
+"i": 170,
+"file": "c170",
+"label": "Manba: TV Chosun / YouTube · may 2020"
+},
+{
+"kind": "gfx",
+"name": "Dynasty",
+"tr": "dark",
+"why": "Uch avlod — uch yulduz, uchinchisi so'nadi",
+"p": {
+"a": 481.28,
+"b": 484.02
+},
+"s": 14412,
+"e": 14564,
+"i": 171
+},
+{
+"kind": "gfx",
+"name": "PhoneLayers",
+"tr": "zoom",
+"why": "Telefon qatlamlari: ekran, xotira",
+"p": {
+"a": 485.84,
+"b": 488.64,
+"c": 489.6
+},
+"s": 14564,
+"e": 14780,
+"i": 172
+},
+{
+"kind": "clip",
+"name": "qboxbN-Pq8s",
+"tr": "flash",
+"why": "Bitta oilaning shuhratparastligi",
+"p": {
+"in": 329.6,
+"crop": [
+0.02,
+0.06,
+0.95,
+0.7125
+]
+},
+"s": 14780,
+"e": 14818,
+"i": 173,
+"file": "c173",
+"label": "Arxiv: 홍하상TV (Hong Ha-sang) / YouTube · 1987"
+},
+{
+"kind": "clip",
+"name": "Y-yrKkwgctA",
+"tr": "flash",
+"why": "Bitta taksichining sabri",
+"p": {
+"in": 101.0,
+"crop": [
+0.14,
+0.1,
+0.86,
+0.86
+]
+},
+"s": 14818,
+"e": 14888,
+"i": 174,
+"file": "c174",
+"label": "Manba: 민중의소리 (Vop) / YouTube"
+},
+{
+"kind": "clip",
+"name": "IGfBTR-Suik",
+"tr": "flash",
+"why": "Million odamning shami",
+"p": {
+"in": 16.5,
+"crop": [
+0.07,
+0.08,
+0.7,
+0.7
+]
+},
+"s": 14888,
+"e": 14994,
+"i": 175,
+"file": "c175",
+"label": "Manba: YTN / YouTube · 2016"
+},
+{
+"kind": "gfx",
+"name": "Question",
+"tr": "dark",
+"why": "Yakuniy savol: tarozi va yozuv",
+"p": {
+"a": 500.88,
+"b": 504.44,
+"c": 505.2,
+"d": 507.2
+},
+"s": 14994,
+"e": 15296,
+"i": 176
+},
+{
+"kind": "gfx",
+"name": "Credits",
+"tr": "dark",
+"why": "Manbalar ro'yxati",
+"p": {},
+"s": 15296,
+"e": 15660,
+"i": 177
+}
+],
+"credits": [
+"AFP",
+"AP Archive",
+"Arirang News",
+"Bloomberg",
+"CBS Nocut News",
+"Channel A",
+"JSK Archive",
+"JTBC News",
+"JoongAng Ilbo",
+"KBS Busan",
+"KBS History",
+"KBS News",
+"KTV / Daehan News",
+"Kyunghyang TV",
+"MBC News",
+"MBN News",
+"Nocut V",
+"SBS",
+"Samsung Semiconductor",
+"Sharjah24 News",
+"TV Chosun",
+"YTN",
+"Yonhap News TV",
+"미디어뻐꾹",
+"민중의소리 (Vop)",
+"법률방송 (Law TV)",
+"생각화가",
+"소비더머니 (MBC)",
+"용산공원 시민소통공간",
+"홍하상TV (Hong Ha-sang)"
+]
+}

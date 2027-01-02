@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Uchinchi tomon materiallari ochiq repoga qo'yilmaydi (chatdagi Remotion_Project.zip ichida bor)
+public/clips/
+public/img/p_*.jpg

@@ -1,0 +1,281 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Barlow Condensed,68,&H00FFFFFF,&H00D9B59A,&H00100B07,&H80000000,-1,0,0,0,100,100,0.6,0,1,4.5,2,2,60,60,112,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Bir {\kf44}oila {\kf26}va {\kf48}butun {\kf44}davlat.
+Dialogue: 0,0:00:02.36,0:00:03.91,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Samsung {\kf42}qanday {\kf24}qilib {\kf46}Koreyani
+Dialogue: 0,0:00:03.92,0:00:05.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}o'ziga {\kf48}bog'lab {\kf32}qo'ydi?
+Dialogue: 0,0:00:06.06,0:00:07.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Bir {\kf10}ming {\kf34}to'qqiz {\kf10}yuz {\kf42}to'qson {\kf48}beshinchi
+Dialogue: 0,0:00:07.80,0:00:08.77,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}yil, {\kf18}mart.
+Dialogue: 0,0:00:09.22,0:00:11.03,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Janubiy {\kf54}Koreyadagi {\kf34}zavod {\kf56}hovlisida
+Dialogue: 0,0:00:11.04,0:00:13.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}ikki {\kf20}ming {\kf44}ishchi {\kf24}saf {\kf38}tortib {\kf30}turibdi.
+Dialogue: 0,0:00:13.26,0:00:15.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Ularning {\kf52}qarshisida {\kf62}tog'dek {\kf28}uyum.
+Dialogue: 0,0:00:15.26,0:00:16.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Bu {\kf38}yangi {\kf64}telefonlar.
+Dialogue: 0,0:00:16.84,0:00:18.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Bir {\kf24}yuz {\kf40}ellik {\kf46}mingta.
+Dialogue: 0,0:00:18.70,0:00:19.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Odamlar {\kf44}bolg'alar {\kf18}bilan
+Dialogue: 0,0:00:19.80,0:00:21.37,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}ularni {\kf42}maydalay {\kf42}boshlaydi.
+Dialogue: 0,0:00:21.38,0:00:23.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Keyin {\kf78}uyumga {\kf30}o't {\kf46}qo'yiladi.
+Dialogue: 0,0:00:23.94,0:00:25.39,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}O'sha {\kf32}kuni {\kf32}o'n {\kf48}millionlab
+Dialogue: 0,0:00:25.40,0:00:27.01,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}dollarlik {\kf40}mahsulot {\kf34}kulga {\kf30}aylandi.
+Dialogue: 0,0:00:27.02,0:00:28.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf60}Buni {\kf62}raqobatchilar {\kf40}qilmadi.
+Dialogue: 0,0:00:28.88,0:00:29.97,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}Buyruqni {\kf58}kompaniya
+Dialogue: 0,0:00:29.98,0:00:31.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}egasining {\kf48}o'zi {\kf28}bergan {\kf20}edi.
+Dialogue: 0,0:00:32.16,0:00:33.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}Bu {\kf30}oila {\kf38}haqida {\kf48}Janubiy
+Dialogue: 0,0:00:33.52,0:00:35.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Koreyada {\kf22}bir {\kf18}gap {\kf40}yuradi.
+Dialogue: 0,0:00:35.34,0:00:37.71,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf82}Prezidentlar {\kf46}keladi {\kf46}va {\kf38}ketadi.
+Dialogue: 0,0:00:37.78,0:00:39.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Samsung {\kf20}esa {\kf44}qoladi.
+Dialogue: 0,0:00:39.58,0:00:41.11,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Oilaning {\kf48}vakillari {\kf38}ikki {\kf28}avlod
+Dialogue: 0,0:00:41.12,0:00:42.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}davomida {\kf50}sudlandi.
+Dialogue: 0,0:00:42.14,0:00:44.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}Ularni {\kf80}prezidentlar {\kf28}afv {\kf26}etdi.
+Dialogue: 0,0:00:44.06,0:00:45.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}Bir {\kf22}safar {\kf16}esa {\kf26}ular {\kf18}bilan {\kf32}bog'liq {\kf50}janjal
+Dialogue: 0,0:00:45.90,0:00:48.21,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf96}prezidentning {\kf40}o'zini {\kf40}taxtdan {\kf38}ag'dardi.
+Dialogue: 0,0:00:48.22,0:00:50.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Kompaniya {\kf50}esa {\kf52}bundan {\kf24}keyin {\kf18}ham {\kf44}kuchaydi.
+Dialogue: 0,0:00:51.24,0:00:52.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Qanday {\kf24}qilib {\kf58}quritilgan {\kf36}baliq
+Dialogue: 0,0:00:52.80,0:00:54.21,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}sotadigan {\kf34}do'kon {\kf44}davlat {\kf22}bilan
+Dialogue: 0,0:00:54.22,0:00:55.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf64}tenglashadigan {\kf34}kuchga {\kf42}aylandi?
+Dialogue: 0,0:00:55.76,0:00:57.85,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}Va {\kf32}nega {\kf36}butun {\kf34}boshli {\kf40}mamlakat {\kf42}bugun
+Dialogue: 0,0:00:57.86,0:01:00.35,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}bitta {\kf72}kompaniyaning {\kf46}omadiga {\kf30}qarab {\kf40}qoldi?
+Dialogue: 0,0:01:00.74,0:01:02.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Bir {\kf12}ming {\kf50}to'qqiz {\kf10}yuz {\kf44}o'ttiz {\kf56}sakkizinchi
+Dialogue: 0,0:01:02.74,0:01:03.41,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}yil.
+Dialogue: 0,0:01:03.42,0:01:06.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf86}Koreya, {\kf46}Yaponiya {\kf62}hukmronligi {\kf44}ostida.
+Dialogue: 0,0:01:06.34,0:01:08.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf22}Li {\kf26}Byong {\kf36}Chxol {\kf34}ismli {\kf36}yigirma {\kf30}sakkiz
+Dialogue: 0,0:01:08.14,0:01:09.67,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}yoshli {\kf42}yigit {\kf36}Tegu {\kf42}shahrida
+Dialogue: 0,0:01:09.68,0:01:11.07,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}kichik {\kf34}savdo {\kf16}uyi {\kf32}ochadi.
+Dialogue: 0,0:01:11.08,0:01:13.65,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}Quritilgan {\kf64}baliq, {\kf60}meva, {\kf54}lag'mon.
+Dialogue: 0,0:01:13.76,0:01:15.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}Nomini {\kf40}Samsung {\kf36}qo'yadi.
+Dialogue: 0,0:01:15.26,0:01:17.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Koreyschada {\kf42}bu {\kf36}uch {\kf48}yulduz {\kf46}degani.
+Dialogue: 0,0:01:18.16,0:01:19.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}Keyin {\kf28}urush {\kf52}boshlanadi.
+Dialogue: 0,0:01:19.80,0:01:21.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Mamlakat {\kf48}vayronaga {\kf40}aylanadi.
+Dialogue: 0,0:01:21.32,0:01:24.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Ammo {\kf16}Li {\kf58}har {\kf50}safar {\kf46}qaytadan {\kf50}boshlaydi.
+Dialogue: 0,0:01:24.40,0:01:26.47,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf64}Shakar, {\kf76}mato, {\kf42}sug'urta.
+Dialogue: 0,0:01:26.66,0:01:28.57,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}Davlatga {\kf30}tez {\kf44}rivojlanish {\kf30}kerak {\kf14}edi.
+Dialogue: 0,0:01:28.58,0:01:30.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Liga {\kf34}esa {\kf60}davlat {\kf40}ko'magi.
+Dialogue: 0,0:01:30.78,0:01:32.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Hukumat {\kf52}tanlangan {\kf56}oilalarga
+Dialogue: 0,0:01:32.34,0:01:33.49,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}arzon {\kf28}kredit {\kf38}beradi.
+Dialogue: 0,0:01:33.50,0:01:34.91,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ular {\kf24}esa {\kf34}zavod {\kf32}quradi.
+Dialogue: 0,0:01:34.92,0:01:36.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Koreyada {\kf40}bunday {\kf40}oilaviy
+Dialogue: 0,0:01:36.14,0:01:38.03,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf78}imperiyalarni {\kf44}chebol {\kf42}deyishadi.
+Dialogue: 0,0:01:38.32,0:01:40.27,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}Bu {\kf40}kelishuv {\kf54}mamlakatni {\kf82}qashshoqlikdan
+Dialogue: 0,0:01:40.28,0:01:41.81,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}olib {\kf38}chiqishga {\kf38}yordam {\kf24}berdi.
+Dialogue: 0,0:01:41.82,0:01:43.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Lekin {\kf36}uning {\kf32}narxi {\kf18}ham {\kf16}bor {\kf32}edi.
+Dialogue: 0,0:01:43.80,0:01:44.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Birinchi {\kf54}hisob
+Dialogue: 0,0:01:44.74,0:01:46.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}bir {\kf14}ming {\kf40}to'qqiz {\kf22}yuz {\kf44}oltmish
+Dialogue: 0,0:01:46.14,0:01:47.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}oltinchi {\kf20}yilda {\kf36}keldi.
+Dialogue: 0,0:01:47.78,0:01:49.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}Samsungga {\kf38}qarashli {\kf48}zavod {\kf64}chetdan
+Dialogue: 0,0:01:49.80,0:01:51.41,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}ellik {\kf38}tonnadan {\kf36}ortiq {\kf38}saxarin
+Dialogue: 0,0:01:51.42,0:01:52.85,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}olib {\kf36}kirgani {\kf20}fosh {\kf28}bo'ldi.
+Dialogue: 0,0:01:53.06,0:01:54.55,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Bu {\kf52}kontrabanda {\kf38}edi.
+Dialogue: 0,0:01:54.72,0:01:56.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Butun {\kf40}mamlakat {\kf66}g'azablandi.
+Dialogue: 0,0:01:56.32,0:01:57.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Asoschi {\kf62}rahbarlikdan {\kf34}ketishini {\kf22}e'lon
+Dialogue: 0,0:01:57.90,0:01:59.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}qildi, {\kf44}ikkinchi {\kf28}o'g'li {\kf50}qamaldi.
+Dialogue: 0,0:01:59.76,0:02:01.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf68}Boshqaruv {\kf38}to'ng'ich {\kf34}o'g'ilga {\kf28}o'tdi.
+Dialogue: 0,0:02:01.86,0:02:03.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf53}Koreys {\kf51}an'anasiga {\kf32}ko'ra {\kf58}hammasi
+Dialogue: 0,0:02:03.76,0:02:05.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}shu {\kf24}bilan {\kf18}hal {\kf24}bo'lishi {\kf34}kerak {\kf60}edi.
+Dialogue: 0,0:02:05.93,0:02:07.19,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf35}Taxt {\kf66}to'ng'ichniki.
+Dialogue: 0,0:02:07.46,0:02:09.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Ammo {\kf48}ota {\kf58}o'g'lining {\kf50}ishidan {\kf50}norozi
+Dialogue: 0,0:02:09.90,0:02:12.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}bo'ldi {\kf24}va {\kf56}boshqaruvni {\kf42}qaytarib {\kf26}oldi.
+Dialogue: 0,0:02:12.16,0:02:14.49,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}Keyin {\kf12}esa {\kf42}hech {\kf16}kim {\kf42}kutmagan {\kf38}qarorni {\kf30}aytdi.
+Dialogue: 0,0:02:14.90,0:02:17.03,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf64}Vorisim {\kf58}uchinchi {\kf24}o'g'lim {\kf42}bo'ladi.
+Dialogue: 0,0:02:17.24,0:02:18.49,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Ming {\kf28}to'qqiz {\kf6}yuz {\kf28}sakson {\kf34}yettinchi
+Dialogue: 0,0:02:18.50,0:02:20.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}yilda {\kf46}asoschi {\kf40}vafot {\kf34}etdi.
+Dialogue: 0,0:02:20.38,0:02:22.23,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Oradan {\kf38}yarim {\kf24}soat {\kf16}ham {\kf36}o'tmay,
+Dialogue: 0,0:02:22.38,0:02:24.23,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Samsungning {\kf42}yangi {\kf32}rahbari {\kf22}bor {\kf18}edi.
+Dialogue: 0,0:02:24.24,0:02:26.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Uning {\kf58}ismi {\kf46}Li {\kf26}Gon {\kf18}Xi.
+Dialogue: 0,0:02:26.36,0:02:28.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}U {\kf20}kam {\kf74}gapirardi, {\kf30}kam {\kf56}ko'rinardi.
+Dialogue: 0,0:02:28.84,0:02:30.57,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}Bolaligi {\kf62}yolg'izlikda {\kf38}o'tgan.
+Dialogue: 0,0:02:30.58,0:02:32.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Kino {\kf54}ko'rishni {\kf24}va {\kf58}texnikani {\kf62}bo'laklarga
+Dialogue: 0,0:02:32.90,0:02:34.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}ajratishni {\kf28}yaxshi {\kf36}ko'rardi.
+Dialogue: 0,0:02:34.38,0:02:36.23,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Bir {\kf58}kuni {\kf56}Amerikadagi {\kf42}do'konda
+Dialogue: 0,0:02:36.24,0:02:37.97,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}o'z {\kf66}televizorlarini {\kf34}ko'rdi.
+Dialogue: 0,0:02:38.06,0:02:40.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Ular {\kf74}burchakda {\kf26}chang {\kf32}bosib {\kf44}yotardi.
+Dialogue: 0,0:02:40.70,0:02:42.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Dunyo {\kf52}uchun {\kf54}Samsung {\kf64}arzon
+Dialogue: 0,0:02:42.74,0:02:44.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}va {\kf50}sifatsiz {\kf34}degani {\kf20}edi.
+Dialogue: 0,0:02:44.44,0:02:45.61,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Ming {\kf28}to'qqiz {\kf2}yuz {\kf30}to'qson {\kf28}uchinchi
+Dialogue: 0,0:02:45.62,0:02:47.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}yilda {\kf28}u {\kf48}yuzlab {\kf52}rahbarni {\kf70}Germaniyadagi
+Dialogue: 0,0:02:47.88,0:02:50.59,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}mehmonxonaga {\kf46}yig'di {\kf40}va {\kf62}kunlab {\kf40}gapirdi.
+Dialogue: 0,0:02:50.74,0:02:51.81,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}O'sha {\kf48}yig'ilishdan {\kf30}bitta
+Dialogue: 0,0:02:51.82,0:02:53.35,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}jumla {\kf48}tarixda {\kf44}qoldi.
+Dialogue: 0,0:02:53.52,0:02:54.91,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}Xotiningiz {\kf12}va {\kf82}bolalaringizdan
+Dialogue: 0,0:02:54.92,0:02:57.07,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}boshqa {\kf44}hamma {\kf40}narsani {\kf52}o'zgartiring.
+Dialogue: 0,0:02:57.22,0:02:58.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ikki {\kf36}yildan {\kf28}keyin {\kf30}u {\kf28}yangi {\kf12}yil
+Dialogue: 0,0:02:58.84,0:03:00.23,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}sovg'asi {\kf42}sifatida {\kf58}tarqatilgan
+Dialogue: 0,0:03:00.24,0:03:02.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf74}telefonlarning {\kf86}ishlamayotganini {\kf64}eshitdi.
+Dialogue: 0,0:03:02.74,0:03:04.23,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}Qolganini {\kf16}siz {\kf70}bilasiz.
+Dialogue: 0,0:03:04.24,0:03:04.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Gulxan.
+Dialogue: 0,0:03:04.84,0:03:07.99,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}O'sha {\kf64}olovdan {\kf40}keyin {\kf60}boshqa {\kf36}Samsung {\kf42}chiqdi.
+Dialogue: 0,0:03:08.06,0:03:09.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}U {\kf47}Sonyni {\kf26}quvib {\kf29}o'tdi.
+Dialogue: 0,0:03:10.06,0:03:11.65,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Nokiani {\kf40}ortda {\kf46}qoldirdi.
+Dialogue: 0,0:03:11.98,0:03:13.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Xotira {\kf40}chiplari {\kf46}bo'yicha
+Dialogue: 0,0:03:13.14,0:03:15.61,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf70}dunyoda {\kf54}birinchi {\kf98}bo'ldi.
+Dialogue: 0,0:03:15.88,0:03:18.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Lekin {\kf68}yaltiroq {\kf52}ekranlar {\kf64}ortida
+Dialogue: 0,0:03:18.14,0:03:20.39,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf74}boshqa {\kf44}hikoya {\kf28}ham {\kf18}bor {\kf36}edi.
+Dialogue: 0,0:03:21.02,0:03:22.91,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Ikki {\kf8}ming {\kf46}yettinchi {\kf44}yilda {\kf62}Xvan
+Dialogue: 0,0:03:22.92,0:03:24.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Yumi {\kf50}ismli {\kf54}yigirma {\kf14}uch {\kf34}yoshli
+Dialogue: 0,0:03:24.84,0:03:27.15,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}qiz {\kf76}leykemiyadan {\kf40}vafot {\kf34}etdi.
+Dialogue: 0,0:03:27.24,0:03:30.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}U {\kf54}Samsung {\kf24}chip {\kf44}zavodida {\kf40}ishlagan {\kf70}edi.
+Dialogue: 0,0:03:30.10,0:03:32.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Otasi {\kf56}oddiy {\kf38}taksi {\kf60}haydovchisi.
+Dialogue: 0,0:03:33.14,0:03:35.79,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Kompaniya {\kf60}unga {\kf46}kelishuv {\kf28}puli {\kf32}taklif {\kf36}qildi.
+Dialogue: 0,0:03:35.94,0:03:37.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}U {\kf50}olmadi.
+Dialogue: 0,0:03:37.10,0:03:39.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}U {\kf30}bitta {\kf38}narsani {\kf68}so'radi.
+Dialogue: 0,0:03:39.48,0:03:40.57,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Haqiqatni {\kf40}ayting.
+Dialogue: 0,0:03:40.94,0:03:42.47,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}Taksichi {\kf52}dunyoning {\kf40}eng {\kf12}yirik
+Dialogue: 0,0:03:42.48,0:03:43.63,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf88}korporatsiyalaridan {\kf32}biriga
+Dialogue: 0,0:03:43.64,0:03:45.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}qarshi {\kf36}o'n {\kf12}bir {\kf20}yil {\kf48}kurashdi.
+Dialogue: 0,0:03:45.52,0:03:48.39,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}O'nlab {\kf38}kasal {\kf48}ishchilar {\kf48}unga {\kf70}qo'shildi.
+Dialogue: 0,0:03:48.58,0:03:49.93,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ikki {\kf12}ming {\kf20}o'n {\kf36}sakkizinchi {\kf40}yilda
+Dialogue: 0,0:03:49.94,0:03:52.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf60}Samsung {\kf66}rahbarlaridan {\kf32}biri {\kf84}kameralar
+Dialogue: 0,0:03:52.32,0:03:54.59,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}oldida {\kf40}bosh {\kf36}egib {\kf36}uzr {\kf44}so'radi.
+Dialogue: 0,0:03:55.08,0:03:57.11,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf64}Kompaniya {\kf44}sog'liq {\kf30}uchun {\kf70}xavflarni
+Dialogue: 0,0:03:57.12,0:03:59.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}yetarli {\kf42}nazorat {\kf60}qilmaganini {\kf22}tan {\kf42}oldi
+Dialogue: 0,0:03:59.26,0:04:01.53,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}va {\kf40}tovon {\kf48}to'lashga {\kf36}rozi {\kf40}bo'ldi.
+Dialogue: 0,0:04:01.76,0:04:04.07,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Lekin {\kf52}kimyoviy {\kf42}moddalar {\kf20}va {\kf70}kasalliklar
+Dialogue: 0,0:04:04.08,0:04:05.59,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}o'rtasidagi {\kf102}bog'liqlikni
+Dialogue: 0,0:04:05.60,0:04:07.43,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf68}to'g'ridan {\kf26}to'g'ri {\kf20}tan {\kf44}olmadi.
+Dialogue: 0,0:04:07.96,0:04:09.57,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Oilaning {\kf104}o'zi-chi?
+Dialogue: 0,0:04:09.58,0:04:12.01,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf18}Li {\kf28}Gon {\kf16}Xi {\kf50}ikki {\kf28}marta {\kf86}sudlandi.
+Dialogue: 0,0:04:12.02,0:04:14.04,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf70}Birinchisida {\kf66}prezidentga {\kf36}pora {\kf26}berish,
+Dialogue: 0,0:04:14.05,0:04:15.48,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf88}ikkinchisida {\kf60}soliqdan
+Dialogue: 0,0:04:15.49,0:04:17.12,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}qochish {\kf20}ishi {\kf78}bo'yicha.
+Dialogue: 0,0:04:17.19,0:04:19.16,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Ikkala {\kf30}safar {\kf12}ham {\kf38}qamoqqa {\kf52}tushmadi.
+Dialogue: 0,0:04:19.32,0:04:21.20,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf35}Ikkala {\kf36}safar {\kf22}ham {\kf28}afv {\kf42}etildi.
+Dialogue: 0,0:04:21.33,0:04:23.00,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Ikki {\kf12}ming {\kf46}to'qqizinchi {\kf32}yilgi {\kf48}afvning
+Dialogue: 0,0:04:23.01,0:04:25.18,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}sababi {\kf36}esa {\kf44}juda {\kf40}g'alati {\kf30}edi.
+Dialogue: 0,0:04:25.78,0:04:27.30,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf43}Mamlakatga {\kf50}uning {\kf64}Olimpiada
+Dialogue: 0,0:04:27.31,0:04:29.36,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}o'yinlarini {\kf24}olib {\kf34}kelishi {\kf16}kerak {\kf52}edi.
+Dialogue: 0,0:04:29.37,0:04:31.00,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf22}Va {\kf30}u {\kf44}olib {\kf42}keldi.
+Dialogue: 0,0:04:31.28,0:04:32.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf41}Endi {\kf24}savol {\kf46}tug'iladi.
+Dialogue: 0,0:04:32.65,0:04:34.08,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Agar {\kf36}davlat {\kf26}bir {\kf48}odamga
+Dialogue: 0,0:04:34.09,0:04:36.12,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf66}Olimpiada {\kf32}uchun {\kf40}muhtoj {\kf40}bo'lsa,
+Dialogue: 0,0:04:36.23,0:04:37.74,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}qonun {\kf34}undan {\kf48}kuchlimi?
+Dialogue: 0,0:04:37.89,0:04:39.14,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Ikki {\kf16}ming {\kf8}o'n {\kf34}to'rtinchi {\kf36}yilda
+Dialogue: 0,0:04:39.15,0:04:41.48,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Li {\kf30}Gon {\kf12}Xi {\kf48}yurak {\kf48}xurujidan {\kf60}yiqildi
+Dialogue: 0,0:04:41.49,0:04:43.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}va {\kf48}qayta {\kf44}o'zini {\kf62}tiklamadi.
+Dialogue: 0,0:04:44.05,0:04:46.86,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Imperiya {\kf56}o'g'li {\kf36}Li {\kf15}Je {\kf37}Yonga {\kf96}qoldi.
+Dialogue: 0,0:04:46.87,0:04:49.20,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Muammo {\kf76}shundaki, {\kf28}uning {\kf36}qo'lida {\kf50}kompaniya
+Dialogue: 0,0:04:49.21,0:04:51.40,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}ustidan {\kf56}yetarli {\kf54}nazorat {\kf20}yo'q {\kf20}edi.
+Dialogue: 0,0:04:51.66,0:04:52.80,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf35}Ikkita {\kf30}sho'ba {\kf54}kompaniyani
+Dialogue: 0,0:04:52.81,0:04:54.34,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf70}birlashtirish {\kf24}kerak {\kf34}bo'ldi.
+Dialogue: 0,0:04:54.53,0:04:56.58,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Ba'zi {\kf66}aksiyadorlar {\kf34}qarshi {\kf42}chiqdi.
+Dialogue: 0,0:04:56.77,0:04:58.62,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}Hal {\kf42}qiluvchi {\kf76}ovoz {\kf44}davlat
+Dialogue: 0,0:04:58.63,0:05:00.22,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}pensiya {\kf68}jamg'armasida {\kf50}edi.
+Dialogue: 0,0:05:00.23,0:05:03.60,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Va {\kf32}shu {\kf24}yerda {\kf102}hikoyaga {\kf44}ot {\kf34}kirib {\kf36}keladi.
+Dialogue: 0,0:05:03.85,0:05:05.37,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Mamlakat {\kf62}prezidenti {\kf37}Pak {\kf6}Kin
+Dialogue: 0,0:05:05.38,0:05:07.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf37}Xening {\kf42}yaqin {\kf48}dugonasi {\kf22}bor {\kf56}edi.
+Dialogue: 0,0:05:07.65,0:05:10.26,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf72}Dugonasining {\kf30}qizi {\kf50}esa {\kf84}chavandoz.
+Dialogue: 0,0:05:10.27,0:05:11.60,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Tergov {\kf64}aniqlashicha,
+Dialogue: 0,0:05:11.61,0:05:13.46,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Samsung {\kf22}shu {\kf32}qizning {\kf32}sport {\kf62}mashg'ulotlari
+Dialogue: 0,0:05:13.47,0:05:15.42,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}uchun {\kf44}katta {\kf36}mablag' {\kf50}ajratgan.
+Dialogue: 0,0:05:15.43,0:05:17.74,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Unga {\kf70}qimmatbaho {\kf52}otlar {\kf36}bergan.
+Dialogue: 0,0:05:17.87,0:05:19.84,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Sud {\kf56}buni {\kf34}pora {\kf14}deb {\kf34}topdi.
+Dialogue: 0,0:05:20.07,0:05:21.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf72}Koreyaliklar {\kf40}ko'chaga {\kf40}chiqdi.
+Dialogue: 0,0:05:21.70,0:05:22.88,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf63}Qo'llarida {\kf30}sham,
+Dialogue: 0,0:05:23.01,0:05:25.40,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}haftadan {\kf38}haftaga {\kf56}ko'payib {\kf46}yuz {\kf48}minglab,
+Dialogue: 0,0:05:25.41,0:05:26.92,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}keyin {\kf36}million {\kf48}odam.
+Dialogue: 0,0:05:27.03,0:05:28.10,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ikki {\kf6}ming {\kf18}o'n {\kf26}yettinchi {\kf30}yilda
+Dialogue: 0,0:05:28.11,0:05:30.04,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}prezident {\kf52}lavozimidan {\kf64}chetlatildi,
+Dialogue: 0,0:05:30.11,0:05:31.50,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}keyin {\kf72}qamaldi.
+Dialogue: 0,0:05:31.51,0:05:33.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Samsung {\kf46}vorisi {\kf24}ham {\kf42}qo'lida {\kf40}kishan {\kf20}bilan
+Dialogue: 0,0:05:33.65,0:05:36.26,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}sudga {\kf20}kirdi {\kf44}va {\kf42}besh {\kf26}yilga {\kf26}hukm {\kf38}qilindi.
+Dialogue: 0,0:05:36.50,0:05:38.44,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf43}Ko'pchilik {\kf26}eski {\kf28}tartib {\kf32}tugadi {\kf16}deb {\kf32}o'yladi.
+Dialogue: 0,0:05:38.45,0:05:40.14,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Ammo {\kf44}Li {\kf22}Je {\kf22}Yon {\kf46}jami
+Dialogue: 0,0:05:40.15,0:05:41.72,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}bir {\kf34}yarim {\kf26}yilcha {\kf36}o'tirdi.
+Dialogue: 0,0:05:41.73,0:05:42.52,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf26}Ikki {\kf6}ming {\kf34}yigirma {\kf18}birinchi
+Dialogue: 0,0:05:42.53,0:05:44.14,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}yilda {\kf56}shartli {\kf30}ozod {\kf22}qilindi.
+Dialogue: 0,0:05:44.18,0:05:45.28,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf35}Ikki {\kf2}ming {\kf32}yigirma {\kf20}ikkinchi {\kf26}yilda
+Dialogue: 0,0:05:45.29,0:05:47.34,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}yangi {\kf44}prezident {\kf26}uni {\kf36}afv {\kf22}etdi.
+Dialogue: 0,0:05:47.53,0:05:49.04,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Sababi {\kf26}ham {\kf28}tanish {\kf34}edi.
+Dialogue: 0,0:05:49.07,0:05:50.68,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf72}Iqtisodiyotga {\kf26}u {\kf38}kerak.
+Dialogue: 0,0:05:50.97,0:05:52.48,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf60}Birlashtirish {\kf28}bo'yicha {\kf48}alohida {\kf20}ish
+Dialogue: 0,0:05:52.49,0:05:53.74,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}esa {\kf24}ikki {\kf8}ming {\kf34}yigirma {\kf40}beshinchi
+Dialogue: 0,0:05:53.75,0:05:55.24,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf26}yil {\kf64}iyulida {\kf44}tugadi.
+Dialogue: 0,0:05:55.25,0:05:57.86,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Oliy {\kf10}sud {\kf28}uni {\kf48}barcha {\kf52}ayblovlardan {\kf46}oqladi.
+Dialogue: 0,0:05:58.24,0:06:00.24,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf39}Tarafdorlari {\kf44}buni {\kf44}adolat {\kf18}deb {\kf30}atadi.
+Dialogue: 0,0:06:00.30,0:06:02.22,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf39}Tanqidchilar {\kf26}esa {\kf36}bir {\kf42}savolda {\kf28}qoldi.
+Dialogue: 0,0:06:02.23,0:06:03.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Oddiy {\kf36}odamga {\kf24}ham {\kf42}shunday
+Dialogue: 0,0:06:03.65,0:06:05.01,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf60}imkoniyat {\kf60}berilarmidi?
+Dialogue: 0,0:06:05.02,0:06:06.40,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf41}Endi {\kf34}pulga {\kf40}qaraylik.
+Dialogue: 0,0:06:06.41,0:06:07.64,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ikki {\kf14}ming {\kf54}yigirmanchi {\kf28}yilda
+Dialogue: 0,0:06:07.65,0:06:10.06,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Li {\kf22}Gon {\kf12}Xi {\kf36}vafot {\kf74}etganida {\kf64}oilaga
+Dialogue: 0,0:06:10.07,0:06:12.40,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}aql {\kf30}bovar {\kf50}qilmas {\kf38}hisob {\kf50}keldi.
+Dialogue: 0,0:06:12.41,0:06:14.11,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}O'n {\kf26}ikki {\kf46}trillion {\kf30}von.
+Dialogue: 0,0:06:14.12,0:06:15.48,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf77}Taxminan {\kf64}sakkiz
+Dialogue: 0,0:06:15.49,0:06:17.14,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}milliard {\kf32}dollar {\kf40}meros {\kf40}solig'i.
+Dialogue: 0,0:06:17.15,0:06:18.50,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Bu {\kf54}butun {\kf52}mamlakat
+Dialogue: 0,0:06:18.51,0:06:19.86,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}ikki {\kf12}ming {\kf28}yigirma {\kf42}to'rtinchi {\kf22}yilda
+Dialogue: 0,0:06:19.87,0:06:22.04,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}yig'gan {\kf42}meros {\kf46}solig'ining {\kf54}yarmiga {\kf16}teng.
+Dialogue: 0,0:06:22.38,0:06:24.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Oila {\kf28}uni {\kf40}olti {\kf36}qismga {\kf24}bo'lib {\kf38}to'ladi.
+Dialogue: 0,0:06:24.78,0:06:26.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Yigirma {\kf20}uch {\kf34}mingdan {\kf24}ortiq {\kf30}san'at
+Dialogue: 0,0:06:26.26,0:06:27.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}asari {\kf20}ham {\kf40}davlatga {\kf46}topshirildi.
+Dialogue: 0,0:06:27.88,0:06:29.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}Ular {\kf48}orasida {\kf64}Pikasso
+Dialogue: 0,0:06:29.26,0:06:30.73,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf20}va {\kf42}Monening {\kf30}ishlari {\kf18}bor {\kf18}edi.
+Dialogue: 0,0:06:30.74,0:06:32.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}Oxirgi {\kf30}to'lov {\kf36}ikki {\kf14}ming {\kf32}yigirma {\kf40}oltinchi
+Dialogue: 0,0:06:32.76,0:06:34.67,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}yil {\kf20}may {\kf42}oyida {\kf28}amalga {\kf48}oshirildi.
+Dialogue: 0,0:06:34.68,0:06:36.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Oila {\kf80}kambag'allashdimi?
+Dialogue: 0,0:06:36.56,0:06:39.19,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}Yo'q, {\kf54}aynan {\kf38}o'sha {\kf30}paytda {\kf46}ularning {\kf50}boyligi
+Dialogue: 0,0:06:39.20,0:06:41.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}ikki {\kf50}barobardan {\kf50}ko'proqqa {\kf28}oshgan {\kf20}edi.
+Dialogue: 0,0:06:41.46,0:06:43.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Sababi {\kf60}sun'iy {\kf54}intellekt.
+Dialogue: 0,0:06:43.32,0:06:44.77,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Bu {\kf56}texnologiya {\kf38}ishlashi {\kf24}uchun
+Dialogue: 0,0:06:44.78,0:06:46.55,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}juda {\kf26}ko'p {\kf32}xotira {\kf30}chipi {\kf36}kerak.
+Dialogue: 0,0:06:46.56,0:06:48.09,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Ularni {\kf14}esa {\kf46}dunyoda {\kf54}sanoqli
+Dialogue: 0,0:06:48.10,0:06:49.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf56}kompaniya {\kf42}yasaydi.
+Dialogue: 0,0:06:49.42,0:06:50.95,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Ikki {\kf12}ming {\kf28}yigirma {\kf34}oltinchi {\kf14}yil {\kf38}mayda
+Dialogue: 0,0:06:50.96,0:06:53.21,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}Samsung {\kf68}bir {\kf44}trillion {\kf60}dollarlik
+Dialogue: 0,0:06:53.22,0:06:54.43,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}kompaniyaga {\kf38}aylandi.
+Dialogue: 0,0:06:54.54,0:06:56.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf50}Yozgi {\kf40}chorakda {\kf22}uning {\kf44}foydasi
+Dialogue: 0,0:06:56.06,0:06:58.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}yuz {\kf44}trillion {\kf44}vondan {\kf34}oshdi.
+Dialogue: 0,0:06:58.08,0:07:00.61,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}Bu {\kf36}kuniga {\kf30}bir {\kf30}trillion {\kf42}vondan {\kf28}ko'p {\kf52}degani.
+Dialogue: 0,0:07:00.62,0:07:02.43,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Li {\kf9}Je {\kf37}Yonning {\kf48}shaxsiy {\kf36}boyligi {\kf22}esa
+Dialogue: 0,0:07:02.44,0:07:04.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf66}o'ttiz {\kf40}milliard {\kf34}dollardan {\kf34}oshib {\kf26}ketdi.
+Dialogue: 0,0:07:04.82,0:07:06.41,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}Mamlakat {\kf22}ham {\kf32}bayram {\kf30}qildi.
+Dialogue: 0,0:07:06.42,0:07:08.01,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf30}Ikki {\kf8}ming {\kf28}yigirma {\kf34}oltinchi {\kf24}yilda {\kf40}Janubiy
+Dialogue: 0,0:07:08.02,0:07:10.45,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Koreya {\kf32}bir {\kf46}trillion {\kf42}yuz {\kf50}to'qson {\kf36}milliard
+Dialogue: 0,0:07:10.46,0:07:12.15,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf52}dollarlik {\kf36}mahsulot {\kf32}eksport {\kf28}qildi.
+Dialogue: 0,0:07:12.16,0:07:13.49,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf66}Tarixiy {\kf42}rekord.
+Dialogue: 0,0:07:13.52,0:07:15.43,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Lekin {\kf36}bitta {\kf36}raqamga {\kf26}e'tibor {\kf22}bering.
+Dialogue: 0,0:07:15.44,0:07:16.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Har {\kf30}yuz {\kf50}dollarning {\kf30}qirq
+Dialogue: 0,0:07:16.84,0:07:18.71,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}besh {\kf28}tasi {\kf58}chiplardan {\kf44}keldi.
+Dialogue: 0,0:07:19.06,0:07:21.11,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Oktyabr {\kf42}oyida {\kf78}Samsungning {\kf50}o'zi
+Dialogue: 0,0:07:21.12,0:07:22.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Koreya {\kf60}asosiy {\kf28}birja {\kf52}indeksining
+Dialogue: 0,0:07:22.88,0:07:24.67,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf54}o'ttiz {\kf44}foizini {\kf30}tashkil {\kf26}qildi.
+Dialogue: 0,0:07:24.82,0:07:26.85,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}Qo'shni {\kf64}kompaniyasi {\kf34}SK {\kf36}Hynix {\kf28}bilan
+Dialogue: 0,0:07:26.86,0:07:28.95,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}birga {\kf34}ular {\kf58}bozorning {\kf34}yarmi {\kf26}edi.
+Dialogue: 0,0:07:29.10,0:07:30.41,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Ikkita {\kf72}kompaniya,
+Dialogue: 0,0:07:30.42,0:07:32.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}butun {\kf16}bir {\kf40}mamlakat {\kf50}bozorining {\kf38}yarmi.
+Dialogue: 0,0:07:32.78,0:07:34.05,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf58}Dekabrda {\kf32}esa {\kf42}xotira
+Dialogue: 0,0:07:34.06,0:07:35.51,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}chiplari {\kf30}narxi {\kf46}pasaydi.
+Dialogue: 0,0:07:35.52,0:07:37.27,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf48}Hozircha {\kf20}bu {\kf50}falokat {\kf42}emas.
+Dialogue: 0,0:07:37.28,0:07:39.87,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Ammo {\kf84}iqtisodchilar {\kf114}ogohlantiryapti.
+Dialogue: 0,0:07:39.90,0:07:42.67,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf44}Bitta {\kf42}tovarga {\kf36}tayangan {\kf42}davlat {\kf90}yiqilsa,
+Dialogue: 0,0:07:42.68,0:07:43.69,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}og'ir {\kf48}yiqiladi.
+Dialogue: 0,0:07:43.98,0:07:45.11,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}Baliq {\kf38}do'konidan {\kf42}boshlangan
+Dialogue: 0,0:07:45.12,0:07:46.89,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf46}hikoya {\kf32}shu {\kf40}nuqtaga {\kf36}keldi.
+Dialogue: 0,0:07:46.90,0:07:48.15,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}Bir {\kf40}paytlar {\kf36}Samsung {\kf26}o'sishi
+Dialogue: 0,0:07:48.16,0:07:49.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}uchun {\kf48}davlatga {\kf36}muhtoj {\kf24}edi.
+Dialogue: 0,0:07:49.96,0:07:51.45,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}Bugun {\kf26}esa {\kf66}davlatning {\kf30}o'sishi
+Dialogue: 0,0:07:51.46,0:07:53.15,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}uchun {\kf50}Samsung {\kf54}kerak.
+Dialogue: 0,0:07:53.16,0:07:55.01,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Li {\kf12}Je {\kf18}Yon {\kf30}ikki {\kf6}ming {\kf42}yigirmanchi {\kf26}yilda {\kf20}sud
+Dialogue: 0,0:07:55.02,0:07:57.41,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}bosimi {\kf36}ostida {\kf60}kutilmagan {\kf26}va'da {\kf32}bergan {\kf22}edi.
+Dialogue: 0,0:07:57.58,0:07:58.93,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf68}Boshqaruvni {\kf72}farzandlarimga
+Dialogue: 0,0:07:58.94,0:08:00.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}meros {\kf22}qilib {\kf56}qoldirmayman.
+Dialogue: 0,0:08:00.36,0:08:02.93,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf36}Agar {\kf18}u {\kf38}so'zida {\kf68}tursa, {\kf30}uch {\kf48}avloddan {\kf24}beri
+Dialogue: 0,0:08:02.94,0:08:05.33,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf20}davom {\kf26}etgan {\kf62}sulola {\kf28}u {\kf32}bilan {\kf46}tugaydi.
+Dialogue: 0,0:08:05.42,0:08:06.67,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf42}Endi {\kf88}cho'ntagingizdagi
+Dialogue: 0,0:08:06.68,0:08:08.21,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf60}telefonga {\kf18}bir {\kf28}qarab {\kf22}qo'ying.
+Dialogue: 0,0:08:08.24,0:08:10.25,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf40}Uning {\kf52}ekrani {\kf44}yoki {\kf70}xotirasi
+Dialogue: 0,0:08:10.26,0:08:12.55,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf76}ehtimol {\kf28}shu {\kf56}kompaniyadan {\kf44}chiqqan.
+Dialogue: 0,0:08:12.62,0:08:15.31,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf24}U {\kf32}yerda {\kf32}bitta {\kf42}oilaning {\kf114}shuhratparastligi,
+Dialogue: 0,0:08:15.36,0:08:16.83,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf28}bitta {\kf62}taksichining {\kf62}sabri
+Dialogue: 0,0:08:16.84,0:08:19.35,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf38}va {\kf56}million {\kf76}odamning {\kf30}shami {\kf26}bor.
+Dialogue: 0,0:08:19.76,0:08:21.13,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf26}Savol {\kf16}esa {\kf32}ochiq {\kf38}qoladi.
+Dialogue: 0,0:08:21.78,0:08:24.39,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf34}Millatni {\kf20}boy {\kf46}qilgan {\kf64}odamdan {\kf60}qonun {\kf42}oldida
+Dialogue: 0,0:08:24.40,0:08:27.15,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf32}javob {\kf48}so'rash {\kf64}kerakmi {\kf84}yoki {\kf52}boylikning
+Dialogue: 0,0:08:27.16,0:08:29.75,D,,0,0,0,,{\fad(70,50)\fscx94\fscy94\t(0,110,\fscx100\fscy100)}{\kf82}narxi {\kf42}aynan {\kf26}shu {\kf52}savolni {\kf58}bermaslikmi?
