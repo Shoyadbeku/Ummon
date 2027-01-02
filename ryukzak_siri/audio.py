@@ -112,4 +112,4 @@ mix = voice + bed
 print('gain %.3f  peak %.3f  nutq/fon %.1f dB  nutq/musiqa %.1f dB  sfx %.1f dB' % (g, np.abs(mix).max(), *(20 * np.log10(rms(voice) / rms(x)) for x in (bed, music, sfx))))
 w = ve[::480] > 0; W = envl(bed, 0.25); bad = [round(i / SR * 30) for i in range(0, N, SR // 10) if act[i] and W[i] > ve[i] * 0.7]; print('fon ovozga yaqin kadrlar:', bad)
 assert np.abs(mix).max() < 1
-with wave.open(sys.argv[2], 'wb') as o: o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR); o.writeframes((mix * 32767).astype(np.int16).tobytes())
+with wave.open(sys.argv[2], 'wb') as o: o.setnchannels(2); o.setsampwidth(2); o.setframerate(SR); o.writeframes(np.repeat((mix * 0.83 * 32767).astype(np.int16), 2).tobytes())  # stereo, taxminan -14 LUFS
