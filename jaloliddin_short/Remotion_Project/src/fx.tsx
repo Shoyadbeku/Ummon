@@ -90,7 +90,7 @@ export const Flash: React.FC<{at: number; kind: string}> = ({at, kind}) => {
 };
 
 const cw = (c: string) => (/[I‘’.!|]/.test(c) ? 0.25 : /[MW]/.test(c) ? 0.58 : c === ' ' ? 0.2 : 0.455);
-export const fit = (t: string, size: number, max = 930) => Math.min(size, max / [...t].reduce((a, c) => a + cw(c), 0));
+export const fit = (t: string, size: number, max = 900) => Math.min(size, max / [...t].reduce((a, c) => a + cw(c), 0));
 
 /** Harfma-harf uchib kiradigan katta so‘z */
 export const Slam: React.FC<{t: string; at: number; to: number; y: number; size: number; color?: string; font?: string; from?: 'up' | 'down' | 'big' | 'left'; rot?: number; ls?: number; shadow?: boolean; x?: number; step?: number}> =

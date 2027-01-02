@@ -51,7 +51,7 @@ export const BoardScene: React.FC<P> = ({len}) => {
       <Draw d="M150 700 q60 -90 120 0 t120 0" k={ip(fr, 4, 16)} w={7} /><Draw d="M830 560 l60 90 l70 -140" k={ip(fr, 8, 18)} w={7} />
       <Draw d="M112 712 C300 672 760 668 980 700" k={ip(fr, t(0.95), t(1.2))} c={RED} w={22} /></Svg>
     <Hand t="MAKTABDA" at={-9} x={130} y={225} size={185} rot={-3} />
-    <Slam t="DARS QOLDIRSA" at={t(0.42)} to={len + 20} y={440} size={240} color={CH} font="Anton" from="big" step={0.35} />
+    <Slam t="DARS QOLDIRSA" at={t(0.42)} to={len + 20} y={440} size={195} color={CH} font="Anton" from="big" step={0.35} />
     <div style={{position: 'absolute', inset: 0, transform: `translateY(${(1 - ip(fr, -6, 7)) * 110 + 540}px) scale(0.98)`, filter: 'sepia(.35) saturate(1.5) contrast(1.12) brightness(1.2) drop-shadow(0 0 3px #fff6e6) drop-shadow(0 30px 50px rgba(0,0,0,.6))'}}><Matte id="sing" rate={0.6} /></div>
     <Notes at={-12} y={1150} n={14} c={CH} r={620} />
   </Board></AbsoluteFill>;
@@ -151,7 +151,7 @@ export const Receipt: React.FC<P> = ({len}) => {
   const feed = [0, 0.26, 0.46, 0.66, 1]; const ks = [0, 6, 16, 26, t(21.58)]; let y = 0; ks.forEach((a, i) => {if (i) y += (feed[i] - feed[i - 1]) * ip(fr, a, a + 6);});
   const e = ip(fr, t(21.9), t(21.9) + 8);
   const L: React.CSSProperties = {display: 'flex', justifyContent: 'space-between', ...Mon, fontSize: 44, marginTop: 26};
-  return <AbsoluteFill style={{background: 'radial-gradient(80% 60% at 50% 30%, #b3273a, #4a0c18 75%)'}}>
+  return <AbsoluteFill style={{background: 'radial-gradient(80% 60% at 50% 30%, #b3273a, #4a0c18 75%)', transform: `scale(${1.03 + fr * 0.0014}) rotate(${Math.sin(fr / 14) * 0.5}deg)`, transformOrigin: '50% 45%'}}>
     <div style={{position: 'absolute', left: 150, top: 430, width: 780, height: 1250, overflow: 'hidden'}}>
       <div style={{position: 'absolute', left: 20, right: 20, top: -1130 + y * 1130, height: 1100, background: '#fffdf6', color: INK, padding: '40px 50px', boxShadow: '0 30px 60px rgba(0,0,0,.5)', clipPath: 'polygon(0 0,100% 0,100% 98%,95% 100%,90% 98%,85% 100%,80% 98%,75% 100%,70% 98%,65% 100%,60% 98%,55% 100%,50% 98%,45% 100%,40% 98%,35% 100%,30% 98%,25% 100%,20% 98%,15% 100%,10% 98%,5% 100%,0 98%)', boxSizing: 'border-box'}}>
         <div style={{display: 'flex', alignItems: 'flex-end', height: 190, gap: 7, justifyContent: 'center'}}>{Array.from({length: 38}, (_, i) => <div key={i} style={{width: 4 + Math.floor(random(`bw${i}`) * 12), height: 190 * (1 - e + e * (0.25 + 0.75 * Math.abs(Math.sin(fr / 3.2 + i * 0.7)))), background: e > 0.4 ? (i % 2 ? RED : '#e08a00') : INK}} />)}</div>
@@ -276,7 +276,7 @@ export const Haha: React.FC<P> = ({len}) => {
   return <AbsoluteFill style={{background: '#000'}}><AbsoluteFill style={{transform: `scale(${1.1 + fr * 0.004})`, filter: 'grayscale(1) contrast(1.35) brightness(.62)'}}><Clip id="haha" rate={0.55} /></AbsoluteFill>
     <AbsoluteFill style={{background: 'radial-gradient(60% 50% at 50% 50%, transparent, #40000ccc)'}} />
     {Array.from({length: 15}, (_, i) => {const a = i * 2.6; const p = (fr - a) / 24; if (p < 0 || p > 1) return null; const sz = 90 + random(`hs${i}`) * 190; const ang = random(`ha${i}`) * 6.28; const d = 760 - ease(p) * 420; return <div key={i} style={{position: 'absolute', left: 540 + Math.cos(ang) * d * 0.72 - sz * 1.2, top: 860 + Math.sin(ang) * d - sz / 2, ...Ant, fontSize: sz, color: i % 2 ? '#fff' : RED, opacity: Math.sin(Math.PI * p), transform: `rotate(${(random(`hq${i}`) - 0.5) * 50}deg)`, textShadow: `${6 + j / 3}px 0 #0ff8, ${-6 + j / 3}px 0 #f008`, whiteSpace: 'nowrap'}}>HA-HA</div>;})}
-    <div style={{transform: `translateX(${j}px)`}}><Slam t="MASXARA" at={t(45.28)} to={len + 20} y={1330} size={360} color={PAPER} from="big" step={0.3} /></div>
+    <div style={{transform: `translateX(${j}px)`}}><Slam t="MASXARA" at={t(45.28)} to={len + 20} y={1330} size={300} color={PAPER} from="big" step={0.3} /></div>
   </AbsoluteFill>;
 };
 
@@ -320,7 +320,7 @@ export const Deep: React.FC<P> = ({len}) => {
 export const Songs: React.FC<P> = () => {
   const fr = useCurrentFrame(); const t = at0(62.7); const A = [0, t(63.82), t(65.42)];
   const c = ip(fr, A[1] - 4, A[1] + 7, 0, 1, Easing.bezier(0.5, 0, 0.1, 1)) + ip(fr, A[2] - 4, A[2] + 7, 0, 1, Easing.bezier(0.5, 0, 0.1, 1));
-  const D: [string, string, string, number][] = [['s1', 'EH, JO‘RALAR', '#1f6f8f', 1], ['s2', 'DADAMNING SOYASIDA', '#8c1d2c', 1], ['s3', '19 YIL', '#3a3f4c', 0.72]];
+  const D: [string, string, string, number][] = [['s1', 'EH, JO‘RALAR', '#1f6f8f', 1], ['s2', 'DADAMNING SOYASIDA', '#8c1d2c', 1], ['s3', '19 YIL', '#3a3f4c', 0.6]];
   return <AbsoluteFill style={{background: '#0c0a12'}}>{D.map(([, , col], i) => <AbsoluteFill key={i} style={{background: `radial-gradient(90% 60% at 50% 42%, ${col}, #0a0810)`, opacity: Math.max(0, 1 - Math.abs(c - i))}} />)}
     {D.map(([id, name, , rate], i) => {const o = i - c; if (Math.abs(o) > 1.9) return null; const act = Math.max(0, 1 - Math.abs(o)); return <div key={id} style={{position: 'absolute', left: 130, top: 420, width: 820, height: 820, transform: `perspective(1800px) translateX(${o * 790}px) translateZ(${-Math.abs(o) * 420}px) rotateY(${-o * 46}deg) scale(${1 + act * Math.sin(Math.min(1, Math.max(0, fr - A[i]) / 50) * 3) * 0.03})`, zIndex: 10 - Math.round(Math.abs(o) * 3)}}>
       <svg viewBox="-50 -50 100 100" width={780} style={{position: 'absolute', left: 20, top: -230 * act + 20, transform: `rotate(${fr * 7}deg)`}}><circle r={50} fill="#0d0d11" />{[46, 41, 36, 31, 26].map((r) => <circle key={r} r={r} fill="none" stroke="#2c2c35" strokeWidth={0.7} />)}<path d="M0 0 L38 -30 A48 48 0 0 1 48 -4Z" fill="#fff" opacity={0.08} /><circle r={15} fill={GOLD} /><circle r={2.4} fill="#000" /></svg>
@@ -404,7 +404,7 @@ export const Vote: React.FC<P> = ({len}) => {
   return <AbsoluteFill style={{background: INK}}>
     <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 540 + sw * 160, background: 'linear-gradient(#1f9d63, #07402a)'}} /><div style={{position: 'absolute', right: 0, top: 0, bottom: 0, width: 540 - sw * 160, background: 'linear-gradient(#d22f45, #500b18)'}} />
     <div style={{position: 'absolute', left: 540 + sw * 160 - 6, top: 0, bottom: 0, width: 12, background: PAPER}} />
-    <div style={{position: 'absolute', left: -200, top: 905, width: 1480, height: 800, transform: `scale(1.32) rotate(${sw * 3}deg)`, transformOrigin: '50% 100%', filter: 'drop-shadow(0 20px 50px #0009)'}}><Matte id="duel" rate={0.95} /></div>
+    <div style={{position: 'absolute', left: -200, top: 905, width: 1480, height: 800, transform: `scale(1.32) rotate(${sw * 3}deg)`, transformOrigin: '50% 100%', filter: 'drop-shadow(0 20px 50px #0009)'}}><Matte id="duel" rate={0.85} /></div>
     <AbsoluteFill style={{background: 'linear-gradient(to top, rgba(6,4,10,.9) 14%, transparent 44%)'}} />
     <Slam t="NOTA BILISH" at={t(90.72)} to={len + 20} y={190} size={250} color={PAPER} step={0.4} /><Slam t="SHARTMI?" at={t(91.46)} to={len + 20} y={450} size={310} color={GOLD} from="big" step={0.35} />
     {fr < t(90.7) ? <Slam t="SIZNINGCHA…" at={2} to={t(90.66)} y={330} size={290} color={PAPER} step={0.6} /> : null}
