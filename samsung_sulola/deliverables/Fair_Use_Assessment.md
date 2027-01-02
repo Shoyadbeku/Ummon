@@ -18,7 +18,7 @@ YouTube kadrlari jami **261 s / 522 s (50 %)**: 56 manba, 126 parcha, eng uzuni 
 | [YTN: 반도체·휴대전화 등 과감한 투자...삼성, 세계 초일류 우뚝 / YTN](https://www.youtube.com/watch?v=yQyxuLu6hBc) | 16.1 | 11.7 % | oʻrta |
 | [채널A News: 불량 휴대전화 화형식…초일류 키운 승부사 이건희 / 뉴스A 라이브](https://www.youtube.com/watch?v=5neHs3Xpx44) | 13.7 | 7.2 % | oʻrta |
 | [홍하상TV 작가: 이건희 회장 프랑크푸르트선언 원본 비디오](https://www.youtube.com/watch?v=PvfGK2ONpDs) | 11.9 | 0.6 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
-| [민중의소리 MediaVop: 황상기씨, 딸 故 황유미(삼성 백혈병 피해자)와의 약속](https://www.youtube.com/watch?v=Y-yrKkwgctA) | 11.5 | 9.5 % | oʻrta |
+| [민중의소리 MediaVop: 황상기씨, 딸 故 황유미(삼성 백혈병 피해자)와의 약속](https://www.youtube.com/watch?v=Y-yrKkwgctA) | 10.6 | 8.8 % | oʻrta |
 | [경향TV: [경향신문]  2015년 9월 삼성 지원 명마 테스트 하는 정유라](https://www.youtube.com/watch?v=ZmkTCr-LGJM) | 8.8 | 15.0 % | oʻrta |
 | [법률방송: '정유라 승마지원' 목적, 특검 “최순실 뇌물” vs. 삼성 “승마선수 전체 지원”](https://www.youtube.com/watch?v=vIWMQB4GxuQ) | 8.6 | 5.9 % | oʻrta |
 | [채널A News: 삼성가, 역대 최대 상속세 ‘12조 완납’ / 채널A / 뉴스A](https://www.youtube.com/watch?v=OKbvCrzKDrI) | 7.4 | 6.1 % | oʻrta |
@@ -29,13 +29,14 @@ YouTube kadrlari jami **261 s / 522 s (50 %)**: 56 manba, 126 parcha, eng uzuni 
 | [Arirang News: Samsung family completes payment of record US$ 8 bil. inheri](https://www.youtube.com/watch?v=WmS4alTror0) | 6.6 | 4.4 % | oʻrta |
 | [Alston Battersby: 재판 첫 출석 朴, 사복에 수갑…머리는 올림머리](https://www.youtube.com/watch?v=72GP4eCBf6M) | 6.5 | 9.2 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
 | [홍하상TV 작가: 이건희회장 신경영 선언동영상  원본](https://www.youtube.com/watch?v=NN5T_oKylZE) | 6.3 | 0.4 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
-| [YTN: 전국 곳곳 대규모 집회..."100만 촛불 집결" / YTN (Yes! Top News)](https://www.youtube.com/watch?v=IGfBTR-Suik) | 6.2 | 5.9 % | oʻrta |
 | [CBS노컷뉴스: 광화문 100만 촛불, '축제'라 말한다.](https://www.youtube.com/watch?v=jI8pCcec7dY) | 6.2 | 5.3 % | oʻrta |
 | [KBS부산: [부산기업잔혹사] 설탕보다 달콤했던 밀수의 유혹🔥 1966년 사카린 밀수사건의 전말 / 사사클럽 30화 / ](https://www.youtube.com/watch?v=JB6r0UkA3SE) | 5.7 | 0.2 % | yuqori |
+| [YTN: 전국 곳곳 대규모 집회..."100만 촛불 집결" / YTN (Yes! Top News)](https://www.youtube.com/watch?v=IGfBTR-Suik) | 5.6 | 5.4 % | oʻrta |
 | [AFP News Agency: Arrested Samsung heir appears handcuffed for questioning](https://www.youtube.com/watch?v=0Pudnwvlgkc) | 5.5 | 17.7 % | yuqori |
 | [SBS 뉴스: '만스피' 꿈꾸다가 반토막..개미들은 29조 원 손실 눈물 / SBS 8뉴스](https://www.youtube.com/watch?v=6jqzuv8lyAw) | 5.4 | 3.3 % | yuqori |
 | [Bloomberg Tech: Samsung Hits $1 Trillion Valuation](https://www.youtube.com/watch?v=KFXnlNlxU6k) | 5.1 | 3.4 % | yuqori |
 | [YTN: 대법원, 이재용 '부당합병·회계부정 의혹' 무죄 확정 / YTN](https://www.youtube.com/watch?v=Y-o27-m9hic) | 5.0 | 4.3 % | oʻrta |
+| [홍하상TV 작가: 이건희회장  취임식,축하파티 1987 동영상-최초공개](https://www.youtube.com/watch?v=qboxbN-Pq8s) | 4.9 | 1.1 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
 | [MBN News: 삼성 '반도체 백혈병'사과…"유미야 약속 지켰어"](https://www.youtube.com/watch?v=lD0BvOscfJ0) | 4.3 | 3.6 % | oʻrta |
 | [중앙일보: 이건희 "남 뒷다리 잡는 사람 되지 마라" 27년 만에 공개된 영상](https://www.youtube.com/watch?v=-k6spS-Wwhg) | 4.2 | 3.5 % | oʻrta |
 | [연합뉴스TV: 이재용 가석방 출소…"국민께 죄송, 열심히 하겠다" / 연합뉴스TV (YonhapnewsTV)](https://www.youtube.com/watch?v=zWsTShm937E) | 4.2 | 3.2 % | oʻrta |
@@ -47,7 +48,6 @@ YouTube kadrlari jami **261 s / 522 s (50 %)**: 56 manba, 126 parcha, eng uzuni 
 | [KBS News: “우리는 사과를 원한다”…삼성 백혈병 사태 10년 / KBS뉴스(News)](https://www.youtube.com/watch?v=rP-uMQwWeFk) | 3.7 | 2.7 % | yuqori |
 | [홍하상TV 작가: Original Video of Chairman Lee Kun-hee's Inauguration Ceremo](https://www.youtube.com/watch?v=E6VLbLhg7SI) | 3.7 | 0.9 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
 | [KTV 아카이브: 대한뉴스 제 614호-제3비료공장 준공](https://www.youtube.com/watch?v=imZPLRmDPjA) | 3.5 | 1.8 % | oʻrta |
-| [홍하상TV 작가: 이건희회장  취임식,축하파티 1987 동영상-최초공개](https://www.youtube.com/watch?v=qboxbN-Pq8s) | 3.4 | 0.8 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
 | [채널A News: 피카소·르누아르…이건희 컬렉션 ‘파리의 인연’ 첫선 / 뉴스A](https://www.youtube.com/watch?v=ArRUjNon0Mg) | 3.4 | 2.9 % | oʻrta |
 | [생각화가: 한국 경제 발전의 주역! 삼성 창업주 이병철, 이승만과 박정희 정권 3편｜삼성｜스토리토크](https://www.youtube.com/watch?v=xL6dLeSv4iY) | 3.1 | 0.4 % | oʻrta (asl egasi boshqa boʻlishi mumkin) |
 | [Samsung Semiconductor Newsroom: Inside Samsung's Pyeongtaek Campus: Korea's Largest Semicond](https://www.youtube.com/watch?v=aqPKWdS3mMI) | 3.0 | 1.7 % | oʻrta |
