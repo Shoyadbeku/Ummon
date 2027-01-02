@@ -68,8 +68,8 @@ PlayResY: 1080
 ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
-Style: L,Montserrat,46,&H00FFFFFF,&H00C8C29A,&H001A1406,&H8C1A1406,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,%d,%d,88,1
-Style: R,Montserrat,40,&H00FFFFFF,&H00C8C29A,&H001A1406,&H8C1A1406,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,30,660,88,1
+Style: L,Montserrat,60,&H00FFFFFF,&H00C8C29A,&H001A1406,&H8C1A1406,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,%d,%d,88,1
+Style: R,Montserrat,50,&H00FFFFFF,&H00C8C29A,&H001A1406,&H8C1A1406,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,30,660,88,1
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """%(60,60)
