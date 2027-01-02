@@ -1,0 +1,2101 @@
+[
+{
+"t": 0,
+"k": "clip",
+"src": "t6qB3e3QvR8",
+"at": 4620.2,
+"txt": "ODDIY QISHLOQDAN",
+"tr": "none",
+"why": "Jaloliddin qishloq ko‘chasida, odamlar orasida",
+"i": 0,
+"f": 0,
+"d": 45,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 1.5,
+"k": "clip",
+"src": "qsvHSX4t5lg",
+"at": 115,
+"txt": "",
+"big": "3 yil Moskvada",
+"tr": "flash",
+"why": "Moskva shahri manzarasi (bugungi ko‘rinish)",
+"i": 1,
+"f": 45,
+"d": 73,
+"label": "Manba: Ru Programmer / YouTube"
+},
+{
+"t": 3.95,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 6313,
+"txt": "AVTOYUVISH",
+"tr": "whip",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin avtoyuvishda mashina yuvmoqda",
+"i": 2,
+"f": 118,
+"d": 54,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 5.75,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 3990.6,
+"txt": "KOSIBCHILIK",
+"tr": "whip",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin kosibxonada",
+"i": 3,
+"f": 172,
+"d": 32,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 6.8,
+"k": "g",
+"name": "PipeJob",
+"desc": "Santexniklik: ikki mis quvur burab ulanadi",
+"tr": "whip",
+"i": 4,
+"f": 204,
+"d": 46
+},
+{
+"t": 8.35,
+"k": "clip",
+"src": "c0qKTD9AUJU",
+"at": 60,
+"txt": "KOSIBLIK DAVRI ARXIVI",
+"card": "L",
+"crop": [
+0.345,
+0.19,
+0.31,
+0.81
+],
+"tr": "flash",
+"why": "Kosibxonada gitara chalayotgan arxiv lavha",
+"i": 5,
+"f": 250,
+"d": 70,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 10.65,
+"k": "clip",
+"src": "2D1BIwBmiII",
+"at": 290,
+"txt": "BUTUN O‘ZBEKISTON",
+"tr": "whip",
+"why": "Konsert sahnasi va zal",
+"i": 6,
+"f": 320,
+"d": 49,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 12.3,
+"k": "clip",
+"src": "O-am5lKspR4",
+"at": 62.5,
+"txt": "ENG MASHHUR",
+"tr": "flash",
+"why": "To‘la zal",
+"i": 7,
+"f": 369,
+"d": 48,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 13.9,
+"k": "g",
+"name": "Views",
+"desc": "Beshta qo‘shiqning haqiqiy YouTube ko‘rishlari",
+"im": [
+"v19",
+"vyet",
+"vqoq",
+"vind",
+"vchi"
+],
+"at": [
+15.4
+],
+"tr": "zoom",
+"i": 8,
+"f": 417,
+"d": 102,
+"label": "Surat: NevoMusic; Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"v19",
+"fIR4YF0_B6M",
+0
+],
+[
+"vyet",
+"dDIuu6otnQU",
+0
+],
+[
+"vqoq",
+"RFRHiqFcczs",
+0
+],
+[
+"vind",
+"x0xB0wn2HnI",
+0
+],
+[
+"vchi",
+"x5RbMNOlVT4",
+0
+]
+]
+},
+{
+"t": 17.3,
+"k": "clip",
+"src": "2D1BIwBmiII",
+"at": 380,
+"txt": "MUMKINMI?",
+"st": "ask",
+"tr": "flash",
+"why": "Jaloliddin sahnada",
+"i": 9,
+"f": 519,
+"d": 54,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 19.1,
+"k": "clip",
+"src": "ziW5WQl5fDQ",
+"at": 62,
+"txt": "HA!",
+"st": "ask",
+"tr": "zoom",
+"why": "Konsert sahnasi, Jaloliddin",
+"i": 10,
+"f": 573,
+"d": 42,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 20.5,
+"k": "g",
+"name": "TitleHero",
+"desc": "Ism orqada, qahramon oldinda (2.5D)",
+"im": [
+"hero"
+],
+"tr": "flash",
+"i": 11,
+"f": 615,
+"d": 90,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"hero",
+"2D1BIwBmiII",
+380.9
+]
+]
+},
+{
+"t": 23.5,
+"k": "clip",
+"src": "2D1BIwBmiII",
+"at": 397.3,
+"txt": "BUGUN",
+"tr": "whip",
+"why": "Jaloliddin sahnada",
+"i": 12,
+"f": 705,
+"d": 48,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 25.1,
+"k": "g",
+"name": "MapReg",
+"desc": "Mintaqa xaritasi: davlatlar aytilishi bilan yonadi",
+"at": [
+25.5,
+27.1,
+27.9,
+28.7,
+29.4,
+30.8
+],
+"tr": "zoom",
+"i": 13,
+"f": 753,
+"d": 195
+},
+{
+"t": 31.6,
+"k": "clip",
+"src": "ziW5WQl5fDQ",
+"at": 517,
+"txt": "YODDAN KUYLASHADI",
+"tr": "whip",
+"why": "Tomoshabinlar qo‘shiqqa jo‘r",
+"i": 14,
+"f": 948,
+"d": 51,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 33.3,
+"k": "clip",
+"src": "1xz6a0naiMk",
+"at": 3768,
+"txt": "ANSHLAG",
+"st": "ask",
+"tr": "flash",
+"why": "Xalqlar do‘stligi zali to‘la",
+"i": 15,
+"f": 999,
+"d": 57,
+"label": "Manba: Daryo / YouTube"
+},
+{
+"t": 35.2,
+"k": "g",
+"name": "Buzz",
+"desc": "Telefon titraydi, izohlar yog‘iladi: shov-shuv",
+"im": [
+"p7"
+],
+"tr": "zoom",
+"at": [
+37.3
+],
+"cond": 1,
+"i": 16,
+"f": 1056,
+"d": 117,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"p7",
+"2D1BIwBmiII",
+397.6
+]
+]
+},
+{
+"t": 39.1,
+"k": "g",
+"name": "Morph",
+"desc": "Santexnik kaliti mikrofonga aylanadi",
+"at": [
+42.6
+],
+"tr": "whip",
+"i": 17,
+"f": 1173,
+"d": 144
+},
+{
+"t": 43.9,
+"k": "clip",
+"src": "fIR4YF0_B6M",
+"at": 104.7,
+"txt": "Jaloliddin Ahmadaliyev|Xonanda",
+"st": "l3",
+"tr": "flash",
+"why": "«19 yil» klipi",
+"i": 18,
+"f": 1317,
+"d": 60,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 45.9,
+"k": "g",
+"name": "Ten",
+"desc": "Ulkan 10 raqami, quvur jo‘mraklari birin-ketin ochiladi",
+"at": [
+47.8
+],
+"tr": "zoom",
+"i": 19,
+"f": 1377,
+"d": 126
+},
+{
+"t": 50.1,
+"k": "clip",
+"src": "fKKgTpLZHSg",
+"at": 60.9,
+"txt": "QULAYROQ O‘RNASHING",
+"tr": "whip",
+"why": "Konsert sahnasi",
+"i": 20,
+"f": 1503,
+"d": 49,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 51.75,
+"k": "g",
+"name": "Open",
+"desc": "Jo‘mrak buraladi, suv ekranni to‘ldiradi",
+"tr": "zoom",
+"i": 21,
+"f": 1552,
+"d": 59
+},
+{
+"t": 53.7,
+"k": "g",
+"name": "Chapter",
+"desc": "1-fakt: manometr va 1-jo‘mrak",
+"n": 1,
+"h": "Kamtarin bolalik va|musofirchilik yillari",
+"im": [
+"c1"
+],
+"tr": "flash",
+"i": 22,
+"f": 1611,
+"d": 117,
+"label": "Surat: NevoMusic / YouTube",
+"cut": [
+[
+"c1",
+"fIR4YF0_B6M",
+251.9
+]
+]
+},
+{
+"t": 57.6,
+"k": "clip",
+"src": "qsvHSX4t5lg",
+"at": 118.2,
+"txt": "MUSOFIRCHILIK",
+"tr": "whip",
+"why": "Moskva manzarasi (bugungi ko‘rinish)",
+"i": 23,
+"f": 1728,
+"d": 69,
+"label": "Manba: Ru Programmer / YouTube"
+},
+{
+"t": 59.9,
+"k": "g",
+"name": "Birth",
+"desc": "Yirtma taqvim: 1992-yil, 12-sentabr",
+"at": [
+60.2,
+61.9
+],
+"tr": "zoom",
+"i": 24,
+"f": 1797,
+"d": 99
+},
+{
+"t": 63.2,
+"k": "g",
+"name": "MapVillage",
+"desc": "Farg‘ona → Dang‘ara → Qirqlar xaritasi",
+"at": [
+63.3,
+64.7,
+65.5
+],
+"tr": "zoom",
+"i": 25,
+"f": 1896,
+"d": 99
+},
+{
+"t": 66.5,
+"k": "clip",
+"src": "t6qB3e3QvR8",
+"at": 4609,
+"txt": "",
+"tr": "whip",
+"why": "Jaloliddin qishloq ko‘chasida",
+"i": 26,
+"f": 1995,
+"d": 48,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 68.1,
+"k": "g",
+"name": "School",
+"desc": "18-maktabdan kollejga",
+"at": [
+68.2,
+70.6
+],
+"tr": "zoom",
+"i": 27,
+"f": 2043,
+"d": 108
+},
+{
+"t": 71.7,
+"k": "g",
+"name": "Diploma",
+"desc": "Chala qolgan diplom",
+"at": [
+72.6
+],
+"tr": "whip",
+"ill": 1,
+"i": 28,
+"f": 2151,
+"d": 66
+},
+{
+"t": 73.9,
+"k": "g",
+"name": "Route",
+"desc": "Dang‘ara → Moskva xaritasi",
+"v": "go",
+"at": [
+75.0
+],
+"tr": "zoom",
+"i": 29,
+"f": 2217,
+"d": 102
+},
+{
+"t": 77.3,
+"k": "clip",
+"src": "qsvHSX4t5lg",
+"at": 98,
+"txt": "MOSKVA",
+"st": "ask",
+"tr": "flash",
+"why": "Tungi Moskva (bugungi ko‘rinish)",
+"i": 30,
+"f": 2319,
+"d": 48,
+"label": "Manba: Ru Programmer / YouTube"
+},
+{
+"t": 78.9,
+"k": "g",
+"name": "Shifts",
+"desc": "Uch yil: quyosh va oy almashadi, g‘isht devor o‘sadi",
+"at": [
+78.9
+],
+"tr": "zoom",
+"i": 31,
+"f": 2367,
+"d": 96
+},
+{
+"t": 82.1,
+"k": "clip",
+"src": "D_URqB7W2KY",
+"at": 367,
+"txt": "",
+"tr": "none",
+"why": "Klip lavhasi: o‘ychan nigoh",
+"i": 32,
+"f": 2463,
+"d": 43,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 83.55,
+"k": "clip",
+"src": "D_URqB7W2KY",
+"at": 19.4,
+"txt": "HAYOT SABOG‘I",
+"tr": "none",
+"why": "Klip lavhasi",
+"i": 33,
+"f": 2506,
+"d": 41,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 84.9,
+"k": "g",
+"name": "Chapter",
+"desc": "2-fakt: 2-jo‘mrak",
+"n": 2,
+"h": "Yulduz bo‘lishdan|oldingi uch kasb",
+"im": [
+"c2"
+],
+"tr": "flash",
+"i": 34,
+"f": 2547,
+"d": 93,
+"label": "Surat: intervyuTV / YouTube",
+"cut": [
+[
+"c2",
+"GacMzbv1zV4",
+4001.8
+]
+]
+},
+{
+"t": 88.0,
+"k": "g",
+"name": "Three",
+"desc": "Uch kasb kartalari: avtoyuvuvchi, kosib, santexnik",
+"im": [
+"j1",
+"j2"
+],
+"at": [
+89.3,
+90.0,
+91.5
+],
+"tr": "zoom",
+"i": 35,
+"f": 2640,
+"d": 159,
+"label": "Surat: intervyuTV / YouTube",
+"cut": [
+[
+"j1",
+"GacMzbv1zV4",
+6492
+],
+[
+"j2",
+"GacMzbv1zV4",
+4001.8
+]
+]
+},
+{
+"t": 93.3,
+"k": "g",
+"name": "Route",
+"desc": "Moskva → Dang‘ara xaritasi",
+"v": "back",
+"at": [
+93.4
+],
+"tr": "zoom",
+"i": 36,
+"f": 2799,
+"d": 54
+},
+{
+"t": 95.1,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 4734,
+"txt": "HALOL MEHNAT",
+"tr": "whip",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin kosibxonada suhbatlashmoqda",
+"i": 37,
+"f": 2853,
+"d": 51,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 96.8,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 6506,
+"txt": "MASHINA YUVISH",
+"tr": "flash",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin mashina artmoqda",
+"i": 38,
+"f": 2904,
+"d": 54,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 98.6,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 4030,
+"txt": "OYOQ KIYIM TIKISH",
+"tr": "whip",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin poyabzal ustida ishlamoqda",
+"i": 39,
+"f": 2958,
+"d": 45,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 100.1,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 4100,
+"txt": "",
+"tr": "none",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin poyabzal ustida ishlamoqda",
+"i": 40,
+"f": 3003,
+"d": 36,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 101.3,
+"k": "g",
+"name": "PipeJob",
+"desc": "Santexniklik: quvurlar ulanadi",
+"tr": "whip",
+"i": 41,
+"f": 3039,
+"d": 66
+},
+{
+"t": 103.5,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 3186,
+"txt": "Jaloliddin Ahmadaliyev|intervyuTV suhbati",
+"st": "l3",
+"tr": "flash",
+"why": "intervyuTV suhbati",
+"i": 42,
+"f": 3105,
+"d": 96,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 106.7,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 2478,
+"txt": "SOG‘INCH BILAN",
+"tr": "zoom",
+"why": "intervyuTV suhbati, yaqin plan",
+"i": 43,
+"f": 3201,
+"d": 102,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 110.1,
+"k": "g",
+"name": "ClockFam",
+"desc": "Ikki soat: oilaga ajratilgan vaqt",
+"at": [
+110.8,
+112.2
+],
+"tr": "zoom",
+"i": 44,
+"f": 3303,
+"d": 102
+},
+{
+"t": 113.5,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 9866,
+"txt": "",
+"tr": "whip",
+"why": "Samimiy tabassum, intervyuTV",
+"i": 45,
+"f": 3405,
+"d": 48,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 115.1,
+"k": "g",
+"name": "Chapter",
+"desc": "3-fakt: 3-jo‘mrak",
+"n": 3,
+"h": "Musiqaga burilish|nuqtasi",
+"im": [
+"c3"
+],
+"tr": "flash",
+"i": 46,
+"f": 3453,
+"d": 126,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"c3",
+"c0qKTD9AUJU",
+60
+]
+]
+},
+{
+"t": 119.3,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 4001,
+"txt": "",
+"tr": "whip",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin kosibxonada",
+"i": 47,
+"f": 3579,
+"d": 57,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 121.2,
+"k": "clip",
+"src": "c0qKTD9AUJU",
+"at": 66,
+"txt": "QO‘SHIQQA QIZIQISH",
+"card": "R",
+"crop": [
+0.345,
+0.19,
+0.31,
+0.81
+],
+"tr": "flash",
+"why": "Kosiblik davri arxivi: gitara bilan",
+"i": 48,
+"f": 3636,
+"d": 60,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 123.2,
+"k": "clip",
+"src": "W4qOfEPIWAw",
+"at": 60,
+"txt": "SHE’RNI KUYGA SOLIB",
+"card": "C",
+"tr": "zoom",
+"why": "Gitara bilan eski lavha",
+"i": 49,
+"f": 3696,
+"d": 66,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 125.4,
+"k": "g",
+"name": "Glue",
+"desc": "Zaharli yelim bankasi",
+"at": [
+127.0,
+129.1
+],
+"tr": "whip",
+"i": 50,
+"f": 3762,
+"d": 156
+},
+{
+"t": 130.6,
+"k": "g",
+"name": "Ecg",
+"desc": "Yurak ritmi chizig‘i buziladi",
+"at": [
+130.9
+],
+"tr": "none",
+"i": 51,
+"f": 3918,
+"d": 90
+},
+{
+"t": 133.6,
+"k": "g",
+"name": "Scales",
+"desc": "Tarozi: hunar va musiqa",
+"at": [
+135.4,
+137.0
+],
+"tr": "zoom",
+"i": 52,
+"f": 4008,
+"d": 147
+},
+{
+"t": 138.5,
+"k": "clip",
+"src": "vhZJYvycmj8",
+"at": 205.9,
+"txt": "TAQDIR O‘ZGARDI",
+"tr": "flash",
+"why": "Jaloliddin gitara bilan sahnada",
+"i": 53,
+"f": 4155,
+"d": 96,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 141.7,
+"k": "g",
+"name": "Chapter",
+"desc": "4-fakt: 4-jo‘mrak",
+"n": 4,
+"h": "Musiqiy ma’lumotsiz|yuksak cho‘qqi",
+"im": [
+"c4"
+],
+"tr": "flash",
+"i": 54,
+"f": 4251,
+"d": 147,
+"label": "Surat: KunUZ / YouTube",
+"cut": [
+[
+"c4",
+"gDRZxP8UsN4",
+2997
+]
+]
+},
+{
+"t": 146.6,
+"k": "g",
+"name": "NoSchool",
+"desc": "Musiqa maktabi va konservatoriya yonidan o‘tib ketadi",
+"at": [
+148.1,
+149.3
+],
+"tr": "zoom",
+"i": 55,
+"f": 4398,
+"d": 126
+},
+{
+"t": 150.8,
+"k": "clip",
+"src": "gDRZxP8UsN4",
+"at": 2994,
+"txt": "O‘ZI O‘RGANGAN",
+"tr": "whip",
+"why": "Gitara chalayotgan qo‘llari, Kun.uz",
+"i": 56,
+"f": 4524,
+"d": 84,
+"label": "Manba: KunUZ / YouTube"
+},
+{
+"t": 153.6,
+"k": "clip",
+"src": "YDIOCZ3J9PQ",
+"at": 204,
+"txt": "Tohir Mahkamov|Xonanda · Jaloliddinning ustozi",
+"st": "l3",
+"tr": "flash",
+"why": "Tohir Mahkamov klipda",
+"i": 57,
+"f": 4608,
+"d": 84,
+"label": "Manba: Vodiy Yulduzlari / YouTube"
+},
+{
+"t": 156.4,
+"k": "clip",
+"src": "_GF27RW2mVA",
+"at": 335,
+"txt": "USTOZ VA SHOGIRD",
+"tr": "whip",
+"why": "Tohir Mahkamov va Jaloliddin yonma-yon",
+"i": 58,
+"f": 4692,
+"d": 42,
+"label": "Manba: Tohir Mahkamov / YouTube"
+},
+{
+"t": 157.8,
+"k": "g",
+"name": "Sheets",
+"desc": "Yozilgan qo‘shiqlar boshqa xonandalarga uchib ketadi",
+"at": [
+159.3
+],
+"tr": "zoom",
+"i": 59,
+"f": 4734,
+"d": 114
+},
+{
+"t": 161.6,
+"k": "g",
+"name": "DateClip",
+"desc": "Pleyer: 22.09.2021, ilk klip",
+"at": [
+161.7,
+163.2
+],
+"tr": "zoom",
+"i": 60,
+"f": 4848,
+"d": 96
+},
+{
+"t": 164.8,
+"k": "clip",
+"src": "hIHWPLlO9IM",
+"at": 25.9,
+"txt": "«YOR BIZDAN KETDI»",
+"tr": "flash",
+"why": "Ilk klip",
+"i": 61,
+"f": 4944,
+"d": 75,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 167.3,
+"k": "clip",
+"src": "hIHWPLlO9IM",
+"at": 227.3,
+"txt": "KATTA SAHNAGA",
+"tr": "whip",
+"why": "Ilk klip",
+"i": 62,
+"f": 5019,
+"d": 60,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 169.3,
+"k": "g",
+"name": "Chapter",
+"desc": "5-fakt: 5-jo‘mrak",
+"n": 5,
+"h": "Internetni portlatgan|rekordlar",
+"im": [
+"c5"
+],
+"tr": "flash",
+"i": 63,
+"f": 5079,
+"d": 126,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"c5",
+"O-am5lKspR4",
+14.3
+]
+]
+},
+{
+"t": 173.5,
+"k": "clip",
+"src": "o7Hfo13rajM",
+"at": 180.4,
+"txt": "",
+"tr": "whip",
+"why": "Jaloliddin sahnada",
+"i": 64,
+"f": 5205,
+"d": 45,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 175.0,
+"k": "clip",
+"src": "D_URqB7W2KY",
+"at": 101.8,
+"txt": "«MENDA QOLMADI DIL»",
+"tr": "whip",
+"why": "Klipdan",
+"i": 65,
+"f": 5250,
+"d": 51,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 176.7,
+"k": "clip",
+"src": "O-am5lKspR4",
+"at": 30,
+"txt": "«TUPROQ BO‘LASAN»",
+"tr": "whip",
+"why": "Konsert lavhasi",
+"i": 66,
+"f": 5301,
+"d": 72,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 179.1,
+"k": "clip",
+"src": "DxpNWbO90jc",
+"at": 22.3,
+"txt": "«EH, JO‘RALAR»",
+"tr": "whip",
+"why": "Klipdan",
+"i": 67,
+"f": 5373,
+"d": 36,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 180.3,
+"k": "clip",
+"src": "cyj5Eyufzbg",
+"at": 144.7,
+"txt": "«XAVOTIRMAN»",
+"crop": [
+0.28,
+0.14,
+0.72,
+0.72
+],
+"tr": "whip",
+"why": "Klipdan",
+"i": 68,
+"f": 5409,
+"d": 33,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 181.4,
+"k": "clip",
+"src": "h64vKzFSeRM",
+"at": 139,
+"txt": "«ONA, SENI UNUTGANIM ROST»",
+"tr": "whip",
+"why": "Klipdan",
+"i": 69,
+"f": 5442,
+"d": 54,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 183.2,
+"k": "clip",
+"src": "Aeff3RFmYTQ",
+"at": 65,
+"txt": "«BOY BO‘LIB KETSAM»",
+"tr": "whip",
+"why": "Klipdan",
+"i": 70,
+"f": 5496,
+"d": 54,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 185.0,
+"k": "clip",
+"src": "hGvnuSk8hFo",
+"at": 92,
+"txt": "«TONG OTGUNCHA»",
+"tr": "whip",
+"why": "Klipdan",
+"i": 71,
+"f": 5550,
+"d": 30,
+"label": "Manba: NevoMusic / YouTube"
+},
+{
+"t": 186.0,
+"k": "g",
+"name": "Bars",
+"desc": "Yetti qo‘shiqning haqiqiy YouTube ko‘rishlari",
+"at": [
+187.1
+],
+"tr": "zoom",
+"i": 72,
+"f": 5580,
+"d": 105
+},
+{
+"t": 189.5,
+"k": "g",
+"name": "Subs",
+"desc": "YouTube obunachilari: 2,5 mln dan ortiq",
+"at": [
+191.1
+],
+"tr": "zoom",
+"i": 73,
+"f": 5685,
+"d": 114
+},
+{
+"t": 193.3,
+"k": "g",
+"name": "Insta",
+"desc": "Instagram: 1,5 millionga yaqin",
+"im": [
+"mik",
+"hit",
+"kons",
+"c1",
+"c9"
+],
+"at": [
+194.6
+],
+"tr": "whip",
+"i": 74,
+"f": 5799,
+"d": 123,
+"label": "Surat: Jaloliddin Ahmadaliyev; NevoMusic / YouTube",
+"cut": [
+[
+"mik",
+"ziW5WQl5fDQ",
+874.5
+],
+[
+"hit",
+"Aeff3RFmYTQ",
+65.2
+],
+[
+"kons",
+"gAPefh_cZ4Q",
+196
+],
+[
+"c1",
+"fIR4YF0_B6M",
+251.9
+],
+[
+"c9",
+"o7Hfo13rajM",
+78.7
+]
+]
+},
+{
+"t": 197.4,
+"k": "g",
+"name": "Chapter",
+"desc": "6-fakt: 6-jo‘mrak",
+"n": 6,
+"h": "Shov-shuvli sud ishi|va jarima",
+"im": [
+"c6"
+],
+"tr": "none",
+"i": 75,
+"f": 5922,
+"d": 129,
+"label": "Surat: на востоке.тв / YouTube",
+"cut": [
+[
+"c6",
+"2SEwBlsdGOI",
+30
+]
+]
+},
+{
+"t": 201.7,
+"k": "clip",
+"src": "6H1xlcSHt3g",
+"at": 1562,
+"txt": "Behzod Fazliddin|Shoir",
+"st": "l3",
+"card": "C",
+"still": 1,
+"crop": [
+0.13,
+0.02,
+0.73,
+0.93
+],
+"tr": "flash",
+"why": "Shoir Behzod Fazliddin surati",
+"i": 76,
+"f": 6051,
+"d": 81,
+"label": "Manba: Behzod Fazliddin  / YouTube"
+},
+{
+"t": 204.4,
+"k": "clip",
+"src": "2SEwBlsdGOI",
+"at": 30,
+"txt": "",
+"tr": "zoom",
+"why": "«Ayyor do‘stlarim» qo‘shig‘i muqovasi",
+"i": 77,
+"f": 6132,
+"d": 81,
+"label": "Manba: на востоке.тв / YouTube"
+},
+{
+"t": 207.1,
+"k": "g",
+"name": "Court",
+"desc": "Sud binosi va mualliflik huquqi jildi",
+"at": [
+207.7,
+211.0
+],
+"tr": "zoom",
+"ill": 1,
+"i": 78,
+"f": 6213,
+"d": 150
+},
+{
+"t": 212.1,
+"k": "g",
+"name": "Gavel",
+"desc": "Sudya bolg‘achasi: ma’muriy jarima",
+"at": [
+213.7
+],
+"tr": "whip",
+"ill": 1,
+"i": 79,
+"f": 6363,
+"d": 93
+},
+{
+"t": 215.2,
+"k": "g",
+"name": "Money",
+"desc": "26 000 000 so‘m shoir foydasiga",
+"at": [
+216.2
+],
+"tr": "zoom",
+"i": 80,
+"f": 6456,
+"d": 81
+},
+{
+"t": 217.9,
+"k": "g",
+"name": "Delete",
+"desc": "Qo‘shiq tarmoqlardan o‘chiriladi",
+"at": [
+218.1,
+219.8
+],
+"tr": "whip",
+"i": 81,
+"f": 6537,
+"d": 123
+},
+{
+"t": 222.0,
+"k": "clip",
+"src": "gDRZxP8UsN4",
+"at": 2677,
+"txt": "",
+"tr": "flash",
+"why": "Jaloliddin, Kun.uz intervyusi",
+"i": 82,
+"f": 6660,
+"d": 60,
+"label": "Manba: KunUZ / YouTube"
+},
+{
+"t": 224.0,
+"k": "g",
+"name": "CopyLesson",
+"desc": "Mualliflik huquqi qalqoni",
+"at": [
+226.1
+],
+"tr": "zoom",
+"i": 83,
+"f": 6720,
+"d": 123
+},
+{
+"t": 228.1,
+"k": "g",
+"name": "Chapter",
+"desc": "7-fakt: 7-jo‘mrak",
+"n": 7,
+"h": "Qo‘l berib|ko‘rishmagan lahza",
+"im": [
+"c7"
+],
+"tr": "flash",
+"i": 84,
+"f": 6843,
+"d": 132,
+"label": "Surat: Rijollar / YouTube",
+"cut": [
+[
+"c7",
+"rHmQoCPWhY4",
+46.1
+]
+]
+},
+{
+"t": 232.5,
+"k": "clip",
+"src": "QQQ7grpUmD4",
+"at": 70.3,
+"txt": "",
+"big": "2023",
+"tr": "whip",
+"why": "Mukofot nominantlari ekrani",
+"i": 85,
+"f": 6975,
+"d": 33,
+"label": "Manba: Шахбоз Каримов / YouTube"
+},
+{
+"t": 233.6,
+"k": "clip",
+"src": "rHmQoCPWhY4",
+"at": 37,
+"txt": "YILNING ENG YAXSHI XONANDASI",
+"tr": "flash",
+"why": "Mukofot sahnasi",
+"i": 86,
+"f": 7008,
+"d": 102,
+"label": "Manba: Rijollar / YouTube"
+},
+{
+"t": 237.0,
+"k": "clip",
+"src": "nY83UX1p6QE",
+"at": 4.2,
+"txt": "SAHNAGA CHIQDI",
+"tr": "whip",
+"why": "Jaloliddin sahnaga chiqmoqda",
+"i": 87,
+"f": 7110,
+"d": 66,
+"label": "Manba: Rijollar / YouTube"
+},
+{
+"t": 239.2,
+"k": "clip",
+"src": "rHmQoCPWhY4",
+"at": 17,
+"txt": "Zulayho Boyxonova|Xonanda",
+"st": "l3",
+"tr": "flash",
+"why": "Zulayho Boyxonova mukofot tutib turibdi",
+"i": 88,
+"f": 7176,
+"d": 69,
+"label": "Manba: Rijollar / YouTube"
+},
+{
+"t": 241.5,
+"k": "clip",
+"src": "rHmQoCPWhY4",
+"at": 31.5,
+"txt": "HURMAT BELGISI",
+"tr": "zoom",
+"why": "Qo‘l ko‘ksida, yelkaga yengil teginish lahzasi",
+"i": 89,
+"f": 7245,
+"d": 120,
+"label": "Manba: Rijollar / YouTube"
+},
+{
+"t": 245.5,
+"k": "g",
+"name": "Viral",
+"desc": "Bitta telefondan butun tarmoqqa",
+"at": [
+247.6
+],
+"tr": "zoom",
+"i": 90,
+"f": 7365,
+"d": 96
+},
+{
+"t": 248.7,
+"k": "g",
+"name": "Debate",
+"desc": "Ikki tomonlama bahs pufakchalari",
+"at": [
+249.0
+],
+"tr": "whip",
+"i": 91,
+"f": 7461,
+"d": 102
+},
+{
+"t": 252.1,
+"k": "clip",
+"src": "gDRZxP8UsN4",
+"at": 1883,
+"txt": "SHAXSIY E’TIQOD",
+"tr": "flash",
+"why": "Jaloliddin, Kun.uz intervyusi",
+"i": 92,
+"f": 7563,
+"d": 57,
+"label": "Manba: KunUZ / YouTube"
+},
+{
+"t": 254.0,
+"k": "clip",
+"src": "gDRZxP8UsN4",
+"at": 1887,
+"txt": "",
+"tr": "none",
+"why": "Jaloliddin, Kun.uz intervyusi",
+"i": 93,
+"f": 7620,
+"d": 63,
+"label": "Manba: KunUZ / YouTube"
+},
+{
+"t": 256.1,
+"k": "g",
+"name": "Chapter",
+"desc": "8-fakt: 8-jo‘mrak",
+"n": 8,
+"h": "«Dadamning soyasida»|asli kimniki?",
+"im": [
+"c8"
+],
+"tr": "flash",
+"i": 94,
+"f": 7683,
+"d": 147,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"c8",
+"fKKgTpLZHSg",
+78.2
+]
+]
+},
+{
+"t": 261.0,
+"k": "g",
+"name": "Feed",
+"desc": "Lentada bitta qo‘shiq qayta-qayta",
+"at": [
+261.1
+],
+"tr": "zoom",
+"i": 95,
+"f": 7830,
+"d": 108
+},
+{
+"t": 264.6,
+"k": "clip",
+"src": "fKKgTpLZHSg",
+"at": 76.8,
+"txt": "«DADAMNI SOYASIDA» · 2022",
+"tr": "whip",
+"why": "Jaloliddin shu qo‘shiqni konsertda kuylamoqda",
+"i": 96,
+"f": 7938,
+"d": 78,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 267.2,
+"k": "clip",
+"src": "fKKgTpLZHSg",
+"at": 203,
+"txt": "",
+"tr": "none",
+"why": "Jaloliddin konserti",
+"i": 97,
+"f": 8016,
+"d": 75,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 269.7,
+"k": "g",
+"name": "Swap",
+"desc": "Burilish: «Aslida…»",
+"tr": "flash",
+"i": 98,
+"f": 8091,
+"d": 36
+},
+{
+"t": 270.9,
+"k": "clip",
+"src": "cm6QVhjAcqY",
+"at": 157,
+"txt": "Shoir Xurshid Karim bilan uchrashuv|Baxtiyor G‘oziyev kanali",
+"st": "l3",
+"crop": [
+0.08,
+0,
+0.8,
+0.8
+],
+"tr": "whip",
+"why": "Xurshid Karim bilan lavha (kadrda ismi yozilgan)",
+"i": 99,
+"f": 8127,
+"d": 63,
+"label": "Manba: Baxtiyor G'oziyev / YouTube"
+},
+{
+"t": 273.0,
+"k": "clip",
+"src": "h_UkW1zt4yE",
+"at": 143,
+"txt": "Baxtiyor G‘oziyev|Xonanda",
+"st": "l3",
+"crop": [
+0,
+0.14,
+1,
+0.72
+],
+"tr": "flash",
+"why": "Baxtiyor G‘oziyev klipda",
+"i": 100,
+"f": 8190,
+"d": 63,
+"label": "Manba: Vodiy Yulduzlari / YouTube"
+},
+{
+"t": 275.1,
+"k": "g",
+"name": "Credit",
+"desc": "Qo‘shiq pasporti: ijro va she’r muallifi",
+"at": [
+275.7
+],
+"tr": "zoom",
+"i": 101,
+"f": 8253,
+"d": 78
+},
+{
+"t": 277.7,
+"k": "g",
+"name": "Chapter",
+"desc": "9-fakt: 9-jo‘mrak",
+"n": 9,
+"h": "Boshlovchisiz, to‘liq|jonli konsertlar",
+"im": [
+"c9"
+],
+"tr": "flash",
+"i": 102,
+"f": 8331,
+"d": 165,
+"label": "Surat: Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"c9",
+"o7Hfo13rajM",
+78.7
+]
+]
+},
+{
+"t": 283.2,
+"k": "clip",
+"src": "1xz6a0naiMk",
+"at": 2837,
+"txt": "",
+"big": "2022-yil iyun",
+"tr": "whip",
+"why": "Xalqlar do‘stligi saroyidagi konsert, Daryo",
+"i": 103,
+"f": 8496,
+"d": 72,
+"label": "Manba: Daryo / YouTube"
+},
+{
+"t": 285.6,
+"k": "clip",
+"src": "mgUhdN6l1M8",
+"at": 3.8,
+"txt": "XALQLAR DO‘STLIGI SAROYI",
+"tr": "flash",
+"why": "Saroy binosi",
+"i": 104,
+"f": 8568,
+"d": 42,
+"label": "Manba: KADASTR AGENTLIGI / YouTube"
+},
+{
+"t": 287.0,
+"k": "g",
+"name": "Setlist",
+"desc": "20 qo‘shiqlik ro‘yxat",
+"at": [
+287.1
+],
+"tr": "zoom",
+"i": 105,
+"f": 8610,
+"d": 57
+},
+{
+"t": 288.9,
+"k": "clip",
+"src": "1xz6a0naiMk",
+"at": 3582,
+"txt": "JONLI IJRO",
+"tr": "whip",
+"why": "Jaloliddin sahnada, Daryo",
+"i": 106,
+"f": 8667,
+"d": 48,
+"label": "Manba: Daryo / YouTube"
+},
+{
+"t": 290.5,
+"k": "clip",
+"src": "o7Hfo13rajM",
+"at": 129,
+"txt": "",
+"big": "2024",
+"tr": "flash",
+"why": "Konsert sahnasi",
+"i": 107,
+"f": 8715,
+"d": 45,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 292.0,
+"k": "clip",
+"src": "gAPefh_cZ4Q",
+"at": 195,
+"txt": "«YETMASMIDI»",
+"tr": "whip",
+"why": "Jaloliddin sahnada",
+"i": 108,
+"f": 8760,
+"d": 48,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 293.6,
+"k": "g",
+"name": "FiveDays",
+"desc": "Besh kun: zal har kuni to‘ladi",
+"at": [
+293.7
+],
+"tr": "zoom",
+"i": 109,
+"f": 8808,
+"d": 69
+},
+{
+"t": 295.9,
+"k": "g",
+"name": "May",
+"desc": "Taqvim: 2026-yil 28–31-may",
+"at": [
+295.9,
+298.5
+],
+"tr": "zoom",
+"i": 110,
+"f": 8877,
+"d": 111
+},
+{
+"t": 299.6,
+"k": "clip",
+"src": "3WmIIhgWcoM",
+"at": 308,
+"txt": "«QO‘QONLIK»",
+"card": "R",
+"crop": [
+0.333,
+0,
+0.334,
+1
+],
+"tr": "flash",
+"why": "2026-yilgi konsert, muxlis tasviri",
+"i": 111,
+"f": 8988,
+"d": 60,
+"label": "Manba: Jaloliddin Ahmadaliyev Fan Club / YouTube"
+},
+{
+"t": 301.6,
+"k": "g",
+"name": "HostMic",
+"desc": "Yolg‘iz mikrofon: boshlovchi yo‘q",
+"tr": "none",
+"at": [
+302.6
+],
+"i": 112,
+"f": 9048,
+"d": 57
+},
+{
+"t": 303.5,
+"k": "g",
+"name": "Orchestra",
+"desc": "30 dan ortiq musiqachi siluetlari",
+"at": [
+303.5
+],
+"tr": "zoom",
+"i": 113,
+"f": 9105,
+"d": 84
+},
+{
+"t": 306.3,
+"k": "g",
+"name": "N37",
+"desc": "37 qo‘shiq hisoblagichi",
+"at": [
+307.6
+],
+"tr": "whip",
+"i": 114,
+"f": 9189,
+"d": 96
+},
+{
+"t": 309.5,
+"k": "clip",
+"src": "3WmIIhgWcoM",
+"at": 342,
+"txt": "TOMOSHABINLAR LOL QOLDI",
+"card": "L",
+"crop": [
+0.333,
+0,
+0.334,
+1
+],
+"tr": "flash",
+"why": "2026-yilgi konsert zali",
+"i": 115,
+"f": 9285,
+"d": 63,
+"label": "Manba: Jaloliddin Ahmadaliyev Fan Club / YouTube"
+},
+{
+"t": 311.6,
+"k": "g",
+"name": "Chapter",
+"desc": "10-fakt: oxirgi jo‘mrak",
+"n": 10,
+"h": "Shaxsiy hayot va|kamtarin e’tiqod",
+"im": [
+"c10"
+],
+"tr": "flash",
+"i": 116,
+"f": 9348,
+"d": 153,
+"label": "Surat: KunUZ / YouTube",
+"cut": [
+[
+"c10",
+"gDRZxP8UsN4",
+2809
+]
+]
+},
+{
+"t": 316.7,
+"k": "clip",
+"src": "ziW5WQl5fDQ",
+"at": 162,
+"txt": "SHUHRAT VA SHOV-SHUV",
+"tr": "whip",
+"why": "Katta sahna",
+"i": 117,
+"f": 9501,
+"d": 78,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 319.3,
+"k": "g",
+"name": "Private",
+"desc": "Derazaga parda yopiladi, kameralar tashqarida qoladi",
+"at": [
+319.5
+],
+"tr": "zoom",
+"i": 118,
+"f": 9579,
+"d": 87
+},
+{
+"t": 322.2,
+"k": "g",
+"name": "FatherSon",
+"desc": "Ota va o‘g‘il silueti: Ahmadali",
+"at": [
+322.3,
+323.5
+],
+"tr": "whip",
+"i": 119,
+"f": 9666,
+"d": 141
+},
+{
+"t": 326.9,
+"k": "clip",
+"src": "gDRZxP8UsN4",
+"at": 560,
+"txt": "HAR BIR INTERVYUSIDA",
+"tr": "flash",
+"why": "Jaloliddin, Kun.uz intervyusi",
+"i": 120,
+"f": 9807,
+"d": 84,
+"label": "Manba: KunUZ / YouTube"
+},
+{
+"t": 329.7,
+"k": "g",
+"name": "Grace",
+"desc": "Nur va bug‘doy dalasi: «Ollohning inoyati»",
+"at": [
+333.1
+],
+"tr": "zoom",
+"i": 121,
+"f": 9891,
+"d": 159
+},
+{
+"t": 335.0,
+"k": "clip",
+"src": "W4qOfEPIWAw",
+"at": 113,
+"txt": "ODDIY INSONLARDAN",
+"card": "C",
+"tr": "whip",
+"why": "Davrada gitara bilan eski lavha",
+"i": 122,
+"f": 10050,
+"d": 75,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 337.5,
+"k": "clip",
+"src": "t6qB3e3QvR8",
+"at": 4631,
+"txt": "",
+"tr": "none",
+"why": "Qishloqdoshlari davrasida",
+"i": 123,
+"f": 10125,
+"d": 60,
+"label": "Manba: intervyuTV / YouTube"
+},
+{
+"t": 339.5,
+"k": "clip",
+"src": "GacMzbv1zV4",
+"at": 6308.3,
+"txt": "",
+"tr": "flash",
+"tag": "intervyuda eski kasbini ko‘rsatmoqda",
+"why": "Jaloliddin avtoyuvishda",
+"i": 124,
+"f": 10185,
+"d": 45,
+"label": "Manba: intervyuTV / YouTube · intervyuda eski kasbini ko‘rsatmoqda"
+},
+{
+"t": 341.0,
+"k": "clip",
+"src": "c0qKTD9AUJU",
+"at": 72,
+"txt": "ESLANG…",
+"card": "C",
+"crop": [
+0.345,
+0.19,
+0.31,
+0.81
+],
+"tr": "whip",
+"why": "Kosiblik davri arxivi",
+"i": 125,
+"f": 10230,
+"d": 63,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 343.1,
+"k": "clip",
+"src": "2D1BIwBmiII",
+"at": 327.2,
+"txt": "MINTAQA YULDUZI",
+"tr": "flash",
+"why": "Jaloliddin sahnada",
+"i": 126,
+"f": 10293,
+"d": 69,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 345.4,
+"k": "clip",
+"src": "ziW5WQl5fDQ",
+"at": 873.3,
+"txt": "",
+"tr": "none",
+"why": "Jaloliddin sahnada",
+"i": 127,
+"f": 10362,
+"d": 81,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+},
+{
+"t": 348.1,
+"k": "g",
+"name": "Recap",
+"desc": "10 jo‘mrak ochiq, besh xotira surati",
+"im": [
+"j2",
+"ustoz",
+"hit",
+"c7",
+"kons"
+],
+"at": [
+350.2
+],
+"tr": "zoom",
+"i": 128,
+"f": 10443,
+"d": 153,
+"label": "Surat: intervyuTV; Tohir Mahkamov; NevoMusic; Rijollar; Jaloliddin Ahmadaliyev / YouTube",
+"cut": [
+[
+"j2",
+"GacMzbv1zV4",
+4001.8
+],
+[
+"ustoz",
+"_GF27RW2mVA",
+335.5
+],
+[
+"hit",
+"Aeff3RFmYTQ",
+65.2
+],
+[
+"c7",
+"rHmQoCPWhY4",
+46.1
+],
+[
+"kons",
+"gAPefh_cZ4Q",
+196
+]
+]
+},
+{
+"t": 353.2,
+"k": "g",
+"name": "Question",
+"desc": "Raqamlar aylanadi: qaysi fakt?",
+"at": [
+355
+],
+"tr": "flash",
+"i": 129,
+"f": 10596,
+"d": 96
+},
+{
+"t": 356.4,
+"k": "g",
+"name": "SongVote",
+"desc": "Qo‘shiqlar ro‘yxatida yurakcha yuradi",
+"at": [
+357
+],
+"tr": "whip",
+"i": 130,
+"f": 10692,
+"d": 99
+},
+{
+"t": 359.7,
+"k": "g",
+"name": "Comment",
+"desc": "Izoh yozilmoqda",
+"at": [
+360
+],
+"tr": "zoom",
+"i": 131,
+"f": 10791,
+"d": 75
+},
+{
+"t": 362.2,
+"k": "g",
+"name": "NextStar",
+"desc": "Keyingi san’atkor kim? Siluetlar",
+"at": [
+364
+],
+"tr": "whip",
+"i": 132,
+"f": 10866,
+"d": 159
+},
+{
+"t": 367.5,
+"k": "g",
+"name": "Cta",
+"desc": "Nomini yozing, obuna, layk",
+"at": [
+367.7,
+368.9,
+369.7
+],
+"tr": "zoom",
+"i": 133,
+"f": 11025,
+"d": 105
+},
+{
+"t": 371.0,
+"k": "clip",
+"src": "ziW5WQl5fDQ",
+"at": 1100,
+"txt": "XAYR!",
+"st": "ask",
+"tr": "flash",
+"why": "Jaloliddin sahnada",
+"i": 134,
+"f": 11130,
+"d": 81,
+"label": "Manba: Jaloliddin Ahmadaliyev / YouTube"
+}
+]
