@@ -13,8 +13,19 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent
 
 # --- Loyihaning o'zgarmas qoidalari (.env orqali o'zgartirilmaydi) ---
-SYMBOL = "BTCUSDT"
-SYMBOL_LABEL = "BTC/USDT"
+# Juftlik -> miqdor qadami (Binance LOT_SIZE). Yirik, likvid va uzoq tarixga ega coinlar.
+SYMBOLS = {
+    "BTCUSDT": 0.00001,
+    "ETHUSDT": 0.0001,
+    "SOLUSDT": 0.001,
+    "ZECUSDT": 0.001,
+    "XRPUSDT": 0.1,
+    "BNBUSDT": 0.001,
+    "NEARUSDT": 0.1,
+    "DOGEUSDT": 1.0,
+    "ADAUSDT": 0.1,
+    "TRXUSDT": 0.1,
+}
 HOUR_MS = 3_600_000
 MINUTE_MS = 60_000
 
@@ -33,6 +44,11 @@ RSI_SELL_RANGE = (30.0, 50.0)
 SIGNAL_MAX_AGE_MS = 15 * MINUTE_MS
 # Yangi yopilgan sham shuncha kechiksa, ma'lumot eskirgan hisoblanadi
 CANDLE_MAX_LAG_MS = 5 * MINUTE_MS
+
+
+def coin(symbol: str) -> str:
+    """BTCUSDT -> BTC"""
+    return symbol.removesuffix("USDT")
 
 
 class ConfigError(ValueError):

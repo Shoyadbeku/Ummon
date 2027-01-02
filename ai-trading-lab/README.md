@@ -1,6 +1,6 @@
 # AI Trading Lab
 
-BTC/USDT bozorini kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 dollarlik virtual balans** bilan demo savdo qiladigan laboratoriya.
+10 ta yirik kriptovalyutani (BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, DOGE, ADA, TRX) kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 dollarlik virtual balans** bilan demo savdo qiladigan laboratoriya.
 
 > **Faqat demo.** Loyihada haqiqiy savdo moduli, birja hisobiga ulanish va API kalit maydoni yo'q. Strategiya foyda keltirishiga kafolat berilmaydi, bu moliyaviy maslahat emas.
 
@@ -8,15 +8,17 @@ BTC/USDT bozorini kuzatadigan, 1 soatlik shamlarni tahlil qiladigan va **50 doll
 
 Strategiya tarixiy ma'lumotda **zarar ko'rgan**. Uni haqiqiy pul bilan ishlatish uchun asos yo'q.
 
-| Ko'rsatkich | 30.03.2018 – 01.01.2027 |
+| Ko'rsatkich | 30.03.2018 – 02.01.2027 |
 |---|---|
-| Natija | **-40.96%** ($50 → $29.52) |
-| Shunchaki BTC ushlab turish | +571.09% |
-| Maksimal pasayish (Maximum Drawdown) | 48.46% |
-| Savdolar | 602 (foydali 195, zararli 407) |
-| Win Rate | 32.4% |
-| Profit Factor | 0.86 (1 dan past: zarar) |
-| To'langan komissiya | $23.42 |
+| Natija | **-77.55%** ($50 → $11.23) |
+| Shunchaki BTC ushlab turish | +593.18% |
+| Maksimal pasayish (Maximum Drawdown) | 79.25% |
+| Savdolar | 1448 (foydali 479, zararli 969) |
+| Win Rate | 33.1% |
+| Profit Factor | 0.84 (1 dan past: zarar) |
+| To'langan komissiya | $33.89 |
+
+Balans 2022-yilda taxminan 11 dollarga tushgach, eng kichik buyurtmaga ham yetmay qolgan va savdo to'xtagan. Faqat BTC bilan o'tkazilgan sinovda zarar kamroq edi: -41%. Coinlar bugungi yiriklaridan tanlangan, ya'ni ular omon qolganlar: bu natijani aslidan yaxshiroq ko'rsatishi mumkin.
 
 Hisobda har ijroda 0.1% komissiya va 0.05% slippage olingan. O'zingiz tekshirish uchun: `python backtest.py --days 3200`. Davr bugungi kundan orqaga sanaladi, shuning uchun raqamlar biroz farq qiladi.
 
@@ -66,7 +68,7 @@ Bot va panel birga ishga tushadi. Brauzer o'zi ochilmasa, <http://localhost:8501
 | `python backtest.py --days 1825` | 5 yillik tarixiy sinov |
 | `python -m pytest` | Avtomatik testlar |
 
-Bot birinchi ishga tushganda 365 kunlik tarixni yuklaydi, bu odatda bir necha soniya oladi. Savdo faqat kesishuv bo'lganda ochiladi: backtestda o'rtacha haftasiga 1–2 ta. Shuning uchun panel ko'p vaqt **WAIT** ko'rsatadi.
+Bot birinchi ishga tushganda har coin uchun 365 kunlik tarixni yuklaydi, bu yarim daqiqacha olishi mumkin. Savdo faqat kesishuv bo'lganda ochiladi: backtestda 10 coin bo'yicha jami haftasiga taxminan 6 ta. Shuning uchun panel ko'p vaqt **WAIT** ko'rsatadi.
 
 ## Strategiya qoidalari
 
@@ -92,9 +94,9 @@ RSI aynan kesishuv bo'lgan shamda tekshiriladi. Shu shamda tasdiqlanmasa, kesish
 ## Xavfni boshqarish
 
 - **Stop-Loss 2%, Take-Profit 4%**, kirish narxidan hisoblanadi.
-- **Har savdoda xavf 1% dan oshmaydi.** Hajm shunday tanlanadiki, Stop-Loss ishlasa, komissiya va slippage bilan birga zarar kapitalning 1% idan oshmaydi. 50 dollarda bu 0.50 dollar, pozitsiya esa taxminan 22 dollar bo'ladi. Pozitsiya 10 dollardan kichik chiqsa (balans taxminan 23 dollardan tushsa), yangi savdo ochilmaydi.
+- **Har savdoda xavf 1% dan oshmaydi.** Hajm shunday tanlanadiki, Stop-Loss ishlasa, komissiya va slippage bilan birga zarar kapitalning 1% idan oshmaydi. 50 dollarda bu 0.50 dollar, pozitsiya esa taxminan 22 dollar bo'ladi. Pozitsiya 5 dollardan kichik chiqsa (balans taxminan 11 dollardan tushsa), yangi savdo ochilmaydi.
 - **Istisno:** narx Stop-Loss'dan sakrab o'tsa, pozitsiya yomonroq narxda yopiladi va zarar 1% dan biroz oshishi mumkin. Haqiqiy bozorda ham shunday.
-- **Bir vaqtda bitta pozitsiya.** Takroriy savdoni kod ham, bazaning o'zi ham taqiqlaydi.
+- **Har coinda bittadan pozitsiya.** Balans umumiy: 50 dollar odatda bir vaqtda 2–3 ta pozitsiyaga yetadi, naqd tugasa keyingi BUY o'tkazib yuboriladi. Har pozitsiyaning xavfi 1%, demak ular birga yo'qotsa zarar qo'shiladi. Bir coinda takroriy savdoni kod ham, bazaning o'zi ham taqiqlaydi.
 - **Balansdan ortiq sarflab bo'lmaydi.** Naqd manfiyga tushishi baza darajasida bloklangan.
 
 ### Emergency Stop
@@ -103,7 +105,8 @@ Paneldagi qizil tugma yangi savdolarni darhol to'xtatadi. Ochiq pozitsiya saqlan
 
 ## Internet yoki bot uzilib qolsa
 
-- **API ishlamasa:** bot qulamaydi, **xavfsiz holatga** o'tadi, qaror qabul qilmaydi va har tekshiruvda qayta ulanib ko'radi. Xato logga yoziladi.
+- **Bitta coin ma'lumoti kelmasa:** faqat o'sha coin o'tkazib yuboriladi, qolganlari ishlayveradi.
+- **API umuman ishlamasa:** bot qulamaydi, **xavfsiz holatga** o'tadi, qaror qabul qilmaydi va har tekshiruvda qayta ulanib ko'radi. Xato logga yoziladi.
 - **Aloqa qaytsa yoki bot qayta yoqilsa:** balans va pozitsiya bazadan tiklanadi. Uzilish vaqtidagi 1 daqiqalik shamlar ko'rib chiqiladi, Stop-Loss yoki Take-Profit tegilgan bo'lsa, pozitsiya o'sha narxda yopiladi.
 - **O'tkazib yuborilgan BUY** 15 daqiqadan eski bo'lsa bajarilmaydi. **O'tkazib yuborilgan SELL** pozitsiyani joriy narxda yopadi.
 - **Ikkinchi bot nusxasi** ishga tushmaydi.
@@ -128,6 +131,7 @@ Paneldagi qizil tugma yangi savdolarni darhol to'xtatadi. Ochiq pozitsiya saqlan
 | `backtest.py` | Tarixiy sinov |
 | `database.py` | SQLite bazasi |
 | `logger.py`, `config.py` | Loglar va sozlamalar |
+| `watch.py` | Soatlik bulut kuzatuvi va demo hisob nusxasi |
 | `tests/` | Avtomatik testlar |
 
 Ishlash paytida `data/trading_lab.db` (balans, savdolar, shamlar), `data/backtest_trades.csv` va `logs/` papkasi yaratiladi. Loglarda vaqt UTC, panelda Toshkent vaqti (`DISPLAY_TZ`).
@@ -140,7 +144,7 @@ Ishlash paytida `data/trading_lab.db` (balans, savdolar, shamlar), `data/backtes
 - Slippage doimiy foiz. Keskin harakatda haqiqiy sirpanish kattaroq bo'lishi mumkin.
 - Order book chuqurligi va qisman ijro hisobga olinmagan.
 - Backtest drawdown'i soatlik yopilish narxlaridan hisoblanadi, sham ichidagi pasayish biroz chuqurroq bo'lishi mumkin.
-- Binance tarixida 2018-yildan beri 88 ta sham yo'q (birja to'xtagan soatlar). Uzilish yaqinida signal berilmaydi.
+- Binance tarixida 2018-yildan beri 10 coin bo'yicha jami 666 ta sham yo'q (asosan birja to'xtagan soatlar). Uzilish yaqinida signal berilmaydi.
 
 ## Muammolar
 

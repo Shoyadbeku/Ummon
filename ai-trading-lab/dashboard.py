@@ -14,7 +14,7 @@ import streamlit as st
 
 from backtest import max_drawdown, trade_statistics
 from config import (
-    HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, SYMBOL_LABEL, ConfigError, load_settings,
+    HOUR_MS, INITIAL_BALANCE, RSI_BUY_RANGE, RSI_SELL_RANGE, SYMBOLS, ConfigError, coin, load_settings,
 )
 from database import Database, now_ms
 from logger import setup_logging
@@ -62,6 +62,13 @@ def usd(value: float | None, signed: bool = False) -> str:
         return "—"
     sign = "-" if value < 0 else "+" if signed and value > 0 else ""
     return f"{sign}${abs(value):,.2f}"
+
+
+def coin_price(value: float | None) -> str:
+    """Arzon coinlar uchun ko'proq kasr xonasi."""
+    if value is None or pd.isna(value):
+        return "—"
+    return usd(value) if value >= 100 else f"${value:,.4f}" if value >= 1 else f"${value:.6f}"
 
 
 def percent(value: float | None, signed: bool = False) -> str:
@@ -134,25 +141,25 @@ def reference_line(fig: go.Figure, y: float, label: str) -> None:
                   annotation=dict(text=label, font_color=MUTED, xanchor="left", bgcolor=SURFACE), annotation_position="top left")
 
 
-def price_chart(data: pd.DataFrame, trade: dict | None, tz: str) -> None:
+def price_chart(symbol: str, data: pd.DataFrame, trade: dict | None, tz: str) -> None:
     x = local_series(data["open_time"], tz)
     fig = go.Figure(go.Candlestick(
-        x=x, open=data["open"], high=data["high"], low=data["low"], close=data["close"], name=SYMBOL_LABEL,
+        x=x, open=data["open"], high=data["high"], low=data["low"], close=data["close"], name=coin(symbol),
         increasing=dict(line=dict(color=GREEN, width=1), fillcolor=SURFACE),
         decreasing=dict(line=dict(color=RED, width=1), fillcolor=RED), showlegend=False,
-        hovertemplate="Ochilish %{open:$,.2f}<br>Eng yuqori %{high:$,.2f}<br>Eng past %{low:$,.2f}"
-                      "<br>Yopilish %{close:$,.2f}<extra></extra>",
+        hovertemplate="Ochilish %{open:$,.6~g}<br>Eng yuqori %{high:$,.6~g}<br>Eng past %{low:$,.6~g}"
+                      "<br>Yopilish %{close:$,.6~g}<extra></extra>",
     ))
     for column, name, color in (("sma20", "SMA 20", BLUE), ("sma50", "SMA 50", ORANGE)):
         fig.add_scatter(x=x, y=data[column], name=name, mode="lines", line=dict(color=color, width=2),
-                        hovertemplate=f"{name}: %{{y:$,.2f}}<extra></extra>")
+                        hovertemplate=f"{name}: %{{y:$,.6~g}}<extra></extra>")
     if trade:
         for key, label in (("take_price", "Take-Profit"), ("entry_price", "Kirish"), ("stop_price", "Stop-Loss")):
-            reference_line(fig, trade[key], f"{label} {usd(trade[key])}")
+            reference_line(fig, trade[key], f"{label} {coin_price(trade[key])}")
     levels = [trade["stop_price"], trade["take_price"]] if trade else []
     low, high = min([data["low"].min(), *levels]), max([data["high"].max(), *levels])
     pad = (high - low) * 0.06
-    fig.update_yaxes(tickformat="$,.0f", range=[low - pad, high + pad])
+    fig.update_yaxes(tickformat="$,.5~g", range=[low - pad, high + pad])
     show_chart(fig, "price", 430)
 
 
@@ -197,6 +204,10 @@ def status_bar(db: Database, settings) -> bool:
         st.warning("Bot ishlamayapti, quyidagi ma'lumotlar eskirgan bo'lishi mumkin. Ishga tushirish: python main.py")
     elif safe_mode:
         st.warning(f"Xavfsiz holat: savdo qarorlari to'xtatilgan. Sabab: {db.get_state('safe_mode_reason')}")
+    else:
+        broken = [coin(s) for s in SYMBOLS if db.get_state(f"error:{s}")]
+        if broken:
+            st.warning(f"Ma'lumot kelmayotgan coinlar vaqtincha o'tkazib yuborilmoqda: {', '.join(broken)}")
     return running and not safe_mode
 
 
@@ -223,62 +234,52 @@ def log_event(db: Database, level: str, message: str) -> None:
 
 def overview(db: Database, settings, fresh: bool) -> None:
     tz = settings.display_tz
-    account, trade, closed = db.account(), db.open_trade(), db.closed_trades()
-    signal, curve = db.last_signal(), db.equity_curve()
-    price = float(db.get_state("price") or 0)
-    if not price or not signal:
+    account, trades, closed = db.account(), db.open_trades(), db.closed_trades()
+    prices, curve = db.prices(), db.equity_curve()
+    signals = {symbol: db.last_signal(symbol) for symbol in SYMBOLS}
+    if not prices or not any(signals.values()):
         st.info("Hali ma'lumot yo'q. Botni ishga tushiring: python main.py")
         return
 
-    position_value = trade["quantity"] * price if trade else 0.0
-    equity = account["cash"] + position_value
+    invested = sum(t["quantity"] * prices.get(t["symbol"], t["entry_price"]) for t in trades)
+    equity = account["cash"] + invested
     pnl = equity - account["initial_balance"]
     stats = trade_statistics(closed["pnl"])
     price_time = local_time(db.get_state("price_time"), tz, "%d.%m %H:%M:%S")
-    arrow = {BUY: "▲ ", SELL: "▼ "}.get(signal["signal"], "● ")
 
     tiles(
-        tile(f"{SYMBOL_LABEL} joriy narxi", usd(price), f"{'Yangilandi' if fresh else 'Eskirgan narx'}: {price_time}",
-             hero=True),
         tile("Virtual hisob balansi", usd(equity), f"Naqd: {usd(account['cash'])}", hero=True),
         tile("Umumiy foyda/zarar (P/L)", usd(pnl, True), percent(pnl / account["initial_balance"] * 100, True),
              tone(round(pnl, 2)), hero=True),
-        tile("Joriy savdo signali", arrow + signal["signal"], signal["reason"],
-             {BUY: "up", SELL: "down"}.get(signal["signal"], ""), hero=True),
+        tile("BTC/USDT joriy narxi", usd(prices.get("BTCUSDT")),
+             f"{'Yangilandi' if fresh else 'Eskirgan narx'}: {price_time}", hero=True),
+        tile("Ochiq pozitsiyalar", str(len(trades)), f"Qiymati: {usd(invested)}", hero=True),
     )
     tiles(
         tile("Win Rate", percent(stats["win_rate"]), f"Foydali {stats['wins']}, zararli {stats['losses']}"),
-        tile("Jami savdolar", str(stats["trades"] + bool(trade)), f"Ochiq: {int(bool(trade))}, yopilgan: {stats['trades']}"),
+        tile("Jami savdolar", str(stats["trades"] + len(trades)), f"Ochiq: {len(trades)}, yopilgan: {stats['trades']}"),
         tile("Eng katta foydali savdo", usd(stats["best"], True), css=tone(stats["best"])),
         tile("Eng katta zararli savdo", usd(stats["worst"], True), css=tone(stats["worst"])),
         tile("Maksimal pasayish", percent(max_drawdown(curve["equity"]))),
     )
-    tiles(
-        tile("SMA 20", usd(signal["sma20"])),
-        tile("SMA 50", usd(signal["sma50"])),
-        tile("RSI 14", number(signal["rsi"]),
-             f"BUY: {RSI_BUY_RANGE[0]:.0f}–{RSI_BUY_RANGE[1]:.0f}, SELL: {RSI_SELL_RANGE[0]:.0f}–{RSI_SELL_RANGE[1]:.0f}"),
-        tile("Oxirgi yopilgan sham", usd(signal["close"]), local_time(signal["candle_time"] + HOUR_MS, tz)),
-    )
 
     st.subheader("Ochiq pozitsiyalar")
-    if trade:
-        exit_value = trade["quantity"] * sell_fill(price, settings) * (1 - settings.fee_rate)
-        unrealized = exit_value - trade["quantity"] * trade["entry_price"] - trade["entry_fee"]
-        table([{
-            "Ochilgan": local_time(trade["entry_time"], tz), "Miqdor (BTC)": f"{trade['quantity']:.5f}",
-            "Kirish narxi": usd(trade["entry_price"]), "Joriy qiymat": usd(position_value),
-            "Stop-Loss": usd(trade["stop_price"]), "Take-Profit": usd(trade["take_price"]),
-            "Xavf": usd(trade["risk_amount"]), "Hozir yopilsa P/L": usd(unrealized, True),
-        }], colored=("Hozir yopilsa P/L",))
+    if trades:
+        table([position_row(t, prices.get(t["symbol"], t["entry_price"]), settings) for t in trades],
+              colored=("Hozir yopilsa P/L",))
     else:
         st.caption("Ochiq pozitsiya yo'q.")
 
-    st.subheader("Narx va o'rtachalar, 1 soatlik shamlar")
-    data = generate_signals(db.load_candles(limit=CHART_CANDLES + 300)).tail(CHART_CANDLES)
-    price_chart(data, trade, tz)
-    st.subheader("RSI 14")
-    rsi_chart(data, tz)
+    st.subheader("Coinlar va signallar")
+    marks = {BUY: "▲ ", SELL: "▼ "}
+    table([{
+        "Coin": coin(symbol), "Narx": coin_price(prices.get(symbol)),
+        "Signal": marks.get(row["signal"], "● ") + row["signal"],
+        "SMA 20": coin_price(row["sma20"]), "SMA 50": coin_price(row["sma50"]), "RSI 14": number(row["rsi"]),
+        "Izoh": row["reason"],
+    } for symbol, row in signals.items() if row])
+    st.caption(f"RSI tasdig'i: BUY uchun {RSI_BUY_RANGE[0]:.0f}–{RSI_BUY_RANGE[1]:.0f}, "
+               f"SELL uchun {RSI_SELL_RANGE[0]:.0f}–{RSI_SELL_RANGE[1]:.0f}")
 
     st.subheader("Equity Curve: hisob balansining o'zgarishi")
     if curve.empty:
@@ -288,6 +289,28 @@ def overview(db: Database, settings, fresh: bool) -> None:
         points = curve.iloc[::-step].iloc[::-1]  # oxirgi nuqta doim qoladi
         equity_chart(points["ts"], points["equity"], tz, "equity")
 
+    st.subheader("Narx va o'rtachalar, 1 soatlik shamlar")
+    symbol = st.selectbox("Coin", list(SYMBOLS), format_func=coin, key="chart_symbol")
+    data = generate_signals(db.load_candles(symbol, limit=CHART_CANDLES + 300)).tail(CHART_CANDLES)
+    if data.empty:
+        st.caption("Bu coin uchun hali ma'lumot yo'q.")
+        return
+    price_chart(symbol, data, next((t for t in trades if t["symbol"] == symbol), None), tz)
+    st.subheader("RSI 14")
+    rsi_chart(data, tz)
+
+
+def position_row(trade: dict, price: float, settings) -> dict:
+    exit_value = trade["quantity"] * sell_fill(price, settings) * (1 - settings.fee_rate)
+    unrealized = exit_value - trade["quantity"] * trade["entry_price"] - trade["entry_fee"]
+    return {
+        "Coin": coin(trade["symbol"]), "Ochilgan": local_time(trade["entry_time"], settings.display_tz),
+        "Miqdor": f"{trade['quantity']:g}", "Kirish narxi": coin_price(trade["entry_price"]),
+        "Joriy narx": coin_price(price), "Stop-Loss": coin_price(trade["stop_price"]),
+        "Take-Profit": coin_price(trade["take_price"]), "Xavf": usd(trade["risk_amount"]),
+        "Hozir yopilsa P/L": usd(unrealized, True),
+    }
+
 
 def trades_tab(db: Database, tz: str) -> None:
     closed = db.closed_trades()
@@ -296,8 +319,8 @@ def trades_tab(db: Database, tz: str) -> None:
         st.caption("Hali yopilgan savdo yo'q.")
     else:
         table([{
-            "№": str(t.id), "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
-            "Miqdor (BTC)": f"{t.quantity:.5f}", "Kirish": usd(t.entry_price), "Chiqish": usd(t.exit_price),
+            "№": str(t.id), "Coin": coin(t.symbol), "Ochilgan": local_time(t.entry_time, tz), "Yopilgan": local_time(t.exit_time, tz),
+            "Miqdor": f"{t.quantity:g}", "Kirish": coin_price(t.entry_price), "Chiqish": coin_price(t.exit_price),
             "Komissiya": usd(t.entry_fee + t.exit_fee), "Sabab": EXIT_LABELS.get(t.exit_reason, t.exit_reason),
             "P/L": usd(t.pnl, True),
         } for t in closed.itertuples()], colored=("P/L",))
@@ -308,7 +331,7 @@ def trades_tab(db: Database, tz: str) -> None:
         st.caption("Hali BUY yoki SELL signali bo'lmagan.")
     else:
         table([{
-            "Sham yopilgan": local_time(s.candle_time + HOUR_MS, tz), "Signal": s.signal, "Narx": usd(s.close),
+            "Sham yopilgan": local_time(s.candle_time + HOUR_MS, tz), "Coin": coin(s.symbol), "Signal": s.signal, "Narx": coin_price(s.close),
             "RSI": number(s.rsi), "Natija": s.action,
         } for s in signals.itertuples()], wrap=("Natija",))
 
@@ -334,9 +357,10 @@ def backtest_tab(db: Database, tz: str) -> None:
     )
     curve = pd.DataFrame(report["equity"], columns=["ts", "equity"])
     equity_chart(curve["ts"], curve["equity"], tz, "bt_equity", "%m.%Y")
-    if report["by_year"]:
-        table([{"Yil": str(y["year"]), "Savdolar": str(y["trades"]), "Win Rate": percent(y["win_rate"]),
-                "P/L": usd(y["pnl"], True)} for y in report["by_year"]], colored=("P/L",))
+    for name, key, rows in (("Yil", "year", report["by_year"]), ("Coin", "symbol", report.get("by_symbol"))):
+        if rows:
+            table([{name: coin(str(r[key])), "Savdolar": str(r["trades"]), "Win Rate": percent(r["win_rate"]),
+                    "P/L": usd(r["pnl"], True)} for r in rows], colored=("P/L",))
 
 
 def events_tab(db: Database, tz: str) -> None:

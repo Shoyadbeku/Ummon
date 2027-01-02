@@ -14,7 +14,7 @@ import subprocess
 import sys
 import threading
 
-from config import BASE_DIR, SYMBOL_LABEL, ConfigError, load_settings
+from config import BASE_DIR, SYMBOLS, ConfigError, coin, load_settings
 from database import Database, InstanceLock
 from logger import setup_logging
 from market_data import MarketData
@@ -22,7 +22,7 @@ from paper_trading import PaperTradingEngine
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="AI Trading Lab: BTC/USDT demo savdo boti (virtual pul)")
+    parser = argparse.ArgumentParser(description="AI Trading Lab: kripto demo savdo boti (virtual pul)")
     parser.add_argument("--dashboard", action="store_true", help="boshqaruv panelini ham ochish")
     parser.add_argument("--once", action="store_true", help="bir marta tekshirib, chiqish")
     args = parser.parse_args(argv)
@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     engine = PaperTradingEngine(db, MarketData(db), settings)
     engine.record(
         "INFO",
-        f"Bot ishga tushdi: {SYMBOL_LABEL}, DEMO rejim, virtual naqd ${db.account()['cash']:,.2f}",
+        f"Bot ishga tushdi: {', '.join(map(coin, SYMBOLS))}, DEMO rejim, virtual naqd ${db.account()['cash']:,.2f}",
     )
     panel = None
     try:

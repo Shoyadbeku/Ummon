@@ -10,8 +10,7 @@ from dataclasses import dataclass
 
 from config import MAX_RISK_PER_TRADE, STOP_LOSS_PCT, TAKE_PROFIT_PCT, Settings
 
-LOT_STEP = 100_000  # miqdor 0.00001 BTC gacha pastga yaxlitlanadi
-MIN_NOTIONAL = 10.0
+MIN_NOTIONAL = 5.0  # Binance'dagi eng kichik buyurtma (USDT)
 
 STOP_LOSS, TAKE_PROFIT = "STOP_LOSS", "TAKE_PROFIT"
 
@@ -40,7 +39,9 @@ def sell_fill(price: float, settings: Settings) -> float:
     return price * (1 - settings.slippage_rate)
 
 
-def plan_entry(price: float, equity: float, cash: float, settings: Settings) -> EntryPlan | None:
+def plan_entry(
+    price: float, equity: float, cash: float, lot_step: float, settings: Settings
+) -> EntryPlan | None:
     """Pozitsiya hajmini hisoblaydi. Savdo mumkin bo'lmasa None.
 
     Hajm ikki chegaraning kichigi: (1) Stop-Loss'dagi zarar kapitalning
@@ -55,7 +56,7 @@ def plan_entry(price: float, equity: float, cash: float, settings: Settings) -> 
 
     risk_budget = equity * min(settings.risk_per_trade, MAX_RISK_PER_TRADE)
     raw = min(risk_budget / loss_per_unit, cash / cost_per_unit)
-    quantity = math.floor(raw * LOT_STEP) / LOT_STEP
+    quantity = round(math.floor(raw / lot_step) * lot_step, 8)
     if quantity * fill < MIN_NOTIONAL:
         return None
     return EntryPlan(

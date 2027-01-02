@@ -71,4 +71,4 @@ Ovoz klonlash Illinoys, Texas, Yevropa iqtisodiy hududi, Buyuk Britaniya, Shveyt
 
 ## AI Trading Lab
 
-BTC/USDT uchun demo (virtual pul) savdo laboratoriyasi: [`ai-trading-lab/`](ai-trading-lab/README.md).
+10 ta kriptovalyuta uchun demo (virtual pul) savdo laboratoriyasi: [`ai-trading-lab/`](ai-trading-lab/README.md).

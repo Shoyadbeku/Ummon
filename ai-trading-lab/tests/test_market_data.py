@@ -5,6 +5,8 @@ from config import HOUR_MS, MINUTE_MS
 from conftest import T0
 from market_data import ALLOWED_PATHS, MarketData, MarketDataError
 
+BTC = "BTCUSDT"
+
 
 class Response:
     def __init__(self, data, status=200):
@@ -52,27 +54,27 @@ class Scripted:
 
 def test_retry_then_success(db):
     session = Scripted(requests.ConnectionError(), Response({}, 500), Response({"price": "123.5"}))
-    assert market(db, session).current_price() == 123.5
+    assert market(db, session).current_price(BTC) == 123.5
 
 
 def test_offline_raises_market_error(db):
     session = Scripted(requests.ConnectionError())
     with pytest.raises(MarketDataError):
-        market(db, session).current_price()
+        market(db, session).current_price(BTC)
     assert session.calls == 3
 
 
 def test_rate_limit_is_not_retried(db):
     session = Scripted(Response({}, 429))
     with pytest.raises(MarketDataError):
-        market(db, session).current_price()
+        market(db, session).current_price(BTC)
     assert session.calls == 1
 
 
 @pytest.mark.parametrize("data", [{}, [], {"price": "abc"}, {"price": "0"}, {"price": "nan"}, ValueError("json")])
 def test_bad_price_rejected(db, data):
     with pytest.raises(MarketDataError):
-        market(db, Scripted(Response(data))).current_price()
+        market(db, Scripted(Response(data))).current_price(BTC)
 
 
 @pytest.mark.parametrize("row", [
@@ -80,43 +82,43 @@ def test_bad_price_rejected(db, data):
     [T0, "nan", "1", "1", "1", "1"]])
 def test_bad_candle_rejected(db, row):
     with pytest.raises(MarketDataError):
-        market(db, Scripted(Response([row]))).fetch_closed("1h", T0, T0 + HOUR_MS, T0 + 2 * HOUR_MS)
+        market(db, Scripted(Response([row]))).fetch_closed(BTC, "1h", T0, T0 + HOUR_MS, T0 + 2 * HOUR_MS)
 
 
 def test_sync_paginates_and_excludes_open_candle(db):
     now = T0 + 20 * MINUTE_MS
     exchange = FakeExchange(now)
     md = market(db, exchange)
-    assert md.sync_candles(now, 60) == 60 * 24
-    first, last = db.candle_range()
+    assert md.sync_candles(BTC, now, 60) == 60 * 24
+    first, last = db.candle_range(BTC)
     assert (first, last) == (T0 - 60 * 24 * HOUR_MS, T0 - HOUR_MS)
     calls = exchange.calls
-    assert md.sync_candles(now, 60) == 0 and exchange.calls == calls
+    assert md.sync_candles(BTC, now, 60) == 0 and exchange.calls == calls
 
 
 def test_sync_extends_both_ends(db):
     md = market(db, FakeExchange(T0 + 1))
-    md.sync_candles(T0 + 1, 10)
+    md.sync_candles(BTC, T0 + 1, 10)
     later = T0 + 3 * HOUR_MS + 1
     md = market(db, FakeExchange(later))
-    assert md.sync_candles(later, 20) == 10 * 24
-    frame = db.load_candles()
+    assert md.sync_candles(BTC, later, 20) == 10 * 24
+    frame = db.load_candles(BTC)
     assert (frame["open_time"].diff().dropna() == HOUR_MS).all()
 
 
 def test_stale_candles_raise(db):
     exchange = FakeExchange(T0 + 1)
     md = market(db, exchange)
-    md.sync_candles(T0 + 1, 10)
+    md.sync_candles(BTC, T0 + 1, 10)
     exchange.available_until = T0
-    md.sync_candles(T0 + HOUR_MS + MINUTE_MS, 10)  # qisqa kechikish: kutiladi
+    md.sync_candles(BTC, T0 + HOUR_MS + MINUTE_MS, 10)  # qisqa kechikish: kutiladi
     with pytest.raises(MarketDataError):
-        md.sync_candles(T0 + HOUR_MS + 6 * MINUTE_MS, 10)
+        md.sync_candles(BTC, T0 + HOUR_MS + 6 * MINUTE_MS, 10)
 
 
 def test_candles_since_covers_long_downtime(db):
     now = T0 + 5 * 24 * HOUR_MS + 7 * MINUTE_MS
-    candles = market(db, FakeExchange(now)).candles_since(T0 + 50 * MINUTE_MS + 5, now)
+    candles = market(db, FakeExchange(now)).candles_since(BTC, T0 + 50 * MINUTE_MS + 5, now)
     times = [c.open_time for c in candles]
     assert times[0] == T0 + 51 * MINUTE_MS and times[-1] == now - MINUTE_MS
     assert times == sorted(set(times)) and len(times) == 9 + (5 * 24 - 1) + 7

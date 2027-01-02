@@ -6,7 +6,7 @@ from risk_manager import STOP_LOSS, TAKE_PROFIT, check_exit, plan_entry, sell_fi
 
 def test_risk_never_exceeds_one_percent():
     s = Settings()
-    plan = plan_entry(60_000, 50_000, 50_000, s)
+    plan = plan_entry(60_000, 50_000, 50_000, 0.00001, s)
     exit_value = plan.quantity * sell_fill(plan.stop_price, s) * (1 - s.fee_rate)
     assert plan.total_cost - exit_value == pytest.approx(plan.risk_amount)
     assert 499 < plan.risk_amount <= 500
@@ -15,14 +15,19 @@ def test_risk_never_exceeds_one_percent():
 
 
 def test_cash_limit_no_leverage():
-    plan = plan_entry(60_000, equity=50_000, cash=1_000, settings=Settings())
+    plan = plan_entry(60_000, equity=50_000, cash=1_000, lot_step=0.00001, settings=Settings())
     assert 0 < plan.total_cost <= 1_000
 
 
 @pytest.mark.parametrize("price, equity, cash", [
-    (60_000, 50_000, 0), (60_000, 50_000, 5), (0, 1, 1), (float("nan"), 1, 1), (60_000, -5, 100)])
+    (60_000, 50_000, 0), (60_000, 50_000, 4), (0, 1, 1), (float("nan"), 1, 1), (60_000, -5, 100)])
 def test_rejects_impossible_entries(price, equity, cash):
-    assert plan_entry(price, equity, cash, Settings()) is None
+    assert plan_entry(price, equity, cash, 0.00001, Settings()) is None
+
+
+def test_lot_step_rounds_down():
+    plan = plan_entry(0.0441, 50, 50, 1.0, Settings())
+    assert plan.quantity == int(plan.quantity) > 0 and plan.risk_amount <= 0.5
 
 
 def test_exit_rules():

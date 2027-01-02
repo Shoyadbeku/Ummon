@@ -12,7 +12,7 @@ from typing import NamedTuple
 
 import requests
 
-from config import CANDLE_MAX_LAG_MS, HOUR_MS, MINUTE_MS, SYMBOL
+from config import CANDLE_MAX_LAG_MS, HOUR_MS, MINUTE_MS
 from database import Database
 
 BASE_URL = "https://data-api.binance.vision"
@@ -73,23 +73,23 @@ class MarketData:
         except (KeyError, TypeError, ValueError) as exc:
             raise MarketDataError("Birja vaqti yaroqsiz formatda keldi") from exc
 
-    def current_price(self) -> float:
+    def current_price(self, symbol: str) -> float:
         try:
-            price = float(self._get("/api/v3/ticker/price", {"symbol": SYMBOL})["price"])
+            price = float(self._get("/api/v3/ticker/price", {"symbol": symbol})["price"])
         except (KeyError, TypeError, ValueError) as exc:
             raise MarketDataError("Narx yaroqsiz formatda keldi") from exc
         if not math.isfinite(price) or price <= 0:
             raise MarketDataError(f"Narx yaroqsiz: {price}")
         return price
 
-    def fetch_closed(self, interval: str, start: int, end: int, now: int) -> list[Candle]:
+    def fetch_closed(self, symbol: str, interval: str, start: int, end: int, now: int) -> list[Candle]:
         """[start, end) oralig'ida ochilgan va `now` gacha yopilgan shamlar."""
         step = INTERVALS[interval]
         end = min(end, now // step * step)  # hali yopilmagan sham kirmaydi
         candles: list[Candle] = []
         while start < end:
             rows = self._get("/api/v3/klines", {
-                "symbol": SYMBOL, "interval": interval,
+                "symbol": symbol, "interval": interval,
                 "startTime": start, "endTime": end - 1, "limit": PAGE_LIMIT,
             })
             if not isinstance(rows, list):
@@ -105,40 +105,40 @@ class MarketData:
         return candles
 
     # --- Saqlash ---
-    def sync_candles(self, now: int, history_days: int) -> int:
+    def sync_candles(self, symbol: str, now: int, history_days: int) -> int:
         """Bazadagi 1H shamlarni yangilaydi; yangi qo'shilganlar sonini qaytaradi.
 
         Yetishmayotgan eski qism ham, yangi qism ham yuklanadi.
         """
         current_hour = now // HOUR_MS * HOUR_MS
         wanted_start = current_hour - history_days * DAY_MS
-        first, last = self.db.candle_range()
+        first, last = self.db.candle_range(symbol)
         added = 0
         if last is None:
-            added += self._download(wanted_start, current_hour, now)
+            added += self._download(symbol, wanted_start, current_hour, now)
         else:
-            if wanted_start < first and self._history_floor() > wanted_start:
-                added += self._download(wanted_start, first, now)
+            if wanted_start < first and self._history_floor(symbol) > wanted_start:
+                added += self._download(symbol, wanted_start, first, now)
             if last + HOUR_MS < current_hour:
-                added += self._download(last + HOUR_MS, current_hour, now)
+                added += self._download(symbol, last + HOUR_MS, current_hour, now)
         # Tarixning boshigacha tekshirilgani eslab qolinadi (birja bundan oldin ishlamagan bo'lishi mumkin)
-        self.db.set_state("history_floor", str(min(wanted_start, self._history_floor())))
+        self.db.set_state(f"history_floor:{symbol}", str(min(wanted_start, self._history_floor(symbol))))
 
-        _, last = self.db.candle_range()
+        _, last = self.db.candle_range(symbol)
         expected = current_hour - HOUR_MS
         if last is None or (last < expected and now - current_hour > CANDLE_MAX_LAG_MS):
             raise MarketDataError("Yangi 1 soatlik sham kelmadi: ma'lumot eskirgan")
         return added
 
-    def _history_floor(self) -> int:
-        return int(self.db.get_state("history_floor") or 2**62)
+    def _history_floor(self, symbol: str) -> int:
+        return int(self.db.get_state(f"history_floor:{symbol}") or 2**62)
 
-    def _download(self, start: int, end: int, now: int) -> int:
-        candles = self.fetch_closed("1h", start, end, now)
-        self.db.save_candles(candles)
+    def _download(self, symbol: str, start: int, end: int, now: int) -> int:
+        candles = self.fetch_closed(symbol, "1h", start, end, now)
+        self.db.save_candles(symbol, candles)
         return len(candles)
 
-    def candles_since(self, start: int, now: int) -> list[Candle]:
+    def candles_since(self, symbol: str, start: int, now: int) -> list[Candle]:
         """SL/TP tekshiruvi uchun `start` dan beri yopilgan shamlar.
 
         Odatda 1 daqiqalik; bot 2 kundan ko'p o'chiq turgan bo'lsa, o'rtasi
@@ -146,13 +146,13 @@ class MarketData:
         """
         start = -(-start // MINUTE_MS) * MINUTE_MS
         if now - start <= 2 * DAY_MS:
-            return self.fetch_closed("1m", start, now, now)
+            return self.fetch_closed(symbol, "1m", start, now, now)
         first_hour = -(-start // HOUR_MS) * HOUR_MS
         last_hour = now // HOUR_MS * HOUR_MS
         return (
-            self.fetch_closed("1m", start, first_hour, now)
-            + self.fetch_closed("1h", first_hour, last_hour, now)
-            + self.fetch_closed("1m", last_hour, now, now)
+            self.fetch_closed(symbol, "1m", start, first_hour, now)
+            + self.fetch_closed(symbol, "1h", first_hour, last_hour, now)
+            + self.fetch_closed(symbol, "1m", last_hour, now, now)
         )
 
 
